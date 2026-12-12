@@ -3,7 +3,7 @@
 
 # 🎮 Games &amp; interactive
 
-**36 projects**, sorted by engagement. Make one on Flowith: [One Picture, One IP: the Nano Banana 3 Character Suite](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games)
+**36 projects**, sorted by engagement. Make one like these on Flowith: [Castle at Sunset](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games)
 
 <sub>between Dec 12, 05:18 UTC and Dec 12, 05:20 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
@@ -16,7 +16,7 @@
 <sub><i>The author's X bio lists an investment in Spawn, where the game is hosted.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in one go (“one-shotted”); Tested the model for a week before release</sub><br>
 <sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 1.59M views · 9.9K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a> · <a href="https://flowith.io/community/x/aftershock-destruction-game?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=aftershock-destruction-game"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131472985521607127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg" width="260" alt="Slopwater, an underwater game you can play in the browser"></a><br>
@@ -25,7 +25,7 @@
 <sub><i>Posted 24 minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: “A genuinely good game I have spent hours playing”</sub><br>
 <sub><a href="https://x.com/theo">@theo</a> · 441K views · 6.4K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a> · <a href="https://flowith.io/community/x/slopwater-underwater-game?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=slopwater-underwater-game"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="260" alt="A racing game from one prompt, built over 24 hours"></a><br>
@@ -34,7 +34,7 @@
 <sub><i>Posted five minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: One prompt, 24 hours of work in “persistence mode”; 8 cars, 8 circuits, 32 career events, licence tests, endurance races with tyre wear and pit stops, and split-screen multiplayer</sub><br>
 <sub><a href="https://x.com/skirano">@skirano</a> · 425K views · 5.6K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/skirano/status/2131468244158726622">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/x/linea-gt-racing-game?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=linea-gt-racing-game"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/skirano/status/2131468244158726622">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -43,14 +43,14 @@
 <sub>“I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with…”</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: Built in Three.js; Under an hour, using 2% of the Pro plan quota; Some assets were built in Blender</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 194K views · 2.7K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/x/tokengremlin-446770?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-446770"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/castle-at-sunset?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-446770"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="260" alt="I'm speechless."></a><br>
 <sub>“I'm speechless. GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota. A war-torn European city in the middle of a storm, burning…”</sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js · author says: Took 50 minutes, using 2% of the Pro plan quota; Python scripts made 80 meshes in Blender; Runs in the browser with Three.js</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 259K views · 2.9K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131546330287784256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ Watch (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">Demo</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-784256"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131546330287784256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ Watch (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg" width="260" alt="An open-world beach-town game from one prompt and one follow-up"></a><br>
@@ -58,7 +58,7 @@
 <sub>An open-world game set in a beach town, with missions, a minimap, people on the street and cars you can get into. It runs on three.js.</sub><br>
 <sub><b>How it was made</b>: Blender (Python), three.js · author says: One prompt and one follow-up; All 35 3D models were made from scratch in Blender with Python</sub><br>
 <sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 100K views · 1.6K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/kimmonismus/status/2131522912675156443">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gilt-tide-open-world-game"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/kimmonismus/status/2131522912675156443">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -67,20 +67,20 @@
 <sub>“GPT-6.3 Astra Minecraft clone It's been a while since I last tested a model and wow All of this was one-shot, OpenAI really cooked”</sub><br>
 <sub><b>How it was made</b>: author says: One shot</sub><br>
 <sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 67.9K views · 1.3K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/Angaisb_/status/2131488533055463558">Post</a> · <a href="https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=angaisb-463558"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/Angaisb_/status/2131488533055463558">Post</a> · <a href="https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2131553197080576035"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg" width="260" alt="GPT-6.3 Astra solved game development."></a><br>
 <sub>“GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML…”</sub><br>
 <sub><b>How it was made</b>: author says: Took 1 hour 11 minutes</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 109K views · 2.2K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-576035"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131495034520297508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131299618428260352/img/neqAxd6PoPovRNNR.jpg" width="260" alt="Enough with 3D demos."></a><br>
 <sub>“Enough with 3D demos. Here is a new 2D pixel art action RPG built with GPT-6.3 Astra. It's a custom engine. No image generation at all. It's all drawn in…”</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 23.8K views · 452 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/Dimillian/status/2131495034520297508">Post</a> · <a href="https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/2560x1440/0isWR1lTo8dOZEJB.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dimillian-297508"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/Dimillian/status/2131495034520297508">Post</a> · <a href="https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/2560x1440/0isWR1lTo8dOZEJB.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -89,21 +89,21 @@
 <sub>“Now I asked Astra to build a ’90s-style &quot;Spyro&quot; platformer in Blender and Threejs, then played it. 6.3 Astra is amazing. Its an addictive model. Its fun and…”</sub><br>
 <sub><b>How it was made</b>: Blender, Three.js · author says: Built in Blender and Three.js; One prompt, first shot</sub><br>
 <sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 19K views · 357 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/kimmonismus/status/2131531545668182490">Post</a> · <a href="https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=kimmonismus-182490"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/kimmonismus/status/2131531545668182490">Post</a> · <a href="https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/flavioAd/status/2131467180415881722"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131467057061404672/pu/img/2R6HiyF1-ieKISmW.jpg" width="260" alt="I got early access to GPT-6.3 Astra, and it’s the most impressive model I’ve…"></a><br>
 <sub>“I got early access to GPT-6.3 Astra, and it’s the most impressive model I’ve ever used It’s been my most-used model since I got access, and it’s completely…”</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
 <sub><a href="https://x.com/flavioAd">@flavioAd</a> · 18.4K views · 240 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/flavioAd/status/2131467180415881722">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131467057061404672/pu/vid/avc1/960x720/aQl2a8dEqoVFrNOH.mp4?tag=12">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=flavioad-881722"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/flavioAd/status/2131467180415881722">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131467057061404672/pu/vid/avc1/960x720/aQl2a8dEqoVFrNOH.mp4?tag=12">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/maxifirtman/status/2131550554119655506"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549559415357441/img/ZRhtAWevHQeil_aQ.jpg" width="260" alt="🔥 GPT-6.3 ASTRA ES EXCELENTE Ahora le pedí un FPS ultra realista ambientado…"></a><br>
 <sub>“🔥 GPT-6.3 ASTRA ES EXCELENTE Ahora le pedí un FPS ultra realista ambientado en Buenos Aires. No mucho más. En 1 hora y 12 minutos hizo el juego y este…”</sub><br>
 <sub><b>How it was made</b>: author says: Took 1 hour 12 minutes for the game and the trailer</sub><br>
 <sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · 36.1K views · 395 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/maxifirtman/status/2131550554119655506">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4">▶ Watch (MP4)</a> · <a href="https://sudestada.firt.chatgpt.site/">Demo</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=maxifirtman-655506"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/maxifirtman/status/2131550554119655506">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4">▶ Watch (MP4)</a> · <a href="https://sudestada.firt.chatgpt.site/">Demo</a></sub>
 </td>
 </tr>
 <tr>
@@ -112,20 +112,20 @@
 <sub>“I asked GPT-6.3 Astra to build me attack on titan game to play it on my iPad Pro I can’t even believe this it took less than one hour 😵‍💫”</sub><br>
 <sub><b>How it was made</b>: author says: Took less than an hour</sub><br>
 <sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 16.3K views · 277 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/hakmgpt/status/2131517044461838740">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516922114007040/vid/avc1/1782x1080/GKNKeVYe6mfLXAtH.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hakmgpt-838740"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/hakmgpt/status/2131517044461838740">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516922114007040/vid/avc1/1782x1080/GKNKeVYe6mfLXAtH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hiyouwhatsapp/status/2131515514157679082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515006663434241/img/ofKXTHz2sB9YGapQ.jpg" width="260" alt="GPT-6.3 Astra in blender This is the first time I've seen my own reference…"></a><br>
 <sub>“GPT-6.3 Astra in blender This is the first time I've seen my own reference being the bottleneck I had to go off-script and told it to add details of its own…”</sub><br>
 <sub><b>How it was made</b>: Blender · author says: Made in Blender</sub><br>
 <sub><a href="https://x.com/hiyouwhatsapp">@hiyouwhatsapp</a> · 15.3K views · 277 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/hiyouwhatsapp/status/2131515514157679082">Post</a> · <a href="https://video.twimg.com/amplify_video/2131515006663434241/vid/avc1/1280x720/toQTwAjyJzxGlCWj.mp4?tag=14">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hiyouwhatsapp-679082"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/hiyouwhatsapp/status/2131515514157679082">Post</a> · <a href="https://video.twimg.com/amplify_video/2131515006663434241/vid/avc1/1280x720/toQTwAjyJzxGlCWj.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131483734633500790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482687487594496/img/FlERxvbpLC_drMkc.jpg" width="260" alt="I created many games with GPT-6.3 Astra, its really so amazing and very…"></a><br>
 <sub>“I created many games with GPT-6.3 Astra, its really so amazing and very addictive! This one is one of my favorite, a beloved games from almost three decades…”</sub><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 11.4K views · 180 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/DeryaTR_/status/2131483734633500790">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482687487594496/vid/avc1/1920x1080/E-wHHFAnFkbTjRDH.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=deryatr-500790"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/DeryaTR_/status/2131483734633500790">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482687487594496/vid/avc1/1920x1080/E-wHHFAnFkbTjRDH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -135,19 +135,19 @@
 <sub><b>How it was made</b>: author says: CC0 scans and panoramas for textures and lighting</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/VraserX">@VraserX</a> · 13.4K views · 157 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/VraserX/status/2131466276329455851">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466002604933120/vid/avc1/2560x1440/yQka3iuXaqmVie4D.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=vraserx-455851"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/VraserX/status/2131466276329455851">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466002604933120/vid/avc1/2560x1440/yQka3iuXaqmVie4D.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515576346349568/img/IAKlEntWjU9iUWNp.jpg" width="260" alt="Here is another platformer game I made with GPT-6.3 Astra, this one based on…"></a><br>
 <sub>“Here is another platformer game I made with GPT-6.3 Astra, this one based on the classic Amiga game Ion Strider, which I played decades ago! It plays…”</sub><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 8.7K views · 184 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/DeryaTR_/status/2131516075418567002">Post</a> · <a href="https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=deryatr-567002"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/DeryaTR_/status/2131516075418567002">Post</a> · <a href="https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131476340490580220"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475624170590208/img/zIbB2gCy--W7H8qS.jpg" width="260" alt="I built a very cool 3D aquarium simulation game with OpenAI’s new GPT-6.3…"></a><br>
 <sub>“I built a very cool 3D aquarium simulation game with OpenAI’s new GPT-6.3 Astra model! 🐠 You can customize your entire tank, care for Japanese finish, manage…”</sub><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 7.2K views · 146 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/DeryaTR_/status/2131476340490580220">Post</a> · <a href="https://video.twimg.com/amplify_video/2131475624170590208/vid/avc1/1920x1080/Itw-MKMo4OtzQryi.mp4">▶ Watch (MP4)</a> · <a href="https://stillwater-aquarium.vercel.app/">Demo</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=deryatr-580220"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/DeryaTR_/status/2131476340490580220">Post</a> · <a href="https://video.twimg.com/amplify_video/2131475624170590208/vid/avc1/1920x1080/Itw-MKMo4OtzQryi.mp4">▶ Watch (MP4)</a> · <a href="https://stillwater-aquarium.vercel.app/">Demo</a></sub>
 </td>
 </tr>
 <tr>
@@ -156,13 +156,13 @@
 <sub>“GPT-6.3 Astra is 🤯 Made myself a game with real world terrain, vehicle switching, teleportation, dancing buildings on the beats of music with Codex and Mapbox”</sub><br>
 <sub><b>How it was made</b>: Codex, Mapbox · author says: Made with Codex and Mapbox</sub><br>
 <sub><a href="https://x.com/PrtkYdv">@PrtkYdv</a> · 14.2K views · 109 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/PrtkYdv/status/2131494080849072141">Post</a> · <a href="https://video.twimg.com/amplify_video/2131491977116176384/vid/avc1/1920x1080/gbL0ZcUpisRvtlmj.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=prtkydv-072141"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/PrtkYdv/status/2131494080849072141">Post</a> · <a href="https://video.twimg.com/amplify_video/2131491977116176384/vid/avc1/1920x1080/gbL0ZcUpisRvtlmj.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AdamHoltererer/status/2131485494903021889"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485476045414400/img/BSgo-pDvqvB-oAub.jpg" width="260" alt="GPT-6.3 Astra: Game Test it cooked"></a><br>
 <sub>“GPT-6.3 Astra: Game Test it cooked”</sub><br>
 <sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 5.2K views · 140 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/AdamHoltererer/status/2131485494903021889">Post</a> · <a href="https://video.twimg.com/amplify_video/2131485476045414400/vid/avc1/1280x720/nYCiSVb1LRnEeiGg.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=adamholtererer-021889"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/AdamHoltererer/status/2131485494903021889">Post</a> · <a href="https://video.twimg.com/amplify_video/2131485476045414400/vid/avc1/1280x720/nYCiSVb1LRnEeiGg.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2130774108917150079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130773935562149888/img/SVi0jEkjaOkvL2xZ.jpg" width="260" alt="ChatGPT-6.3 Astra + Tripo = pure rally chaos I built a winter rally game…"></a><br>
@@ -170,7 +170,7 @@
 <sub><b>How it was made</b>: Tripo · author says: XHigh, with Tripo, took 33 minutes, cost $18.86</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2.8K views · 80 likes · Dec 9</sub><br>
-<sub><a href="https://x.com/vib3coded/status/2130774108917150079">Post</a> · <a href="https://video.twimg.com/amplify_video/2130773935562149888/vid/avc1/2560x1440/mfJjKGbE_T9yx4Cn.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=vib3coded-150079"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/vib3coded/status/2130774108917150079">Post</a> · <a href="https://video.twimg.com/amplify_video/2130773935562149888/vid/avc1/2560x1440/mfJjKGbE_T9yx4Cn.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -179,20 +179,20 @@
 <sub>“Three playable worlds. About three hours of work. Just 8% of my $200 Pro plan quota. I built all three with GPT-6.3 Astra, running multiple subagents in…”</sub><br>
 <sub><b>How it was made</b>: author says: About three hours, 8% of the Pro plan quota; Ran multiple subagents in parallel</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 10.5K views · 174 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131561586829476096">Post</a> · <a href="https://video.twimg.com/amplify_video/2131560740100132864/vid/avc1/3840x2160/DJ0iajd82DnNlFbt.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-476096"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131561586829476096">Post</a> · <a href="https://video.twimg.com/amplify_video/2131560740100132864/vid/avc1/3840x2160/DJ0iajd82DnNlFbt.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/p_rabtsevich/status/2131502810151694730"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497112382603264/img/y1Q8qxANzrH8y71k.jpg" width="260" alt="i used 18 billion tokens in about a week as an early tester of GPT-6.3 Astra…"></a><br>
 <sub>“i used 18 billion tokens in about a week as an early tester of GPT-6.3 Astra here's what i tried during the beta and how i use it now btw, i made this game…”</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Made in Codex in a couple of prompts; Used the built-in image generator</sub><br>
 <sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 9.5K views · 125 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/p_rabtsevich/status/2131502810151694730">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497112382603264/vid/avc1/1920x1080/3BlJnqDi0ic43ByV.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=p-rabtsevich-694730"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/p_rabtsevich/status/2131502810151694730">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497112382603264/vid/avc1/1920x1080/3BlJnqDi0ic43ByV.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131489960997916872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489632105775104/img/IHtWB0U2GQJY9y2w.jpg" width="260" alt="Here’s a cyberpunk platformer game I made with GPT-6.3 Astra, featuring…"></a><br>
 <sub>“Here’s a cyberpunk platformer game I made with GPT-6.3 Astra, featuring roguelike elements. It was so easy to create! 6.3 understands exactly what you want &amp;…”</sub><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 6.4K views · 103 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/DeryaTR_/status/2131489960997916872">Post</a> · <a href="https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=deryatr-916872"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/DeryaTR_/status/2131489960997916872">Post</a> · <a href="https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -202,21 +202,21 @@
 <sub><b>How it was made</b>: Tripo · author says: Car from Tripo; XHigh, with Tripo, took 32 minutes, cost $17.45</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.7K views · 57 likes · Dec 8</sub><br>
-<sub><a href="https://x.com/N1njaCodex/status/2130261947807588796">Post</a> · <a href="https://video.twimg.com/amplify_video/2130261287430995969/vid/avc1/2560x1440/rej9wXqDy8UoMAfs.mp4">▶ Watch (MP4)</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;utm_source=impact&amp;utm_medium=affiliate&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">Demo</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=n1njacodex-588796"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/N1njaCodex/status/2130261947807588796">Post</a> · <a href="https://video.twimg.com/amplify_video/2130261287430995969/vid/avc1/2560x1440/rej9wXqDy8UoMAfs.mp4">▶ Watch (MP4)</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;utm_source=impact&amp;utm_medium=affiliate&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/rpnickson/status/2131504090370970072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504006732328960/img/fujjdc2-jGhZdb86.jpg" width="260" alt="Boarding a plane and I see GPT-6.3 Astra is released."></a><br>
 <sub>“Boarding a plane and I see GPT-6.3 Astra is released. I asked it to create a 3D version of Sim Tower for me to play on the flight. 15 minutes later it made…”</sub><br>
 <sub><b>How it was made</b>: author says: Took 15 minutes</sub><br>
 <sub><a href="https://x.com/rpnickson">@rpnickson</a> · 4.7K views · 79 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/rpnickson/status/2131504090370970072">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rpnickson-970072"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/rpnickson/status/2131504090370970072">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/mylifcc/status/2131477237505601930"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476893363040256/img/eqCELEHorzcj2Dlg.jpg" width="260" alt="6.3 Astra做的3D游戏，这个游戏很短，但是场景完成度很高，做出来只花了10分钟，1句话"></a><br>
 <sub>“6.3 Astra做的3D游戏，这个游戏很短，但是场景完成度很高，做出来只花了10分钟，1句话”</sub><br>
 <sub><b>How it was made</b>: author says: Took 10 minutes, one sentence</sub><br>
 <sub><a href="https://x.com/mylifcc">@mylifcc</a> · 9.4K views · 76 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/mylifcc/status/2131477237505601930">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476893363040256/vid/avc1/3840x1668/Nwim1FhlwREnjTND.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mylifcc-601930"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/mylifcc/status/2131477237505601930">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476893363040256/vid/avc1/3840x1668/Nwim1FhlwREnjTND.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -226,20 +226,20 @@
 <sub><b>How it was made</b>: Three.js · vs MiniMax M4 · author says: Cost $23.73; Ran at High effort; Built in Three.js</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5.3K views · 53 likes · Dec 6</sub><br>
-<sub><a href="https://x.com/shmopixbzn/status/2129524252688748721">Post</a> · <a href="https://video.twimg.com/amplify_video/2129524188079599618/vid/avc1/1080x1412/ZCagk8mdSgf60fCz.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=shmopixbzn-748721"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/shmopixbzn/status/2129524252688748721">Post</a> · <a href="https://video.twimg.com/amplify_video/2129524188079599618/vid/avc1/1080x1412/ZCagk8mdSgf60fCz.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/fal/status/2131547952401309803"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131547879193837568/pu/img/l0kTEMnol1SjYRj5.jpg" width="260" alt="GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game…"></a><br>
 <sub>“GPT-6.3 Astra has some MAJOR upgrades when it comes to 3D modeling and game development. Codex with the fal MCP generated the concept art, 3D modeled, rigged…”</sub><br>
 <sub><b>How it was made</b>: Codex, fal, Blender · author says: Codex with the fal MCP; character modeled, rigged and animated in Blender</sub><br>
 <sub><a href="https://x.com/fal">@fal</a> · 9.1K views · 75 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/fal/status/2131547952401309803">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12">▶ Watch (MP4)</a> · <a href="https://astraboy-sky-circuit.vercel.app/">Demo</a> · <a href="https://www.youtube.com/watch?v=9Po8TjqUbg8">YouTube</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=fal-309803"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/fal/status/2131547952401309803">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12">▶ Watch (MP4)</a> · <a href="https://astraboy-sky-circuit.vercel.app/">Demo</a> · <a href="https://www.youtube.com/watch?v=9Po8TjqUbg8">YouTube</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131519495709880637"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519199331680256/img/xnn_NGBAUfIEp-2W.jpg" width="260" alt="GPT-6.3 Astra build this game I asked it to make a 1M video about it"></a><br>
 <sub>“GPT-6.3 Astra build this game I asked it to make a 1M video about it”</sub><br>
 <sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 2.4K views · 67 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/hakmgpt/status/2131519495709880637">Post</a> · <a href="https://video.twimg.com/amplify_video/2131519199331680256/vid/avc1/3840x2160/ibkv-0M1kd0jf20E.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hakmgpt-880637"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/hakmgpt/status/2131519495709880637">Post</a> · <a href="https://video.twimg.com/amplify_video/2131519199331680256/vid/avc1/3840x2160/ibkv-0M1kd0jf20E.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -248,20 +248,20 @@
 <sub>“I could make a fair comparison and let GPT-6.3 Astra work another 5 hours like the others... or I could just show you what it did for $8 in 30 mins 😳 gamedev…”</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Cost $8, took 30 minutes; Runs in the browser with Three.js</sub><br>
 <sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 5K views · 59 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/dom_scholz/status/2131521935389712756">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521505913720832/vid/avc1/1080x1080/5-Hguzdcv1__EPF2.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dom-scholz-712756"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/dom_scholz/status/2131521935389712756">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521505913720832/vid/avc1/1080x1080/5-Hguzdcv1__EPF2.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Maxq5xs/status/2129594724462022978"><img src="https://pbs.twimg.com/amplify_video_thumb/2129594598171512832/img/CCB5GeIiavXJC_4C.jpg" width="260" alt="GPT-6.3 Astra 生成小游戏 《越轨》，提示词放下面👇"></a><br>
 <sub>“GPT-6.3 Astra 生成小游戏 《越轨》，提示词放下面👇”</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2.3K views · 35 likes · Dec 6</sub><br>
-<sub><a href="https://x.com/Maxq5xs/status/2129594724462022978">Post</a> · <a href="https://video.twimg.com/amplify_video/2129594598171512832/vid/avc1/1920x948/80jTtu7ZAjmj4vSu.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=maxq5xs-022978"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/Maxq5xs/status/2129594724462022978">Post</a> · <a href="https://video.twimg.com/amplify_video/2129594598171512832/vid/avc1/1920x948/80jTtu7ZAjmj4vSu.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131521655793209366"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521498208980992/img/6znI-0ZBvsY-cEnk.jpg" width="260" alt="GPT 6.3 Astra 做的第一人称可联机的射击游戏 并且支持锁头透视😆"></a><br>
 <sub>“GPT 6.3 Astra 做的第一人称可联机的射击游戏 并且支持锁头透视😆”</sub><br>
 <sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 9.2K views · 47 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/shenfanlaogou/status/2131521655793209366">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521498208980992/vid/avc1/3840x1972/kzD_7imJE8Cm5fTQ.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=shenfanlaogou-209366"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/shenfanlaogou/status/2131521655793209366">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521498208980992/vid/avc1/3840x1972/kzD_7imJE8Cm5fTQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -270,20 +270,20 @@
 <sub>“I told GPT-6.3 Astra to find videos of the Caleb to Rome game winning Thanksgiving TD, and to make a suspenseful high level break down of the play. This is…”</sub><br>
 <sub><b>How it was made</b>: author says: Took about 20 minutes</sub><br>
 <sub><a href="https://x.com/TheDocNFL">@TheDocNFL</a> · 15.2K views · 98 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/TheDocNFL/status/2131522787684876403">Post</a> · <a href="https://video.twimg.com/amplify_video/2131522432678641664/vid/avc1/1920x1080/MZ2MM7HEnQTWajw0.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=thedocnfl-876403"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/TheDocNFL/status/2131522787684876403">Post</a> · <a href="https://video.twimg.com/amplify_video/2131522432678641664/vid/avc1/1920x1080/MZ2MM7HEnQTWajw0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Clad3815/status/2131467821117059308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467715873275904/img/TA8qLtMDIfSgaYUi.jpg" width="260" alt="I got early access to GPT-6.3 Astra."></a><br>
 <sub>“I got early access to GPT-6.3 Astra. I usually make GPT beat 8 gyms in Pokémon. This time I asked it to get Sam Altman out of one. It’s insane at 3D &amp; SVG…”</sub><br>
 <sub><a href="https://x.com/Clad3815">@Clad3815</a> · 2.2K views · 54 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/Clad3815/status/2131467821117059308">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467715873275904/vid/avc1/1920x1080/QS_MTysUbEKBKZKx.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=clad3815-059308"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/Clad3815/status/2131467821117059308">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467715873275904/vid/avc1/1920x1080/QS_MTysUbEKBKZKx.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/indigox/status/2131501771940069657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501313129164800/img/56yOSnR2qN10XiQQ.jpg" width="260" alt="GPT-6.3 Astra 上线，大家可以感受下它对 3D 理解和生成能力的增强！Matt Shumer 刚刚在 Spawn 平台上线了一款用 6.3…"></a><br>
 <sub>“GPT-6.3 Astra 上线，大家可以感受下它对 3D 理解和生成能力的增强！Matt Shumer 刚刚在 Spawn 平台上线了一款用 6.3 Astra 一键生成的沙盒游戏 Aftershock，体验下 AI 建模的细腻度，在里面可以摧毁所有东西，非常解压 😉 3A 大作还有游戏开发很快就要变天了”</sub><br>
 <sub><b>How it was made</b>: author says: Made in one go</sub><br>
 <sub><a href="https://x.com/indigox">@indigox</a> · 5K views · 44 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/indigox/status/2131501771940069657">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501313129164800/vid/avc1/1302x1730/8l1ixQL0i-PBNE_X.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Demo</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=indigox-069657"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/indigox/status/2131501771940069657">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501313129164800/vid/avc1/1302x1730/8l1ixQL0i-PBNE_X.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Demo</a></sub>
 </td>
 </tr>
 </table>

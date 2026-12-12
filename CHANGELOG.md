@@ -5,6 +5,8 @@
 
 ## 2026-12-12
 
+- Cards link Flowith only when Flowith has a matching project; the per-category defaults and per-resource links are gone.<br>
+  只有 Flowith 上有对应作品的卡片才链过去；按分类兜底的链接和每份资源各自的链接都去掉了。
 - Added 46 resources: OpenAI’s docs and guides, style and prompt libraries, open-source code, tools, benchmarks and reviews.<br>
   新增 46 份资源：OpenAI 文档和指南、风格和提示词库、开源代码、工具、评测和深度文章。
 - Cards now say how a work was made when the author said so (227 works), with a short quote of the prompt where it was shared.<br>

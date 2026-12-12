@@ -21,24 +21,22 @@ export function flowithUrl(pathname, content) {
   return u.toString();
 }
 
-// Where a project sends people on Flowith, best first (see CONTRIBUTING.md, "Links back to Flowith"):
-//   1. our own open-source remake, or the community work it already is (state "in"): permanent page
-//   2. similar community works ("alike"): permanent pages, labelled as similar, not the same
-//   3. its card on the "Trending on X" board, only while it is on the board (the page goes blank after)
-//   4. its category's community work (or the community home): a permanent page, labelled "make one"
+// Where a project sends people on Flowith (see CONTRIBUTING.md, "Links back to Flowith"), or nowhere:
+//   1. our own open-source remake, or the community work it already is (state "in"): "Make the same"
+//   2. a community work paired with it ("alike"): "Make one like it". refresh.mjs adds the pairs the Trending on X
+//      board makes, so a card and its board entry point to the same work.
 export function flowithLinks(p, data) {
   const f = p.flowith || {};
-  const out = { own: null, alike: [], board: null, category: null };
+  const out = { own: null, alike: [] };
   const own = f.remake?.status === 'done' ? f.remake.slug : f.state === 'in' ? f.slug : null;
   const title = (s) => data.community?.[s]?.title;
   if (own) out.own = { slug: own, url: flowithUrl(`/community/${own}`, p.id), title: title(own) };
-  out.alike = (f.alike || []).filter((s) => s !== own).map((s) => ({ slug: s, url: flowithUrl(`/community/${s}`, p.id), title: title(s) }));
-  if ((data.board?.live || []).includes(p.id)) out.board = { url: flowithUrl(`/community/x/${p.id}`, p.id) };
-  const cat = categoryOf(data, p.category);
-  const slug = cat?.flowith || null;
-  out.category = { slug, url: flowithUrl(slug ? `/community/${slug}` : '/community', p.id), title: slug ? title(slug) : null };
-  // The one link a compact card shows.
-  out.best = out.own ? { kind: 'own', ...out.own } : out.alike.length ? { kind: 'alike', ...out.alike[0] } : out.board ? { kind: 'board', ...out.board } : { kind: 'category', ...out.category };
+  // Only public community works we checked (data.community): a link never lands on a page that is gone.
+  out.alike = (f.alike || []).filter((s) => s !== own && data.community?.[s]).map((s) => ({ slug: s, url: flowithUrl(`/community/${s}`, p.id), title: title(s) }));
+  // The one link a card shows, and only when Flowith has a matching work: our own remake ("Make the same"), or one
+  // the Trending on X board or our own pick pairs with it ("Make one like it"). No category default and no board
+  // card: a default sent people to unrelated work, and a board card only links back to X and expires with the week.
+  out.best = out.own ? { kind: 'own', ...out.own } : out.alike.length ? { kind: 'alike', ...out.alike[0] } : null;
   return out;
 }
 

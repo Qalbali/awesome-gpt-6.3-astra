@@ -3,7 +3,7 @@
 
 # 📊 Data visualization &amp; animation
 
-**2 projects**, sorted by engagement. Make one on Flowith: [Year in Numbers: Brindle Tea Bar](https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz)
+**2 projects**, sorted by engagement.
 
 <sub>between Dec 12, 05:19 UTC and Dec 12, 05:20 UTC</sub>
 
@@ -14,14 +14,14 @@
 <sub>“GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25…”</sub><br>
 <sub><b>How it was made</b>: author says: Ran at xHigh effort; Took 25 minutes</sub><br>
 <sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 2.9K views · 78 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/AiBattle_/status/2131493531911090261">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=aibattle-090261"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/AiBattle_/status/2131493531911090261">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="260" alt="The next generation of GPT Astra has arrived, and Databricks customers can…"></a><br>
 <sub>“The next generation of GPT Astra has arrived, and Databricks customers can start using GPT-6.3 Astra today. GPT-6.3 Astra sets a new state of the art on…”</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
 <sub><a href="https://x.com/databricks">@databricks</a> · 3.2K views · 42 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/databricks/status/2131476511865590013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=databricks-590013"><b>Make one on Flowith</b></a></sub>
+<sub><a href="https://x.com/databricks/status/2131476511865590013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 </table>

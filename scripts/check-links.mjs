@@ -70,12 +70,15 @@ for (const u of groups.local || []) {
 }
 
 // flowith.io
+const FLOWITH_PAGES = [/^\/$/, /^\/blank$/, /^\/community$/, /^\/community\/[a-z0-9-]+$/, /^\/community\/x\/[a-z0-9-]+$/, /^\/canvas\/claude-code\/?$/];
 let board;
 const slugs = new Map();
 await pool(groups.flowith || [], 4, 0, async (url) => {
   const u = new URL(url);
   for (const [k, v] of Object.entries(UTM)) if (u.searchParams.get(k) !== v) fail(url, `missing ${k}=${v}`);
   if (!u.searchParams.get('utm_content')) fail(url, 'missing utm_content');
+  // The Flowith app sends any path it does not have (such as /models) to /blank, so only these are allowed.
+  if (!FLOWITH_PAGES.some((re) => re.test(u.pathname))) fail(url, 'not a page Flowith has (unknown paths land on /blank)');
   const m = u.pathname.match(/^\/community\/(x\/)?([^/]+)$/);
   if (m && m[1]) {
     board ??= (await getJson(`${EDGE}/hub/remix`)).body?.trends?.items?.map((i) => i.id) || [];

@@ -104,10 +104,20 @@ if (!process.argv.includes('--no-x')) {
 
 const board = await getJson(`${EDGE}/hub/remix`);
 if (board.status === 200 && board.body?.trends) {
-  data.board = { checkedAt: now(), live: board.body.trends.items.map((i) => i.id).filter((id) => data.projects.some((p) => p.id === id)) };
+  const items = board.body.trends.items;
+  data.board = { checkedAt: now(), live: items.map((i) => i.id).filter((id) => data.projects.some((p) => p.id === id)) };
+  // The board's own pairing ("Make one like it" on Flowith) is kept on the project, so the card here points to the
+  // same community work, and still does after the post leaves the board.
+  for (const i of items) {
+    const p = data.projects.find((x) => x.id === i.id);
+    if (!p) continue;
+    p.flowith ??= { state: 'idea', alike: [] };
+    if (i.state === 'in' && i.slug && p.flowith.state !== 'in') Object.assign(p.flowith, { state: 'in', slug: i.slug });
+    p.flowith.alike = [...new Set([...(i.alike || []), ...(p.flowith.alike || [])])];
+  }
 } else problems.push(`board read failed (${board.status}); kept the old list`);
 
-const slugs = new Set(data.categories.map((c) => c.flowith).filter(Boolean));
+const slugs = new Set();
 for (const p of data.projects) {
   const f = p.flowith || {};
   for (const s of [f.slug, f.remake?.slug, ...(f.alike || [])]) if (s) slugs.add(s);

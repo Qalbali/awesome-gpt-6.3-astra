@@ -57,20 +57,20 @@ const L = {
     unit: (n, w) => `${n} ${w}`,
     title: 'Awesome GPT‑6.3 Astra',
     tagline: (n, r) => `${n} things people made with GPT‑6.3 Astra and posted on X, and ${r} resources to make your own.`,
-    promise: 'Every card shows the post\'s own cover and links the original post, the MP4, the code or demo when there is one, and a way to make one yourself on Flowith.',
-    makeOne: 'Make one on Flowith', add: 'Add a project', resources: 'Resources',
+    promise: 'Every card shows the post\'s own cover and links the original post, the MP4, and the code or demo when there is one. When Flowith has a matching project, the card links it too.',
+    makeOne: 'Flowith Community', add: 'Add a project', resources: 'Resources',
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
     asOf: (a, b) => (a === b ? `at ${a}` : `between ${a} and ${b}`),
-    model: (r, f, tx) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${tx?.has63 ? `On Flowith it is a text model since ${L.en.time(tx.since)}. ` : ''}${f.has63 ? `Flowith's Codex runs it too (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}); “Make one on Flowith” runs on it until 6.3 arrives there.`}`,
+    model: (r, f, tx) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${tx?.has63 ? `On Flowith it is a text model since ${L.en.time(tx.since)}. ` : ''}${f.has63 ? `Flowith's Codex runs it too (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}).`}`,
     categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is on its category page below.',
-    catCols: ['Category', 'Projects', 'Make one on Flowith'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
-    views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: 'Make one on Flowith', home: 'Flowith community',
-    back: '← All categories', catIntro: (n, make) => `**${n} projects**, sorted by engagement. Make one on Flowith: ${make}`,
+    catCols: ['Category', 'Projects', 'Make one like these on Flowith'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
+    views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: { own: 'Make the same on Flowith', alike: 'Make one like it on Flowith' },
+    back: '← All categories', catIntro: (n, make) => `**${n} projects**, sorted by engagement.${make ? ` Make one like these on Flowith: ${make}` : ''}`,
     tools: (l) => l.join(', '), vs: (l) => `vs ${l.join(', ')}`, says: (l) => `author says: ${l.join('; ')}`, how: 'How it was made', prompt: 'prompt',
     week: 'This week', changelog: 'Changelog', startHere: 'Resources: start here', allResources: (n) => `All ${n} resources`,
     resTitle: 'Resources for GPT‑6.3 Astra', resIntro: (n) => `**${n} resources** to make things with GPT‑6.3 Astra: what OpenAI published, style and prompt libraries, open-source code, tools, guides, benchmarks and reading.`,
     resRule: `Each one is about GPT‑6.3 Astra or made with it. Repositories have at least ${RBAR.stars} stars, posts at least ${RBAR.bookmarks} bookmarks or ${RBAR.likes} likes; numbers are read at the time shown. We describe each in our own words and quote at most a short line.`,
-    by: 'by', stars: 'stars', bookmarks: 'bookmarks', license: 'license', noLicense: 'no license declared', asOfShort: 'as of', use: 'Use it on Flowith', selfReported: 'reported by OpenAI', independent: 'independent', back2: '← Back to the list', resCol: ['Resource', 'What it is', 'Use it on Flowith'],
+    by: 'by', stars: 'stars', bookmarks: 'bookmarks', license: 'license', noLicense: 'no license declared', asOfShort: 'as of', use: 'Use it on Flowith', selfReported: 'reported by OpenAI', independent: 'independent', back2: '← Back to the list', resCol: ['Resource', 'What it is'],
     preNote: (r) => `“Early access” marks posts from before the release (${L.en.time(r.at)}).`,
     early: 'Early access, posted before launch',
     remakesText: 'We remake the best of these on Flowith and publish each one in full: the prompt, the code and the finished film. None is finished yet.',
@@ -99,20 +99,20 @@ const L = {
     unit: (n, w) => (/[万亿]$/.test(n) ? n + w : `${n} ${w}`),
     title: 'Awesome GPT‑6.3 Astra',
     tagline: (n, r) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品，加上 ${r} 份自己动手用得上的资源。`,
-    promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话），还能在 Flowith 上自己做一个。',
-    makeOne: '在 Flowith 做一个', add: '投稿', resources: '资源',
+    promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。Flowith 上有对应作品的，也附上链接。',
+    makeOne: 'Flowith 社区', add: '投稿', resources: '资源',
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
     asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
-    model: (r, f, tx) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${tx?.has63 ? `Flowith 从${L.zh.time(tx.since)} 起可以在文字卡里用它。` : ''}${f.has63 ? `Flowith 的 Codex 也能用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），「在 Flowith 做一个」在 Codex 换上 6.3 前都用它跑。`}`,
+    model: (r, f, tx) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${tx?.has63 ? `Flowith 从${L.zh.time(tx.since)} 起可以在文字卡里用它。` : ''}${f.has63 ? `Flowith 的 Codex 也能用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查）。`}`,
     categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在下面各分类页里。',
-    catCols: ['分类', '条数', '在 Flowith 做一个'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
-    views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: '在 Flowith 做一个', home: 'Flowith 社区',
-    back: '← 全部分类', catIntro: (n, make) => `**共 ${n} 条**，按互动热度排序。在 Flowith 做一个：${make}`,
+    catCols: ['分类', '条数', '在 Flowith 做个类似的'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
+    views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: { own: '在 Flowith 做同款', alike: '在 Flowith 做个类似的' },
+    back: '← 全部分类', catIntro: (n, make) => `**共 ${n} 条**，按互动热度排序。${make ? `在 Flowith 做个类似的：${make}` : ''}`,
     tools: (l) => `用 ${l.join('、')}`, vs: (l) => `对比 ${l.join('、')}`, says: (l) => `作者自述：${l.join('；')}`, how: '怎么做的', prompt: '提示词',
     week: '本周新增', changelog: '更新日志', startHere: '资源：从这里开始', allResources: (n) => `全部 ${n} 份资源`,
     resTitle: 'GPT‑6.3 Astra 资源', resIntro: (n) => `**${n} 份资源**，用 GPT‑6.3 Astra 做东西时用得上：OpenAI 发布的文档、风格和提示词库、开源代码、工具、教程、评测和深度文章。`,
     resRule: `每一份都是为 GPT‑6.3 Astra 做的或用它做的。代码仓库至少 ${RBAR.stars} 星，帖子至少 ${RBAR.bookmarks} 收藏或 ${RBAR.likes} 赞，数字写明查的时间。介绍都是我们自己写的，引用原文不超过一句。`,
-    by: '作者', stars: '星', bookmarks: '收藏', license: '许可证', noLicense: '未声明许可证', asOfShort: '截至', use: '在 Flowith 上用', selfReported: 'OpenAI 自报', independent: '第三方', back2: '← 回到清单', resCol: ['资源', '是什么', '在 Flowith 上用'],
+    by: '作者', stars: '星', bookmarks: '收藏', license: '许可证', noLicense: '未声明许可证', asOfShort: '截至', use: '在 Flowith 上用', selfReported: 'OpenAI 自报', independent: '第三方', back2: '← 回到清单', resCol: ['资源', '是什么'],
     preNote: (r) => `标「发布前的测试帖」的发在正式发布（${L.zh.time(r.at)}）之前。`,
     early: '发布前的测试帖',
     remakesText: '我们挑其中最好的在 Flowith 上复刻，每一个都完整开源：提示词、代码和成片。目前还没有做完的。',
@@ -164,7 +164,8 @@ function card(p, lang, { full }) {
   // A link refresh.mjs found dead stays in the data (flag link-broken) but is not shown.
   const dead = (u) => (p.flagNotes || []).some((n) => n.startsWith(`${u} (`));
   for (const l of p.links) if (!dead(l.url)) links.push(`<a href="${esc(l.url)}">${esc(pick(l.label, lang))}</a>`);
-  links.push(`<a href="${esc(f.best.url)}"><b>${t.make}</b></a>`);
+  // Only when Flowith has a matching work (flowithLinks); a card without one has no Flowith link.
+  if (f.best) links.push(`<a href="${esc(f.best.url)}"><b>${t.make[f.best.kind]}</b></a>`);
   out.push(`<sub>${links.join(' · ')}</sub>`);
   return `<td width="33%" valign="top">\n${out.join('\n')}\n</td>`;
 }
@@ -196,11 +197,12 @@ function asOf(lang, list) {
 const catFile = (c, lang) => `cases/${c.id}${L[lang].suffix}.md`;
 const catList = (c) => byRank.filter((p) => p.category === c.id);
 const usedCats = () => data.categories.filter((c) => catList(c).length);
+// The community works this category's cards link (most linked first, up to 3), or '' when none do.
 function catMake(c, lang, content) {
-  const t = L[lang];
-  const slug = c.flowith;
-  const url = flowithUrl(slug ? `/community/${slug}` : '/community', content);
-  return `[${esc(slug ? pick(data.community?.[slug]?.title, lang) || slug : t.home)}](${url})`;
+  const n = new Map();
+  for (const p of catList(c)) { const b = flowithLinks(p, data).best; if (b) n.set(b.slug, (n.get(b.slug) || 0) + 1); }
+  return [...n].sort((a, b) => b[1] - a[1]).slice(0, 3)
+    .map(([slug]) => `[${esc(pick(data.community?.[slug]?.title, lang) || slug)}](${flowithUrl(`/community/${slug}`, content)})`).join(' · ');
 }
 
 function readme(lang) {
@@ -227,7 +229,7 @@ function readme(lang) {
 
   out.push(`<a id="categories"></a>\n## ${t.categories}\n`);
   out.push(`| ${t.catCols.join(' | ')} |\n|---|---:|---|`);
-  for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`)} |`);
+  for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`) || '—'} |`);
   out.push('');
   out.push(t.model(data.release, data.flowithCodex, data.flowithText) + '\n');
 
@@ -277,8 +279,9 @@ function resStats(r, lang) {
 function resItem(r, lang) {
   const t = L[lang], use = resourceUse(r, data);
   const by = r.by?.url ? `[${esc(r.by.name)}](${r.by.url})` : esc(r.by?.name || '');
-  const meta = [`${t.by} ${by}`, ...resStats(r, lang), ...(r.links || []).map((l) => `[${esc(pick(l.label, lang))}](${l.url})`), `[**${t.use}**](${use.url})`];
-  // The how-to-use-it-on-Flowith line is said once per category; a resource repeats it only when it has its own.
+  // Using it on Flowith is said once per category (resourcesPage); a resource links Flowith only when it has its own way.
+  const own = r.flowith?.path ? [`[**${t.use}**](${use.url})`] : [];
+  const meta = [`${t.by} ${by}`, ...resStats(r, lang), ...(r.links || []).map((l) => `[${esc(pick(l.label, lang))}](${l.url})`), ...own];
   const tip = r.flowith?.en ? ` <sub>(${esc(pick(r.flowith, lang))})</sub>` : '';
   return `- **[${esc(pick(r.title, lang))}](${r.url})**: ${esc(pick(r.what, lang))} ${esc(pick(r.how, lang))}<br>\n  <sub>${meta.join(' · ')}</sub>${tip}`;
 }
@@ -292,8 +295,8 @@ function resourcesPage(lang) {
   out.push(rcats().map((c) => `${c.icon} [${esc(c[lang])}](#${c.id}) (${resources.filter((r) => r.category === c.id).length})`).join(' · ') + '\n');
   for (const c of rcats()) {
     out.push(`<a id="${c.id}"></a>\n## ${c.icon} ${esc(c[lang])}\n`);
-    const notes = [pick(c.note, lang), c.use && `${t.use}: ${pick(c.use, lang)}`].filter(Boolean);
-    if (notes.length) out.push(`<sub>${esc(notes.join(' · '))}</sub>\n`);
+    const notes = [c.note && esc(pick(c.note, lang)), c.use && `[**${t.use}**](${flowithUrl(c.use.path, `resources-${c.id}`)}): ${esc(pick(c.use, lang))}`].filter(Boolean);
+    if (notes.length) out.push(`<sub>${notes.join(' · ')}</sub>\n`);
     out.push(resources.filter((r) => r.category === c.id).map((r) => resItem(r, lang)).join('\n') + '\n');
   }
   out.push(`[${t.back2}](${lang === 'en' ? 'README.md' : 'README.zh-CN.md'})\n`);
@@ -303,10 +306,10 @@ function startHere(lang) {
   const t = L[lang];
   const picks = resources.filter((r) => r.pick);
   if (!picks.length) return '';
-  const out = [`<a id="resources"></a>\n## 📚 ${t.startHere}\n`, `| ${t.resCol.join(' | ')} |\n|---|---|---|`];
+  const out = [`<a id="resources"></a>\n## 📚 ${t.startHere}\n`, `| ${t.resCol.join(' | ')} |\n|---|---|`];
   for (const r of picks) {
     const c = data.resourceCategories.find((x) => x.id === r.category);
-    out.push(`| ${c.icon} **[${esc(pick(r.title, lang))}](${r.url})** | ${esc(pick(r.what, lang))} | [${t.use}](${resourceUse(r, data).url}) |`);
+    out.push(`| ${c.icon} **[${esc(pick(r.title, lang))}](${r.url})** | ${esc(pick(r.what, lang))} |`);
   }
   out.push('', `[${t.allResources(resources.length)} →](${resFile(lang)})\n`);
   return out.join('\n');

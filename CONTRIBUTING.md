@@ -51,7 +51,7 @@ Resources are things you use to make something with GPT‑6.3 Astra: what OpenAI
 | R3 | The author or publisher is credited and the original is linked. A repository states its license, or "no license declared". | `by`, `url`, `license` |
 | R4 | We describe it in our own words: what it is and how to use it, one or two sentences each. From other people's text we quote at most 25 words, with a link. No files are copied into this repo. | `what`, `how`, `evidence` |
 | R5 | A benchmark says whether the score comes from OpenAI itself or from an independent run. | `selfReported` |
-| R6 | Each resource has a place to use it on Flowith (its category's, unless it sets its own), with `utm_content=<id>`. | `flowith.path`, `resourceCategories[].use` |
+| R6 | Each resource category says once how to use it on Flowith, linked with `utm_content=resources-<category>`. A resource links Flowith itself only when it has its own way (`flowith.path`, `utm_content=<id>`). | `resourceCategories[].use`, `flowith.path` |
 
 `node scripts/refresh.mjs` re-reads stars, licenses, bookmarks and likes and checks that pages still open; anything that drops under the bar is flagged `below-bar` instead of silently staying.
 
@@ -64,7 +64,7 @@ Resources are things you use to make something with GPT‑6.3 Astra: what OpenAI
 - `RESOURCES.md` and `RESOURCES.zh-CN.md`: every resource, by category.
 - `CHANGELOG.md`: from `changelog` in the data, newest first.
 
-Each card: the post's cover, linked to the post; how it was made, when the author said; the author and numbers; the post, the MP4, any code or demo link; and **Make one on Flowith**.
+Each card: the post's cover, linked to the post; how it was made, when the author said; the author and numbers; the post, the MP4, any code or demo link; and, only when Flowith has a matching work, **Make the same on Flowith** or **Make one like it on Flowith**.
 
 The numbers are refreshed every day by `ci/daily-refresh.yml` (it reads X and GitHub, re-checks links, rebuilds, and commits only if every check passes).
 
@@ -94,14 +94,15 @@ If you made something listed here and want it out, open an issue with the **Take
 
 ## Links back to Flowith
 
-Each project sends people to Flowith to make one themselves. The link is chosen in this order (`flowithLinks` in `scripts/lib.mjs`):
+A card links Flowith only when Flowith has a work that matches it, so a click never lands on something unrelated (`flowithLinks` in `scripts/lib.mjs`):
 
-1. **Our remake, or the community work it already is** (`flowith.remake` done, or `flowith.state: in`): a permanent page, `flowith.io/community/<slug>`.
-2. **Similar community works** (`flowith.alike`): permanent pages, never presented as the same piece.
-3. **Its card on the Trending on X board**, `flowith.io/community/x/<id>`, only while it is on the board. The card page goes blank once a post drops off, so `refresh.mjs` reads the board and the link disappears with it.
-4. **The category's community work** (`categories[].flowith`), or the community page when a category has none.
+1. **Make the same on Flowith**: our remake, or the community work it already is (`flowith.remake` done, or `flowith.state: in`), `flowith.io/community/<slug>`.
+2. **Make one like it on Flowith**: a public community work paired with it (`flowith.alike`), never presented as the same piece. `refresh.mjs` adds the pairs Flowith's Trending on X board makes, so the card and its board entry point to the same work, and still do after the post leaves the board.
+3. Otherwise **no Flowith link** on the card. There is no category default, and no link to a board card: a board card only links back to X and is gone when the week's list changes.
 
-Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra` and `utm_content=<id>` (or `category-<id>`, `header`, `footer`), so we can tell which project brought whom. `check-links.mjs` fails on any flowith.io link without them.
+A category page lists the community works its cards link, most linked first. Every link is to a public community page (`check-links.mjs` checks each one), and only to pages the Flowith app has: it sends unknown paths such as `/models` to the home page.
+
+Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra` and `utm_content=<id>` (or `category-<id>`, `resources-<category>`, `header`, `footer`), so we can tell which project brought whom. `check-links.mjs` fails on any flowith.io link without them.
 
 ## One data file, two places
 
@@ -151,13 +152,13 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 3. 写明作者或发布方，附原链接。仓库写清许可证，没有的标「未声明许可证」。
 4. 用我们自己的话写一两句「这是什么、怎么用」。引用别人的原文不超过 25 个英文词，附链接。不往仓库里拷任何文件。
 5. 评测写明分数是 OpenAI 自报还是第三方跑的（`selfReported`）。
-6. 每份资源都有一个「在 Flowith 上用」的去处（默认用分类的），链接带 `utm_content=<id>`。
+6. 每个资源分类说一次怎么在 Flowith 上用，链接带 `utm_content=resources-<分类>`。单份资源只有自己有专门用法时（`flowith.path`）才单独链 Flowith。
 
 `refresh.mjs` 每天重新读星数、许可证、收藏和赞，检查网页还能不能打开；掉到门槛以下的打 `below-bar` 标记。
 
 ### 页面
 
-`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、资源入门和分类目录；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及「在 Flowith 做一个」。
+`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、资源入门和分类目录；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及 Flowith 上有对应作品时的「在 Flowith 做同款」或「在 Flowith 做个类似的」。
 
 ### 投稿
 
@@ -171,7 +172,7 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 ### 怎么带回 Flowith
 
-按这个顺序挑链接：我们自己的复刻或社区里已有的作品（永久页）→ 社区里玩法相近的作品 → 还在「X 上正火」板块上的，链板块详情页（下榜后自动去掉）→ 该分类指定的社区作品（没有就链社区首页）。所有 flowith.io 链接都带 `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra`，外加 `utm_content=<id>`（或 `category-<分类>`、`header`、`footer`）。
+卡片只在 Flowith 上有对应作品时才链过去，点进去不会是不相干的东西：我们自己的复刻或社区里已有的这件作品写「在 Flowith 做同款」；社区里配好的相近作品（`flowith.alike`，包括「X 上正火」板块配的，`refresh.mjs` 会同步过来，下榜后也还在）写「在 Flowith 做个类似的」；都没有就不放 Flowith 链接。不按分类兜底，也不链板块卡片（板块卡片只链回 X，换榜后就没了）。分类页列出本类卡片链到的社区作品。链接只指向公开的社区页和 Flowith 真有的页面（Flowith 会把 `/models` 这类不存在的地址送回首页）。所有 flowith.io 链接都带 `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra`，外加 `utm_content=<id>`（或 `category-<分类>`、`resources-<分类>`、`header`、`footer`）。
 
 ### 和板块共用一份数据
 

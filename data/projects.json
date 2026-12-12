@@ -11,7 +11,7 @@
     "checkedAt": "2026-12-12T01:57:00Z"
   },
   "board": {
-    "checkedAt": "2026-12-12T05:21:18Z",
+    "checkedAt": "2026-12-12T08:39:41Z",
     "live": [
       "tokengremlin-446770",
       "khazix0918-996911",
@@ -33,7 +33,7 @@
         "zh": "不是我碰的，我已经睡着了"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:19Z"
+      "checkedAt": "2026-12-12T08:39:41Z"
     },
     "app-ui-motion-showcase-exploded-colour-blocks": {
       "title": {
@@ -41,7 +41,7 @@
         "zh": "App 界面动效演示"
       },
       "uses": 2,
-      "checkedAt": "2026-12-12T05:21:19Z"
+      "checkedAt": "2026-12-12T08:39:42Z"
     },
     "astra-darkcenobyte-gpt-6-astra": {
       "title": {
@@ -49,7 +49,7 @@
         "zh": "Astra：由光点苏醒的歌"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:20Z"
+      "checkedAt": "2026-12-12T08:39:42Z"
     },
     "aurora-think-in-light": {
       "title": {
@@ -57,7 +57,7 @@
         "zh": "Aurora：让思考发光"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:20Z"
+      "checkedAt": "2026-12-12T08:39:43Z"
     },
     "castle-at-sunset": {
       "title": {
@@ -65,7 +65,7 @@
         "zh": "暮色悬崖城堡"
       },
       "uses": 6,
-      "checkedAt": "2026-12-12T05:21:21Z"
+      "checkedAt": "2026-12-12T08:39:43Z"
     },
     "cut-a-moon-into-the-timeline": {
       "title": {
@@ -73,7 +73,7 @@
         "zh": "把月亮剪进时间线"
       },
       "uses": 1,
-      "checkedAt": "2026-12-12T05:21:21Z"
+      "checkedAt": "2026-12-12T08:39:44Z"
     },
     "epic-journey-documentary-8c7f": {
       "title": {
@@ -81,15 +81,7 @@
         "zh": "史诗感纪录片"
       },
       "uses": 2,
-      "checkedAt": "2026-12-12T05:21:22Z"
-    },
-    "from-terminal-to-a-wall-of-videos": {
-      "title": {
-        "en": "From Terminal to a Wall of Videos",
-        "zh": "从终端跑到整面视频墙"
-      },
-      "uses": 1,
-      "checkedAt": "2026-12-12T05:21:23Z"
+      "checkedAt": "2026-12-12T08:39:45Z"
     },
     "how-a-logo-becomes-a-brand-film": {
       "title": {
@@ -97,15 +89,7 @@
         "zh": "一个标志，长成一部品牌片"
       },
       "uses": 1,
-      "checkedAt": "2026-12-12T05:21:23Z"
-    },
-    "interactive-science-lab": {
-      "title": {
-        "en": "Interactive Science Lab",
-        "zh": "互动原理实验室"
-      },
-      "uses": 7,
-      "checkedAt": "2026-12-12T05:21:24Z"
+      "checkedAt": "2026-12-12T08:39:45Z"
     },
     "lighthouse-turntable": {
       "title": {
@@ -113,7 +97,7 @@
         "zh": "灯塔 360° 转台"
       },
       "uses": 17,
-      "checkedAt": "2026-12-12T05:21:25Z"
+      "checkedAt": "2026-12-12T08:39:45Z"
     },
     "machu-picchu-through-the-city-gate": {
       "title": {
@@ -121,23 +105,7 @@
         "zh": "马丘比丘：从梯田走进城门"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:25Z"
-    },
-    "one-maze-two-search-patterns-bfs-vs-dfs": {
-      "title": {
-        "en": "One Maze, Two Search Patterns — BFS vs DFS",
-        "zh": "谁先抵达每个格子？BFS vs DFS"
-      },
-      "uses": 0,
-      "checkedAt": "2026-12-12T05:21:26Z"
-    },
-    "one-picture-one-ip-the-nano-banana-3-character-s": {
-      "title": {
-        "en": "One Picture, One IP: the Nano Banana 3 Character Suite",
-        "zh": "一张图，一个 IP：Nano Banana 3 角色全家桶"
-      },
-      "uses": 5,
-      "checkedAt": "2026-12-12T05:21:26Z"
+      "checkedAt": "2026-12-12T08:39:46Z"
     },
     "pelican-test-six-thousand-years-on-a-bicycle": {
       "title": {
@@ -145,7 +113,7 @@
         "zh": "鹈鹕骑车，穿过六千年画框"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:27Z"
+      "checkedAt": "2026-12-12T08:39:47Z"
     },
     "product-launch-film-your-service-as-a-world": {
       "title": {
@@ -153,31 +121,23 @@
         "zh": "产品发布宣传片：把服务做成一个世界"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:27Z"
-    },
-    "talking-head-cut": {
-      "title": {
-        "en": "Clean Talking-Head Cut with Subtitles",
-        "zh": "口播精剪加字幕"
-      },
-      "uses": 2,
-      "checkedAt": "2026-12-12T05:21:28Z"
+      "checkedAt": "2026-12-12T08:39:47Z"
     },
     "the-claude-code-codex-and-gemini-launch-film": {
       "title": {
         "en": "The Claude Code, Codex and Gemini launch film",
         "zh": "满血 Claude Code、Codex、Gemini 发布片"
       },
-      "uses": 12,
-      "checkedAt": "2026-12-12T05:21:29Z"
+      "uses": 13,
+      "checkedAt": "2026-12-12T08:39:48Z"
     },
     "the-last-good-pelican": {
       "title": {
         "en": "The Last Good Pelican",
         "zh": "最后一只好鹈鹕"
       },
-      "uses": 11,
-      "checkedAt": "2026-12-12T05:21:29Z"
+      "uses": 12,
+      "checkedAt": "2026-12-12T08:39:48Z"
     },
     "until-fms-cat": {
       "title": {
@@ -185,7 +145,7 @@
         "zh": "Until：从启动日志走入霓虹IFS空间"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T05:21:30Z"
+      "checkedAt": "2026-12-12T08:39:50Z"
     },
     "virgo1302-bercon-dixan": {
       "title": {
@@ -193,23 +153,7 @@
         "zh": "VIRGO1302：穿过双黑洞的引力光环"
       },
       "uses": 2,
-      "checkedAt": "2026-12-12T05:21:30Z"
-    },
-    "walking-block": {
-      "title": {
-        "en": "Walking Block",
-        "zh": "会行走的住宅楼"
-      },
-      "uses": 21,
-      "checkedAt": "2026-12-12T05:21:30Z"
-    },
-    "year-in-numbers-brindle-tea-bar": {
-      "title": {
-        "en": "Year in Numbers: Brindle Tea Bar",
-        "zh": "Brindle 茶吧年度数字"
-      },
-      "uses": 11,
-      "checkedAt": "2026-12-12T05:21:31Z"
+      "checkedAt": "2026-12-12T08:39:50Z"
     }
   },
   "categories": [
@@ -218,96 +162,84 @@
       "icon": "🎬",
       "csv": "音视频与多模态",
       "en": "Audio, video & multimodal",
-      "zh": "音视频与多模态",
-      "flowith": "talking-head-cut"
+      "zh": "音视频与多模态"
     },
     {
       "id": "compare",
       "icon": "⚖️",
       "csv": "模型对比实测",
       "en": "Model comparisons",
-      "zh": "模型对比实测",
-      "flowith": "the-last-good-pelican"
+      "zh": "模型对比实测"
     },
     {
       "id": "3d",
       "icon": "🧊",
       "csv": "3D与物理仿真",
       "en": "3D & physics",
-      "zh": "3D 与物理仿真",
-      "flowith": "walking-block"
+      "zh": "3D 与物理仿真"
     },
     {
       "id": "games",
       "icon": "🎮",
       "csv": "游戏与交互娱乐",
       "en": "Games & interactive",
-      "zh": "游戏与交互娱乐",
-      "flowith": "one-picture-one-ip-the-nano-banana-3-character-s"
+      "zh": "游戏与交互娱乐"
     },
     {
       "id": "ui",
       "icon": "🖥️",
       "csv": "前端UI与网页设计",
       "en": "Front-end UI & web design",
-      "zh": "前端 UI 与网页设计",
-      "flowith": "app-ui-motion-showcase-exploded-colour-blocks"
+      "zh": "前端 UI 与网页设计"
     },
     {
       "id": "agents",
       "icon": "🤖",
       "csv": "Agent与自动化工作流",
       "en": "Agents & automation",
-      "zh": "Agent 与自动化工作流",
-      "flowith": "from-terminal-to-a-wall-of-videos"
+      "zh": "Agent 与自动化工作流"
     },
     {
       "id": "visuals",
       "icon": "🎨",
       "csv": "创意视觉与SVG/Shader",
       "en": "Creative visuals, SVG & shaders",
-      "zh": "创意视觉与 SVG/Shader",
-      "flowith": "virgo1302-bercon-dixan"
+      "zh": "创意视觉与 SVG/Shader"
     },
     {
       "id": "official",
       "icon": "🚀",
       "csv": "官方发布与基准演示",
       "en": "Official launch & benchmark demos",
-      "zh": "官方发布与基准演示",
-      "flowith": "the-claude-code-codex-and-gemini-launch-film"
+      "zh": "官方发布与基准演示"
     },
     {
       "id": "engineering",
       "icon": "⚙️",
       "csv": "代码工程与算法",
       "en": "Code engineering & algorithms",
-      "zh": "代码工程与算法",
-      "flowith": "one-maze-two-search-patterns-bfs-vs-dfs"
+      "zh": "代码工程与算法"
     },
     {
       "id": "dataviz",
       "icon": "📊",
       "csv": "数据可视化与动画",
       "en": "Data visualization & animation",
-      "zh": "数据可视化与动画",
-      "flowith": "year-in-numbers-brindle-tea-bar"
+      "zh": "数据可视化与动画"
     },
     {
       "id": "education",
       "icon": "🧪",
       "csv": "教育与科学模拟",
       "en": "Education & science simulations",
-      "zh": "教育与科学模拟",
-      "flowith": "interactive-science-lab"
+      "zh": "教育与科学模拟"
     },
     {
       "id": "more",
       "icon": "✨",
       "csv": "其他惊艳案例",
       "en": "More standouts",
-      "zh": "其他惊艳案例",
-      "flowith": null
+      "zh": "其他惊艳案例"
     }
   ],
   "sources": {
@@ -1882,7 +1814,10 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "castle-at-sunset",
+          "machu-picchu-through-the-city-gate"
+        ]
       },
       "board": {
         "export": false
@@ -24951,9 +24886,9 @@
         "zh": "OpenAI 自己公布的分数标「OpenAI 自报」，其余是第三方跑的。"
       },
       "use": {
-        "path": "/models",
-        "en": "Compare GPT‑6.3 Astra with other models on Flowith.",
-        "zh": "在 Flowith 上把 GPT‑6.3 Astra 和其他模型放在一起比。"
+        "path": "/blank",
+        "en": "Put GPT‑6.3 Astra and another model in two text cards on one canvas and compare.",
+        "zh": "在一张画布上放两张文字卡，把 GPT‑6.3 Astra 和别的模型并排比。"
       }
     },
     {
@@ -26505,6 +26440,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-12",
+      "en": "Cards link Flowith only when Flowith has a matching project; the per-category defaults and per-resource links are gone.",
+      "zh": "只有 Flowith 上有对应作品的卡片才链过去；按分类兜底的链接和每份资源各自的链接都去掉了。"
+    },
     {
       "date": "2026-12-12",
       "en": "Added 46 resources: OpenAI’s docs and guides, style and prompt libraries, open-source code, tools, benchmarks and reviews.",

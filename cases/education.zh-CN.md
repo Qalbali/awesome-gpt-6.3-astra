@@ -3,7 +3,7 @@
 
 # 🧪 教育与科学模拟
 
-**共 1 条**，按互动热度排序。在 Flowith 做一个：[互动原理实验室](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education)
+**共 1 条**，按互动热度排序。
 
 <sub>截至北京时间 12 月 12 日 13:19</sub>
 
@@ -14,7 +14,7 @@
 <sub>「GPT-6.3 Astra on the Bach Benchmark. Not perfect -- the passing tone in the tenor in m. 6 creates parallel fifths with the bass. But the bass’s eighth notes…」</sub><br>
 <sub><b>怎么做的</b>: 用 LilyPond · 作者自述：用 LilyPond 2.24 写 · 提示词: <i>「In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor.」</i></sub><br>
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 4,230 播放 · 113 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/aug5thmusic/status/2131489733289414974">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486017995870208/vid/avc1/1920x1080/S890whmGcbvEs-CV.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/interactive-science-lab?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=aug5thmusic-414974"><b>在 Flowith 做一个</b></a></sub>
+<sub><a href="https://x.com/aug5thmusic/status/2131489733289414974">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486017995870208/vid/avc1/1920x1080/S890whmGcbvEs-CV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

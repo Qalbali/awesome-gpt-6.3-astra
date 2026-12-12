@@ -142,7 +142,8 @@ export function lintData(data) {
   const ctx = { release: data.release, community: data.community, categories: new Set(data.categories.map((c) => c.id)), sources: data.sources || {} };
   for (const c of data.categories) {
     if (!c.id || !c.en || !c.zh || !c.icon) errs.push({ rule: 'category', msg: `category ${c.id}: needs id, icon, en and zh` });
-    if (c.flowith && !data.community?.[c.flowith]) errs.push({ rule: 'community', msg: `category ${c.id}: community work "${c.flowith}" is not verified` });
+    // A category has no Flowith default: a card links Flowith only to a work that matches it (CONTRIBUTING.md).
+    if ('flowith' in c) errs.push({ rule: 'flowith', msg: `category ${c.id}: categories have no Flowith default; pair works with flowith.alike` });
   }
   const seen = new Map();
   for (const p of data.projects) {
