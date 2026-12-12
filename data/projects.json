@@ -177,6 +177,10 @@
         "en": "London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Blender scene and shown in a 60-second 4K film.",
         "zh": "1936 年被大火烧毁的伦敦水晶宫，由模型在 Blender 里重新搭起来，做成一支 60 秒的 4K 片子。"
       },
+      "note": {
+        "en": "The author's X bio: “Developer Experience, Codex @OpenAI”.",
+        "zh": "作者的 X 简介写着在 OpenAI 做 Codex 开发者体验。"
+      },
       "tools": [
         "Blender"
       ],
@@ -238,6 +242,10 @@
         "en": "A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.",
         "zh": "在浏览器里砸楼、看楼一块块塌下来的小游戏。作者说是 GPT-6.3 Astra 一次做成的，可以直接玩。"
       },
+      "note": {
+        "en": "The author's X bio lists an investment in Spawn, where the game is hosted.",
+        "zh": "作者的 X 简介写着投资了 Spawn，这个游戏就放在 Spawn 上。"
+      },
       "tools": [],
       "authorSays": [
         {
@@ -245,8 +253,8 @@
           "zh": "一次做成（one-shotted）"
         },
         {
-          "en": "He tested the model for a week before release",
-          "zh": "发布前他已经测了一周"
+          "en": "Tested the model for a week before release",
+          "zh": "发布前已经测了一周"
         }
       ],
       "links": [
@@ -304,6 +312,10 @@
       "what": {
         "en": "The author gave the model a clip of a goal and asked where the defence went wrong. It graded each player and returned a 90-second explainer with arrows, player highlights, a voiceover and a piano score.",
         "zh": "作者给模型一段进球视频，问防守哪里出了错。模型给每个球员打分，交回一支 90 秒的解说片，有箭头、球员高亮、配音和钢琴配乐。"
+      },
+      "note": {
+        "en": "The author's X bio lists @openAI.",
+        "zh": "作者的 X 简介写着 @openAI。"
       },
       "tools": [],
       "authorSays": [
@@ -419,6 +431,10 @@
         "en": "A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.",
         "zh": "一段塞进 64KiB 的 demoscene 风格视听作品，全部用 ARM 汇编写成，跑在 M5 上。作者说模型一次就写成了。"
       },
+      "note": {
+        "en": "The author's X bio: “research @openai”.",
+        "zh": "作者的 X 简介写着在 OpenAI 做研究。"
+      },
       "tools": [
         "ARM assembly"
       ],
@@ -483,6 +499,10 @@
       "what": {
         "en": "A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a night city, rain, a cockpit camera and pit stops. The author says it came from a single prompt, with the model working for 24 hours.",
         "zh": "一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。作者说只用了一句提示词，模型连续做了 24 小时。"
+      },
+      "note": {
+        "en": "Posted five minutes after the release, so it was built with access before launch.",
+        "zh": "模型发布 5 分钟后就发了，说明是发布前拿到权限做的。"
       },
       "tools": [],
       "authorSays": [

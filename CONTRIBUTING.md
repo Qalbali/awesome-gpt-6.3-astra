@@ -15,7 +15,8 @@ A project is listed when all of these hold. `scripts/lint.mjs` checks each one, 
 | 5 | The author is credited and the original post is linked. | `x.url`, `x.handle`, `x.name` |
 | 6 | Nobody's video or screenshots are copied into this repo, and none are hotlinked. Pictures here come only from our own finished remakes, under `assets/remakes/<id>/`. | `media` |
 | 7 | Numbers are X's, with the time we read them. What the author says about their own work (hours, shots, prompts, "one shot") goes in `authorSays` and is shown as their claim. | `stats.at`, `authorSays` |
-| 8 | Plain words. Say what it is; no slogans ("insane", "game-changer", 炸裂, 王炸 …). Quotes from authors are left as they wrote them. | `title`, `hook`, `what` |
+| 8 | Context that matters is shown: when the author's X bio says they work at OpenAI, or they had the model before launch, the entry says so. | `note` |
+| 9 | Plain words. Say what it is; no slogans ("insane", "game-changer", 炸裂, 王炸 …). Quotes from authors are left as they wrote them. | `title`, `hook`, `what` |
 
 ## Suggest a project
 
@@ -79,7 +80,8 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 5. 写明作者，附原帖链接。
 6. 不把任何人的视频或截图拷进仓库，也不盗链。仓库里的画面只来自我们自己做完的复刻，放在 `assets/remakes/<id>/`。
 7. 数据用 X 的数，写明查的时间。作者自己说的数字（花了几小时、几个镜头、几句提示词、「一次做成」）放进 `authorSays`，页面上标「作者自述」。
-8. 写人话，说清楚是什么，不写口号（炸裂、王炸、颠覆、insane……）。引用作者原话时保留原样。
+8. 作者的 X 简介写着在 OpenAI 工作，或者发布前就拿到了模型，条目里用 `note` 写明。
+9. 写人话，说清楚是什么，不写口号（炸裂、王炸、颠覆、insane……）。引用作者原话时保留原样。
 
 ### 投稿
 

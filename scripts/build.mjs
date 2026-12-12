@@ -73,6 +73,7 @@ const L = {
       'There is something to see: a video, a playable link or a repository. A claim without the work does not count.',
       'The author is credited and the original post is linked. We never copy anyone\'s video or screenshots into this repo.',
       'Numbers are X\'s, with the time we read them. Anything the author says about their own work (hours, shots, prompts) is marked as their claim.',
+      'When the author\'s X bio says they work at OpenAI, or they had the model before launch, the entry says so.',
     ],
     rulesCode: 'These rules are checked in `scripts/lint.mjs`.',
     contributeText: 'Suggest a project with the **Suggest a project** issue form, or edit `data/projects.json` and open a pull request; `node scripts/build.mjs` rebuilds both READMEs. Are you an author who wants your post out of this list? Use the **Take my post down** form, or email support@flowith.cc. See [CONTRIBUTING.md](CONTRIBUTING.md).',
@@ -113,6 +114,7 @@ const L = {
       '有东西可看：视频、能玩的链接或代码仓库。只有说法、没有作品的不算。',
       '写明作者、附原帖链接。我们不把任何人的视频或截图拷进这个仓库。',
       '数据用 X 的数，并写明查的时间。作者自己说的数字（花了几小时、几个镜头、几句提示词）都标成「作者自述」。',
+      '作者的 X 简介写着在 OpenAI 工作，或者发布前就拿到了模型，条目里会写明。',
     ],
     rulesCode: '这些标准写在 `scripts/lint.mjs` 里，自动检查。',
     contributeText: '用 **Suggest a project** 表单开一个 issue，或者改 `data/projects.json` 后提 PR；`node scripts/build.mjs` 会重新生成两份 README。如果你是作者、不想被收录，用 **Take my post down** 表单，或发邮件到 support@flowith.cc。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。',
@@ -149,6 +151,7 @@ function entry(p, lang) {
   meta.push(`**${t.unit(t.num(p.stats.views), t.views)} · ${t.unit(t.num(p.stats.likes), t.likes)}**`);
   out.push(meta.join(' · ') + '\n');
   out.push(esc(pick(p.what, lang)) + (p.official ? t.join + t.official : '') + '\n');
+  if (p.note) out.push(`<sub>${esc(pick(p.note, lang))}</sub>\n`);
   const li = [];
   const item = (label, body) => li.push(`- **${label}**${t.colon} ${body}`.replace('**： ', '**：'));
   item(t.madeWith, p.tools.length ? p.tools.map(esc).join(', ') : `*${t.notSaid}*`);

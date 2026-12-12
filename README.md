@@ -49,6 +49,8 @@ Each entry credits its author, links the original post, shows X's own numbers wi
 
 London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Blender scene and shown in a 60-second 4K film.
 
+<sub>The author's X bio: “Developer Experience, Codex @OpenAI”.</sub>
+
 - **Made with**: Blender
 - **The author says**: “One of the most impressive Blender scenes I ever saw a model build”, and a demo of video and audio understanding for animation *(author's claim)*
 - **Make a similar one on Flowith**: [▶ Epic Journey Documentary](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) · [Castle at Sunset](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) · [Lighthouse turntable](https://flowith.io/community/lighthouse-turntable?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) *(similar community works you can remix, not the same piece)*
@@ -90,9 +92,11 @@ A 60-second vertical video from a one-line prompt, posted without changes. How i
 
 A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.
 
+<sub>The author's X bio lists an investment in Spawn, where the game is hosted.</sub>
+
 - **Made with**: *not stated by the author*
 - **The author says**: Made in one go (“one-shotted”) *(author's claim)*
-- **The author says**: He tested the model for a week before release *(author's claim)*
+- **The author says**: Tested the model for a week before release *(author's claim)*
 - **Links**: [Play it](https://www.spawn.co/@mattshumer/aftershock)
 - **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
 
@@ -102,6 +106,8 @@ A browser game where you wreck buildings and watch them come apart. The author s
 [@skirano](https://x.com/skirano) (Pietro Schirano) · [Watch on X](https://x.com/skirano/status/2131468244158726622) · posted Dec 11, 19:16 UTC · 75 s video · **382K views · 5.2K likes**
 
 A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a night city, rain, a cockpit camera and pit stops. The author says it came from a single prompt, with the model working for 24 hours.
+
+<sub>Posted five minutes after the release, so it was built with access before launch.</sub>
 
 - **Made with**: *not stated by the author*
 - **The author says**: One prompt *(author's claim)*
@@ -118,6 +124,8 @@ A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a 
 
 The author gave the model a clip of a goal and asked where the defence went wrong. It graded each player and returned a 90-second explainer with arrows, player highlights, a voiceover and a piano score.
 
+<sub>The author's X bio lists @openAI.</sub>
+
 - **Made with**: *not stated by the author*
 - **The author says**: Done in 30 minutes *(author's claim)*
 - **The author says**: Editing, splicing, highlights, analysis, distance measurements, voiceover and the piano score were all done by the model *(author's claim)*
@@ -132,6 +140,8 @@ The author gave the model a clip of a goal and asked where the defence went wron
 [@0x00B1](https://x.com/0x00B1) (Allen Goodman) · [Watch on X](https://x.com/0x00B1/status/2131492760255369600) · posted Dec 11, 20:54 UTC · 38 s video · **115K views · 3.3K likes**
 
 A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.
+
+<sub>The author's X bio: “research @openai”.</sub>
 
 - **Made with**: ARM assembly
 - **The author says**: “The first model that writes better assembly than me” *(author's claim)*
@@ -165,6 +175,7 @@ We remake the best of these on Flowith and publish each one in full: the prompt,
 4. There is something to see: a video, a playable link or a repository. A claim without the work does not count.
 5. The author is credited and the original post is linked. We never copy anyone's video or screenshots into this repo.
 6. Numbers are X's, with the time we read them. Anything the author says about their own work (hours, shots, prompts) is marked as their claim.
+7. When the author's X bio says they work at OpenAI, or they had the model before launch, the entry says so.
 
 These rules are checked in `scripts/lint.mjs`.
 

@@ -39,6 +39,7 @@ export function lintProject(p, ctx) {
   if (Number.isInteger(s.views) && Number.isInteger(s.likes) && s.views < BAR.views && s.likes < BAR.likes) err('bar', `below the bar: needs ${BAR.views.toLocaleString('en')} views or ${BAR.likes.toLocaleString('en')} likes`);
 
   for (const k of ['title', 'hook', 'what']) if (!both(p[k])) err('text', `${k} needs both en and zh`);
+  if (p.note !== undefined && !both(p.note)) err('text', 'note (context such as the author\'s employer or early access) needs both en and zh');
   if (both(p.hook) && (p.hook.en.length > 90 || p.hook.zh.length > 40)) err('text', 'hook is a one-line card text: at most 90 characters in English, 40 in Chinese');
   const ours = ['title', 'hook', 'what'].flatMap((k) => [p[k]?.en, p[k]?.zh]).filter(Boolean).join(' ').toLowerCase();
   for (const w of HYPE) if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(ours)) err('hype', `"${w}" is a slogan word; say what it is instead`);

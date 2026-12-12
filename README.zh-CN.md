@@ -49,6 +49,8 @@
 
 1936 年被大火烧毁的伦敦水晶宫，由模型在 Blender 里重新搭起来，做成一支 60 秒的 4K 片子。
 
+<sub>作者的 X 简介写着在 OpenAI 做 Codex 开发者体验。</sub>
+
 - **用了什么**：Blender
 - **作者说**：「我见过模型搭出来的最厉害的 Blender 场景之一」，也展示了模型看懂视频和音频、用来做动画的能力 *（作者自述）*
 - **在 Flowith 做一个类似的**：[▶ 史诗感纪录片](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) · [暮色悬崖城堡](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) · [灯塔 360° 转台](https://flowith.io/community/lighthouse-turntable?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) *（社区里玩法相近、可以做同款的作品，不是同一件）*
@@ -90,9 +92,11 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 
 在浏览器里砸楼、看楼一块块塌下来的小游戏。作者说是 GPT-6.3 Astra 一次做成的，可以直接玩。
 
+<sub>作者的 X 简介写着投资了 Spawn，这个游戏就放在 Spawn 上。</sub>
+
 - **用了什么**：*作者没说*
 - **作者说**：一次做成（one-shotted） *（作者自述）*
-- **作者说**：发布前他已经测了一周 *（作者自述）*
+- **作者说**：发布前已经测了一周 *（作者自述）*
 - **链接**：[试玩](https://www.spawn.co/@mattshumer/aftershock)
 - **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
 
@@ -102,6 +106,8 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 [@skirano](https://x.com/skirano)（Pietro Schirano） · [在 X 上看](https://x.com/skirano/status/2131468244158726622) · 发布于 12 月 12 日 03:16（北京时间） · 视频 75 秒 · **38.2 万播放 · 5,156 赞**
 
 一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。作者说只用了一句提示词，模型连续做了 24 小时。
+
+<sub>模型发布 5 分钟后就发了，说明是发布前拿到权限做的。</sub>
 
 - **用了什么**：*作者没说*
 - **作者说**：一句提示词 *（作者自述）*
@@ -118,6 +124,8 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 
 作者给模型一段进球视频，问防守哪里出了错。模型给每个球员打分，交回一支 90 秒的解说片，有箭头、球员高亮、配音和钢琴配乐。
 
+<sub>作者的 X 简介写着 @openAI。</sub>
+
 - **用了什么**：*作者没说*
 - **作者说**：30 分钟做完 *（作者自述）*
 - **作者说**：剪辑、拼接、球员高亮、战术分析、距离测算、配音、钢琴配乐都是模型做的 *（作者自述）*
@@ -132,6 +140,8 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 [@0x00B1](https://x.com/0x00B1)（Allen Goodman） · [在 X 上看](https://x.com/0x00B1/status/2131492760255369600) · 发布于 12 月 12 日 04:54（北京时间） · 视频 38 秒 · **11.5 万播放 · 3,251 赞**
 
 一段塞进 64KiB 的 demoscene 风格视听作品，全部用 ARM 汇编写成，跑在 M5 上。作者说模型一次就写成了。
+
+<sub>作者的 X 简介写着在 OpenAI 做研究。</sub>
 
 - **用了什么**：ARM assembly
 - **作者说**：「第一个汇编写得比我好的模型」 *（作者自述）*
@@ -165,6 +175,7 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 4. 有东西可看：视频、能玩的链接或代码仓库。只有说法、没有作品的不算。
 5. 写明作者、附原帖链接。我们不把任何人的视频或截图拷进这个仓库。
 6. 数据用 X 的数，并写明查的时间。作者自己说的数字（花了几小时、几个镜头、几句提示词）都标成「作者自述」。
+7. 作者的 X 简介写着在 OpenAI 工作，或者发布前就拿到了模型，条目里会写明。
 
 这些标准写在 `scripts/lint.mjs` 里，自动检查。
 
