@@ -20,14 +20,14 @@
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
-「GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code」<br>
+<sub>「GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code」</sub><br>
 <sub>用 C++</sub><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · 23.5 万播放 · 2,790 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131487507871322476">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=petergostev-322476"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131473225012134377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470008664440832/img/KIiWERwFq8tVr01m.jpg" width="260" alt="Movie I created with GPT-6.3-Astra by using C++"></a><br>
-「Movie I created with GPT-6.3-Astra by using C++」<br>
+<sub>「Movie I created with GPT-6.3-Astra by using C++」</sub><br>
 <sub>用 C++</sub><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · 4.3 万播放 · 366 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131473225012134377">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131470008664440832/vid/avc1/2076x1080/1ql_0-63JfGM4ril.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=petergostev-134377"><b>在 Flowith 做一个</b></a></sub>
@@ -36,19 +36,19 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了"></a><br>
-「GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了」<br>
+<sub>「GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了」</sub><br>
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 2.8 万播放 · 270 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131519395314925694">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=j4kcdq-925694"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131504229978435618"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501157050929152/img/BwkjcWXWPoHW_nOo.jpg" width="260" alt="这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？"></a><br>
-「这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？」<br>
+<sub>「这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？」</sub><br>
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 5,869 播放 · 52 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131504229978435618">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501157050929152/vid/avc1/3840x1920/BrVzNJ50p5oskb_D.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=j4kcdq-435618"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131550071242281022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" width="260" alt="提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇"></a><br>
-「提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇」<br>
+<sub>「提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇」</sub><br>
 <sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 5,992 播放 · 50 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shenfanlaogou/status/2131550071242281022">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=shenfanlaogou-281022"><b>在 Flowith 做一个</b></a></sub>
 </td>

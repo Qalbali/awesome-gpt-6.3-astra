@@ -10,27 +10,9 @@
 
 <sub>共 403 条 · 按互动热度排序 · X 数据查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26</sub>
 
+<sub>🎬 [音视频与多模态](cases/av.zh-CN.md) · ⚖️ [模型对比实测](cases/compare.zh-CN.md) · 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) · 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) · 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) · 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) · 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) · 🚀 [官方发布与基准演示](cases/official.zh-CN.md) · ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) · 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) · 🧪 [教育与科学模拟](cases/education.zh-CN.md) · ✨ [其他惊艳案例](cases/more.zh-CN.md)</sub>
+
 </div>
-
-> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。有些帖子发在这之前，看日期就知道。Flowith 的 Codex 目前还是 GPT-6.2 Astra（北京时间 12 月 12 日 09:57 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。
-
-<a id="categories"></a>
-## 按分类看
-
-| 分类 | 条数 | 在 Flowith 做一个 |
-|---|---:|---|
-| 🎬 [音视频与多模态](cases/av.zh-CN.md) | 112 | [口播精剪加字幕](https://flowith.io/community/talking-head-cut?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) |
-| ⚖️ [模型对比实测](cases/compare.zh-CN.md) | 82 | [最后一只好鹈鹕](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-compare) |
-| 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) | 80 | [会行走的住宅楼](https://flowith.io/community/walking-block?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) |
-| 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) | 36 | [一张图，一个 IP：Nano Banana 3 角色全家桶](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) |
-| 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) | 16 | [App 界面动效演示](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-ui) |
-| 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) | 11 | [从终端跑到整面视频墙](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) |
-| 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) | 11 | [VIRGO1302：穿过双黑洞的引力光环](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals) |
-| 🚀 [官方发布与基准演示](cases/official.zh-CN.md) | 9 | [满血 Claude Code、Codex、Gemini 发布片](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) |
-| ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) | 6 | [谁先抵达每个格子？BFS vs DFS](https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) |
-| 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) | 2 | [Brindle 茶吧年度数字](https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) |
-| 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 1 | [互动原理实验室](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
-| ✨ [其他惊艳案例](cases/more.zh-CN.md) | 37 | [Flowith 社区](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
 
 <a id="top"></a>
 ## 🔥 最热的 60 条
@@ -438,7 +420,27 @@
 </tr>
 </table>
 
-全部作品按同样的顺序放在上面各分类页里。
+全部作品按同样的顺序放在下面各分类页里。
+
+<a id="categories"></a>
+## 按分类看
+
+| 分类 | 条数 | 在 Flowith 做一个 |
+|---|---:|---|
+| 🎬 [音视频与多模态](cases/av.zh-CN.md) | 112 | [口播精剪加字幕](https://flowith.io/community/talking-head-cut?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) |
+| ⚖️ [模型对比实测](cases/compare.zh-CN.md) | 82 | [最后一只好鹈鹕](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-compare) |
+| 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) | 80 | [会行走的住宅楼](https://flowith.io/community/walking-block?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) |
+| 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) | 36 | [一张图，一个 IP：Nano Banana 3 角色全家桶](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) |
+| 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) | 16 | [App 界面动效演示](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-ui) |
+| 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) | 11 | [从终端跑到整面视频墙](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) |
+| 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) | 11 | [VIRGO1302：穿过双黑洞的引力光环](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals) |
+| 🚀 [官方发布与基准演示](cases/official.zh-CN.md) | 9 | [满血 Claude Code、Codex、Gemini 发布片](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) |
+| ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) | 6 | [谁先抵达每个格子？BFS vs DFS](https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) |
+| 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) | 2 | [Brindle 茶吧年度数字](https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) |
+| 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 1 | [互动原理实验室](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
+| ✨ [其他惊艳案例](cases/more.zh-CN.md) | 37 | [Flowith 社区](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
+
+> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。有些帖子发在这之前，看日期就知道。Flowith 的 Codex 目前还是 GPT-6.2 Astra（北京时间 12 月 12 日 09:57 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。
 
 <a id="remakes"></a>
 ## 🛠 我们的复刻

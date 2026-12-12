@@ -11,7 +11,7 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2131489733289414974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486017995870208/img/QjwLH7aNUR4Lr6TT.jpg" width="260" alt="GPT-6.3 Astra on the Bach Benchmark."></a><br>
-「GPT-6.3 Astra on the Bach Benchmark. Not perfect -- the passing tone in the tenor in m. 6 creates parallel fifths with the bass. But the bass’s eighth notes in m. 1 are impressive. I don’t remember seeing this sort of elaboration before…」<br>
+<sub>「GPT-6.3 Astra on the Bach Benchmark. Not perfect -- the passing tone in the tenor in m. 6 creates parallel fifths with the bass. But the bass’s eighth notes…」</sub><br>
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 4,003 播放 · 112 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aug5thmusic/status/2131489733289414974">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486017995870208/vid/avc1/1920x1080/S890whmGcbvEs-CV.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/interactive-science-lab?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=aug5thmusic-414974"><b>在 Flowith 做一个</b></a></sub>
 </td>

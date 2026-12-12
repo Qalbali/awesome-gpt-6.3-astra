@@ -11,20 +11,20 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467829304320247"><img src="https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg" width="260" alt="With the new persistent mode in Codex and the API, set a deadline or let…"></a><br>
-「With the new persistent mode in Codex and the API, set a deadline or let GPT-6.3 Astra work uninterrupted until the task is done. Use it to migrate a large codebase, simulate thousands of ways people might use your app, or take on…」<br>
+<sub>「With the new persistent mode in Codex and the API, set a deadline or let GPT-6.3 Astra work uninterrupted until the task is done. Use it to migrate a large…」</sub><br>
 <sub>用 Codex</sub><br>
 <sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 5.7 万播放 · 614 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467829304320247">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">演示</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=openaidevs-320247"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506281412210688/img/rWdPLI4Fqe1zgG7K.jpg" width="260" alt="GPT-6.3 Astra in DaVinci via MCP."></a><br>
-「GPT-6.3 Astra in DaVinci via MCP.」<br>
+<sub>「GPT-6.3 Astra in DaVinci via MCP.」</sub><br>
 <sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · 3.2 万播放 · 541 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ForwardEditor/status/2131506886113427584">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131506281412210688/vid/avc1/1920x1080/e46A6FcZ9qFyZRQ0.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=forwardeditor-427584"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/adamdotnew/status/2131552297465581998"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550707866275840/img/5ad7CAcINVBVuBZL.jpg" width="260" alt="GPT-6.3 Astra is the new SOTA at physical engineering."></a><br>
-「GPT-6.3 Astra is the new SOTA at physical engineering. The first model to seamlessly unify mechanical, electrical, and simulation workflows.」<br>
+<sub>「GPT-6.3 Astra is the new SOTA at physical engineering. The first model to seamlessly unify mechanical, electrical, and simulation workflows.」</sub><br>
 <sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · 1.1 万播放 · 346 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/adamdotnew/status/2131552297465581998">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131550707866275840/vid/avc1/3370x2160/IkXcAElnt-P_Ekqd.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=adamdotnew-581998"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -32,20 +32,20 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/clairevo/status/2131469198539059576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469059309080576/img/upoNlR7P3PTaiq-F.jpg" width="260" alt="NEWS FLASH: I’m back on Codex after a brief but painful breakup 💔 GPT-6.3…"></a><br>
-「NEWS FLASH: I’m back on Codex after a brief but painful breakup 💔 GPT-6.3 Astra + Persistent mode is SO good i found myself → Deleting 250k lines of code → Ordering 3TB of new hard drives → Running code-based movie studios for 24 hrs+…」<br>
+<sub>「NEWS FLASH: I’m back on Codex after a brief but painful breakup 💔 GPT-6.3 Astra + Persistent mode is SO good i found myself → Deleting 250k lines of code →…」</sub><br>
 <sub>用 Codex</sub><br>
 <sub><a href="https://x.com/clairevo">@clairevo</a> · 1.2 万播放 · 153 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/clairevo/status/2131469198539059576">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131469059309080576/vid/avc1/1920x1080/_cD1gqzAJE44Wzx5.mp4">▶ 看视频 (MP4)</a> · <a href="https://youtu.be/L5Hz5RimWWY">演示</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=clairevo-059576"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/testingcatalog/status/2131549128211513574"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548984187510785/img/XyL5KCksjouklJyb.jpg" width="260" alt="My X is full of GPT 6.3 Astra 🤯 I am testing a Persistent mode at this moment."></a><br>
-「My X is full of GPT 6.3 Astra 🤯 I am testing a Persistent mode at this moment. Got Pro and gave it a task to make TestingCatalog blog x1000 times better by fixing bugs, improving performance and making UI improvements. It is also allowed…」<br>
+<sub>「My X is full of GPT 6.3 Astra 🤯 I am testing a Persistent mode at this moment. Got Pro and gave it a task to make TestingCatalog blog x1000 times better by…」</sub><br>
 <sub><a href="https://x.com/testingcatalog">@testingcatalog</a> · 8,088 播放 · 143 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/testingcatalog/status/2131549128211513574">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131548984187510785/vid/avc1/3486x2160/dbresoNo-5wWiUQi.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=testingcatalog-513574"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2131033790231240850"><img src="https://pbs.twimg.com/amplify_video_thumb/2131033045322936320/img/86CFo4nuUSoCqTD2.jpg" width="260" alt="I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D…"></a><br>
-「I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D film called &quot;Mogged&quot; It worked completely alone for 3 hours 33 minutes with zero follow-ups and packed 7,262 lines of code plus an original orchestral…」<br>
+<sub>「I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D film called &quot;Mogged&quot; It worked completely alone for 3 hours 33 minutes with…」</sub><br>
 <sub>对比 Sonnet 5.6</sub><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 3,266 播放 · 105 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131033790231240850">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131033045322936320/vid/avc1/1080x1350/yX5LkuKrB41or78H.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rezait00-240850"><b>在 Flowith 做一个</b></a></sub>
@@ -54,19 +54,19 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AgentMsgr/status/2131471114606112920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470663953035264/img/bjeWOPEV1vkbAWOl.jpg" width="260" alt="NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents!"></a><br>
-「NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents! (How to set it up) &gt; Create 4 muse side chats &gt; Put them in a group chat (free @ AgentMsgr) &gt; MCP Connect ChatGPT &gt; Give your Muse agents to GPT-6.3 Astra to…」<br>
+<sub>「NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents! (How to set it up) &gt; Create 4 muse side chats &gt; Put them in a group chat (free…」</sub><br>
 <sub><a href="https://x.com/AgentMsgr">@AgentMsgr</a> · 1.1 万播放 · 121 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AgentMsgr/status/2131471114606112920">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131470663953035264/vid/avc1/1920x1080/XqxotPbOvSE9sceX.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=agentmsgr-112920"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/studio_yebisu/status/2131501783684182393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499947669573632/img/biT5FLj4Dw4QUF-m.jpg" width="260" alt="まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。"></a><br>
-「まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。 作曲センス、イかれてるよこいつ」<br>
+<sub>「まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。 作曲センス、イかれてるよこいつ」</sub><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 8,485 播放 · 92 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131501783684182393">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499947669573632/vid/avc1/1080x1920/yOdyB1ZY8HHFTt1a.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=studio-yebisu-182393"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/heRiverYY/status/2129584147786248199"><img src="https://pbs.twimg.com/amplify_video_thumb/2129572631662002176/img/N0H-HGg8q0A501nb.jpg" width="260" alt="打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图…"></a><br>
-「打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图 重新复刻了一遍《天气之子》“天台雨停放晴”名场面，和下午的差别太大了 如果看过大佬用 GPT-6.3 Astra 灰测跑出来的《天气之子》云端名场面，这个效果确实还到不了这个高度 爽归爽，MiniMax M4」<br>
+<sub>「打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图 重新复刻了一遍《天气之子》“天台雨停放晴”名场面，和下午的差别太大了 如果看过大佬用 GPT-6.3 Astra 灰测跑出来的《天气之子》云端名场面，这个效果确实还到不了这个高度…」</sub><br>
 <sub>用 Codex · 对比 MiniMax M4</sub><br>
 <sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8,410 播放 · 35 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/heRiverYY/status/2129584147786248199">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129572631662002176/vid/avc1/1920x1080/20RzUGOJ0EizluZX.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=heriveryy-248199"><b>在 Flowith 做一个</b></a></sub>
@@ -75,14 +75,14 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131525062448853061"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525020782383104/img/49AoCiwzfHLonWMw.jpg" width="260" alt="gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes…"></a><br>
-「gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes faster than claude fable 5.2, at nearly half the cost. the penultimate room took 2,057 keystrokes, including 321 undos. no tools, just screenshots and keypresses.」<br>
+<sub>「gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes faster than claude fable 5.2, at nearly half the cost. the penultimate room took…」</sub><br>
 <sub>对比 Claude Fable</sub><br>
 <sub><a href="https://x.com/banteg">@banteg</a> · 3,997 播放 · 48 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/banteg/status/2131525062448853061">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131525020782383104/vid/avc1/1080x1080/i4s43TusclmN49GX.mp4">▶ 看视频 (MP4)</a> · <a href="https://soko.banteg.xyz">演示</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=banteg-853061"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/yatorodogg/status/2131494003598405796"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493732394430464/img/bQvd6PbsfEmtNWAp.jpg" width="260" alt="This is f*cking insane..."></a><br>
-「This is f*cking insane... Sam Altman shared the exact moment new GPT-6.3 Astra blew him away on Fox Business: it downloaded software and ran a simulation nobody asked for &quot;So our new Astra 6.3 just better than Claude Fable 5.2&quot; Inside…」<br>
+<sub>「This is f*cking insane... Sam Altman shared the exact moment new GPT-6.3 Astra blew him away on Fox Business: it downloaded software and ran a simulation…」</sub><br>
 <sub>对比 Claude Fable</sub><br>
 <sub><a href="https://x.com/yatorodogg">@yatorodogg</a> · 1.2 万播放 · 36 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/yatorodogg/status/2131494003598405796">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493732394430464/vid/avc1/1920x1080/0ilQdKO96eQjpwub.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=yatorodogg-405796"><b>在 Flowith 做一个</b></a></sub>

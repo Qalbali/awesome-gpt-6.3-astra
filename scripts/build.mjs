@@ -57,7 +57,7 @@ const L = {
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
     asOf: (a, b) => (a === b ? `at ${a}` : `between ${a} and ${b}`),
     model: (r, f) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Some posts here went up before that; their dates show it. ${f.has63 ? `It is in Flowith's Codex (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}); “Make one on Flowith” runs on it until 6.3 arrives.`}`,
-    categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is in its category page above.',
+    categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is on its category page below.',
     catCols: ['Category', 'Projects', 'Make one on Flowith'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
     views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: 'Make one on Flowith', home: 'Flowith community',
     back: '← All categories', catIntro: (n, make) => `**${n} projects**, sorted by engagement. Make one on Flowith: ${make}`,
@@ -93,7 +93,7 @@ const L = {
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
     asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
     model: (r, f) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。有些帖子发在这之前，看日期就知道。${f.has63 ? `Flowith 的 Codex 已经可以用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。`}`,
-    categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在上面各分类页里。',
+    categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在下面各分类页里。',
     catCols: ['分类', '条数', '在 Flowith 做一个'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
     views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: '在 Flowith 做一个', home: 'Flowith 社区',
     back: '← 全部分类', catIntro: (n, make) => `**共 ${n} 条**，按互动热度排序。在 Flowith 做一个：${make}`,
@@ -131,7 +131,7 @@ function card(p, lang, { full }) {
   const alt = excerpt(curated(p) ? pick(p.title, lang) : p.title.en, 80);
   const out = [];
   if (p.media?.cover) out.push(`<a href="${esc(p.x.url)}"><img src="${esc(p.media.cover)}" width="260" alt="${esc(alt)}"></a><br>`);
-  if (full && !curated(p)) out.push(`${esc(quoted(pick(p.what, lang), lang))}<br>`);
+  if (full && !curated(p)) out.push(`<sub>${esc(quoted(excerpt(pick(p.what, lang), 160), lang))}</sub><br>`);
   else out.push(`<b><a href="${esc(p.x.url)}">${esc(title)}</a></b><br>`);
   if (full && curated(p)) {
     out.push(`<sub>${esc(pick(p.what, lang))}</sub><br>`);
@@ -188,18 +188,20 @@ function readme(lang) {
   out.push(`**${t.tagline(n)}**<br>\n${t.promise}\n`);
   out.push(`${t.other(file)} · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [${t.add}](CONTRIBUTING.md)\n`);
   out.push(`<sub>${t.stamp(n, asOf(lang, data.projects))}</sub>\n`);
+  // One line of categories up top, so the covers start on the first screen; the full table comes after them.
+  out.push(`<sub>${usedCats().map((c) => `${c.icon} [${esc(c[lang])}](${catFile(c, lang)})`).join(' · ')}</sub>\n`);
   out.push('</div>\n');
-  out.push(t.model(data.release, data.flowithCodex) + '\n');
-
-  out.push(`<a id="categories"></a>\n## ${t.categories}\n`);
-  out.push(`| ${t.catCols.join(' | ')} |\n|---|---:|---|`);
-  for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`)} |`);
-  out.push('');
 
   const top = byRank.slice(0, TOP);
   out.push(`<a id="top"></a>\n## 🔥 ${t.top(top.length)}\n`);
   out.push(grid(top, lang, { full: false }) + '\n');
   out.push(t.topMore + '\n');
+
+  out.push(`<a id="categories"></a>\n## ${t.categories}\n`);
+  out.push(`| ${t.catCols.join(' | ')} |\n|---|---:|---|`);
+  for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`)} |`);
+  out.push('');
+  out.push(t.model(data.release, data.flowithCodex) + '\n');
 
   out.push(`<a id="remakes"></a>\n## 🛠 ${t.remakes}\n`);
   out.push(t.remakesText + '\n');

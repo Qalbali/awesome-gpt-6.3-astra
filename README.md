@@ -10,27 +10,9 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 
 <sub>403 projects · sorted by engagement · numbers read from X between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC</sub>
 
+<sub>🎬 [Audio, video &amp; multimodal](cases/av.md) · ⚖️ [Model comparisons](cases/compare.md) · 🧊 [3D &amp; physics](cases/3d.md) · 🎮 [Games &amp; interactive](cases/games.md) · 🖥️ [Front-end UI &amp; web design](cases/ui.md) · 🤖 [Agents &amp; automation](cases/agents.md) · 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) · 🚀 [Official launch &amp; benchmark demos](cases/official.md) · ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) · 📊 [Data visualization &amp; animation](cases/dataviz.md) · 🧪 [Education &amp; science simulations](cases/education.md) · ✨ [More standouts](cases/more.md)</sub>
+
 </div>
-
-> **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)); its API name is `gpt-6.3-astra`. Some posts here went up before that; their dates show it. Flowith's Codex runs GPT-6.2 Astra for now (checked Dec 12, 01:57 UTC); “Make one on Flowith” runs on it until 6.3 arrives.
-
-<a id="categories"></a>
-## Browse by category
-
-| Category | Projects | Make one on Flowith |
-|---|---:|---|
-| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 112 | [Clean Talking-Head Cut with Subtitles](https://flowith.io/community/talking-head-cut?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) |
-| ⚖️ [Model comparisons](cases/compare.md) | 82 | [The Last Good Pelican](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-compare) |
-| 🧊 [3D &amp; physics](cases/3d.md) | 80 | [Walking Block](https://flowith.io/community/walking-block?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) |
-| 🎮 [Games &amp; interactive](cases/games.md) | 36 | [One Picture, One IP: the Nano Banana 3 Character Suite](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) |
-| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 16 | [App UI Motion Showcase: Exploded Colour Blocks](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-ui) |
-| 🤖 [Agents &amp; automation](cases/agents.md) | 11 | [From Terminal to a Wall of Videos](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) |
-| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 11 | [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals) |
-| 🚀 [Official launch &amp; benchmark demos](cases/official.md) | 9 | [The Claude Code, Codex and Gemini launch film](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) |
-| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 6 | [One Maze, Two Search Patterns — BFS vs DFS](https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) |
-| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 2 | [Year in Numbers: Brindle Tea Bar](https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) |
-| 🧪 [Education &amp; science simulations](cases/education.md) | 1 | [Interactive Science Lab](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
-| ✨ [More standouts](cases/more.md) | 37 | [Flowith community](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
 
 <a id="top"></a>
 ## 🔥 The 60 hottest
@@ -438,7 +420,27 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 </tr>
 </table>
 
-Every project, sorted the same way, is in its category page above.
+Every project, sorted the same way, is on its category page below.
+
+<a id="categories"></a>
+## Browse by category
+
+| Category | Projects | Make one on Flowith |
+|---|---:|---|
+| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 112 | [Clean Talking-Head Cut with Subtitles](https://flowith.io/community/talking-head-cut?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) |
+| ⚖️ [Model comparisons](cases/compare.md) | 82 | [The Last Good Pelican](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-compare) |
+| 🧊 [3D &amp; physics](cases/3d.md) | 80 | [Walking Block](https://flowith.io/community/walking-block?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) |
+| 🎮 [Games &amp; interactive](cases/games.md) | 36 | [One Picture, One IP: the Nano Banana 3 Character Suite](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) |
+| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 16 | [App UI Motion Showcase: Exploded Colour Blocks](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-ui) |
+| 🤖 [Agents &amp; automation](cases/agents.md) | 11 | [From Terminal to a Wall of Videos](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) |
+| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 11 | [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals) |
+| 🚀 [Official launch &amp; benchmark demos](cases/official.md) | 9 | [The Claude Code, Codex and Gemini launch film](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) |
+| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 6 | [One Maze, Two Search Patterns — BFS vs DFS](https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) |
+| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 2 | [Year in Numbers: Brindle Tea Bar](https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) |
+| 🧪 [Education &amp; science simulations](cases/education.md) | 1 | [Interactive Science Lab](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
+| ✨ [More standouts](cases/more.md) | 37 | [Flowith community](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
+
+> **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)); its API name is `gpt-6.3-astra`. Some posts here went up before that; their dates show it. Flowith's Codex runs GPT-6.2 Astra for now (checked Dec 12, 01:57 UTC); “Make one on Flowith” runs on it until 6.3 arrives.
 
 <a id="remakes"></a>
 ## 🛠 Our remakes

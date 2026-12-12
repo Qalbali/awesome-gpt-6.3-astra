@@ -18,14 +18,14 @@
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>
-「GPT-6.3 Astra is our new flagship model for coding, professional work, and design. It’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video. GPT-6.3…」<br>
+<sub>「GPT-6.3 Astra is our new flagship model for coding, professional work, and design. It’s better at understanding what you want, following your instructions…」</sub><br>
 <sub>用 Codex</sub><br>
 <sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 135 万播放 · 8,697 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467777986945381">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=openaidevs-945381"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="GPT-6.3 Astra is all you need."></a><br>
-「GPT-6.3 Astra is all you need. Rolling out today. With GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same plan.」<br>
+<sub>「GPT-6.3 Astra is all you need. Rolling out today. With GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same…」</sub><br>
 <sub>对比 GPT-6.2</sub><br>
 <sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 36.6 万播放 · 6,574 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131482018211140040">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">演示</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=chatgpt-140040"><b>在 Flowith 做一个</b></a></sub>
@@ -34,21 +34,21 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="We’re watching (and listening to!) all the incredible things you’re building…"></a><br>
-「We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra. Plus, Pro and Business users get 3x the rate limits vs 6.2 Astra…which means there’s a lot more to explore. Share your favorites with us ⤵️」<br>
+<sub>「We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra. Plus, Pro and Business users get 3x the rate limits vs 6.2…」</sub><br>
 <sub>对比 GPT-6.2</sub><br>
 <sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 10.8 万播放 · 2,637 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131516978896703535">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=chatgpt-703535"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/arena/status/2131471547592557003"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468442800963585/img/jK6dsFYF4l1OO4jg.jpg" width="260" alt="GPT-6.3 Astra by @OpenAI is here."></a><br>
-「GPT-6.3 Astra by @OpenAI is here. Our global community of users is testing it live across coding, long-horizon agentic tasks and more. Arena scores incoming! In the meantime, see first impressions from @petergostev. He starts by comparing…」<br>
+<sub>「GPT-6.3 Astra by @OpenAI is here. Our global community of users is testing it live across coding, long-horizon agentic tasks and more. Arena scores incoming!…」</sub><br>
 <sub>用 Unity</sub><br>
 <sub><a href="https://x.com/arena">@arena</a> · 1.5 万播放 · 169 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/arena/status/2131471547592557003">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131468442800963585/vid/avc1/1920x1080/6ET9shFY303-2OJP.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/petergpt/3d-prompt-collection">代码</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=arena-557003"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nexta_tv/status/2131487097337070062"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487063723646977/img/gBSrbv48RF12piyK.jpg" width="260" alt="OpenAI unveils its new flagship AI model — GPT-6.3 Astra."></a><br>
-「OpenAI unveils its new flagship AI model — GPT-6.3 Astra. It can recognise intonation, background sounds and movements that are difficult to detect from individual frames alone. In a demonstration, Astra analysed a tennis rally. Using the…」<br>
+<sub>「OpenAI unveils its new flagship AI model — GPT-6.3 Astra. It can recognise intonation, background sounds and movements that are difficult to detect from…」</sub><br>
 <sub><a href="https://x.com/nexta_tv">@nexta_tv</a> · 2.8 万播放 · 88 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nexta_tv/status/2131487097337070062">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487063723646977/vid/avc1/1204x1080/3goDqRROssJPkRx0.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=nexta-tv-070062"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -56,19 +56,19 @@
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Mr_nexp/status/2131104363183481048"><img src="https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg" width="260" alt="Meet GPT-6.3 astra"></a><br>
-「Meet GPT-6.3 astra」<br>
+<sub>「Meet GPT-6.3 astra」</sub><br>
 <sub><a href="https://x.com/Mr_nexp">@Mr_nexp</a> · 6,127 播放 · 55 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/Mr_nexp/status/2131104363183481048">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mr-nexp-481048"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DylanAbruscato/status/2131490848307380497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg" width="260" alt="Fun little Easter egg on the 6.3 Astra launch page."></a><br>
-「Fun little Easter egg on the 6.3 Astra launch page. You can play @ModRetro Chromatic games built with the model directly in your browser」<br>
+<sub>「Fun little Easter egg on the 6.3 Astra launch page. You can play @ModRetro Chromatic games built with the model directly in your browser」</sub><br>
 <sub><a href="https://x.com/DylanAbruscato">@DylanAbruscato</a> · 3,029 播放 · 55 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DylanAbruscato/status/2131490848307380497">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490771333517312/vid/avc1/1320x2268/U92xP2v2JDRzkISR.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dylanabruscato-380497"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/HarshithLucky3/status/2131464672671056178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464556270784512/img/rTdaWuzxCFi752PX.jpg" width="260" alt="GPT 6.3 Astra official launch video on YouTube"></a><br>
-「GPT 6.3 Astra official launch video on YouTube」<br>
+<sub>「GPT 6.3 Astra official launch video on YouTube」</sub><br>
 <sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2,678 播放 · 57 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2131464672671056178">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131464556270784512/vid/avc1/1920x1080/oWwcc4w9OslWR7tE.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=harshithlucky3-056178"><b>在 Flowith 做一个</b></a></sub>
 </td>
