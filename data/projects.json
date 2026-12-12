@@ -11,17 +11,41 @@
     "checkedAt": "2026-12-12T01:57:00Z"
   },
   "board": {
-    "checkedAt": "2026-12-12T02:29:33Z",
+    "checkedAt": "2026-12-12T02:43:55Z",
     "live": []
   },
   "community": {
+    "a-cat-s-journey": {
+      "title": {
+        "en": "A Cat’s Journey",
+        "zh": "不是我碰的，我已经睡着了"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:43:56Z"
+    },
+    "app-ui-motion-showcase-exploded-colour-blocks": {
+      "title": {
+        "en": "App UI Motion Showcase: Exploded Colour Blocks",
+        "zh": "App 界面动效演示"
+      },
+      "uses": 2,
+      "checkedAt": "2026-12-12T02:43:57Z"
+    },
     "astra-darkcenobyte-gpt-6-astra": {
       "title": {
         "en": "Astra — DarkCenobyte / GPT-6 Astra",
         "zh": "Astra：由光点苏醒的歌"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T02:29:33Z"
+      "checkedAt": "2026-12-12T02:43:59Z"
+    },
+    "aurora-think-in-light": {
+      "title": {
+        "en": "Aurora — Think in Light",
+        "zh": "Aurora：让思考发光"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:43:59Z"
     },
     "castle-at-sunset": {
       "title": {
@@ -29,7 +53,15 @@
         "zh": "暮色悬崖城堡"
       },
       "uses": 6,
-      "checkedAt": "2026-12-12T02:29:34Z"
+      "checkedAt": "2026-12-12T02:44:01Z"
+    },
+    "cut-a-moon-into-the-timeline": {
+      "title": {
+        "en": "Cut a Moon Into the Timeline",
+        "zh": "把月亮剪进时间线"
+      },
+      "uses": 1,
+      "checkedAt": "2026-12-12T02:44:02Z"
     },
     "epic-journey-documentary-8c7f": {
       "title": {
@@ -37,7 +69,15 @@
         "zh": "史诗感纪录片"
       },
       "uses": 2,
-      "checkedAt": "2026-12-12T02:29:35Z"
+      "checkedAt": "2026-12-12T02:44:02Z"
+    },
+    "how-a-logo-becomes-a-brand-film": {
+      "title": {
+        "en": "How a Logo Becomes a Brand Film",
+        "zh": "一个标志，长成一部品牌片"
+      },
+      "uses": 1,
+      "checkedAt": "2026-12-12T02:44:03Z"
     },
     "lighthouse-turntable": {
       "title": {
@@ -45,7 +85,23 @@
         "zh": "灯塔 360° 转台"
       },
       "uses": 17,
-      "checkedAt": "2026-12-12T02:29:35Z"
+      "checkedAt": "2026-12-12T02:44:04Z"
+    },
+    "machu-picchu-through-the-city-gate": {
+      "title": {
+        "en": "Machu Picchu — Through the City Gate",
+        "zh": "马丘比丘：从梯田走进城门"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:44:05Z"
+    },
+    "pelican-test-six-thousand-years-on-a-bicycle": {
+      "title": {
+        "en": "Pelican Test — Six Thousand Years on a Bicycle",
+        "zh": "鹈鹕骑车，穿过六千年画框"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:44:05Z"
     },
     "product-launch-film-your-service-as-a-world": {
       "title": {
@@ -53,7 +109,7 @@
         "zh": "产品发布宣传片：把服务做成一个世界"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T02:29:36Z"
+      "checkedAt": "2026-12-12T02:44:06Z"
     },
     "the-claude-code-codex-and-gemini-launch-film": {
       "title": {
@@ -61,7 +117,15 @@
         "zh": "满血 Claude Code、Codex、Gemini 发布片"
       },
       "uses": 12,
-      "checkedAt": "2026-12-12T02:29:37Z"
+      "checkedAt": "2026-12-12T02:44:06Z"
+    },
+    "the-last-good-pelican": {
+      "title": {
+        "en": "The Last Good Pelican",
+        "zh": "最后一只好鹈鹕"
+      },
+      "uses": 11,
+      "checkedAt": "2026-12-12T02:44:07Z"
     },
     "until-fms-cat": {
       "title": {
@@ -69,7 +133,7 @@
         "zh": "Until：从启动日志走入霓虹IFS空间"
       },
       "uses": 0,
-      "checkedAt": "2026-12-12T02:29:37Z"
+      "checkedAt": "2026-12-12T02:44:07Z"
     },
     "virgo1302-bercon-dixan": {
       "title": {
@@ -77,7 +141,7 @@
         "zh": "VIRGO1302：穿过双黑洞的引力光环"
       },
       "uses": 2,
-      "checkedAt": "2026-12-12T02:29:38Z"
+      "checkedAt": "2026-12-12T02:44:08Z"
     }
   },
   "projects": [
@@ -92,10 +156,10 @@
         "posted": "2026-12-11T19:11:38Z"
       },
       "stats": {
-        "views": 9048333,
-        "likes": 62111,
-        "reposts": 6160,
-        "at": "2026-12-12T02:29:28Z"
+        "views": 9215124,
+        "likes": 62954,
+        "reposts": 6234,
+        "at": "2026-12-12T02:43:43Z"
       },
       "video": {
         "seconds": 129.4,
@@ -112,8 +176,8 @@
         "zh": "OpenAI 说这支 2 分钟的片子是 GPT-6.3 Astra 从头做到尾的"
       },
       "what": {
-        "en": "OpenAI's launch film for the model. OpenAI says the model made it end to end. How it was made, and how much people steered it, has not been published.",
-        "zh": "OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的；具体怎么做的、人参与了多少，还没有公开。"
+        "en": "OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it.",
+        "zh": "OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的。我们没找到公开的制作过程，也不知道人参与了多少。"
       },
       "tools": [],
       "authorSays": [],
@@ -154,10 +218,10 @@
         "posted": "2026-12-11T19:16:23Z"
       },
       "stats": {
-        "views": 426001,
-        "likes": 4845,
-        "reposts": 330,
-        "at": "2026-12-12T02:29:29Z"
+        "views": 432391,
+        "likes": 4876,
+        "reposts": 331,
+        "at": "2026-12-12T02:43:44Z"
       },
       "video": {
         "seconds": 60,
@@ -219,10 +283,10 @@
         "posted": "2026-12-11T19:40:37Z"
       },
       "stats": {
-        "views": 1116031,
-        "likes": 8197,
-        "reposts": 532,
-        "at": "2026-12-12T02:29:29Z"
+        "views": 1156590,
+        "likes": 8366,
+        "reposts": 545,
+        "at": "2026-12-12T02:43:44Z"
       },
       "video": {
         "seconds": 56.7,
@@ -290,10 +354,10 @@
         "posted": "2026-12-11T19:28:06Z"
       },
       "stats": {
-        "views": 1165017,
-        "likes": 10481,
-        "reposts": 669,
-        "at": "2026-12-12T02:29:30Z"
+        "views": 1191763,
+        "likes": 10645,
+        "reposts": 678,
+        "at": "2026-12-12T02:43:45Z"
       },
       "video": {
         "seconds": 90,
@@ -353,10 +417,10 @@
         "posted": "2026-12-11T20:18:00Z"
       },
       "stats": {
-        "views": 301845,
-        "likes": 4969,
-        "reposts": 223,
-        "at": "2026-12-12T02:29:31Z"
+        "views": 310145,
+        "likes": 5071,
+        "reposts": 227,
+        "at": "2026-12-12T02:43:45Z"
       },
       "video": {
         "seconds": 60,
@@ -408,10 +472,10 @@
         "posted": "2026-12-11T20:54:09Z"
       },
       "stats": {
-        "views": 115246,
-        "likes": 3251,
-        "reposts": 165,
-        "at": "2026-12-12T02:29:32Z"
+        "views": 120231,
+        "likes": 3361,
+        "reposts": 170,
+        "at": "2026-12-12T02:43:46Z"
       },
       "video": {
         "seconds": 38.4,
@@ -477,10 +541,10 @@
         "posted": "2026-12-11T19:16:44Z"
       },
       "stats": {
-        "views": 382007,
-        "likes": 5156,
-        "reposts": 275,
-        "at": "2026-12-12T02:29:32Z"
+        "views": 386608,
+        "likes": 5215,
+        "reposts": 279,
+        "at": "2026-12-12T02:43:47Z"
       },
       "video": {
         "seconds": 75,
@@ -497,8 +561,8 @@
         "zh": "车库、赛道、雨天、驾驶舱视角、进站，一句提示词做出"
       },
       "what": {
-        "en": "A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a night city, rain, a cockpit camera and pit stops. The author says it came from a single prompt, with the model working for 24 hours.",
-        "zh": "一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。作者说只用了一句提示词，模型连续做了 24 小时。"
+        "en": "A 3D racing game called LINEA GT: a garage, circuits from snow to canyon to a night city, rain, a cockpit camera and pit stops.",
+        "zh": "一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。"
       },
       "note": {
         "en": "Posted five minutes after the release, so it was built with access before launch.",
@@ -507,12 +571,301 @@
       "tools": [],
       "authorSays": [
         {
-          "en": "One prompt",
-          "zh": "一句提示词"
+          "en": "One prompt, 24 hours of work in “persistence mode”",
+          "zh": "一句提示词，在「persistence mode」下连续做了 24 小时"
         },
         {
-          "en": "24 hours of work in “persistence mode”",
-          "zh": "在「persistence mode」下连续做了 24 小时"
+          "en": "8 cars, 8 circuits, 32 career events, licence tests, endurance races with tyre wear and pit stops, and split-screen multiplayer",
+          "zh": "8 辆车、8 条赛道、32 场生涯赛事、驾照考试、带轮胎磨损和进站的耐力赛，还有分屏多人"
+        }
+      ],
+      "links": [],
+      "related": [
+        {
+          "label": {
+            "en": "The author's reply listing what is in the game",
+            "zh": "作者回复里列的游戏内容"
+          },
+          "url": "https://x.com/skirano/status/2131468246654054596"
+        }
+      ],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Early access (posted 5 min after release). A car shows a GT-R style grille badge and press compares it to Gran Turismo: off the board. Author is CEO of MagicPath, ex-Anthropic."
+    },
+    {
+      "id": "sutro-baths-blender-6-3",
+      "type": "3d",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/sharifshameem/status/2131470229683548483",
+        "handle": "@sharifshameem",
+        "name": "Sharif Shameem",
+        "posted": "2026-12-11T19:24:38Z"
+      },
+      "stats": {
+        "views": 1010890,
+        "likes": 9057,
+        "reposts": 620,
+        "at": "2026-12-12T02:43:48Z"
+      },
+      "video": {
+        "seconds": 60,
+        "width": 3840,
+        "height": 2160
+      },
+      "proof": "6.3 Astra recreated the original Sutro Baths in Blender.",
+      "title": {
+        "en": "6.3 Astra recreates the Sutro Baths in Blender",
+        "zh": "6.3 Astra 在 Blender 里复原旧金山苏特罗浴场"
+      },
+      "hook": {
+        "en": "A bathhouse lost to fire in 1966, rebuilt from old plans and photos",
+        "zh": "1966 年烧毁的浴场，照着老图纸和老照片重建"
+      },
+      "what": {
+        "en": "San Francisco's Sutro Baths, destroyed by fire in 1966, rebuilt as a Blender scene and shown in a 60-second 4K flythrough.",
+        "zh": "1966 年毁于大火的旧金山苏特罗浴场，在 Blender 里重新搭起来，做成一支 60 秒的 4K 漫游镜头。"
+      },
+      "note": {
+        "en": "The author's X bio: “making models @openai”.",
+        "zh": "作者的 X 简介写着在 OpenAI 做模型。"
+      },
+      "tools": [
+        "Blender"
+      ],
+      "authorSays": [
+        {
+          "en": "The model found historic building plans and hundreds of old photos to get the scene right",
+          "zh": "模型自己找到了历史图纸和几百张老照片，照着还原"
+        },
+        {
+          "en": "Two prompts: one to recreate it, one to keep improving it until it looked photorealistic",
+          "zh": "两句提示词：一句让它复原，一句让它一直改到像照片为止"
+        }
+      ],
+      "links": [],
+      "related": [
+        {
+          "label": {
+            "en": "The author's reply with the two prompts",
+            "zh": "作者回复里讲的两句提示词"
+          },
+          "url": "https://x.com/sharifshameem/status/2131472455046930477"
+        }
+      ],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "machu-picchu-through-the-city-gate",
+          "castle-at-sunset",
+          "epic-journey-documentary-8c7f"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "OpenAI staff; finished 4K render 13 min after launch. Others re-uploaded it (@marcthecreatorr, @abhijitwt): credit Sharif only."
+    },
+    {
+      "id": "slopwater-underwater-game",
+      "type": "game",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/theo/status/2131472985521607127",
+        "handle": "@theo",
+        "name": "Theo - t3.gg",
+        "posted": "2026-12-11T19:35:35Z"
+      },
+      "stats": {
+        "views": 368020,
+        "likes": 5717,
+        "reposts": 142,
+        "at": "2026-12-12T02:43:48Z"
+      },
+      "video": {
+        "seconds": 30,
+        "width": 1920,
+        "height": 1080
+      },
+      "proof": "Fishslop was too easy for GPT-6.3 Astra. So I went further. Introducing Slopwater",
+      "title": {
+        "en": "Slopwater, an underwater game you can play in the browser",
+        "zh": "Slopwater：能在浏览器里玩的水下探索游戏"
+      },
+      "hook": {
+        "en": "A 3D underwater exploration game, playable in the browser",
+        "zh": "3D 水下探索游戏，浏览器里直接玩"
+      },
+      "what": {
+        "en": "A 3D game about exploring under the sea, made as a step up from the author's earlier “Fishslop” model test. It is live in the browser.",
+        "zh": "一个在海底探索的 3D 游戏，作者拿它当自己之前「Fishslop」模型测试的升级版。浏览器里就能玩。"
+      },
+      "note": {
+        "en": "Posted 24 minutes after the release, so it was built with access before launch.",
+        "zh": "模型发布 24 分钟后就发了，说明是发布前拿到权限做的。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "“A genuinely good game I have spent hours playing”",
+          "zh": "「真的好玩，我已经玩了好几个小时」"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Play it",
+            "zh": "试玩"
+          },
+          "url": "https://games.tslop.org/slopwater/"
+        }
+      ],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "His follow-up \"what Fishslop looked like ~7 months ago\" is an older model: do not mix in."
+    },
+    {
+      "id": "sci-fi-worlds-thread-6-3",
+      "type": "3d",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/davis7/status/2131482130106773628",
+        "handle": "@davis7",
+        "name": "Ben Davis",
+        "posted": "2026-12-11T20:11:55Z"
+      },
+      "stats": {
+        "views": 698432,
+        "likes": 3784,
+        "reposts": 252,
+        "at": "2026-12-12T02:43:50Z"
+      },
+      "video": {
+        "seconds": 172,
+        "width": 3840,
+        "height": 2160
+      },
+      "proof": "Thread of some of the many things I've been doing with GPT-6.3 Astra",
+      "title": {
+        "en": "Sci-fi worlds, ships and a dungeon game, every asset made from scratch",
+        "zh": "科幻世界、飞船和地牢游戏，素材全部从零做"
+      },
+      "hook": {
+        "en": "A 3-minute sci-fi concept film, custom ships and a playable dungeon",
+        "zh": "3 分钟科幻概念片、自制飞船、能玩的地牢"
+      },
+      "what": {
+        "en": "A 7-post thread. It opens with a 172-second 4K sci-fi concept film, then shows a stealth ship flying through a hangar, a first-person dungeon with three-player support, and more.",
+        "zh": "一串 7 条的帖子。开头是一支 172 秒的 4K 科幻概念片，后面有飞船穿过机库的镜头、支持三人联机的第一人称地牢，等等。"
+      },
+      "note": {
+        "en": "The author had access before launch; OpenAI's Tibo says this was 24 hours of work.",
+        "zh": "作者是发布前拿到权限的；OpenAI 的 Tibo 说这些是 24 小时里做出来的。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "Every asset is custom, made from scratch",
+          "zh": "所有素材都是从零自己做的"
+        },
+        {
+          "en": "Hundreds of 6.3 instances running at once, with 3D renders spread over a home server",
+          "zh": "同时跑几百个 6.3，3D 渲染分到家里的服务器上"
+        },
+        {
+          "en": "Hopes to release the dungeon as a playable demo this weekend",
+          "zh": "地牢打算这周末放出可玩的 demo"
+        }
+      ],
+      "links": [],
+      "related": [
+        {
+          "label": {
+            "en": "OpenAI's Tibo: “I couldn't quite believe what he was able to do with the model in just 24 hours”",
+            "zh": "OpenAI 的 Tibo：「他 24 小时里用这个模型做出的东西，我简直不敢相信」"
+          },
+          "url": "https://x.com/thsottiaux/status/2131491903376175315"
+        }
+      ],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "Post 6/7 (interleave redesign) is not 3D: leave out. Dungeon HUD feels Destiny-like but no marks seen."
+    },
+    {
+      "id": "gilt-tide-open-world-game",
+      "type": "game",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/kimmonismus/status/2131522912675156443",
+        "handle": "@kimmonismus",
+        "name": "Chubby♨️",
+        "posted": "2026-12-11T22:53:58Z"
+      },
+      "stats": {
+        "views": 81294,
+        "likes": 1308,
+        "reposts": 50,
+        "at": "2026-12-12T02:43:50Z"
+      },
+      "video": {
+        "seconds": 120,
+        "width": 1920,
+        "height": 1080
+      },
+      "proof": "First quick test with GPT-6.3 Astra. A GTA-style game, one prompt and one follow-up.",
+      "title": {
+        "en": "An open-world beach-town game from one prompt and one follow-up",
+        "zh": "一句提示词加一次追问，做出海滨小城开放世界游戏"
+      },
+      "hook": {
+        "en": "Missions, a minimap and cars you can drive, running on three.js",
+        "zh": "有任务、小地图和能开的车，跑在 three.js 上"
+      },
+      "what": {
+        "en": "An open-world game set in a beach town, with missions, a minimap, people on the street and cars you can get into. It runs on three.js.",
+        "zh": "一个海滨小城里的开放世界游戏，有任务、小地图、路人，可以上车开车。跑在 three.js 上。"
+      },
+      "tools": [
+        "Blender (Python)",
+        "three.js"
+      ],
+      "authorSays": [
+        {
+          "en": "One prompt and one follow-up",
+          "zh": "一句提示词，加一次追问"
+        },
+        {
+          "en": "All 35 3D models were made from scratch in Blender with Python",
+          "zh": "35 个 3D 模型都是用 Python 在 Blender 里从零做的"
         }
       ],
       "links": [],
@@ -525,9 +878,460 @@
         }
       },
       "board": {
-        "export": true
+        "export": false
       },
-      "caveats": "Posted 5 minutes after release, so built with early access. Author is CEO of MagicPath, ex-Anthropic. Sponsor-style car liveries are invented names."
+      "caveats": "Post calls it GTA-style (Rockstar IP). Keep franchise names out of our text and off the board."
+    },
+    {
+      "id": "little-wing-guitar-lesson",
+      "type": "explainer",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/gakonst/status/2131513729556815971",
+        "handle": "@gakonst",
+        "name": "Georgios Konstantopoulos",
+        "posted": "2026-12-11T22:17:29Z"
+      },
+      "stats": {
+        "views": 92184,
+        "likes": 1863,
+        "reposts": 149,
+        "at": "2026-12-12T02:43:51Z"
+      },
+      "video": {
+        "seconds": 278.6,
+        "width": 1920,
+        "height": 1080
+      },
+      "proof": "Little Wing by Jimi Hendrix in Royal Albert Hall 1969, annotated by GPT 6.3 Astra.",
+      "title": {
+        "en": "A live recording turned into a note-by-note guitar lesson",
+        "zh": "一段现场演出，做成逐音标注的吉他课"
+      },
+      "hook": {
+        "en": "Concert footage in, a lesson with a synced fretboard and tab out",
+        "zh": "现场视频进去，出来一节指板和六线谱同步的吉他课"
+      },
+      "what": {
+        "en": "The author asked for a lesson on Jimi Hendrix's “Little Wing” from a 1969 live show, with annotations on the video synced to a fretboard and tab. The result is a 4.6-minute lesson.",
+        "zh": "作者让模型拿 Jimi Hendrix 1969 年现场演出的《Little Wing》做一节课：在画面上标注，同时配上同步的指板和六线谱。成品是一支 4 分半的教学视频。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "“The best lesson I've ever seen on it”, from someone who has played guitar for 22 years",
+          "zh": "练了 22 年吉他的作者说：「这是我见过讲这首歌最好的一课」"
+        },
+        {
+          "en": "About 99% of the way there",
+          "zh": "大约做到了 99%"
+        }
+      ],
+      "links": [],
+      "related": [
+        {
+          "label": {
+            "en": "The prompt, in the author's reply",
+            "zh": "作者回复里贴出的提示词"
+          },
+          "url": "https://x.com/gakonst/status/2131516434417398239"
+        }
+      ],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Real person and a 1969 concert recording: link only, off the board. A remake needs our own or licensed footage."
+    },
+    {
+      "id": "phone-audio-cleanup-6-3",
+      "type": "more",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/nickbaumann_/status/2131481862354723192",
+        "handle": "@nickbaumann_",
+        "name": "Nick",
+        "posted": "2026-12-11T20:10:51Z"
+      },
+      "stats": {
+        "views": 110119,
+        "likes": 1337,
+        "reposts": 67,
+        "at": "2026-12-12T02:43:52Z"
+      },
+      "video": {
+        "seconds": 19.2,
+        "width": 960,
+        "height": 960
+      },
+      "proof": "GPT 6.3 Astra has native audio understanding, so it can take potato phone audio and isolate it, then make it sound studio-quality",
+      "title": {
+        "en": "Phone audio, isolated and cleaned up",
+        "zh": "手机录的音，分离出来再修干净"
+      },
+      "hook": {
+        "en": "A rough phone recording in, a clean track out",
+        "zh": "手机录的粗糙音频进去，干净的音轨出来"
+      },
+      "what": {
+        "en": "A before-and-after clip: a low-quality phone recording, isolated and cleaned up using the model's audio understanding.",
+        "zh": "前后对比：一段音质很差的手机录音，模型靠听懂音频把声音分离出来再修干净。"
+      },
+      "note": {
+        "en": "The author's X bio: “everything @openAI”.",
+        "zh": "作者的 X 简介写着在 OpenAI 工作。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "The result sounds “studio-quality”",
+          "zh": "修完达到「录音棚水准」"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "A reply disputes \"studio-quality\". Voice may be a real person."
+    },
+    {
+      "id": "cat-glass-test-6-3",
+      "type": "video",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/gabrielchua/status/2131479019971555620",
+        "handle": "@gabrielchua",
+        "name": "Gabriel Chua",
+        "posted": "2026-12-11T19:59:33Z"
+      },
+      "stats": {
+        "views": 83871,
+        "likes": 1115,
+        "reposts": 45,
+        "at": "2026-12-12T02:43:53Z"
+      },
+      "video": {
+        "seconds": 26.5,
+        "width": 1920,
+        "height": 1080
+      },
+      "proof": "GPT-6.3 Astra can now natively perceive audio and video. So naturally, I asked for a cat pushing a glass of water off the table.",
+      "title": {
+        "en": "A new pelican test: a cat pushes a glass off the table",
+        "zh": "新版鹈鹕测试：猫把水杯推下桌"
+      },
+      "hook": {
+        "en": "Instead of a pelican on a bike: a cat, a glass and a table",
+        "zh": "不画骑车鹈鹕了，改成猫推水杯"
+      },
+      "what": {
+        "en": "A 26-second animated clip of a cat pushing a glass of water off a table, offered as a new version of the “pelican on a bicycle” test.",
+        "zh": "一段 26 秒的动画：猫把一杯水推下桌子。作者拿它当「骑自行车的鹈鹕」测试的新版本。"
+      },
+      "note": {
+        "en": "The author's X bio: “DX Engineer @OpenAI”.",
+        "zh": "作者的 X 简介写着在 OpenAI 做开发者体验工程师。"
+      },
+      "tools": [],
+      "authorSays": [],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "the-last-good-pelican",
+          "pelican-test-six-thousand-years-on-a-bicycle",
+          "a-cat-s-journey"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "How the frames were made is not stated (code or otherwise)."
+    },
+    {
+      "id": "paris-metro-simulator",
+      "type": "game",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/Dimillian/status/2131480908460957867",
+        "handle": "@Dimillian",
+        "name": "Thomas Ricouard",
+        "posted": "2026-12-11T20:07:04Z"
+      },
+      "stats": {
+        "views": 61253,
+        "likes": 944,
+        "reposts": 70,
+        "at": "2026-12-12T02:43:53Z"
+      },
+      "video": {
+        "seconds": 53,
+        "width": 3840,
+        "height": 1800
+      },
+      "proof": "My favorite demo of the new GPT-6.3 Astra persistent mode is probably Paris Métro, an 1:1 simulation of the Paris Métro, with live data!",
+      "title": {
+        "en": "The Paris Métro as a browser simulation, on live data",
+        "zh": "浏览器里的巴黎地铁模拟，接实时数据"
+      },
+      "hook": {
+        "en": "Ride as a passenger or drive the train yourself",
+        "zh": "可以当乘客，也可以自己开地铁"
+      },
+      "what": {
+        "en": "A browser simulation of the Paris Métro fed by live traffic data, with a map and a HUD. You can ride along as a passenger or drive the train. It is online.",
+        "zh": "在浏览器里模拟巴黎地铁，接实时运行数据，有地图和 HUD。可以当乘客坐车，也可以自己开。已经上线，可以打开。"
+      },
+      "note": {
+        "en": "The author's X bio: “Developer Experience, Codex @OpenAI”.",
+        "zh": "作者的 X 简介写着在 OpenAI 做 Codex 开发者体验。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "Built almost in one go, in one persistent run",
+          "zh": "一次持续运行，几乎一次做成"
+        },
+        {
+          "en": "The prompt asks for “all 16 lines, the real tracks and stations”",
+          "zh": "提示词要求「16 条线全有，真实的轨道和车站」"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Open it",
+            "zh": "打开"
+          },
+          "url": "https://metro-paris-simulator.openai.chatgpt.site/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "The prompt, in the author's reply",
+            "zh": "作者回复里贴出的提示词"
+          },
+          "url": "https://x.com/Dimillian/status/2131480914714931497"
+        }
+      ],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Real RATP lines and branding; hosted on an OpenAI subdomain."
+    },
+    {
+      "id": "soda-brand-in-one-prompt",
+      "type": "more",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/gregisenberg/status/2131501087408407006",
+        "handle": "@gregisenberg",
+        "name": "GREG ISENBERG",
+        "posted": "2026-12-11T21:27:15Z"
+      },
+      "stats": {
+        "views": 63100,
+        "likes": 474,
+        "reposts": 16,
+        "at": "2026-12-12T02:43:54Z"
+      },
+      "video": {
+        "seconds": 48,
+        "width": 1080,
+        "height": 1350
+      },
+      "proof": "i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist.",
+      "title": {
+        "en": "A made-up business, built end to end: brand, store and ads",
+        "zh": "编一门生意，从头做到尾：品牌、网店和广告"
+      },
+      "hook": {
+        "en": "Asked for a $10M-a-year business, it sketched a soda can and built the rest",
+        "zh": "让它想一门年收入千万美元的生意：画了汽水罐，其余全包"
+      },
+      "what": {
+        "en": "Asked to invent a business worth $10M a year and demo a product that does not exist, the model sketched a soda can, designed the packaging, built a store, wrote the post and made ads.",
+        "zh": "作者让模型想一门年收入 1000 万美元的生意，给一个不存在的产品做演示。模型画了汽水罐、设计包装、搭了网店、写了这条帖子，还做了广告。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "108 ads in 3 languages",
+          "zh": "做了 3 种语言、108 条广告"
+        },
+        {
+          "en": "At 0:26 it spots a mistake on its own site and fixes it",
+          "zh": "视频 0:26 处，它发现自己网站上的错误并改掉"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "how-a-logo-becomes-a-brand-film",
+          "product-launch-film-your-service-as-a-world"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Fictional brand; the revenue figure is the prompt, not a result."
+    },
+    {
+      "id": "liquid-glass-welcome-screen",
+      "type": "more",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/jaimintf/status/2131503341771645090",
+        "handle": "@jaimintf",
+        "name": "jaimin",
+        "posted": "2026-12-11T21:36:12Z"
+      },
+      "stats": {
+        "views": 126489,
+        "likes": 781,
+        "reposts": 25,
+        "at": "2026-12-12T02:43:55Z"
+      },
+      "video": {
+        "seconds": 15,
+        "width": 2880,
+        "height": 2160
+      },
+      "proof": "GPT 6.3 ASTRA IS LITERALLY INSANE. it took only 7m while fable took 2h 10m. both used same prompt.",
+      "title": {
+        "en": "A liquid-glass iOS welcome screen, side by side with another model",
+        "zh": "液态玻璃效果的 iOS 欢迎页，和另一个模型并排对比"
+      },
+      "hook": {
+        "en": "Same prompt to two models: 7 minutes here, 2 h 10 min there",
+        "zh": "同一句提示词给两个模型：这边 7 分钟，那边 2 小时 10 分"
+      },
+      "what": {
+        "en": "An iOS welcome screen with a liquid-glass displacement effect, shown next to Claude Fable's attempt from the same prompt.",
+        "zh": "一个带液态玻璃折射效果的 iOS 欢迎页，和 Claude Fable 用同一句提示词做的版本并排对比。"
+      },
+      "note": {
+        "en": "The prompt uses tools from appllama, which the author founded.",
+        "zh": "提示词里用的是作者自己创办的 appllama 的工具。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "7 minutes for 6.3, 2 h 10 min for Fable, same prompt",
+          "zh": "同一句提示词，6.3 用了 7 分钟，Fable 用了 2 小时 10 分"
+        }
+      ],
+      "links": [],
+      "related": [
+        {
+          "label": {
+            "en": "The prompt, in the author's reply",
+            "zh": "作者回复里贴出的提示词"
+          },
+          "url": "https://x.com/jaimintf/status/2131504810549711274"
+        }
+      ],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "aurora-think-in-light",
+          "app-ui-motion-showcase-exploded-colour-blocks"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Self-promotion of appllama; \"inspired by wabi\" (third-party app). Half the video is Fable output."
+    },
+    {
+      "id": "music-video-cut-to-melody",
+      "type": "video",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/romainhuet/status/2131499393945899177",
+        "handle": "@romainhuet",
+        "name": "Romain Huet",
+        "posted": "2026-12-11T21:20:31Z"
+      },
+      "stats": {
+        "views": 50731,
+        "likes": 700,
+        "reposts": 62,
+        "at": "2026-12-12T02:43:55Z"
+      },
+      "video": {
+        "seconds": 150.8,
+        "width": 3840,
+        "height": 2160
+      },
+      "proof": "Can GPT-6.3 Astra edit an entire music video just by following the melody? We had so much fun trying this at the office!",
+      "title": {
+        "en": "A whole music video, edited to follow the melody",
+        "zh": "跟着旋律剪出来的整支 MV"
+      },
+      "hook": {
+        "en": "Can it cut a whole music video just by listening to the melody?",
+        "zh": "只听旋律，能不能剪出一整支 MV？"
+      },
+      "what": {
+        "en": "A 150-second 4K music video, cut by the model to follow the melody. Made as an experiment at OpenAI's office.",
+        "zh": "一支 150 秒的 4K MV，由模型跟着旋律剪出来，是在 OpenAI 办公室里做的实验。"
+      },
+      "note": {
+        "en": "The author's X bio: “Head of Developer Experience @OpenAI”.",
+        "zh": "作者的 X 简介写着是 OpenAI 开发者体验负责人。"
+      },
+      "tools": [],
+      "authorSays": [],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "cut-a-moon-into-the-timeline"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "OpenAI staff and office footage; music rights unknown. Just over the views bar."
     }
   ]
 }

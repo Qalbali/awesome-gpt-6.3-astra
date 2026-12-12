@@ -8,20 +8,21 @@
 
 [English](README.md) · [在 Flowith 做一个](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header) · [投稿](CONTRIBUTING.md)
 
-<sub>共 7 条 · X 数据截至 12 月 12 日 10:29（北京时间）</sub>
+<sub>共 18 条 · X 数据截至北京时间 12 月 12 日 10:43</sub>
 
 </div>
 
-> **关于模型：** OpenAI 在 12 月 12 日 03:11（北京时间） 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。Flowith 的 Codex 目前还是 GPT-6.2 Astra（12 月 12 日 09:57（北京时间） 查），下面的「做同款」在 6.3 上线前都用它跑。
+> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。Flowith 的 Codex 目前还是 GPT-6.2 Astra（北京时间 12 月 12 日 09:57 查），下面的「做同款」在 6.3 上线前都用它跑。
 
 ## 目录
 
 - [🔥 播放量排行](#top)
-- [🧊 3D：Blender 与 three.js](#3d) (1)
-- [🎬 代码视频 / vibe video](#video) (2)
-- [🎮 游戏与物理](#game) (2)
-- [🧠 看懂视频，做成解说](#explainer) (1)
+- [🧊 3D：Blender 与 three.js](#3d) (3)
+- [🎬 代码视频 / vibe video](#video) (4)
+- [🎮 游戏与模拟](#game) (5)
+- [🧠 看懂视频，做成解说](#explainer) (2)
 - [💾 Demoscene 与极小代码](#demo) (1)
+- [✨ 更多](#more) (3)
 - [🛠 我们的复刻](#remakes)
 - [✅ 收录标准](#rules)
 - [🙌 投稿和撤下](#contribute)
@@ -31,21 +32,56 @@
 
 | # | 作品 | 作者 | 播放 | 赞 | 在 Flowith |
 |---:|---|---|---:|---:|---|
-| 1 | [6.3 Astra 自己做的发布片](#gpt-6-3-astra-launch-film) | [@OpenAI](https://x.com/OpenAI) | 905 万 | 6.2 万 | [▶ 做类似的](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) |
-| 2 | [一个进球，拆成带箭头和配音的解说片](#goal-breakdown-explainer-6-3) | [@TheMoustafa_](https://x.com/TheMoustafa_) | 117 万 | 1 万 | 待复刻 |
-| 3 | [一句话做出的拆楼游戏](#aftershock-destruction-game) | [@mattshumer_](https://x.com/mattshumer_) | 112 万 | 8,197 | 待复刻 |
-| 4 | [6.3 Astra 在 Blender 里复原水晶宫](#crystal-palace-blender-6-3) | [@Dimillian](https://x.com/Dimillian) | 42.6 万 | 4,845 | [▶ 做类似的](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) |
-| 5 | [一句提示词、做了 24 小时的赛车游戏](#linea-gt-racing-game) | [@skirano](https://x.com/skirano) | 38.2 万 | 5,156 | 待复刻 |
-| 6 | [「做一支 AI 味最重的视频」](#most-ai-slop-video-6-3) | [@MatthewBerman](https://x.com/MatthewBerman) | 30.2 万 | 4,969 | 待复刻 |
-| 7 | [ARM 汇编写的 64KiB demo](#arm-assembly-64k-demo) | [@0x00B1](https://x.com/0x00B1) | 11.5 万 | 3,251 | [▶ 做类似的](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) |
+| 1 | [6.3 Astra 自己做的发布片](#gpt-6-3-astra-launch-film) | [@OpenAI](https://x.com/OpenAI) | 922 万 | 6.3 万 | [▶ 做类似的](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) |
+| 2 | [一个进球，拆成带箭头和配音的解说片](#goal-breakdown-explainer-6-3) | [@TheMoustafa_](https://x.com/TheMoustafa_) | 119 万 | 1.1 万 | 待复刻 |
+| 3 | [一句话做出的拆楼游戏](#aftershock-destruction-game) | [@mattshumer_](https://x.com/mattshumer_) | 116 万 | 8,366 | 待复刻 |
+| 4 | [6.3 Astra 在 Blender 里复原旧金山苏特罗浴场](#sutro-baths-blender-6-3) | [@sharifshameem](https://x.com/sharifshameem) | 101 万 | 9,057 | [▶ 做类似的](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) |
+| 5 | [科幻世界、飞船和地牢游戏，素材全部从零做](#sci-fi-worlds-thread-6-3) | [@davis7](https://x.com/davis7) | 69.8 万 | 3,784 | 待复刻 |
+| 6 | [6.3 Astra 在 Blender 里复原水晶宫](#crystal-palace-blender-6-3) | [@Dimillian](https://x.com/Dimillian) | 43.2 万 | 4,876 | [▶ 做类似的](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) |
+| 7 | [一句提示词、做了 24 小时的赛车游戏](#linea-gt-racing-game) | [@skirano](https://x.com/skirano) | 38.7 万 | 5,215 | 待复刻 |
+| 8 | [Slopwater：能在浏览器里玩的水下探索游戏](#slopwater-underwater-game) | [@theo](https://x.com/theo) | 36.8 万 | 5,717 | 待复刻 |
+| 9 | [「做一支 AI 味最重的视频」](#most-ai-slop-video-6-3) | [@MatthewBerman](https://x.com/MatthewBerman) | 31 万 | 5,071 | 待复刻 |
+| 10 | [液态玻璃效果的 iOS 欢迎页，和另一个模型并排对比](#liquid-glass-welcome-screen) | [@jaimintf](https://x.com/jaimintf) | 12.6 万 | 781 | [▶ 做类似的](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) |
 
 <a id="3d"></a>
 ## 🧊 3D：Blender 与 three.js
 
+<a id="sutro-baths-blender-6-3"></a>
+### 6.3 Astra 在 Blender 里复原旧金山苏特罗浴场
+
+[@sharifshameem](https://x.com/sharifshameem)（Sharif Shameem） · [在 X 上看](https://x.com/sharifshameem/status/2131470229683548483) · 发布于北京时间 12 月 12 日 03:24 · 视频 60 秒 · **101 万播放 · 9,057 赞**
+
+1966 年毁于大火的旧金山苏特罗浴场，在 Blender 里重新搭起来，做成一支 60 秒的 4K 漫游镜头。
+
+<sub>作者的 X 简介写着在 OpenAI 做模型。</sub>
+
+- **用了什么**：Blender
+- **作者说**：模型自己找到了历史图纸和几百张老照片，照着还原 *（作者自述）*
+- **作者说**：两句提示词：一句让它复原，一句让它一直改到像照片为止 *（作者自述）*
+- **另见**：[作者回复里讲的两句提示词](https://x.com/sharifshameem/status/2131472455046930477)
+- **在 Flowith 做一个类似的**：[▶ 马丘比丘：从梯田走进城门](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) · [暮色悬崖城堡](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) · [史诗感纪录片](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) *（社区里玩法相近、可以做同款的作品，不是同一件）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="sci-fi-worlds-thread-6-3"></a>
+### 科幻世界、飞船和地牢游戏，素材全部从零做
+
+[@davis7](https://x.com/davis7)（Ben Davis） · [在 X 上看](https://x.com/davis7/status/2131482130106773628) · 发布于北京时间 12 月 12 日 04:11 · 视频 172 秒 · **69.8 万播放 · 3,784 赞**
+
+一串 7 条的帖子。开头是一支 172 秒的 4K 科幻概念片，后面有飞船穿过机库的镜头、支持三人联机的第一人称地牢，等等。
+
+<sub>作者是发布前拿到权限的；OpenAI 的 Tibo 说这些是 24 小时里做出来的。</sub>
+
+- **用了什么**：*作者没说*
+- **作者说**：所有素材都是从零自己做的 *（作者自述）*
+- **作者说**：同时跑几百个 6.3，3D 渲染分到家里的服务器上 *（作者自述）*
+- **作者说**：地牢打算这周末放出可玩的 demo *（作者自述）*
+- **另见**：[OpenAI 的 Tibo：「他 24 小时里用这个模型做出的东西，我简直不敢相信」](https://x.com/thsottiaux/status/2131491903376175315)
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
 <a id="crystal-palace-blender-6-3"></a>
 ### 6.3 Astra 在 Blender 里复原水晶宫
 
-[@Dimillian](https://x.com/Dimillian)（Thomas Ricouard） · [在 X 上看](https://x.com/Dimillian/status/2131468152685121921) · 发布于 12 月 12 日 03:16（北京时间） · 视频 60 秒 · **42.6 万播放 · 4,845 赞**
+[@Dimillian](https://x.com/Dimillian)（Thomas Ricouard） · [在 X 上看](https://x.com/Dimillian/status/2131468152685121921) · 发布于北京时间 12 月 12 日 03:16 · 视频 60 秒 · **43.2 万播放 · 4,876 赞**
 
 1936 年被大火烧毁的伦敦水晶宫，由模型在 Blender 里重新搭起来，做成一支 60 秒的 4K 片子。
 
@@ -62,9 +98,9 @@
 <a id="gpt-6-3-astra-launch-film"></a>
 ### 6.3 Astra 自己做的发布片
 
-[@OpenAI](https://x.com/OpenAI) · [在 X 上看](https://x.com/OpenAI/status/2131466959531442389) · 发布于 12 月 12 日 03:11（北京时间） · 视频 129 秒 · **905 万播放 · 6.2 万赞**
+[@OpenAI](https://x.com/OpenAI) · [在 X 上看](https://x.com/OpenAI/status/2131466959531442389) · 发布于北京时间 12 月 12 日 03:11 · 视频 129 秒 · **922 万播放 · 6.3 万赞**
 
-OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的；具体怎么做的、人参与了多少，还没有公开。OpenAI 官方发布。
+OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的。我们没找到公开的制作过程，也不知道人参与了多少。OpenAI 官方发布。
 
 - **用了什么**：*作者没说*
 - **另见**：[Sam Altman：「它自己做了发布片，我很喜欢。」](https://x.com/sama/status/2131470192236515461)
@@ -74,7 +110,7 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 <a id="most-ai-slop-video-6-3"></a>
 ### 「做一支 AI 味最重的视频」
 
-[@MatthewBerman](https://x.com/MatthewBerman)（Matthew Berman） · [在 X 上看](https://x.com/MatthewBerman/status/2131483662709592168) · 发布于 12 月 12 日 04:18（北京时间） · 视频 60 秒，竖屏 · **30.2 万播放 · 4,969 赞**
+[@MatthewBerman](https://x.com/MatthewBerman)（Matthew Berman） · [在 X 上看](https://x.com/MatthewBerman/status/2131483662709592168) · 发布于北京时间 12 月 12 日 04:18 · 视频 60 秒，竖屏 · **31 万播放 · 5,071 赞**
 
 一句提示词做出的 60 秒竖屏视频，作者说没有改动。用什么渲染的，作者没说。
 
@@ -82,13 +118,39 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 - **作者说**：提示词：「Make the most AI-slop video you possibly can」，作者说没有改（No notes） *（作者自述）*
 - **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
 
+<a id="cat-glass-test-6-3"></a>
+### 新版鹈鹕测试：猫把水杯推下桌
+
+[@gabrielchua](https://x.com/gabrielchua)（Gabriel Chua） · [在 X 上看](https://x.com/gabrielchua/status/2131479019971555620) · 发布于北京时间 12 月 12 日 03:59 · 视频 27 秒 · **8.4 万播放 · 1,115 赞**
+
+一段 26 秒的动画：猫把一杯水推下桌子。作者拿它当「骑自行车的鹈鹕」测试的新版本。
+
+<sub>作者的 X 简介写着在 OpenAI 做开发者体验工程师。</sub>
+
+- **用了什么**：*作者没说*
+- **在 Flowith 做一个类似的**：[▶ 最后一只好鹈鹕](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) · [鹈鹕骑车，穿过六千年画框](https://flowith.io/community/pelican-test-six-thousand-years-on-a-bicycle?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) · [不是我碰的，我已经睡着了](https://flowith.io/community/a-cat-s-journey?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) *（社区里玩法相近、可以做同款的作品，不是同一件）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="music-video-cut-to-melody"></a>
+### 跟着旋律剪出来的整支 MV
+
+[@romainhuet](https://x.com/romainhuet)（Romain Huet） · [在 X 上看](https://x.com/romainhuet/status/2131499393945899177) · 发布于北京时间 12 月 12 日 05:20 · 视频 151 秒 · **5.1 万播放 · 700 赞**
+
+一支 150 秒的 4K MV，由模型跟着旋律剪出来，是在 OpenAI 办公室里做的实验。
+
+<sub>作者的 X 简介写着是 OpenAI 开发者体验负责人。</sub>
+
+- **用了什么**：*作者没说*
+- **在 Flowith 做一个类似的**：[▶ 把月亮剪进时间线](https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=music-video-cut-to-melody) *（社区里玩法相近、可以做同款的作品，不是同一件）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
 <a id="game"></a>
-## 🎮 游戏与物理
+## 🎮 游戏与模拟
 
 <a id="aftershock-destruction-game"></a>
 ### 一句话做出的拆楼游戏
 
-[@mattshumer_](https://x.com/mattshumer_)（Matt Shumer） · [在 X 上看](https://x.com/mattshumer_/status/2131474253505573013) · 发布于 12 月 12 日 03:40（北京时间） · 视频 57 秒 · **112 万播放 · 8,197 赞**
+[@mattshumer_](https://x.com/mattshumer_)（Matt Shumer） · [在 X 上看](https://x.com/mattshumer_/status/2131474253505573013) · 发布于北京时间 12 月 12 日 03:40 · 视频 57 秒 · **116 万播放 · 8,366 赞**
 
 在浏览器里砸楼、看楼一块块塌下来的小游戏。作者说是 GPT-6.3 Astra 一次做成的，可以直接玩。
 
@@ -103,15 +165,58 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 <a id="linea-gt-racing-game"></a>
 ### 一句提示词、做了 24 小时的赛车游戏
 
-[@skirano](https://x.com/skirano)（Pietro Schirano） · [在 X 上看](https://x.com/skirano/status/2131468244158726622) · 发布于 12 月 12 日 03:16（北京时间） · 视频 75 秒 · **38.2 万播放 · 5,156 赞**
+[@skirano](https://x.com/skirano)（Pietro Schirano） · [在 X 上看](https://x.com/skirano/status/2131468244158726622) · 发布于北京时间 12 月 12 日 03:16 · 视频 75 秒 · **38.7 万播放 · 5,215 赞**
 
-一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。作者说只用了一句提示词，模型连续做了 24 小时。
+一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。
 
 <sub>模型发布 5 分钟后就发了，说明是发布前拿到权限做的。</sub>
 
 - **用了什么**：*作者没说*
-- **作者说**：一句提示词 *（作者自述）*
-- **作者说**：在「persistence mode」下连续做了 24 小时 *（作者自述）*
+- **作者说**：一句提示词，在「persistence mode」下连续做了 24 小时 *（作者自述）*
+- **作者说**：8 辆车、8 条赛道、32 场生涯赛事、驾照考试、带轮胎磨损和进站的耐力赛，还有分屏多人 *（作者自述）*
+- **另见**：[作者回复里列的游戏内容](https://x.com/skirano/status/2131468246654054596)
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="slopwater-underwater-game"></a>
+### Slopwater：能在浏览器里玩的水下探索游戏
+
+[@theo](https://x.com/theo)（Theo - t3.gg） · [在 X 上看](https://x.com/theo/status/2131472985521607127) · 发布于北京时间 12 月 12 日 03:35 · 视频 30 秒 · **36.8 万播放 · 5,717 赞**
+
+一个在海底探索的 3D 游戏，作者拿它当自己之前「Fishslop」模型测试的升级版。浏览器里就能玩。
+
+<sub>模型发布 24 分钟后就发了，说明是发布前拿到权限做的。</sub>
+
+- **用了什么**：*作者没说*
+- **作者说**：「真的好玩，我已经玩了好几个小时」 *（作者自述）*
+- **链接**：[试玩](https://games.tslop.org/slopwater/)
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="gilt-tide-open-world-game"></a>
+### 一句提示词加一次追问，做出海滨小城开放世界游戏
+
+[@kimmonismus](https://x.com/kimmonismus)（Chubby♨️） · [在 X 上看](https://x.com/kimmonismus/status/2131522912675156443) · 发布于北京时间 12 月 12 日 06:53 · 视频 120 秒 · **8.1 万播放 · 1,308 赞**
+
+一个海滨小城里的开放世界游戏，有任务、小地图、路人，可以上车开车。跑在 three.js 上。
+
+- **用了什么**：Blender (Python), three.js
+- **作者说**：一句提示词，加一次追问 *（作者自述）*
+- **作者说**：35 个 3D 模型都是用 Python 在 Blender 里从零做的 *（作者自述）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="paris-metro-simulator"></a>
+### 浏览器里的巴黎地铁模拟，接实时数据
+
+[@Dimillian](https://x.com/Dimillian)（Thomas Ricouard） · [在 X 上看](https://x.com/Dimillian/status/2131480908460957867) · 发布于北京时间 12 月 12 日 04:07 · 视频 53 秒 · **6.1 万播放 · 944 赞**
+
+在浏览器里模拟巴黎地铁，接实时运行数据，有地图和 HUD。可以当乘客坐车，也可以自己开。已经上线，可以打开。
+
+<sub>作者的 X 简介写着在 OpenAI 做 Codex 开发者体验。</sub>
+
+- **用了什么**：*作者没说*
+- **作者说**：一次持续运行，几乎一次做成 *（作者自述）*
+- **作者说**：提示词要求「16 条线全有，真实的轨道和车站」 *（作者自述）*
+- **链接**：[打开](https://metro-paris-simulator.openai.chatgpt.site/)
+- **另见**：[作者回复里贴出的提示词](https://x.com/Dimillian/status/2131480914714931497)
 - **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
 
 <a id="explainer"></a>
@@ -120,7 +225,7 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 <a id="goal-breakdown-explainer-6-3"></a>
 ### 一个进球，拆成带箭头和配音的解说片
 
-[@TheMoustafa_](https://x.com/TheMoustafa_)（Moustafa Elhadary） · [在 X 上看](https://x.com/TheMoustafa_/status/2131471102853722370) · 发布于 12 月 12 日 03:28（北京时间） · 视频 90 秒 · **117 万播放 · 1 万赞**
+[@TheMoustafa_](https://x.com/TheMoustafa_)（Moustafa Elhadary） · [在 X 上看](https://x.com/TheMoustafa_/status/2131471102853722370) · 发布于北京时间 12 月 12 日 03:28 · 视频 90 秒 · **119 万播放 · 1.1 万赞**
 
 作者给模型一段进球视频，问防守哪里出了错。模型给每个球员打分，交回一支 90 秒的解说片，有箭头、球员高亮、配音和钢琴配乐。
 
@@ -131,13 +236,26 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 - **作者说**：剪辑、拼接、球员高亮、战术分析、距离测算、配音、钢琴配乐都是模型做的 *（作者自述）*
 - **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
 
+<a id="little-wing-guitar-lesson"></a>
+### 一段现场演出，做成逐音标注的吉他课
+
+[@gakonst](https://x.com/gakonst)（Georgios Konstantopoulos） · [在 X 上看](https://x.com/gakonst/status/2131513729556815971) · 发布于北京时间 12 月 12 日 06:17 · 视频 279 秒 · **9.2 万播放 · 1,863 赞**
+
+作者让模型拿 Jimi Hendrix 1969 年现场演出的《Little Wing》做一节课：在画面上标注，同时配上同步的指板和六线谱。成品是一支 4 分半的教学视频。
+
+- **用了什么**：*作者没说*
+- **作者说**：练了 22 年吉他的作者说：「这是我见过讲这首歌最好的一课」 *（作者自述）*
+- **作者说**：大约做到了 99% *（作者自述）*
+- **另见**：[作者回复里贴出的提示词](https://x.com/gakonst/status/2131516434417398239)
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
 <a id="demo"></a>
 ## 💾 Demoscene 与极小代码
 
 <a id="arm-assembly-64k-demo"></a>
 ### ARM 汇编写的 64KiB demo
 
-[@0x00B1](https://x.com/0x00B1)（Allen Goodman） · [在 X 上看](https://x.com/0x00B1/status/2131492760255369600) · 发布于 12 月 12 日 04:54（北京时间） · 视频 38 秒 · **11.5 万播放 · 3,251 赞**
+[@0x00B1](https://x.com/0x00B1)（Allen Goodman） · [在 X 上看](https://x.com/0x00B1/status/2131492760255369600) · 发布于北京时间 12 月 12 日 04:54 · 视频 38 秒 · **12 万播放 · 3,361 赞**
 
 一段塞进 64KiB 的 demoscene 风格视听作品，全部用 ARM 汇编写成，跑在 M5 上。作者说模型一次就写成了。
 
@@ -147,6 +265,50 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 - **作者说**：「第一个汇编写得比我好的模型」 *（作者自述）*
 - **作者说**：一次写成（one-shot） *（作者自述）*
 - **在 Flowith 做一个类似的**：[▶ VIRGO1302：穿过双黑洞的引力光环](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) · [Until：从启动日志走入霓虹IFS空间](https://flowith.io/community/until-fms-cat?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) · [Astra：由光点苏醒的歌](https://flowith.io/community/astra-darkcenobyte-gpt-6-astra?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) *（社区里玩法相近、可以做同款的作品，不是同一件）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="more"></a>
+## ✨ 更多
+
+<a id="liquid-glass-welcome-screen"></a>
+### 液态玻璃效果的 iOS 欢迎页，和另一个模型并排对比
+
+[@jaimintf](https://x.com/jaimintf)（jaimin） · [在 X 上看](https://x.com/jaimintf/status/2131503341771645090) · 发布于北京时间 12 月 12 日 05:36 · 视频 15 秒 · **12.6 万播放 · 781 赞**
+
+一个带液态玻璃折射效果的 iOS 欢迎页，和 Claude Fable 用同一句提示词做的版本并排对比。
+
+<sub>提示词里用的是作者自己创办的 appllama 的工具。</sub>
+
+- **用了什么**：*作者没说*
+- **作者说**：同一句提示词，6.3 用了 7 分钟，Fable 用了 2 小时 10 分 *（作者自述）*
+- **另见**：[作者回复里贴出的提示词](https://x.com/jaimintf/status/2131504810549711274)
+- **在 Flowith 做一个类似的**：[▶ Aurora：让思考发光](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) · [App 界面动效演示](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) *（社区里玩法相近、可以做同款的作品，不是同一件）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="phone-audio-cleanup-6-3"></a>
+### 手机录的音，分离出来再修干净
+
+[@nickbaumann_](https://x.com/nickbaumann_)（Nick） · [在 X 上看](https://x.com/nickbaumann_/status/2131481862354723192) · 发布于北京时间 12 月 12 日 04:10 · 视频 19 秒 · **11 万播放 · 1,337 赞**
+
+前后对比：一段音质很差的手机录音，模型靠听懂音频把声音分离出来再修干净。
+
+<sub>作者的 X 简介写着在 OpenAI 工作。</sub>
+
+- **用了什么**：*作者没说*
+- **作者说**：修完达到「录音棚水准」 *（作者自述）*
+- **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
+
+<a id="soda-brand-in-one-prompt"></a>
+### 编一门生意，从头做到尾：品牌、网店和广告
+
+[@gregisenberg](https://x.com/gregisenberg)（GREG ISENBERG） · [在 X 上看](https://x.com/gregisenberg/status/2131501087408407006) · 发布于北京时间 12 月 12 日 05:27 · 视频 48 秒，竖屏 · **6.3 万播放 · 474 赞**
+
+作者让模型想一门年收入 1000 万美元的生意，给一个不存在的产品做演示。模型画了汽水罐、设计包装、搭了网店、写了这条帖子，还做了广告。
+
+- **用了什么**：*作者没说*
+- **作者说**：做了 3 种语言、108 条广告 *（作者自述）*
+- **作者说**：视频 0:26 处，它发现自己网站上的错误并改掉 *（作者自述）*
+- **在 Flowith 做一个类似的**：[▶ 一个标志，长成一部品牌片](https://flowith.io/community/how-a-logo-becomes-a-brand-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=soda-brand-in-one-prompt) · [产品发布宣传片：把服务做成一个世界](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=soda-brand-in-one-prompt) *（社区里玩法相近、可以做同款的作品，不是同一件）*
 - **复刻**：待复刻。我们在 Flowith 上复刻完，会把整个工程开源放在这里。
 
 <a id="remakes"></a>
@@ -161,16 +323,27 @@ OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做
 - [6.3 Astra 自己做的发布片](#gpt-6-3-astra-launch-film)
 - [一个进球，拆成带箭头和配音的解说片](#goal-breakdown-explainer-6-3)
 - [一句话做出的拆楼游戏](#aftershock-destruction-game)
+- [6.3 Astra 在 Blender 里复原旧金山苏特罗浴场](#sutro-baths-blender-6-3)
+- [科幻世界、飞船和地牢游戏，素材全部从零做](#sci-fi-worlds-thread-6-3)
 - [6.3 Astra 在 Blender 里复原水晶宫](#crystal-palace-blender-6-3)
 - [一句提示词、做了 24 小时的赛车游戏](#linea-gt-racing-game)
+- [Slopwater：能在浏览器里玩的水下探索游戏](#slopwater-underwater-game)
 - [「做一支 AI 味最重的视频」](#most-ai-slop-video-6-3)
+- [液态玻璃效果的 iOS 欢迎页，和另一个模型并排对比](#liquid-glass-welcome-screen)
 - [ARM 汇编写的 64KiB demo](#arm-assembly-64k-demo)
+- [手机录的音，分离出来再修干净](#phone-audio-cleanup-6-3)
+- [一段现场演出，做成逐音标注的吉他课](#little-wing-guitar-lesson)
+- [新版鹈鹕测试：猫把水杯推下桌](#cat-glass-test-6-3)
+- [一句提示词加一次追问，做出海滨小城开放世界游戏](#gilt-tide-open-world-game)
+- [编一门生意，从头做到尾：品牌、网店和广告](#soda-brand-in-one-prompt)
+- [浏览器里的巴黎地铁模拟，接实时数据](#paris-metro-simulator)
+- [跟着旋律剪出来的整支 MV](#music-video-cut-to-melody)
 
 <a id="rules"></a>
 ## ✅ 收录标准
 
 1. 是用 GPT‑6.3 Astra 做的，并且原帖或作者自己的回复里这么说了。GPT‑6、6.1、6.2 或没说模型的都不算。
-2. 发布时间不早于模型发布，即 12 月 12 日 03:11（北京时间）。
+2. 发布时间不早于模型发布，即北京时间 12 月 12 日 03:11。
 3. 我们查数据时，X 上至少 5 万播放或 1,000 赞。
 4. 有东西可看：视频、能玩的链接或代码仓库。只有说法、没有作品的不算。
 5. 写明作者、附原帖链接。我们不把任何人的视频或截图拷进这个仓库。

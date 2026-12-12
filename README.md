@@ -8,7 +8,7 @@ Each entry credits its author, links the original post, shows X's own numbers wi
 
 [简体中文](README.zh-CN.md) · [Make one on Flowith](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header) · [Add a project](CONTRIBUTING.md)
 
-<sub>7 projects · numbers read from X at Dec 12, 02:29 UTC</sub>
+<sub>18 projects · numbers read from X at Dec 12, 02:43 UTC</sub>
 
 </div>
 
@@ -17,11 +17,12 @@ Each entry credits its author, links the original post, shows X's own numbers wi
 ## Contents
 
 - [🔥 Top by views](#top)
-- [🧊 3D: Blender & three.js](#3d) (1)
-- [🎬 Code video & vibe video](#video) (2)
-- [🎮 Games & physics](#game) (2)
-- [🧠 Watch a video, explain it](#explainer) (1)
+- [🧊 3D: Blender & three.js](#3d) (3)
+- [🎬 Code video & vibe video](#video) (4)
+- [🎮 Games & simulations](#game) (5)
+- [🧠 Watch a video, explain it](#explainer) (2)
 - [💾 Demoscene & tiny code](#demo) (1)
+- [✨ More](#more) (3)
 - [🛠 Our remakes](#remakes)
 - [✅ How a project gets in](#rules)
 - [🙌 Add one, or ask us to take one down](#contribute)
@@ -31,21 +32,56 @@ Each entry credits its author, links the original post, shows X's own numbers wi
 
 | # | Project | By | Views | Likes | On Flowith |
 |---:|---|---|---:|---:|---|
-| 1 | [The launch film 6.3 Astra made itself](#gpt-6-3-astra-launch-film) | [@OpenAI](https://x.com/OpenAI) | 9.05M | 62.1K | [▶ Make a similar one](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) |
-| 2 | [A goal, broken down with arrows and a voiceover](#goal-breakdown-explainer-6-3) | [@TheMoustafa_](https://x.com/TheMoustafa_) | 1.17M | 10.5K | Remake wanted |
-| 3 | [A destruction game from one prompt](#aftershock-destruction-game) | [@mattshumer_](https://x.com/mattshumer_) | 1.12M | 8.2K | Remake wanted |
-| 4 | [6.3 Astra rebuilds the Crystal Palace in Blender](#crystal-palace-blender-6-3) | [@Dimillian](https://x.com/Dimillian) | 426K | 4.8K | [▶ Make a similar one](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) |
-| 5 | [A racing game from one prompt, built over 24 hours](#linea-gt-racing-game) | [@skirano](https://x.com/skirano) | 382K | 5.2K | Remake wanted |
-| 6 | [“Make the most AI-slop video you possibly can”](#most-ai-slop-video-6-3) | [@MatthewBerman](https://x.com/MatthewBerman) | 302K | 5K | Remake wanted |
-| 7 | [A 64 KiB demo in ARM assembly](#arm-assembly-64k-demo) | [@0x00B1](https://x.com/0x00B1) | 115K | 3.3K | [▶ Make a similar one](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) |
+| 1 | [The launch film 6.3 Astra made itself](#gpt-6-3-astra-launch-film) | [@OpenAI](https://x.com/OpenAI) | 9.22M | 63K | [▶ Make a similar one](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) |
+| 2 | [A goal, broken down with arrows and a voiceover](#goal-breakdown-explainer-6-3) | [@TheMoustafa_](https://x.com/TheMoustafa_) | 1.19M | 10.6K | Remake wanted |
+| 3 | [A destruction game from one prompt](#aftershock-destruction-game) | [@mattshumer_](https://x.com/mattshumer_) | 1.16M | 8.4K | Remake wanted |
+| 4 | [6.3 Astra recreates the Sutro Baths in Blender](#sutro-baths-blender-6-3) | [@sharifshameem](https://x.com/sharifshameem) | 1.01M | 9.1K | [▶ Make a similar one](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) |
+| 5 | [Sci-fi worlds, ships and a dungeon game, every asset made from scratch](#sci-fi-worlds-thread-6-3) | [@davis7](https://x.com/davis7) | 698K | 3.8K | Remake wanted |
+| 6 | [6.3 Astra rebuilds the Crystal Palace in Blender](#crystal-palace-blender-6-3) | [@Dimillian](https://x.com/Dimillian) | 432K | 4.9K | [▶ Make a similar one](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) |
+| 7 | [A racing game from one prompt, built over 24 hours](#linea-gt-racing-game) | [@skirano](https://x.com/skirano) | 387K | 5.2K | Remake wanted |
+| 8 | [Slopwater, an underwater game you can play in the browser](#slopwater-underwater-game) | [@theo](https://x.com/theo) | 368K | 5.7K | Remake wanted |
+| 9 | [“Make the most AI-slop video you possibly can”](#most-ai-slop-video-6-3) | [@MatthewBerman](https://x.com/MatthewBerman) | 310K | 5.1K | Remake wanted |
+| 10 | [A liquid-glass iOS welcome screen, side by side with another model](#liquid-glass-welcome-screen) | [@jaimintf](https://x.com/jaimintf) | 126K | 781 | [▶ Make a similar one](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) |
 
 <a id="3d"></a>
 ## 🧊 3D: Blender & three.js
 
+<a id="sutro-baths-blender-6-3"></a>
+### 6.3 Astra recreates the Sutro Baths in Blender
+
+[@sharifshameem](https://x.com/sharifshameem) (Sharif Shameem) · [Watch on X](https://x.com/sharifshameem/status/2131470229683548483) · posted Dec 11, 19:24 UTC · 60 s video · **1.01M views · 9.1K likes**
+
+San Francisco's Sutro Baths, destroyed by fire in 1966, rebuilt as a Blender scene and shown in a 60-second 4K flythrough.
+
+<sub>The author's X bio: “making models @openai”.</sub>
+
+- **Made with**: Blender
+- **The author says**: The model found historic building plans and hundreds of old photos to get the scene right *(author's claim)*
+- **The author says**: Two prompts: one to recreate it, one to keep improving it until it looked photorealistic *(author's claim)*
+- **Also**: [The author's reply with the two prompts](https://x.com/sharifshameem/status/2131472455046930477)
+- **Make a similar one on Flowith**: [▶ Machu Picchu — Through the City Gate](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) · [Castle at Sunset](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) · [Epic Journey Documentary](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) *(similar community works you can remix, not the same piece)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="sci-fi-worlds-thread-6-3"></a>
+### Sci-fi worlds, ships and a dungeon game, every asset made from scratch
+
+[@davis7](https://x.com/davis7) (Ben Davis) · [Watch on X](https://x.com/davis7/status/2131482130106773628) · posted Dec 11, 20:11 UTC · 172 s video · **698K views · 3.8K likes**
+
+A 7-post thread. It opens with a 172-second 4K sci-fi concept film, then shows a stealth ship flying through a hangar, a first-person dungeon with three-player support, and more.
+
+<sub>The author had access before launch; OpenAI's Tibo says this was 24 hours of work.</sub>
+
+- **Made with**: *not stated by the author*
+- **The author says**: Every asset is custom, made from scratch *(author's claim)*
+- **The author says**: Hundreds of 6.3 instances running at once, with 3D renders spread over a home server *(author's claim)*
+- **The author says**: Hopes to release the dungeon as a playable demo this weekend *(author's claim)*
+- **Also**: [OpenAI's Tibo: “I couldn't quite believe what he was able to do with the model in just 24 hours”](https://x.com/thsottiaux/status/2131491903376175315)
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
 <a id="crystal-palace-blender-6-3"></a>
 ### 6.3 Astra rebuilds the Crystal Palace in Blender
 
-[@Dimillian](https://x.com/Dimillian) (Thomas Ricouard) · [Watch on X](https://x.com/Dimillian/status/2131468152685121921) · posted Dec 11, 19:16 UTC · 60 s video · **426K views · 4.8K likes**
+[@Dimillian](https://x.com/Dimillian) (Thomas Ricouard) · [Watch on X](https://x.com/Dimillian/status/2131468152685121921) · posted Dec 11, 19:16 UTC · 60 s video · **432K views · 4.9K likes**
 
 London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Blender scene and shown in a 60-second 4K film.
 
@@ -62,9 +98,9 @@ London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Bl
 <a id="gpt-6-3-astra-launch-film"></a>
 ### The launch film 6.3 Astra made itself
 
-[@OpenAI](https://x.com/OpenAI) · [Watch on X](https://x.com/OpenAI/status/2131466959531442389) · posted Dec 11, 19:11 UTC · 129 s video · **9.05M views · 62.1K likes**
+[@OpenAI](https://x.com/OpenAI) · [Watch on X](https://x.com/OpenAI/status/2131466959531442389) · posted Dec 11, 19:11 UTC · 129 s video · **9.22M views · 63K likes**
 
-OpenAI's launch film for the model. OpenAI says the model made it end to end. How it was made, and how much people steered it, has not been published. Official OpenAI post.
+OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it. Official OpenAI post.
 
 - **Made with**: *not stated by the author*
 - **Also**: [Sam Altman: “It made its own launch video and I love it.”](https://x.com/sama/status/2131470192236515461)
@@ -74,7 +110,7 @@ OpenAI's launch film for the model. OpenAI says the model made it end to end. Ho
 <a id="most-ai-slop-video-6-3"></a>
 ### “Make the most AI-slop video you possibly can”
 
-[@MatthewBerman](https://x.com/MatthewBerman) (Matthew Berman) · [Watch on X](https://x.com/MatthewBerman/status/2131483662709592168) · posted Dec 11, 20:18 UTC · 60 s video, vertical · **302K views · 5K likes**
+[@MatthewBerman](https://x.com/MatthewBerman) (Matthew Berman) · [Watch on X](https://x.com/MatthewBerman/status/2131483662709592168) · posted Dec 11, 20:18 UTC · 60 s video, vertical · **310K views · 5.1K likes**
 
 A 60-second vertical video from a one-line prompt, posted without changes. How it was rendered is not stated.
 
@@ -82,13 +118,39 @@ A 60-second vertical video from a one-line prompt, posted without changes. How i
 - **The author says**: Prompt: “Make the most AI-slop video you possibly can”, and “No notes” *(author's claim)*
 - **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
 
+<a id="cat-glass-test-6-3"></a>
+### A new pelican test: a cat pushes a glass off the table
+
+[@gabrielchua](https://x.com/gabrielchua) (Gabriel Chua) · [Watch on X](https://x.com/gabrielchua/status/2131479019971555620) · posted Dec 11, 19:59 UTC · 27 s video · **83.9K views · 1.1K likes**
+
+A 26-second animated clip of a cat pushing a glass of water off a table, offered as a new version of the “pelican on a bicycle” test.
+
+<sub>The author's X bio: “DX Engineer @OpenAI”.</sub>
+
+- **Made with**: *not stated by the author*
+- **Make a similar one on Flowith**: [▶ The Last Good Pelican](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) · [Pelican Test — Six Thousand Years on a Bicycle](https://flowith.io/community/pelican-test-six-thousand-years-on-a-bicycle?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) · [A Cat’s Journey](https://flowith.io/community/a-cat-s-journey?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) *(similar community works you can remix, not the same piece)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="music-video-cut-to-melody"></a>
+### A whole music video, edited to follow the melody
+
+[@romainhuet](https://x.com/romainhuet) (Romain Huet) · [Watch on X](https://x.com/romainhuet/status/2131499393945899177) · posted Dec 11, 21:20 UTC · 151 s video · **50.7K views · 700 likes**
+
+A 150-second 4K music video, cut by the model to follow the melody. Made as an experiment at OpenAI's office.
+
+<sub>The author's X bio: “Head of Developer Experience @OpenAI”.</sub>
+
+- **Made with**: *not stated by the author*
+- **Make a similar one on Flowith**: [▶ Cut a Moon Into the Timeline](https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=music-video-cut-to-melody) *(similar community works you can remix, not the same piece)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
 <a id="game"></a>
-## 🎮 Games & physics
+## 🎮 Games & simulations
 
 <a id="aftershock-destruction-game"></a>
 ### A destruction game from one prompt
 
-[@mattshumer_](https://x.com/mattshumer_) (Matt Shumer) · [Watch on X](https://x.com/mattshumer_/status/2131474253505573013) · posted Dec 11, 19:40 UTC · 57 s video · **1.12M views · 8.2K likes**
+[@mattshumer_](https://x.com/mattshumer_) (Matt Shumer) · [Watch on X](https://x.com/mattshumer_/status/2131474253505573013) · posted Dec 11, 19:40 UTC · 57 s video · **1.16M views · 8.4K likes**
 
 A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.
 
@@ -103,15 +165,58 @@ A browser game where you wreck buildings and watch them come apart. The author s
 <a id="linea-gt-racing-game"></a>
 ### A racing game from one prompt, built over 24 hours
 
-[@skirano](https://x.com/skirano) (Pietro Schirano) · [Watch on X](https://x.com/skirano/status/2131468244158726622) · posted Dec 11, 19:16 UTC · 75 s video · **382K views · 5.2K likes**
+[@skirano](https://x.com/skirano) (Pietro Schirano) · [Watch on X](https://x.com/skirano/status/2131468244158726622) · posted Dec 11, 19:16 UTC · 75 s video · **387K views · 5.2K likes**
 
-A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a night city, rain, a cockpit camera and pit stops. The author says it came from a single prompt, with the model working for 24 hours.
+A 3D racing game called LINEA GT: a garage, circuits from snow to canyon to a night city, rain, a cockpit camera and pit stops.
 
 <sub>Posted five minutes after the release, so it was built with access before launch.</sub>
 
 - **Made with**: *not stated by the author*
-- **The author says**: One prompt *(author's claim)*
-- **The author says**: 24 hours of work in “persistence mode” *(author's claim)*
+- **The author says**: One prompt, 24 hours of work in “persistence mode” *(author's claim)*
+- **The author says**: 8 cars, 8 circuits, 32 career events, licence tests, endurance races with tyre wear and pit stops, and split-screen multiplayer *(author's claim)*
+- **Also**: [The author's reply listing what is in the game](https://x.com/skirano/status/2131468246654054596)
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="slopwater-underwater-game"></a>
+### Slopwater, an underwater game you can play in the browser
+
+[@theo](https://x.com/theo) (Theo - t3.gg) · [Watch on X](https://x.com/theo/status/2131472985521607127) · posted Dec 11, 19:35 UTC · 30 s video · **368K views · 5.7K likes**
+
+A 3D game about exploring under the sea, made as a step up from the author's earlier “Fishslop” model test. It is live in the browser.
+
+<sub>Posted 24 minutes after the release, so it was built with access before launch.</sub>
+
+- **Made with**: *not stated by the author*
+- **The author says**: “A genuinely good game I have spent hours playing” *(author's claim)*
+- **Links**: [Play it](https://games.tslop.org/slopwater/)
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="gilt-tide-open-world-game"></a>
+### An open-world beach-town game from one prompt and one follow-up
+
+[@kimmonismus](https://x.com/kimmonismus) (Chubby♨️) · [Watch on X](https://x.com/kimmonismus/status/2131522912675156443) · posted Dec 11, 22:53 UTC · 120 s video · **81.3K views · 1.3K likes**
+
+An open-world game set in a beach town, with missions, a minimap, people on the street and cars you can get into. It runs on three.js.
+
+- **Made with**: Blender (Python), three.js
+- **The author says**: One prompt and one follow-up *(author's claim)*
+- **The author says**: All 35 3D models were made from scratch in Blender with Python *(author's claim)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="paris-metro-simulator"></a>
+### The Paris Métro as a browser simulation, on live data
+
+[@Dimillian](https://x.com/Dimillian) (Thomas Ricouard) · [Watch on X](https://x.com/Dimillian/status/2131480908460957867) · posted Dec 11, 20:07 UTC · 53 s video · **61.3K views · 944 likes**
+
+A browser simulation of the Paris Métro fed by live traffic data, with a map and a HUD. You can ride along as a passenger or drive the train. It is online.
+
+<sub>The author's X bio: “Developer Experience, Codex @OpenAI”.</sub>
+
+- **Made with**: *not stated by the author*
+- **The author says**: Built almost in one go, in one persistent run *(author's claim)*
+- **The author says**: The prompt asks for “all 16 lines, the real tracks and stations” *(author's claim)*
+- **Links**: [Open it](https://metro-paris-simulator.openai.chatgpt.site/)
+- **Also**: [The prompt, in the author's reply](https://x.com/Dimillian/status/2131480914714931497)
 - **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
 
 <a id="explainer"></a>
@@ -120,7 +225,7 @@ A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a 
 <a id="goal-breakdown-explainer-6-3"></a>
 ### A goal, broken down with arrows and a voiceover
 
-[@TheMoustafa_](https://x.com/TheMoustafa_) (Moustafa Elhadary) · [Watch on X](https://x.com/TheMoustafa_/status/2131471102853722370) · posted Dec 11, 19:28 UTC · 90 s video · **1.17M views · 10.5K likes**
+[@TheMoustafa_](https://x.com/TheMoustafa_) (Moustafa Elhadary) · [Watch on X](https://x.com/TheMoustafa_/status/2131471102853722370) · posted Dec 11, 19:28 UTC · 90 s video · **1.19M views · 10.6K likes**
 
 The author gave the model a clip of a goal and asked where the defence went wrong. It graded each player and returned a 90-second explainer with arrows, player highlights, a voiceover and a piano score.
 
@@ -131,13 +236,26 @@ The author gave the model a clip of a goal and asked where the defence went wron
 - **The author says**: Editing, splicing, highlights, analysis, distance measurements, voiceover and the piano score were all done by the model *(author's claim)*
 - **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
 
+<a id="little-wing-guitar-lesson"></a>
+### A live recording turned into a note-by-note guitar lesson
+
+[@gakonst](https://x.com/gakonst) (Georgios Konstantopoulos) · [Watch on X](https://x.com/gakonst/status/2131513729556815971) · posted Dec 11, 22:17 UTC · 279 s video · **92.2K views · 1.9K likes**
+
+The author asked for a lesson on Jimi Hendrix's “Little Wing” from a 1969 live show, with annotations on the video synced to a fretboard and tab. The result is a 4.6-minute lesson.
+
+- **Made with**: *not stated by the author*
+- **The author says**: “The best lesson I've ever seen on it”, from someone who has played guitar for 22 years *(author's claim)*
+- **The author says**: About 99% of the way there *(author's claim)*
+- **Also**: [The prompt, in the author's reply](https://x.com/gakonst/status/2131516434417398239)
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
 <a id="demo"></a>
 ## 💾 Demoscene & tiny code
 
 <a id="arm-assembly-64k-demo"></a>
 ### A 64 KiB demo in ARM assembly
 
-[@0x00B1](https://x.com/0x00B1) (Allen Goodman) · [Watch on X](https://x.com/0x00B1/status/2131492760255369600) · posted Dec 11, 20:54 UTC · 38 s video · **115K views · 3.3K likes**
+[@0x00B1](https://x.com/0x00B1) (Allen Goodman) · [Watch on X](https://x.com/0x00B1/status/2131492760255369600) · posted Dec 11, 20:54 UTC · 38 s video · **120K views · 3.4K likes**
 
 A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.
 
@@ -147,6 +265,50 @@ A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM
 - **The author says**: “The first model that writes better assembly than me” *(author's claim)*
 - **The author says**: Written in one go (“one-shot”) *(author's claim)*
 - **Make a similar one on Flowith**: [▶ VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) · [Until — FMS_Cat](https://flowith.io/community/until-fms-cat?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) · [Astra — DarkCenobyte / GPT-6 Astra](https://flowith.io/community/astra-darkcenobyte-gpt-6-astra?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) *(similar community works you can remix, not the same piece)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="more"></a>
+## ✨ More
+
+<a id="liquid-glass-welcome-screen"></a>
+### A liquid-glass iOS welcome screen, side by side with another model
+
+[@jaimintf](https://x.com/jaimintf) (jaimin) · [Watch on X](https://x.com/jaimintf/status/2131503341771645090) · posted Dec 11, 21:36 UTC · 15 s video · **126K views · 781 likes**
+
+An iOS welcome screen with a liquid-glass displacement effect, shown next to Claude Fable's attempt from the same prompt.
+
+<sub>The prompt uses tools from appllama, which the author founded.</sub>
+
+- **Made with**: *not stated by the author*
+- **The author says**: 7 minutes for 6.3, 2 h 10 min for Fable, same prompt *(author's claim)*
+- **Also**: [The prompt, in the author's reply](https://x.com/jaimintf/status/2131504810549711274)
+- **Make a similar one on Flowith**: [▶ Aurora — Think in Light](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) · [App UI Motion Showcase: Exploded Colour Blocks](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) *(similar community works you can remix, not the same piece)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="phone-audio-cleanup-6-3"></a>
+### Phone audio, isolated and cleaned up
+
+[@nickbaumann_](https://x.com/nickbaumann_) (Nick) · [Watch on X](https://x.com/nickbaumann_/status/2131481862354723192) · posted Dec 11, 20:10 UTC · 19 s video · **110K views · 1.3K likes**
+
+A before-and-after clip: a low-quality phone recording, isolated and cleaned up using the model's audio understanding.
+
+<sub>The author's X bio: “everything @openAI”.</sub>
+
+- **Made with**: *not stated by the author*
+- **The author says**: The result sounds “studio-quality” *(author's claim)*
+- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+
+<a id="soda-brand-in-one-prompt"></a>
+### A made-up business, built end to end: brand, store and ads
+
+[@gregisenberg](https://x.com/gregisenberg) (GREG ISENBERG) · [Watch on X](https://x.com/gregisenberg/status/2131501087408407006) · posted Dec 11, 21:27 UTC · 48 s video, vertical · **63.1K views · 474 likes**
+
+Asked to invent a business worth $10M a year and demo a product that does not exist, the model sketched a soda can, designed the packaging, built a store, wrote the post and made ads.
+
+- **Made with**: *not stated by the author*
+- **The author says**: 108 ads in 3 languages *(author's claim)*
+- **The author says**: At 0:26 it spots a mistake on its own site and fixes it *(author's claim)*
+- **Make a similar one on Flowith**: [▶ How a Logo Becomes a Brand Film](https://flowith.io/community/how-a-logo-becomes-a-brand-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=soda-brand-in-one-prompt) · [Product Launch Film: Your Service as a World](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=soda-brand-in-one-prompt) *(similar community works you can remix, not the same piece)*
 - **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
 
 <a id="remakes"></a>
@@ -161,10 +323,21 @@ We remake the best of these on Flowith and publish each one in full: the prompt,
 - [The launch film 6.3 Astra made itself](#gpt-6-3-astra-launch-film)
 - [A goal, broken down with arrows and a voiceover](#goal-breakdown-explainer-6-3)
 - [A destruction game from one prompt](#aftershock-destruction-game)
+- [6.3 Astra recreates the Sutro Baths in Blender](#sutro-baths-blender-6-3)
+- [Sci-fi worlds, ships and a dungeon game, every asset made from scratch](#sci-fi-worlds-thread-6-3)
 - [6.3 Astra rebuilds the Crystal Palace in Blender](#crystal-palace-blender-6-3)
 - [A racing game from one prompt, built over 24 hours](#linea-gt-racing-game)
+- [Slopwater, an underwater game you can play in the browser](#slopwater-underwater-game)
 - [“Make the most AI-slop video you possibly can”](#most-ai-slop-video-6-3)
+- [A liquid-glass iOS welcome screen, side by side with another model](#liquid-glass-welcome-screen)
 - [A 64 KiB demo in ARM assembly](#arm-assembly-64k-demo)
+- [Phone audio, isolated and cleaned up](#phone-audio-cleanup-6-3)
+- [A live recording turned into a note-by-note guitar lesson](#little-wing-guitar-lesson)
+- [A new pelican test: a cat pushes a glass off the table](#cat-glass-test-6-3)
+- [An open-world beach-town game from one prompt and one follow-up](#gilt-tide-open-world-game)
+- [A made-up business, built end to end: brand, store and ads](#soda-brand-in-one-prompt)
+- [The Paris Métro as a browser simulation, on live data](#paris-metro-simulator)
+- [A whole music video, edited to follow the melody](#music-video-cut-to-melody)
 
 <a id="rules"></a>
 ## ✅ How a project gets in

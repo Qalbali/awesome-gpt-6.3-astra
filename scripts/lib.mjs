@@ -11,7 +11,7 @@ export const UTM = { utm_source: 'github', utm_medium: 'awesome', utm_campaign: 
 export const TYPES = [
   { id: '3d', icon: '🧊', en: '3D: Blender & three.js', zh: '3D：Blender 与 three.js' },
   { id: 'video', icon: '🎬', en: 'Code video & vibe video', zh: '代码视频 / vibe video' },
-  { id: 'game', icon: '🎮', en: 'Games & physics', zh: '游戏与物理' },
+  { id: 'game', icon: '🎮', en: 'Games & simulations', zh: '游戏与模拟' },
   { id: 'explainer', icon: '🧠', en: 'Watch a video, explain it', zh: '看懂视频，做成解说' },
   { id: 'demo', icon: '💾', en: 'Demoscene & tiny code', zh: 'Demoscene 与极小代码' },
   { id: 'more', icon: '✨', en: 'More', zh: '更多' },
@@ -45,11 +45,20 @@ export function flowithLinks(p, data) {
 
 export const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36';
 
-export async function getJson(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
-  let body = null;
-  try { body = await r.json(); } catch { /* not JSON */ }
-  return { status: r.status, body };
+// One retry on a network error or a 5xx/429; never throws (status 0 = could not connect).
+export async function getJson(url, tries = 2) {
+  let last = { status: 0, body: null };
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(20000) });
+      let body = null;
+      try { body = await r.json(); } catch { /* not JSON */ }
+      last = { status: r.status, body };
+      if (r.status < 500 && r.status !== 429) return last;
+    } catch (e) { last = { status: 0, body: null, error: e.message }; }
+    await new Promise((res) => setTimeout(res, 1500));
+  }
+  return last;
 }
 
 // What X says about a post right now, through the public fxtwitter API (no sign-in).

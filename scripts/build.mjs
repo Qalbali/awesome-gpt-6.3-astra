@@ -86,15 +86,15 @@ const L = {
       if (n >= 1e4) return `${+(n / 1e4).toFixed(n >= 1e6 ? 0 : 1)} 万`;
       return n.toLocaleString('en-US');
     },
-    time(iso) { const d = new Date(new Date(iso).getTime() + 8 * 3600e3); return `${d.getUTCMonth() + 1} 月 ${d.getUTCDate()} 日 ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}（北京时间）`; },
+    time(iso) { const d = new Date(new Date(iso).getTime() + 8 * 3600e3); return `北京时间 ${d.getUTCMonth() + 1} 月 ${d.getUTCDate()} 日 ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}`; },
     other: '[English](README.md)',
     title: 'Awesome GPT‑6.3 Astra',
     tagline: '大家用 GPT‑6.3 Astra 做出来、在 X 上火了的东西：3D、代码视频、游戏、demo。',
     promise: '每一条都写明作者、附原帖链接，数据用 X 自己的数，并写明是什么时候查的；每一条都能在 Flowith 上自己做一个。',
     makeOne: '在 Flowith 做一个', add: '投稿',
     stamp: (n, asOf) => `共 ${n} 条 · X 数据${asOf}`,
-    asOf: (a, b) => (a === b ? `截至 ${a}` : `查于 ${a} 至 ${b}`),
-    model: (r, f) => `> **关于模型：** OpenAI 在 ${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。${f.has63 ? `Flowith 的 Codex 已经可以用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），下面的「做同款」在 6.3 上线前都用它跑。`}`,
+    asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
+    model: (r, f) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。${f.has63 ? `Flowith 的 Codex 已经可以用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），下面的「做同款」在 6.3 上线前都用它跑。`}`,
     contents: '目录', top: '播放量排行', remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
     cols: ['#', '作品', '作者', '播放', '赞', '在 Flowith'],
     watch: '在 X 上看', posted: '发布于', views: '播放', likes: '赞', sec: (s) => `视频 ${Math.round(s)} 秒`, vertical: '，竖屏',
@@ -109,7 +109,7 @@ const L = {
     remakesDone: '已完成', remakesWanted: '接下来想复刻的（欢迎出主意、一起做）', none: '还没有',
     rulesList: (r) => [
       '是用 GPT‑6.3 Astra 做的，并且原帖或作者自己的回复里这么说了。GPT‑6、6.1、6.2 或没说模型的都不算。',
-      `发布时间不早于模型发布，即 ${L.zh.time(r.at)}。`,
+      `发布时间不早于模型发布，即${L.zh.time(r.at)}。`,
       '我们查数据时，X 上至少 5 万播放或 1,000 赞。',
       '有东西可看：视频、能玩的链接或代码仓库。只有说法、没有作品的不算。',
       '写明作者、附原帖链接。我们不把任何人的视频或截图拷进这个仓库。',
@@ -146,7 +146,7 @@ function entry(p, lang) {
   const out = [];
   out.push(`<a id="${p.id}"></a>\n### ${esc(pick(p.title, lang))}\n`);
   const user = p.x.handle.slice(1);
-  const meta = [`[${esc(p.x.handle)}](https://x.com/${user})${p.x.name && p.x.name !== user ? t.nameParen(esc(p.x.name)) : ''}`, `[${t.watch}](${p.x.url})`, `${t.posted} ${t.time(p.x.posted)}`];
+  const meta = [`[${esc(p.x.handle)}](https://x.com/${user})${p.x.name && p.x.name !== user ? t.nameParen(esc(p.x.name)) : ''}`, `[${t.watch}](${p.x.url})`, `${t.posted}${t.join}${t.time(p.x.posted)}`];
   if (p.video) meta.push(t.sec(p.video.seconds) + (p.video.height > p.video.width ? t.vertical : ''));
   meta.push(`**${t.unit(t.num(p.stats.views), t.views)} · ${t.unit(t.num(p.stats.likes), t.likes)}**`);
   out.push(meta.join(' · ') + '\n');
