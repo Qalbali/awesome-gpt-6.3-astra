@@ -1,0 +1,36 @@
+name: Suggest a project
+description: Something made with GPT-6.3 Astra that took off on X
+title: "[project] "
+labels: [suggestion]
+body:
+  - type: input
+    id: post
+    attributes:
+      label: Link to the X post
+      placeholder: https://x.com/<user>/status/<id>
+    validations: { required: true }
+  - type: textarea
+    id: proof
+    attributes:
+      label: Where does it say it was made with GPT-6.3 Astra?
+      description: Quote the post, or link the author's own reply. 6, 6.1 and 6.2 do not count.
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of project is it?
+      options: [3D (Blender, three.js), Code video / vibe video, Game or physics, Watch a video and explain it, Demoscene or tiny code, Something else]
+    validations: { required: true }
+  - type: input
+    id: links
+    attributes:
+      label: Playable link, repository or prompt, if the author shared one
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is posted on or after 2026-12-11 19:11 UTC and has at least 50,000 views or 1,000 likes.
+          required: true
+        - label: I am not attaching anyone's video or screenshots here; the link is enough.
+          required: true

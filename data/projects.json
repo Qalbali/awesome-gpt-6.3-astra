@@ -1,0 +1,513 @@
+{
+  "release": {
+    "model": "GPT-6.3 Astra",
+    "api": "gpt-6.3-astra",
+    "at": "2026-12-11T19:11:38Z",
+    "url": "https://x.com/OpenAI/status/2131466959531442389"
+  },
+  "flowithCodex": {
+    "has63": false,
+    "latest": "GPT-6.2 Astra",
+    "checkedAt": "2026-12-12T01:57:00Z"
+  },
+  "board": {
+    "checkedAt": "2026-12-12T02:29:33Z",
+    "live": []
+  },
+  "community": {
+    "astra-darkcenobyte-gpt-6-astra": {
+      "title": {
+        "en": "Astra — DarkCenobyte / GPT-6 Astra",
+        "zh": "Astra：由光点苏醒的歌"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:29:33Z"
+    },
+    "castle-at-sunset": {
+      "title": {
+        "en": "Castle at Sunset",
+        "zh": "暮色悬崖城堡"
+      },
+      "uses": 6,
+      "checkedAt": "2026-12-12T02:29:34Z"
+    },
+    "epic-journey-documentary-8c7f": {
+      "title": {
+        "en": "Epic Journey Documentary",
+        "zh": "史诗感纪录片"
+      },
+      "uses": 2,
+      "checkedAt": "2026-12-12T02:29:35Z"
+    },
+    "lighthouse-turntable": {
+      "title": {
+        "en": "Lighthouse turntable",
+        "zh": "灯塔 360° 转台"
+      },
+      "uses": 17,
+      "checkedAt": "2026-12-12T02:29:35Z"
+    },
+    "product-launch-film-your-service-as-a-world": {
+      "title": {
+        "en": "Product Launch Film: Your Service as a World",
+        "zh": "产品发布宣传片：把服务做成一个世界"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:29:36Z"
+    },
+    "the-claude-code-codex-and-gemini-launch-film": {
+      "title": {
+        "en": "The Claude Code, Codex and Gemini launch film",
+        "zh": "满血 Claude Code、Codex、Gemini 发布片"
+      },
+      "uses": 12,
+      "checkedAt": "2026-12-12T02:29:37Z"
+    },
+    "until-fms-cat": {
+      "title": {
+        "en": "Until — FMS_Cat",
+        "zh": "Until：从启动日志走入霓虹IFS空间"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-12T02:29:37Z"
+    },
+    "virgo1302-bercon-dixan": {
+      "title": {
+        "en": "VIRGO1302 — Bercon / dixan",
+        "zh": "VIRGO1302：穿过双黑洞的引力光环"
+      },
+      "uses": 2,
+      "checkedAt": "2026-12-12T02:29:38Z"
+    }
+  },
+  "projects": [
+    {
+      "id": "gpt-6-3-astra-launch-film",
+      "type": "video",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/OpenAI/status/2131466959531442389",
+        "handle": "@OpenAI",
+        "name": "OpenAI",
+        "posted": "2026-12-11T19:11:38Z"
+      },
+      "stats": {
+        "views": 9048333,
+        "likes": 62111,
+        "reposts": 6160,
+        "at": "2026-12-12T02:29:28Z"
+      },
+      "video": {
+        "seconds": 129.4,
+        "width": 1920,
+        "height": 1080
+      },
+      "proof": "GPT-6.3 Astra can build things end to end that no model could before. Including this video.",
+      "title": {
+        "en": "The launch film 6.3 Astra made itself",
+        "zh": "6.3 Astra 自己做的发布片"
+      },
+      "hook": {
+        "en": "OpenAI says GPT-6.3 Astra built this 2-minute film end to end",
+        "zh": "OpenAI 说这支 2 分钟的片子是 GPT-6.3 Astra 从头做到尾的"
+      },
+      "what": {
+        "en": "OpenAI's launch film for the model. OpenAI says the model made it end to end. How it was made, and how much people steered it, has not been published.",
+        "zh": "OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的；具体怎么做的、人参与了多少，还没有公开。"
+      },
+      "tools": [],
+      "authorSays": [],
+      "links": [],
+      "related": [
+        {
+          "label": {
+            "en": "Sam Altman: “It made its own launch video and I love it.”",
+            "zh": "Sam Altman：「它自己做了发布片，我很喜欢。」"
+          },
+          "url": "https://x.com/sama/status/2131470192236515461"
+        }
+      ],
+      "official": true,
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "product-launch-film-your-service-as-a-world",
+          "the-claude-code-codex-and-gemini-launch-film"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "Official OpenAI work with OpenAI branding. Production process not public: do not describe how it was made."
+    },
+    {
+      "id": "crystal-palace-blender-6-3",
+      "type": "3d",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/Dimillian/status/2131468152685121921",
+        "handle": "@Dimillian",
+        "name": "Thomas Ricouard",
+        "posted": "2026-12-11T19:16:23Z"
+      },
+      "stats": {
+        "views": 426001,
+        "likes": 4845,
+        "reposts": 330,
+        "at": "2026-12-12T02:29:29Z"
+      },
+      "video": {
+        "seconds": 60,
+        "width": 3840,
+        "height": 1608
+      },
+      "proof": "Welcome to GPT-6.3 Astra! The first demo I want to show you is a reconstruction of the destroyed Crystal Palace in London.",
+      "title": {
+        "en": "6.3 Astra rebuilds the Crystal Palace in Blender",
+        "zh": "6.3 Astra 在 Blender 里复原水晶宫"
+      },
+      "hook": {
+        "en": "London's burned-down glass palace, standing again in a Blender scene",
+        "zh": "被烧毁的伦敦水晶宫，在 Blender 里重新立起来"
+      },
+      "what": {
+        "en": "London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Blender scene and shown in a 60-second 4K film.",
+        "zh": "1936 年被大火烧毁的伦敦水晶宫，由模型在 Blender 里重新搭起来，做成一支 60 秒的 4K 片子。"
+      },
+      "tools": [
+        "Blender"
+      ],
+      "authorSays": [
+        {
+          "en": "“One of the most impressive Blender scenes I ever saw a model build”, and a demo of video and audio understanding for animation",
+          "zh": "「我见过模型搭出来的最厉害的 Blender 场景之一」，也展示了模型看懂视频和音频、用来做动画的能力"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "epic-journey-documentary-8c7f",
+          "castle-at-sunset",
+          "lighthouse-turntable"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "“Welcome to GPT-6.3 Astra! The first demo I want to show you” reads like a launch-team demo; check whether he works with OpenAI before outreach."
+    },
+    {
+      "id": "aftershock-destruction-game",
+      "type": "game",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/mattshumer_/status/2131474253505573013",
+        "handle": "@mattshumer_",
+        "name": "Matt Shumer",
+        "posted": "2026-12-11T19:40:37Z"
+      },
+      "stats": {
+        "views": 1116031,
+        "likes": 8197,
+        "reposts": 532,
+        "at": "2026-12-12T02:29:29Z"
+      },
+      "video": {
+        "seconds": 56.7,
+        "width": 3022,
+        "height": 1586
+      },
+      "proof": "GPT-6.3 Astra one-shotted this jaw-dropping destruction game.",
+      "title": {
+        "en": "A destruction game from one prompt",
+        "zh": "一句话做出的拆楼游戏"
+      },
+      "hook": {
+        "en": "Knock buildings down in the browser; the author says 6.3 made it in one go",
+        "zh": "在浏览器里把楼砸塌；作者说 6.3 一次就做出来了"
+      },
+      "what": {
+        "en": "A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.",
+        "zh": "在浏览器里砸楼、看楼一块块塌下来的小游戏。作者说是 GPT-6.3 Astra 一次做成的，可以直接玩。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "Made in one go (“one-shotted”)",
+          "zh": "一次做成（one-shotted）"
+        },
+        {
+          "en": "He tested the model for a week before release",
+          "zh": "发布前他已经测了一周"
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Play it",
+            "zh": "试玩"
+          },
+          "url": "https://www.spawn.co/@mattshumer/aftershock"
+        }
+      ],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "Early-access tester."
+    },
+    {
+      "id": "goal-breakdown-explainer-6-3",
+      "type": "explainer",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
+        "handle": "@TheMoustafa_",
+        "name": "Moustafa Elhadary",
+        "posted": "2026-12-11T19:28:06Z"
+      },
+      "stats": {
+        "views": 1165017,
+        "likes": 10481,
+        "reposts": 669,
+        "at": "2026-12-12T02:29:30Z"
+      },
+      "video": {
+        "seconds": 90,
+        "width": 2160,
+        "height": 1080
+      },
+      "proof": "i gave GPT 6.3 Astra a video of Messi's goal against Egypt and asked it to analyze where the Egyptian defense went wrong",
+      "title": {
+        "en": "A goal, broken down with arrows and a voiceover",
+        "zh": "一个进球，拆成带箭头和配音的解说片"
+      },
+      "hook": {
+        "en": "Give it a match clip; 30 minutes later it hands back a narrated breakdown",
+        "zh": "给它一段比赛视频，30 分钟后交回一支带配音的战术解说"
+      },
+      "what": {
+        "en": "The author gave the model a clip of a goal and asked where the defence went wrong. It graded each player and returned a 90-second explainer with arrows, player highlights, a voiceover and a piano score.",
+        "zh": "作者给模型一段进球视频，问防守哪里出了错。模型给每个球员打分，交回一支 90 秒的解说片，有箭头、球员高亮、配音和钢琴配乐。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "Done in 30 minutes",
+          "zh": "30 分钟做完"
+        },
+        {
+          "en": "Editing, splicing, highlights, analysis, distance measurements, voiceover and the piano score were all done by the model",
+          "zh": "剪辑、拼接、球员高亮、战术分析、距离测算、配音、钢琴配乐都是模型做的"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Built on match broadcast footage of real players. Not for the board; a remake must use our own footage or clips licensed for reuse."
+    },
+    {
+      "id": "most-ai-slop-video-6-3",
+      "type": "video",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/MatthewBerman/status/2131483662709592168",
+        "handle": "@MatthewBerman",
+        "name": "Matthew Berman",
+        "posted": "2026-12-11T20:18:00Z"
+      },
+      "stats": {
+        "views": 301845,
+        "likes": 4969,
+        "reposts": 223,
+        "at": "2026-12-12T02:29:31Z"
+      },
+      "video": {
+        "seconds": 60,
+        "width": 1080,
+        "height": 1920
+      },
+      "proof": "Astra 6.3 made this.",
+      "title": {
+        "en": "“Make the most AI-slop video you possibly can”",
+        "zh": "「做一支 AI 味最重的视频」"
+      },
+      "hook": {
+        "en": "One line of prompt, posted as is: the model's idea of peak AI slop",
+        "zh": "一句提示词，原样发出：模型心目中 AI 味最重的视频"
+      },
+      "what": {
+        "en": "A 60-second vertical video from a one-line prompt, posted without changes. How it was rendered is not stated.",
+        "zh": "一句提示词做出的 60 秒竖屏视频，作者说没有改动。用什么渲染的，作者没说。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "Prompt: “Make the most AI-slop video you possibly can”, and “No notes”",
+          "zh": "提示词：「Make the most AI-slop video you possibly can」，作者说没有改（No notes）"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": false
+      },
+      "caveats": "Not known whether frames come from code or a video model; keep off the code-video board until known."
+    },
+    {
+      "id": "arm-assembly-64k-demo",
+      "type": "demo",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/0x00B1/status/2131492760255369600",
+        "handle": "@0x00B1",
+        "name": "Allen Goodman",
+        "posted": "2026-12-11T20:54:09Z"
+      },
+      "stats": {
+        "views": 115246,
+        "likes": 3251,
+        "reposts": 165,
+        "at": "2026-12-12T02:29:32Z"
+      },
+      "video": {
+        "seconds": 38.4,
+        "width": 1280,
+        "height": 720
+      },
+      "proof": "gpt-6.3 astra is the first model that writes better assembly than me, e.g., one-shot 64KiB demo written entirely in ARM assembly for an M5.",
+      "title": {
+        "en": "A 64 KiB demo in ARM assembly",
+        "zh": "ARM 汇编写的 64KiB demo"
+      },
+      "hook": {
+        "en": "Picture and sound from 64 KiB of ARM assembly, written in one go",
+        "zh": "64KiB 的 ARM 汇编，跑出画面和声音，一次写成"
+      },
+      "what": {
+        "en": "A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.",
+        "zh": "一段塞进 64KiB 的 demoscene 风格视听作品，全部用 ARM 汇编写成，跑在 M5 上。作者说模型一次就写成了。"
+      },
+      "tools": [
+        "ARM assembly"
+      ],
+      "authorSays": [
+        {
+          "en": "“The first model that writes better assembly than me”",
+          "zh": "「第一个汇编写得比我好的模型」"
+        },
+        {
+          "en": "Written in one go (“one-shot”)",
+          "zh": "一次写成（one-shot）"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [
+          "virgo1302-bercon-dixan",
+          "until-fms-cat",
+          "astra-darkcenobyte-gpt-6-astra"
+        ],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": ""
+    },
+    {
+      "id": "linea-gt-racing-game",
+      "type": "game",
+      "added": "2026-12-12",
+      "x": {
+        "url": "https://x.com/skirano/status/2131468244158726622",
+        "handle": "@skirano",
+        "name": "Pietro Schirano",
+        "posted": "2026-12-11T19:16:44Z"
+      },
+      "stats": {
+        "views": 382007,
+        "likes": 5156,
+        "reposts": 275,
+        "at": "2026-12-12T02:29:32Z"
+      },
+      "video": {
+        "seconds": 75,
+        "width": 1920,
+        "height": 1080
+      },
+      "proof": "I can't describe how powerful Astra 6.3 is. […] This was built in one prompt with persistence mode over 24 hours.",
+      "title": {
+        "en": "A racing game from one prompt, built over 24 hours",
+        "zh": "一句提示词、做了 24 小时的赛车游戏"
+      },
+      "hook": {
+        "en": "Garage, tracks, rain, a cockpit view and pit stops, from one prompt",
+        "zh": "车库、赛道、雨天、驾驶舱视角、进站，一句提示词做出"
+      },
+      "what": {
+        "en": "A 3D racing game called LINEA GT: a car garage, tracks from snow to desert to a night city, rain, a cockpit camera and pit stops. The author says it came from a single prompt, with the model working for 24 hours.",
+        "zh": "一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。作者说只用了一句提示词，模型连续做了 24 小时。"
+      },
+      "tools": [],
+      "authorSays": [
+        {
+          "en": "One prompt",
+          "zh": "一句提示词"
+        },
+        {
+          "en": "24 hours of work in “persistence mode”",
+          "zh": "在「persistence mode」下连续做了 24 小时"
+        }
+      ],
+      "links": [],
+      "related": [],
+      "flowith": {
+        "state": "idea",
+        "alike": [],
+        "remake": {
+          "status": "wanted"
+        }
+      },
+      "board": {
+        "export": true
+      },
+      "caveats": "Posted 5 minutes after release, so built with early access. Author is CEO of MagicPath, ex-Anthropic. Sponsor-style car liveries are invented names."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+name: Take my post down
+description: You made something listed here and want it out. No reason needed.
+title: "[takedown] "
+labels: [takedown]
+body:
+  - type: input
+    id: post
+    attributes:
+      label: Link to your X post
+      placeholder: https://x.com/<user>/status/<id>
+    validations: { required: true }
+  - type: markdown
+    attributes:
+      value: We remove the entry within 48 hours of seeing this, and its card on Flowith's Trending on X board if it is there. We may ask you to confirm from the X account that posted it. You can also email support@flowith.cc.

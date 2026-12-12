@@ -1,0 +1,59 @@
+{
+  "id": "example-blender-scene",
+  "type": "3d",
+  "added": "2026-12-12",
+  "x": {
+    "url": "https://x.com/example_user/status/2131468152685121921",
+    "handle": "@example_user",
+    "name": "Example User",
+    "posted": "2026-12-11T19:16:23Z"
+  },
+  "stats": {
+    "views": 423256,
+    "likes": 4830,
+    "reposts": 329,
+    "at": "2026-12-12T02:21:32Z"
+  },
+  "video": {
+    "seconds": 60,
+    "width": 3840,
+    "height": 1608
+  },
+  "proof": "Welcome to GPT-6.3 Astra! The first demo I want to show you is a Blender scene.",
+  "title": {
+    "en": "A Blender scene",
+    "zh": "一个 Blender 场景"
+  },
+  "hook": {
+    "en": "A building, standing again in Blender",
+    "zh": "一座建筑，在 Blender 里重新立起来"
+  },
+  "what": {
+    "en": "A building rebuilt as a Blender scene.",
+    "zh": "在 Blender 里重新搭起来的建筑。"
+  },
+  "tools": [
+    "Blender"
+  ],
+  "authorSays": [
+    {
+      "en": "Built in 4 hours",
+      "zh": "搭了 4 小时"
+    }
+  ],
+  "links": [],
+  "related": [],
+  "flowith": {
+    "state": "idea",
+    "alike": [
+      "castle-at-sunset"
+    ],
+    "remake": {
+      "status": "wanted"
+    }
+  },
+  "board": {
+    "export": true
+  },
+  "caveats": ""
+}

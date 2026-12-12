@@ -1,0 +1,15 @@
+{
+  "name": "awesome-gpt-6.3-astra",
+  "private": true,
+  "type": "module",
+  "description": "What people made with GPT-6.3 Astra that took off on X. Generated from data/projects.json.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "build": "node scripts/build.mjs",
+    "lint": "node scripts/lint.mjs && node scripts/lint.mjs --selftest",
+    "links": "node scripts/check-links.mjs",
+    "check": "node scripts/lint.mjs && node scripts/lint.mjs --selftest && node scripts/build.mjs --check",
+    "batch": "node scripts/build.mjs --batch"
+  }
+}
