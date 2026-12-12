@@ -19,6 +19,7 @@ const args = process.argv.slice(2);
 const xSample = args.includes('--x') ? Number(args[args.indexOf('--x') + 1]) : Infinity;
 const EDGE = process.env.FLOWITH_EDGE || 'https://edge.flowith.io';
 const FILES = ['README.md', 'README.zh-CN.md', 'RESOURCES.md', 'RESOURCES.zh-CN.md', 'CHANGELOG.md', 'CONTRIBUTING.md',
+  'AGENTS.md', 'llms.txt', 'skills/gpt-6-3-astra-cases/SKILL.md',
   ...fs.readdirSync(path.join(ROOT, 'cases')).filter((f) => f.endsWith('.md')).sort().map((f) => `cases/${f}`)];
 
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
@@ -38,8 +39,10 @@ for (const [file, text] of Object.entries(texts)) {
   for (const raw of found) {
     // GitHub-hosted forms and pages of this repo are checked by GitHub itself; skip them while it is private.
     if (raw.startsWith('https://github.com/flowith-ai/awesome-gpt-6.3-astra')) continue;
-    let key = raw;
-    if (!/^https?:/.test(raw)) {
+    // Raw files of this repo (llms.txt points at them) are checked as the local files they will be once pushed.
+    const RAWP = 'https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/';
+    let key = raw.startsWith(RAWP) ? `local:${raw.slice(RAWP.length)}#` : raw;
+    if (!/^https?:/.test(raw) && !key.startsWith('local:')) {
       const [rel, hash] = raw.split('#');
       key = `local:${rel ? path.posix.normalize(path.posix.join(path.posix.dirname(file), rel)) : file}#${hash ?? ''}`;
     }

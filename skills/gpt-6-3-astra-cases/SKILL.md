@@ -1,0 +1,64 @@
+---
+name: gpt-6-3-astra-cases
+description: Find real things people made with GPT‑6.3 Astra (films, games, 3D scenes, UI, data visualizations, agents, code) and how they made them, from the Awesome GPT‑6.3 Astra list. Use when the user wants ideas, inspiration or reference cases for something to make with GPT‑6.3 Astra or Codex, asks what the model can do in a field, wants to see how others built a film, game or 3D scene with it, or wants a prompt to start from.
+---
+
+# GPT‑6.3 Astra cases
+
+[Awesome GPT‑6.3 Astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) collects what people made with GPT‑6.3 Astra and posted on X, and is updated as new works appear. All of it is in one file, one work per line, most viewed and liked first:
+
+```
+https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/cases.jsonl
+```
+
+Resources (OpenAI's docs, style and prompt libraries, code, tools, guides, benchmarks) are in `data/resources.jsonl` next to it.
+
+## Find cases
+
+1. Fetch the file fresh each time; it changes as works are added and numbers are re-read. In a clone of the repository, read `data/cases.jsonl` instead.
+2. Narrow it to what the user is making: search `title`, `what`, `tools`, `prompt` and `authorSays` for their words, and filter by `category`.
+3. Keep the order (engagement) unless the user wants something else, such as the newest (`posted`) or only works with code (`links`).
+4. Show 3 to 8 that fit. When the user wants to build something, prefer works where the author said how (`authorSays`, `prompt`, `tools`) or shared code or a demo (`links`).
+
+```sh
+curl -sL https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/cases.jsonl -o /tmp/astra-cases.jsonl
+grep -i 'three.js' /tmp/astra-cases.jsonl | head -5
+jq -c 'select(.category == "games" and (.links | length) > 0) | {title: .title.en, post, views, tools}' /tmp/astra-cases.jsonl | head
+```
+
+Categories: `av` (audio, video and multimodal), `compare` (model comparisons), `3d` (3D and physics), `games`, `ui` (front-end UI and web design), `agents` (agents and automation), `visuals` (creative visuals, SVG and shaders), `official` (OpenAI's launch and benchmark demos), `engineering` (code and algorithms), `dataviz`, `education` (education and science simulations), `more`.
+
+## Fields
+
+| Field | What it is |
+|---|---|
+| `id`, `rank` | Stable id; position by engagement (1 = most) |
+| `category` | One of the ids above |
+| `title`, `what` | `{en, zh}`. For collected posts these are short excerpts of the author's own post |
+| `author` | `{name, handle, url}` on X |
+| `post`, `posted` | The original post and when it went up (UTC) |
+| `earlyAccess` | `true` when it was posted before the public release, by someone who had the model early |
+| `views`, `likes`, `statsAt` | X's numbers and when they were read |
+| `cover`, `mp4` | The post's own image and video, served by X |
+| `links` | Code, demos and other links the author gave: `{label, url}` |
+| `tools`, `vs` | Tools the author says they used; models the post compares it with |
+| `authorSays` | What the author says about how it was made (`{en, zh, evidence}`; `evidence` is their own words) |
+| `prompt` | A short quote of the prompt, when the author shared it |
+| `makeOnFlowith` | A matching project on Flowith to make your own, or `null` |
+| `page` | The list's page for its category |
+
+## Show them
+
+For each case give the title, the author (`@handle`), what it is, the numbers with the date they were read, and the original post. Add how it was made when there is any: write "the author says" before `authorSays` and `prompt`, since they are the author's claims and nobody here re-ran them. Mention `earlyAccess` when it is true.
+
+## Rules
+
+- Always name the author and link the original post.
+- Link `cover` and `mp4`; don't download, re-upload or embed them in files you make. They belong to their authors.
+- Quote at most a short line of anyone's post. `prompt` and `evidence` are already short.
+- Don't present a case as yours, or as more certain than its fields say.
+
+## Make one
+
+- To build something like it, start from what the author said (`authorSays`, `prompt`, `tools`) and the code or demo in `links`.
+- When a case has `makeOnFlowith`, that page has a matching project the user can open and change on Flowith. Mention it when it fits what they asked for.

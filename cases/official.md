@@ -5,7 +5,7 @@
 
 **9 projects**, sorted by engagement. Make one like these on Flowith: [Product Launch Film: Your Service as a World](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official)
 
-<sub>between Dec 12, 08:57 UTC and Dec 12, 08:58 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
+<sub>between Dec 12, 15:39 UTC and Dec 12, 15:40 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <table>
 <tr>
@@ -13,20 +13,20 @@
 <a href="https://x.com/OpenAI/status/2131466959531442389"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="260" alt="The launch film 6.3 Astra made itself"></a><br>
 <b><a href="https://x.com/OpenAI/status/2131466959531442389">The launch film 6.3 Astra made itself</a></b><br>
 <sub>OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it.</sub><br>
-<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 12.2M views · 75.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 14.7M views · 82.6K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAI/status/2131466959531442389">Post</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gpt-6-3-astra-launch-film"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>
 <sub>“GPT-6.3 Astra is our new flagship model for coding, professional work, and design. It’s better at understanding what you want, following your instructions…”</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 1.65M views · 9.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 1.89M views · 10.7K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467777986945381">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="GPT-6.3 Astra is all you need."></a><br>
 <sub>“GPT-6.3 Astra is all you need. Rolling out today. With GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same…”</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
-<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 483K views · 8.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 600K views · 9.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131482018211140040">Post</a> · <a href="https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a></sub>
 </td>
 </tr>
@@ -35,19 +35,19 @@
 <a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="We’re watching (and listening to!) all the incredible things you’re building…"></a><br>
 <sub>“We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra. Plus, Pro and Business users get 3x the rate limits vs 6.2…”</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
-<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 155K views · 3.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 259K views · 4.6K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131516978896703535">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/arena/status/2131471547592557003"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468442800963585/img/jK6dsFYF4l1OO4jg.jpg" width="260" alt="GPT-6.3 Astra by @OpenAI is here."></a><br>
 <sub>“GPT-6.3 Astra by @OpenAI is here. Our global community of users is testing it live across coding, long-horizon agentic tasks and more. Arena scores incoming!…”</sub><br>
-<sub><a href="https://x.com/arena">@arena</a> · 16.8K views · 187 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/arena">@arena</a> · 17.9K views · 193 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/arena/status/2131471547592557003">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468442800963585/vid/avc1/1920x1080/6ET9shFY303-2OJP.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/petergpt/3d-prompt-collection">Code</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nexta_tv/status/2131487097337070062"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487063723646977/img/gBSrbv48RF12piyK.jpg" width="260" alt="OpenAI unveils its new flagship AI model — GPT-6.3 Astra."></a><br>
 <sub>“OpenAI unveils its new flagship AI model — GPT-6.3 Astra. It can recognise intonation, background sounds and movements that are difficult to detect from…”</sub><br>
-<sub><a href="https://x.com/nexta_tv">@nexta_tv</a> · 32.9K views · 108 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/nexta_tv">@nexta_tv</a> · 37K views · 116 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/nexta_tv/status/2131487097337070062">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487063723646977/vid/avc1/1204x1080/3goDqRROssJPkRx0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -56,20 +56,20 @@
 <a href="https://x.com/Mr_nexp/status/2131104363183481048"><img src="https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg" width="260" alt="Meet GPT-6.3 astra"></a><br>
 <sub>“Meet GPT-6.3 astra”</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/Mr_nexp">@Mr_nexp</a> · 6.1K views · 55 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Mr_nexp">@Mr_nexp</a> · 6.2K views · 55 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/Mr_nexp/status/2131104363183481048">Post</a> · <a href="https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DylanAbruscato/status/2131490848307380497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg" width="260" alt="Fun little Easter egg on the 6.3 Astra launch page."></a><br>
 <sub>“Fun little Easter egg on the 6.3 Astra launch page. You can play @ModRetro Chromatic games built with the model directly in your browser”</sub><br>
-<sub><a href="https://x.com/DylanAbruscato">@DylanAbruscato</a> · 3.3K views · 60 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DylanAbruscato">@DylanAbruscato</a> · 6.9K views · 66 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DylanAbruscato/status/2131490848307380497">Post</a> · <a href="https://video.twimg.com/amplify_video/2131490771333517312/vid/avc1/1320x2268/U92xP2v2JDRzkISR.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/HarshithLucky3/status/2131464672671056178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464556270784512/img/rTdaWuzxCFi752PX.jpg" width="260" alt="GPT 6.3 Astra official launch video on YouTube"></a><br>
 <sub>“GPT 6.3 Astra official launch video on YouTube”</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2.8K views · 58 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2.9K views · 60 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2131464672671056178">Post</a> · <a href="https://video.twimg.com/amplify_video/2131464556270784512/vid/avc1/1920x1080/oWwcc4w9OslWR7tE.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>

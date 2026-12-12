@@ -58,7 +58,15 @@ const L = {
     title: 'Awesome GPT‑6.3 Astra',
     tagline: (n, r) => `${n} things people made with GPT‑6.3 Astra and posted on X, and ${r} resources to make your own.`,
     promise: 'Every card shows the post\'s own cover and links the original post, the MP4, and the code or demo when there is one. When Flowith has a matching project, the card links it too.',
-    makeOne: 'Flowith Community', add: 'Add a project', resources: 'Resources',
+    makeOne: 'Flowith Community', add: 'Add a project', resources: 'Resources', agents: 'For agents',
+    updated: '**Updated as new works appear on X.** ⭐ Star or 👀 Watch the repo to see new ones first.',
+    agentsTitle: 'Use it from your agent',
+    agentsText: (repo) => [
+      'Give Claude Code, Codex or any agent the whole list as data, so it can find ideas and reference cases for what you are making.\n',
+      `- **Install the skill:** \`npx skills add ${repo}\`. Then ask, for example: “Find GPT‑6.3 Astra games built with Three.js, and how they were made.”`,
+      '- **Or point it at the data:** [`data/cases.jsonl`](data/cases.jsonl) has one work per line, most viewed first: author, original post, numbers, links, and how it was made when the author said. Resources are in [`data/resources.jsonl`](data/resources.jsonl), and [`llms.txt`](llms.txt) indexes everything.',
+      '- Every line names the author and links the original post; covers and videos stay on X.',
+    ].join('\n'),
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
     asOf: (a, b) => (a === b ? `at ${a}` : `between ${a} and ${b}`),
     model: (r, f, tx) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${tx?.has63 ? `On Flowith it is a text model since ${L.en.time(tx.since)}. ` : ''}${f.has63 ? `Flowith's Codex runs it too (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}).`}`,
@@ -100,7 +108,15 @@ const L = {
     title: 'Awesome GPT‑6.3 Astra',
     tagline: (n, r) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品，加上 ${r} 份自己动手用得上的资源。`,
     promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。Flowith 上有对应作品的，也附上链接。',
-    makeOne: 'Flowith 社区', add: '投稿', resources: '资源',
+    makeOne: 'Flowith 社区', add: '投稿', resources: '资源', agents: '给 Agent 用',
+    updated: '**X 上有新作品就持续更新。** 点 ⭐ Star 或 👀 Watch，新案例第一时间看到。',
+    agentsTitle: '让你的 Agent 来用',
+    agentsText: (repo) => [
+      '把整份清单当数据交给 Claude Code、Codex 或别的 Agent，它就能按你要做的东西找创意和参考案例。\n',
+      `- **装 skill：** \`npx skills add ${repo}\`。然后直接问，比如：“找几个用 Three.js 做的 GPT‑6.3 Astra 游戏，说说作者是怎么做的。”`,
+      '- **或者直接给它数据：** [`data/cases.jsonl`](data/cases.jsonl) 每行一个作品，按热度排：作者、原帖、数据、链接，作者说过的话还有怎么做的。资源在 [`data/resources.jsonl`](data/resources.jsonl)，[`llms.txt`](llms.txt) 是总索引。',
+      '- 每一行都写明作者、附原帖链接；封面和视频留在 X 上。',
+    ].join('\n'),
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
     asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
     model: (r, f, tx) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${tx?.has63 ? `Flowith 从${L.zh.time(tx.since)} 起可以在文字卡里用它。` : ''}${f.has63 ? `Flowith 的 Codex 也能用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查）。`}`,
@@ -214,7 +230,8 @@ function readme(lang) {
   out.push('<div align="center">\n');
   out.push(`# ${t.title}\n`);
   out.push(`**${t.tagline(n, resources.length)}**<br>\n${t.promise}\n`);
-  out.push(`${t.other(file)} · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [📚 ${t.resources}](${resFile(lang)}) · [${t.changelog}](CHANGELOG.md) · [${t.add}](CONTRIBUTING.md)\n`);
+  out.push(`${t.updated}\n`);
+  out.push(`${t.other(file)} · [📚 ${t.resources}](${resFile(lang)}) · [🤖 ${t.agents}](#agents) · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [${t.changelog}](CHANGELOG.md) · [${t.add}](CONTRIBUTING.md)\n`);
   out.push(`<sub>${t.stamp(n, asOf(lang, shown))}</sub>\n`);
   // One line of categories up top, so the covers start on the first screen; the full table comes after them.
   out.push(`<sub>${usedCats().map((c) => `${c.icon} [${esc(c[lang])}](${catFile(c, lang)})`).join(' · ')}</sub>\n`);
@@ -232,6 +249,8 @@ function readme(lang) {
   for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`) || '—'} |`);
   out.push('');
   out.push(t.model(data.release, data.flowithCodex, data.flowithText) + '\n');
+  out.push(`<a id="agents"></a>\n## 🤖 ${t.agentsTitle}\n`);
+  out.push(t.agentsText(REPO) + '\n');
 
   out.push(`<a id="remakes"></a>\n## 🛠 ${t.remakes}\n`);
   out.push(t.remakesText + '\n');
@@ -337,8 +356,64 @@ function changelogPage() {
   return out.join('\n');
 }
 
+// ---------- for agents: data/cases.jsonl, data/resources.jsonl, llms.txt ----------
+// One work per line, in the order the pages use, with only what a reader of the list sees: an agent can grep it.
+const REPO = 'flowith-ai/awesome-gpt-6.3-astra';
+const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
+const BLOB = `https://github.com/${REPO}/blob/main`;
+const both2 = (o, f = (x) => x) => ({ en: f(pick(o, 'en')), zh: f(pick(o, 'zh')) });
+function agentCase(p, i) {
+  const dead = (u) => (p.flagNotes || []).some((n) => n.startsWith(`${u} (`));
+  const f = flowithLinks(p, data).best;
+  const handle = p.x.handle.replace(/^@/, '');
+  return {
+    id: p.id, rank: i + 1, category: p.category,
+    title: both2(p.title), what: curated(p) ? both2(p.what) : both2(p.what, (x) => excerpt(x, 160)),
+    author: { name: p.x.name, handle: p.x.handle, url: `https://x.com/${handle}` },
+    post: p.x.url, posted: p.x.posted, earlyAccess: Date.parse(p.x.posted) < Date.parse(data.release.at),
+    views: p.stats.views ?? null, likes: p.stats.likes ?? null, statsAt: p.stats.at ?? null,
+    cover: p.media?.cover ?? null, mp4: p.media?.mp4 ?? null,
+    links: p.links.filter((l) => !dead(l.url)).map((l) => ({ label: l.label.en, url: l.url })),
+    tools: p.tools || [], vs: p.vs || [],
+    authorSays: (p.authorSays || []).map((c) => ({ en: c.en, zh: c.zh, evidence: c.evidence ?? null })),
+    prompt: p.prompt ?? null,
+    makeOnFlowith: f ? f.url : null,
+    page: `${BLOB}/cases/${p.category}.md`,
+  };
+}
+function agentResource(r) {
+  const s = r.stats || {};
+  return {
+    id: r.id, category: r.category, title: both2(r.title), what: both2(r.what), how: both2(r.how),
+    url: r.url, kind: r.kind, by: r.by?.name || null, license: r.kind === 'github' ? r.license ?? null : undefined,
+    stars: s.stars ?? undefined, bookmarks: s.bookmarks ?? undefined, likes: r.kind === 'x' ? s.likes ?? undefined : undefined,
+    statsAt: s.at ?? null, links: (r.links || []).map((l) => ({ label: l.label.en, url: l.url })),
+  };
+}
+const jsonl = (rows) => rows.map((x) => JSON.stringify(x)).join('\n') + '\n';
+function llmsTxt() {
+  const out = [`# Awesome GPT‑6.3 Astra\n`,
+    `> ${shown.length} things people made with GPT‑6.3 Astra and posted on X (films, games, 3D, UI, code), each with the author, the original post, X's numbers and, when the author said, how it was made; plus ${resources.length} resources. Updated as new works appear on X. Maintained by Flowith.\n`,
+    'Use it to find ideas and reference cases. Name the author and link the original post when you use one. Covers and videos are served by X: link them, don\'t copy them. `authorSays` and `prompt` are what the author said, quoted briefly.\n',
+    '## Data\n',
+    `- [data/cases.jsonl](${RAW}/data/cases.jsonl): one work per line, most viewed and liked first. Fields: id, rank, category, title, what, author, post, posted, earlyAccess, views, likes, statsAt, cover, mp4, links, tools, vs, authorSays, prompt, makeOnFlowith, page`,
+    `- [data/resources.jsonl](${RAW}/data/resources.jsonl): one resource per line: OpenAI's docs, style and prompt libraries, code, tools, guides, benchmarks and reading`,
+    `- [Agent skill](${RAW}/skills/gpt-6-3-astra-cases/SKILL.md): how to search the cases and present them; install with \`npx skills add ${REPO}\`\n`,
+    '## Categories\n',
+    ...usedCats().map((c) => `- [${c.en}](${RAW}/cases/${c.id}.md): ${catList(c).length} work${catList(c).length === 1 ? '' : 's'}, category id \`${c.id}\``),
+    '', '## Optional\n',
+    `- [README](${RAW}/README.md): the 60 hottest, with covers`,
+    `- [Resources](${RAW}/RESOURCES.md): every resource, described`,
+    `- [How the list is kept](${RAW}/CONTRIBUTING.md): what gets in, quotes, credit and takedowns`,
+  ];
+  return out.join('\n') + '\n';
+}
+
 const outputs = { 'README.md': readme('en'), 'README.zh-CN.md': readme('zh'), 'RESOURCES.md': resourcesPage('en'), 'RESOURCES.zh-CN.md': resourcesPage('zh'), 'CHANGELOG.md': changelogPage() };
 for (const c of usedCats()) for (const lang of ['en', 'zh']) outputs[catFile(c, lang)] = categoryPage(c, lang);
+outputs['data/cases.jsonl'] = jsonl(byRank.map(agentCase));
+outputs['data/resources.jsonl'] = jsonl(resources.map(agentResource));
+outputs['llms.txt'] = llmsTxt();
 
 let stale = 0;
 const CHECK = args.includes('--check');

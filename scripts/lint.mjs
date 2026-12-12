@@ -46,6 +46,9 @@ export function lintProject(p, ctx) {
   if (Number.isInteger(s.likes) && (s.views ?? 0) < BAR.views && s.likes < BAR.likes && !flags.has('below-bar')) err('bar', `below the bar (${BAR.views.toLocaleString('en')} views or ${BAR.likes.toLocaleString('en')} likes) and not flagged below-bar`);
 
   for (const k of ['title', 'what']) if (!both(p[k])) err('text', `${k} needs both en and zh`);
+  for (const k of ['title', 'what', 'proof']) for (const v of [p[k]?.en, p[k]?.zh, typeof p[k] === 'string' ? p[k] : null]) {
+    if (typeof v === 'string' && !v.isWellFormed()) err('text', `${k} has half of an emoji (a lone surrogate); cut the text on whole characters`);
+  }
   if (p.board?.export && !both(p.hook)) err('text', 'a project for the board needs a hook in en and zh');
   if (both(p.hook) && (p.hook.en.length > 90 || p.hook.zh.length > 40)) err('text', 'hook is a one-line card text: at most 90 characters in English, 40 in Chinese');
   if (p.note !== undefined && !both(p.note)) err('text', 'note (context such as the author\'s employer or early access) needs both en and zh');

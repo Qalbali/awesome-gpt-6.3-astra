@@ -5,6 +5,10 @@
 
 ## 2026-12-12
 
+- Added 181 works from a second collected list (579 in all), each over the bar and showing GPT‑6.3 Astra’s own result. 67 more are held back for review: their post shows another model’s work, a repost or no work.<br>
+  从第二份收集清单加入 181 个作品（共 579 个），都过了收录门槛、展示的是 GPT‑6.3 Astra 自己的结果。另有 67 条先不展示待复核：展示的是别的模型的作品、转发，或没有作品。
+- Agents can use the list: a skill (npx skills add flowith-ai/awesome-gpt-6.3-astra), data/cases.jsonl with one work per line, and llms.txt.<br>
+  Agent 也能用这份清单了：skill（npx skills add flowith-ai/awesome-gpt-6.3-astra）、每行一个作品的 data/cases.jsonl，以及 llms.txt。
 - Cards link Flowith only when Flowith has a matching project; the per-category defaults and per-resource links are gone.<br>
   只有 Flowith 上有对应作品的卡片才链过去；按分类兜底的链接和每份资源各自的链接都去掉了。
 - Added 46 resources: OpenAI’s docs and guides, style and prompt libraries, open-source code, tools, benchmarks and reviews.<br>

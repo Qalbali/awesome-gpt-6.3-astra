@@ -62,7 +62,8 @@ export function resourceUse(r, data) {
 export function excerpt(text, max) {
   const clean = String(text || '').replace(/https?:\/\/t\.co\/\S+/g, '').replace(/\s+/g, ' ').trim();
   if (clean.length <= max) return clean;
-  const cut = clean.slice(0, max - 1);
+  // Never end on half of an emoji: a lone surrogate is not valid text, and JSON readers such as jq reject it.
+  const cut = clean.slice(0, max - 1).replace(/[\uD800-\uDBFF]$/, '');
   const at = Math.max(cut.lastIndexOf(' '), cut.lastIndexOf('，'), cut.lastIndexOf('。'));
   return (at > max * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,.;:，。、]+$/, '') + '…';
 }

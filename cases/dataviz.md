@@ -5,7 +5,7 @@
 
 **2 projects**, sorted by engagement.
 
-<sub>at Dec 12, 08:58 UTC</sub>
+<sub>between Dec 12, 15:39 UTC and Dec 12, 15:40 UTC</sub>
 
 <table>
 <tr>
@@ -13,14 +13,14 @@
 <a href="https://x.com/AiBattle_/status/2131493531911090261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493148580835328/img/3hHjzoE2lk5MxDev.jpg" width="260" alt="GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire…"></a><br>
 <sub>“GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25…”</sub><br>
 <sub><b>How it was made</b>: author says: Ran at xHigh effort; Took 25 minutes</sub><br>
-<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 3.2K views · 79 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 3.5K views · 84 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/AiBattle_/status/2131493531911090261">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="260" alt="The next generation of GPT Astra has arrived, and Databricks customers can…"></a><br>
 <sub>“The next generation of GPT Astra has arrived, and Databricks customers can start using GPT-6.3 Astra today. GPT-6.3 Astra sets a new state of the art on…”</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
-<sub><a href="https://x.com/databricks">@databricks</a> · 3.5K views · 45 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/databricks">@databricks</a> · 3.7K views · 49 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/databricks/status/2131476511865590013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 </tr>

@@ -104,6 +104,10 @@ A category page lists the community works its cards link, most linked first. Eve
 
 Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra` and `utm_content=<id>` (or `category-<id>`, `resources-<category>`, `header`, `footer`), so we can tell which project brought whom. `check-links.mjs` fails on any flowith.io link without them.
 
+## For agents
+
+`node scripts/build.mjs` also writes `data/cases.jsonl` (one shown work per line, in page order, with only what the pages show), `data/resources.jsonl` and `llms.txt`. The skill in [`skills/gpt-6-3-astra-cases/`](skills/gpt-6-3-astra-cases/SKILL.md) reads `data/cases.jsonl` from GitHub (`npx skills add flowith-ai/awesome-gpt-6.3-astra`); when you change `agentCase` in `scripts/build.mjs`, change the field table in the skill too. [`AGENTS.md`](AGENTS.md) tells coding agents how to change the list.
+
 ## One data file, two places
 
 `data/projects.json` feeds this repo and Flowith's **Trending on X** board. The `id`, `title`, `hook`, `state`, `slug` and `alike` fields are the board's own fields. For maintainers:
@@ -173,6 +177,10 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 ### 怎么带回 Flowith
 
 卡片只在 Flowith 上有对应作品时才链过去，点进去不会是不相干的东西：我们自己的复刻或社区里已有的这件作品写「在 Flowith 做同款」；社区里配好的相近作品（`flowith.alike`，包括「X 上正火」板块配的，`refresh.mjs` 会同步过来，下榜后也还在）写「在 Flowith 做个类似的」；都没有就不放 Flowith 链接。不按分类兜底，也不链板块卡片（板块卡片只链回 X，换榜后就没了）。分类页列出本类卡片链到的社区作品。链接只指向公开的社区页和 Flowith 真有的页面（Flowith 会把 `/models` 这类不存在的地址送回首页）。所有 flowith.io 链接都带 `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra`，外加 `utm_content=<id>`（或 `category-<分类>`、`resources-<分类>`、`header`、`footer`）。
+
+### 给 Agent 用
+
+`node scripts/build.mjs` 同时生成 `data/cases.jsonl`（每行一个展示中的作品，顺序和页面一致，只放页面上有的内容）、`data/resources.jsonl` 和 `llms.txt`。[`skills/gpt-6-3-astra-cases/`](skills/gpt-6-3-astra-cases/SKILL.md) 里的 skill 从 GitHub 读 `data/cases.jsonl`（`npx skills add flowith-ai/awesome-gpt-6.3-astra`）；改了 `scripts/build.mjs` 里的 `agentCase`，skill 里的字段表也要一起改。[`AGENTS.md`](AGENTS.md) 告诉编程 Agent 怎么改这份清单。
 
 ### 和板块共用一份数据
 
