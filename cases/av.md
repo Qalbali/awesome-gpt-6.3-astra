@@ -5,7 +5,7 @@
 
 **112 projects**, sorted by engagement. Make one on Flowith: [Clean Talking-Head Cut with Subtitles](https://flowith.io/community/talking-head-cut?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av)
 
-<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · Posts dated before Dec 11, 19:11 UTC went up before the public release.</sub>
+<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <table>
 <tr>
@@ -64,6 +64,7 @@
 <a href="https://x.com/0chob/status/2130723847787712981"><img src="https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg" width="260" alt="ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt…"></a><br>
 <sub>“ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt: a red supercar driving home on christmas night. three.js, 20 seconds not even…”</sub><br>
 <sub>Three.js · vs Opus 5.6</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/0chob">@0chob</a> · 384K views · 831 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/0chob/status/2130723847787712981">Post</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0chob-712981"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -222,6 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Stargridcompass/status/2131456782820381043"><img src="https://pbs.twimg.com/amplify_video_thumb/2131456751916515328/img/6HGIqEKkl4LSNV3y.jpg" width="260" alt="GPT-6.3 Astra 开最贵的 Persistent 模式， Thinking 了5 秒后，额度用尽！ChatGPT WTF!!!😭😭😱"></a><br>
 <sub>“GPT-6.3 Astra 开最贵的 Persistent 模式， Thinking 了5 秒后，额度用尽！ChatGPT WTF!!!😭😭😱”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 144K views · 284 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Stargridcompass/status/2131456782820381043">Post</a> · <a href="https://video.twimg.com/amplify_video/2131456751916515328/vid/avc1/1920x1080/wTC5ble0s5VXZ8_a.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=stargridcompass-381043"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -237,6 +239,7 @@
 <a href="https://x.com/Smlay_ero/status/2130588809150840975"><img src="https://pbs.twimg.com/amplify_video_thumb/2130562534877106176/img/P-RposZVyuM9GIR5.jpg" width="260" alt="I still think 6.3 Astra &gt; Opus 5.6 &gt; Krypton &gt; Sonnet 5.6 This video was made…"></a><br>
 <sub>“I still think 6.3 Astra &gt; Opus 5.6 &gt; Krypton &gt; Sonnet 5.6 This video was made with 6.3 Astra”</sub><br>
 <sub>vs Opus 5.6, Sonnet 5.6, Krypton</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Smlay_ero">@Smlay_ero</a> · 24.5K views · 438 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/Smlay_ero/status/2130588809150840975">Post</a> · <a href="https://video.twimg.com/amplify_video/2130562534877106176/vid/avc1/3840x2160/sySz5K3yZYCabl7J.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=smlay-ero-840975"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -258,6 +261,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/daniel_mac8/status/2131466932339548266"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466642785771520/img/8ARiNECqNgnE_45R.jpg" width="260" alt="GPT-6.3 Astra generated everything you see and hear in this video."></a><br>
 <sub>“GPT-6.3 Astra generated everything you see and hear in this video.”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/daniel_mac8">@daniel_mac8</a> · 21K views · 353 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/daniel_mac8/status/2131466932339548266">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466642785771520/vid/avc1/1920x1080/LcmK5wkL1rOTbQAy.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=daniel-mac8-548266"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -265,6 +269,7 @@
 <a href="https://x.com/leaf_sanren/status/2129569045469077869"><img src="https://pbs.twimg.com/amplify_video_thumb/2129561412754399232/img/EGLJTfqs-Vk7ClOb.jpg" width="260" alt="😮我靠！！GPT 6.3 Astra 视频能力恐怖如斯！！！上一个让我觉得惊艳的还是Gemini 4 Neon！！👍👍 我啥也没干…"></a><br>
 <sub>“😮我靠！！GPT 6.3 Astra 视频能力恐怖如斯！！！上一个让我觉得惊艳的还是Gemini 4 Neon！！👍👍 我啥也没干，就是把刷到的这个dy视频给了，然后就给我复刻出来了，而且还tmd带点二创，还不是纯抄袭啊🤣！！后来我扒了运行过程，其实它就是下面5步： 第一，从抖音下载视频。使用抖音官方…”</sub><br>
 <sub>vs Gemini 4</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/leaf_sanren">@leaf_sanren</a> · 52.8K views · 243 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/leaf_sanren/status/2129569045469077869">Post</a> · <a href="https://video.twimg.com/amplify_video/2129561412754399232/vid/avc1/1280x1440/vwba8w1Pa-TkLVa-.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/zahT3/china">Code</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=leaf-sanren-077869"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -384,6 +389,7 @@
 <a href="https://x.com/HarshithLucky3/status/2129489313620697164"><img src="https://pbs.twimg.com/media/HUq7ZHSXAAAINYP.jpg" width="260" alt="Holy shit 🤯🤯 GPT 6.3 Astra just one shotted this entire trailer in a single…"></a><br>
 <sub>“Holy shit 🤯🤯 GPT 6.3 Astra just one shotted this entire trailer in a single HTML file took 12 seconds and zero edits”</sub><br>
 <sub>Author says: Made in one go</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 11.1K views · 179 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2129489313620697164">Post</a> · <a href="https://video.twimg.com/amplify_video/2110704990339678208/vid/avc1/3840x2160/TqkAvLHoVjek1No6.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=harshithlucky3-697164"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -397,6 +403,7 @@
 <a href="https://x.com/N1njaCodex/status/2131343973155582452"><img src="https://pbs.twimg.com/amplify_video_thumb/2131343742745391104/img/DEDX2LnDhiuIML4S.jpg" width="260" alt="What happens when you give GPT-6.3 Astra a rally truck?"></a><br>
 <sub>“What happens when you give GPT-6.3 Astra a rally truck? I made the truck in Tripo and built a desert rally game with Astra GPT-6.3 Astra + Tripo - 25 minutes…”</sub><br>
 <sub>Tripo</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 8K views · 147 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2131343973155582452">Post</a> · <a href="https://video.twimg.com/amplify_video/2131343742745391104/vid/avc1/2560x1440/Yr_6awOwyWmZtiSB.mp4">▶ Watch (MP4)</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;utm_source=impact&amp;utm_medium=affiliate&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">Demo</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=n1njacodex-582452"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -411,6 +418,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/FiniYang/status/2129293127714324836"><img src="https://pbs.twimg.com/amplify_video_thumb/2129292702558699521/img/Il57qVeiU0esjeng.jpg" width="260" alt="🔥 GPT 6.3 Astra 灰度测试，我是真看呆了 🤯 《星际穿越》卡冈图雅黑洞 + 库珀空间站 本来觉得能拼个大概就不错了…"></a><br>
 <sub>“🔥 GPT 6.3 Astra 灰度测试，我是真看呆了 🤯 《星际穿越》卡冈图雅黑洞 + 库珀空间站 本来觉得能拼个大概就不错了，结果视频点开、管风琴一响的那一下直接起鸡皮疙瘩”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/FiniYang">@FiniYang</a> · 42.7K views · 84 likes · Dec 5</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129293127714324836">Post</a> · <a href="https://video.twimg.com/amplify_video/2129292702558699521/vid/avc1/1920x1080/k3JgkUf4N1RK0Irx.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=finiyang-324836"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -457,6 +465,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131466829172461818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466551027277824/img/bMJ4hkAc__sTBJsk.jpg" width="260" alt="launch video of gpt 6.3 astra omg, i am just shocked."></a><br>
 <sub>“launch video of gpt 6.3 astra omg, i am just shocked. there is so much in this video and everything was made by new astra like what.... openai is so back”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · 4.3K views · 122 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/notjazii/status/2131466829172461818">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466551027277824/vid/avc1/1920x1080/OwTNM5xbgHTp8ySk.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=notjazii-461818"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -533,6 +542,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Maxq5xs/status/2129846283603186062"><img src="https://pbs.twimg.com/amplify_video_thumb/2129843276383764480/img/9k-JlGOfbZD5qHEZ.jpg" width="260" alt="GPT-6.3 Astra 生成的瓶中世界 其实给的提示词东西很少 没想到能达到这个效果 不说了，GPT6.3Astra 夯"></a><br>
 <sub>“GPT-6.3 Astra 生成的瓶中世界 其实给的提示词东西很少 没想到能达到这个效果 不说了，GPT6.3Astra 夯”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 5.1K views · 63 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2129846283603186062">Post</a> · <a href="https://video.twimg.com/amplify_video/2129843276383764480/vid/avc1/1920x948/rF3NTfjYdGKMgV6J.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=maxq5xs-186062"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -554,6 +564,7 @@
 <a href="https://x.com/RezAIT00/status/2130722356494496197"><img src="https://pbs.twimg.com/amplify_video_thumb/2130721760689496064/img/3JzY6V77kFmfoHfI.jpg" width="260" alt="This is Sonnet 5.6 (routed Sonnet 5.5) it coded this entire 40s film and…"></a><br>
 <sub>“This is Sonnet 5.6 (routed Sonnet 5.5) it coded this entire 40s film and soundtrack in one HTML file off a single prompt. 4 hours, zero follow-ups. Named: The…”</sub><br>
 <sub>vs Sonnet 5.6</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 4.3K views · 77 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2130722356494496197">Post</a> · <a href="https://video.twimg.com/amplify_video/2130721760689496064/vid/avc1/1080x1350/lAWjq0GhkwiIVzaS.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/the-clockmaker">Code</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rezait00-496197"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -591,6 +602,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/0xRhinoX/status/2131109805443920130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109650460258304/img/6kyy2fqa9vJoxa--.jpg" width="260" alt="I didn't expect ChatGPT-6.3 Astra to get this f*cking close to Seedance 2.5…"></a><br>
 <sub>“I didn't expect ChatGPT-6.3 Astra to get this f*cking close to Seedance 2.5 same prompt: a steam train through a snowy village on christmas night, ending on…”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 9.5K views · 64 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2131109805443920130">Post</a> · <a href="https://video.twimg.com/amplify_video/2131109650460258304/vid/avc1/1080x1216/0YELGTzF9GVZputV.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0xrhinox-920130"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -696,6 +708,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2129377477391003979"><img src="https://pbs.twimg.com/amplify_video_thumb/2129377281739235328/img/H8dI-tBsvsy5Dipc.jpg" width="260" alt="GPT-6.3 Astra（灰测） 用纯代码生成初音未来《余响》动画 MV。。。。"></a><br>
 <sub>“GPT-6.3 Astra（灰测） 用纯代码生成初音未来《余响》动画 MV。。。。 大家觉得效果如何，以后能不能直出动漫主题 MV 了？ 看着审美是不错，但这头摇的有点癫了。。。”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/leo114119">@leo114119</a> · 5.3K views · 39 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/leo114119/status/2129377477391003979">Post</a> · <a href="https://video.twimg.com/amplify_video/2129377281739235328/vid/avc1/1920x1080/BKE8F4U2B0ttfSfa.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=leo114119-003979"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -703,6 +716,7 @@
 <a href="https://x.com/hsprafrique/status/2130972836621963765"><img src="https://pbs.twimg.com/amplify_video_thumb/2130299822414385153/img/rZc5CERUaG2DBB1U.jpg" width="260" alt="OH MY F*CKING LORD This was one shotted using Opus 5.6 in little over 10mins…"></a><br>
 <sub>“OH MY F*CKING LORD This was one shotted using Opus 5.6 in little over 10mins GPT 6.3 ASTRA has real good competition already”</sub><br>
 <sub>vs Opus 5.6 · Author says: Made in one go</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/hsprafrique">@hsprafrique</a> · 1.6K views · 37 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/hsprafrique/status/2130972836621963765">Post</a> · <a href="https://video.twimg.com/amplify_video/2130299822414385153/vid/avc1/1920x1080/RMv1ayYmi_4qs2KY.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hsprafrique-963765"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -752,6 +766,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/exploraX_/status/2130610573687570800"><img src="https://pbs.twimg.com/amplify_video_thumb/2130609643218980864/img/KsR105sPYJ5Kkoyw.jpg" width="260" alt="GPT-6.3 (Astra) is getting routed, so i tested it with a single prompt."></a><br>
 <sub>“GPT-6.3 (Astra) is getting routed, so i tested it with a single prompt. zero external assets. the entire video was built from code. OpenAI has really outdone…”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/exploraX_">@exploraX_</a> · 4.2K views · 43 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/exploraX_/status/2130610573687570800">Post</a> · <a href="https://video.twimg.com/amplify_video/2130609643218980864/vid/avc1/1920x1080/taCr3HD-ZLd8Eaa4.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=explorax-570800"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -801,6 +816,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/qingzhoucloud/status/2129497321633456613"><img src="https://pbs.twimg.com/amplify_video_thumb/2129490891031351296/img/5efTqBDtGSp5lL2B.jpg" width="260" alt="GPT-6.3 Astra 雨夜便利店预览视频。"></a><br>
 <sub>“GPT-6.3 Astra 雨夜便利店预览视频。 预览视频就能看出它这个细节做的非常好， 无论是色彩、光影，店内细节都非常不错了”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 2.4K views · 25 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/qingzhoucloud/status/2129497321633456613">Post</a> · <a href="https://video.twimg.com/amplify_video/2129490891031351296/vid/avc1/1200x800/aG7S8VL0z34NuPAx.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=qingzhoucloud-456613"><b>Make one on Flowith</b></a></sub>
 </td>

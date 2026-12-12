@@ -102,6 +102,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt."></a><br>
 <b><a href="https://x.com/Lumesssss/status/2130421958408044773">“Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt.”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 2.9M views · 501 likes · Dec 8</sub><br>
 <sub><a href="https://x.com/Lumesssss/status/2130421958408044773">Post</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=lumesssss-044773"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -122,6 +123,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2131464827134759407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg" width="260" alt="what the FUCK, GPT 6.3 Astra made this"></a><br>
 <b><a href="https://x.com/LexnLin/status/2131464827134759407">“what the FUCK, GPT 6.3 Astra made this”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · 195K views · 2.8K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/LexnLin/status/2131464827134759407">Post</a> · <a href="https://video.twimg.com/amplify_video/2131464699619250176/vid/avc1/1920x1080/0u6Q3yeJCgDPxpnh.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=lexnlin-759407"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -154,6 +156,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="https://pbs.twimg.com/amplify_video_thumb/2129369366990872576/img/u9z17X6qN7q72HCV.jpg" width="260" alt="ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra…"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2129369655806713966">“ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra, 15 minutes…”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 523K views · 992 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">Post</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=n1njacodex-713966"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -162,6 +165,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/HHAJIMINB/status/2129348166936039480"><img src="https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg" width="260" alt="对不起Opus 5.6 ..."></a><br>
 <b><a href="https://x.com/HHAJIMINB/status/2129348166936039480">“对不起Opus 5.6 ...”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 532K views · 951 likes · Dec 5</sub><br>
 <sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">Post</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hhajiminb-039480"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -188,6 +192,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/0chob/status/2130723847787712981"><img src="https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg" width="260" alt="ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt…"></a><br>
 <b><a href="https://x.com/0chob/status/2130723847787712981">“ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt: a red…”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/0chob">@0chob</a> · 384K views · 831 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/0chob/status/2130723847787712981">Post</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0chob-712981"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -222,6 +227,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131374224128307200/img/fjBGLK7KnGXDUSdB.jpg" width="260" alt="GPT 6.3 Astra made PS5 3D model from scratch."></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">“GPT 6.3 Astra made PS5 3D model from scratch.”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · 66.1K views · 1.2K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131374224128307200/vid/avc1/3420x1974/44w7m9e1bZiHaUDj.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=jaydendavisnc-618921"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -268,6 +274,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/sjparthi93/status/2129932613246996714"><img src="https://pbs.twimg.com/amplify_video_thumb/2129932562391035905/img/vFfmvCuTnACoBzF8.jpg" width="260" alt="It's OpenAI vs Anthropic again I asked chatgpt astra 6.2 and claude Opus 5.5…"></a><br>
 <b><a href="https://x.com/sjparthi93/status/2129932613246996714">“It's OpenAI vs Anthropic again I asked chatgpt astra 6.2 and claude Opus 5.5 to create a…”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 139K views · 890 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/sjparthi93/status/2129932613246996714">Post</a> · <a href="https://video.twimg.com/amplify_video/2129932562391035905/vid/avc1/1440x1796/rfyZEXrgVdrFRAo2.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sjparthi93-996714"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -282,6 +289,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="260" alt="6.3 Astra 灰测和 Opus 5.6灰测 同一段提示词2个效果同时复刻&lt;&lt;天气之子&gt;&gt; 6.3Astra的效果说实话已经震惊到我了 ！！"></a><br>
 <b><a href="https://x.com/mylesBaiM/status/2129258230702583829">“6.3 Astra 灰测和 Opus 5.6灰测 同一段提示词2个效果同时复刻&lt;&lt;天气之子&gt;&gt; 6.3Astra的效果说实话已经震惊到我了 ！！”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 210K views · 586 likes · Dec 5</sub><br>
 <sub><a href="https://x.com/mylesBaiM/status/2129258230702583829">Post</a> · <a href="https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mylesbaim-583829"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -302,6 +310,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130941699446734966"><img src="https://pbs.twimg.com/amplify_video_thumb/2130939863222411265/img/3Yz3RWdNhBjM2QAK.jpg" width="260" alt="GPT 6.3 ASTRA IS A BEAST Built this entirely in Three.js in just an Hr This…"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130941699446734966">“GPT 6.3 ASTRA IS A BEAST Built this entirely in Three.js in just an Hr This model is…”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · 82K views · 747 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/Octoberry/status/2130941699446734966">Post</a> · <a href="https://video.twimg.com/amplify_video/2130939863222411265/vid/avc1/1920x1080/5qTH85hOZUorMpdz.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=octoberry-734966"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -348,6 +357,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/sjparthi93/status/2129602056902353148"><img src="https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg" width="260" alt="ChatGPT-6.3 Astra just f*cking beat Opus 5.6."></a><br>
 <b><a href="https://x.com/sjparthi93/status/2129602056902353148">“ChatGPT-6.3 Astra just f*cking beat Opus 5.6.”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 128K views · 642 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/sjparthi93/status/2129602056902353148">Post</a> · <a href="https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sjparthi93-353148"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -388,6 +398,7 @@ Every card shows the post's own cover and links the original post, the MP4, the 
 <td width="33%" valign="top">
 <a href="https://x.com/Bhavani_00007/status/2131466738634252528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465892349558784/img/4cdYrKXavemHFjPC.jpg" width="260" alt="Holy shit! GPT-6.3 Astra made this scene in Blender."></a><br>
 <b><a href="https://x.com/Bhavani_00007/status/2131466738634252528">“Holy shit! GPT-6.3 Astra made this scene in Blender.”</a></b><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 41.4K views · 670 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Bhavani_00007/status/2131466738634252528">Post</a> · <a href="https://video.twimg.com/amplify_video/2131465892349558784/vid/avc1/1920x1080/3mgHaGXQ9dW_kn0W.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=bhavani-00007-252528"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -440,7 +451,7 @@ Every project, sorted the same way, is on its category page below.
 | 🧪 [Education &amp; science simulations](cases/education.md) | 1 | [Interactive Science Lab](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
 | ✨ [More standouts](cases/more.md) | 37 | [Flowith community](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
 
-> **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)); its API name is `gpt-6.3-astra`. Some posts here went up before that; their dates show it. Flowith's Codex runs GPT-6.2 Astra for now (checked Dec 12, 01:57 UTC); “Make one on Flowith” runs on it until 6.3 arrives.
+> **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)); its API name is `gpt-6.3-astra`. Posts from the testing days before that are marked “Early access”. Flowith's Codex runs GPT-6.2 Astra for now (checked Dec 12, 01:57 UTC); “Make one on Flowith” runs on it until 6.3 arrives.
 
 <a id="remakes"></a>
 ## 🛠 Our remakes
@@ -454,7 +465,7 @@ We remake the best of these on Flowith and publish each one in full: the prompt,
 2. There is something to see: a video, a playable link or a repository.
 3. The author is credited and the original post is linked. Covers and videos are shown from X's own addresses; no one's video or picture is copied into this repo.
 4. Numbers are X's, with the time we read them. On the entries we annotated, what the author says about their own work is marked as their claim, and we say when the author works at OpenAI or had the model before launch.
-5. New entries are posted on or after the release (Dec 11, 19:11 UTC) and have at least 50,000 views or 1,000 likes. Entries from the 12-12 collection that miss either rule are kept and flagged in `data/projects.json`.
+5. At least 1,000 views or 50 likes on X. Posts from the testing days before the release (Dec 11, 19:11 UTC) are kept and marked “Early access”.
 
 These rules are checked in `scripts/lint.mjs`.
 
@@ -472,4 +483,4 @@ Suggest a project with the **Suggest a project** issue form, or edit `data/proje
 
 ---
 
-The list text is CC0. Every work belongs to its author; follow the links to see it where they posted it. Maintained by [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer).
+CC0 covers the list text and scripts in this repo. The works, posts, covers and videos belong to their authors: they are shown from X and are not part of this repo or its license. Maintained by [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer).

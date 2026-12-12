@@ -102,6 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt."></a><br>
 <b><a href="https://x.com/Lumesssss/status/2130421958408044773">「Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt.」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 290 万播放 · 501 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/Lumesssss/status/2130421958408044773">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=lumesssss-044773"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -122,6 +123,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2131464827134759407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg" width="260" alt="what the FUCK, GPT 6.3 Astra made this"></a><br>
 <b><a href="https://x.com/LexnLin/status/2131464827134759407">「what the FUCK, GPT 6.3 Astra made this」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · 19.5 万播放 · 2,824 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/LexnLin/status/2131464827134759407">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131464699619250176/vid/avc1/1920x1080/0u6Q3yeJCgDPxpnh.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=lexnlin-759407"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -154,6 +156,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="https://pbs.twimg.com/amplify_video_thumb/2129369366990872576/img/u9z17X6qN7q72HCV.jpg" width="260" alt="ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra…"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2129369655806713966">「ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra, 15 minutes…」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 52.3 万播放 · 992 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=n1njacodex-713966"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -162,6 +165,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/HHAJIMINB/status/2129348166936039480"><img src="https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg" width="260" alt="对不起Opus 5.6 ..."></a><br>
 <b><a href="https://x.com/HHAJIMINB/status/2129348166936039480">「对不起Opus 5.6 ...」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 53.2 万播放 · 951 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hhajiminb-039480"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -188,6 +192,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/0chob/status/2130723847787712981"><img src="https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg" width="260" alt="ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt…"></a><br>
 <b><a href="https://x.com/0chob/status/2130723847787712981">「ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt: a red…」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/0chob">@0chob</a> · 38.4 万播放 · 831 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0chob/status/2130723847787712981">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0chob-712981"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -222,6 +227,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131374224128307200/img/fjBGLK7KnGXDUSdB.jpg" width="260" alt="GPT 6.3 Astra made PS5 3D model from scratch."></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">「GPT 6.3 Astra made PS5 3D model from scratch.」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · 6.6 万播放 · 1,234 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131374224128307200/vid/avc1/3420x1974/44w7m9e1bZiHaUDj.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=jaydendavisnc-618921"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -268,6 +274,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/sjparthi93/status/2129932613246996714"><img src="https://pbs.twimg.com/amplify_video_thumb/2129932562391035905/img/vFfmvCuTnACoBzF8.jpg" width="260" alt="It's OpenAI vs Anthropic again I asked chatgpt astra 6.2 and claude Opus 5.5…"></a><br>
 <b><a href="https://x.com/sjparthi93/status/2129932613246996714">「It's OpenAI vs Anthropic again I asked chatgpt astra 6.2 and claude Opus 5.5 to create a…」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 13.9 万播放 · 890 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/sjparthi93/status/2129932613246996714">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129932562391035905/vid/avc1/1440x1796/rfyZEXrgVdrFRAo2.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sjparthi93-996714"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -282,6 +289,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="260" alt="6.3 Astra 灰测和 Opus 5.6灰测 同一段提示词2个效果同时复刻&lt;&lt;天气之子&gt;&gt; 6.3Astra的效果说实话已经震惊到我了 ！！"></a><br>
 <b><a href="https://x.com/mylesBaiM/status/2129258230702583829">「6.3 Astra 灰测和 Opus 5.6灰测 同一段提示词2个效果同时复刻&lt;&lt;天气之子&gt;&gt; 6.3Astra的效果说实话已经震惊到我了 ！！」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 21 万播放 · 586 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/mylesBaiM/status/2129258230702583829">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mylesbaim-583829"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -302,6 +310,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130941699446734966"><img src="https://pbs.twimg.com/amplify_video_thumb/2130939863222411265/img/3Yz3RWdNhBjM2QAK.jpg" width="260" alt="GPT 6.3 ASTRA IS A BEAST Built this entirely in Three.js in just an Hr This…"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130941699446734966">「GPT 6.3 ASTRA IS A BEAST Built this entirely in Three.js in just an Hr This model is…」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · 8.2 万播放 · 747 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/Octoberry/status/2130941699446734966">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130939863222411265/vid/avc1/1920x1080/5qTH85hOZUorMpdz.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=octoberry-734966"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -348,6 +357,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/sjparthi93/status/2129602056902353148"><img src="https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg" width="260" alt="ChatGPT-6.3 Astra just f*cking beat Opus 5.6."></a><br>
 <b><a href="https://x.com/sjparthi93/status/2129602056902353148">「ChatGPT-6.3 Astra just f*cking beat Opus 5.6.」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 12.8 万播放 · 642 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/sjparthi93/status/2129602056902353148">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sjparthi93-353148"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -388,6 +398,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Bhavani_00007/status/2131466738634252528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465892349558784/img/4cdYrKXavemHFjPC.jpg" width="260" alt="Holy shit! GPT-6.3 Astra made this scene in Blender."></a><br>
 <b><a href="https://x.com/Bhavani_00007/status/2131466738634252528">「Holy shit! GPT-6.3 Astra made this scene in Blender.」</a></b><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 4.1 万播放 · 670 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Bhavani_00007/status/2131466738634252528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131465892349558784/vid/avc1/1920x1080/3mgHaGXQ9dW_kn0W.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=bhavani-00007-252528"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -440,7 +451,7 @@
 | 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 1 | [互动原理实验室](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
 | ✨ [其他惊艳案例](cases/more.zh-CN.md) | 37 | [Flowith 社区](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
 
-> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。有些帖子发在这之前，看日期就知道。Flowith 的 Codex 目前还是 GPT-6.2 Astra（北京时间 12 月 12 日 09:57 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。
+> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。发布前测试期间发的帖子标了「发布前的测试帖」。Flowith 的 Codex 目前还是 GPT-6.2 Astra（北京时间 12 月 12 日 09:57 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。
 
 <a id="remakes"></a>
 ## 🛠 我们的复刻
@@ -454,7 +465,7 @@
 2. 有东西可看：视频、能玩的链接或代码仓库。
 3. 写明作者、附原帖链接。封面和视频直接用 X 自己的地址显示，不把任何人的视频或图片拷进仓库。
 4. 数据用 X 的数，写明查的时间。我们标注过的条目里，作者自己说的数字标成「作者自述」；作者在 OpenAI 工作或发布前就拿到模型的，也会写明。
-5. 新收录的要发在模型发布之后（北京时间 12 月 12 日 03:11），并且至少 5 万播放或 1,000 赞。12-12 整理进来的条目里不满足这两条的先保留，在 `data/projects.json` 里打了标记。
+5. X 上至少 1,000 播放或 50 赞。正式发布（北京时间 12 月 12 日 03:11）前测试期间发的帖子也收，标「发布前的测试帖」。
 
 这些标准写在 `scripts/lint.mjs` 里，自动检查。
 
@@ -472,4 +483,4 @@
 
 ---
 
-清单文字以 CC0 发布。每件作品归原作者所有，请点链接去原帖看。由 [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer) 维护。
+本仓库的清单文字和脚本以 CC0 发布。作品、帖子、封面和视频归原作者所有，直接从 X 显示，不属于本仓库，也不在这个许可证范围内。由 [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer) 维护。

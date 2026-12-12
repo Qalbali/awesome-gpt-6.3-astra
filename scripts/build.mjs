@@ -2,11 +2,11 @@
 //   node scripts/build.mjs            write README.md, README.zh-CN.md and cases/<category>[.zh-CN].md
 //   node scripts/build.mjs --check    fail if any of them is out of date
 //   node scripts/build.mjs --batch [--ids a,b] [--out file.json]
-//       print (or write) a batch for x-trend-hourly/tools/trends.py: the projects marked board.export
+//       print (or write) a batch for the Trending on X board's tool: the projects marked board.export
 //       (or the ids given), newest post first, in the same shape the "Trending on X" board takes.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, loadData, flowithLinks, flowithUrl, excerpt } from './lib.mjs';
+import { ROOT, BAR, loadData, flowithLinks, flowithUrl, excerpt } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
@@ -56,24 +56,25 @@ const L = {
     makeOne: 'Make one on Flowith', add: 'Add a project',
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
     asOf: (a, b) => (a === b ? `at ${a}` : `between ${a} and ${b}`),
-    model: (r, f) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Some posts here went up before that; their dates show it. ${f.has63 ? `It is in Flowith's Codex (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}); “Make one on Flowith” runs on it until 6.3 arrives.`}`,
+    model: (r, f) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${f.has63 ? `It is in Flowith's Codex (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}); “Make one on Flowith” runs on it until 6.3 arrives.`}`,
     categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is on its category page below.',
     catCols: ['Category', 'Projects', 'Make one on Flowith'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
     views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: 'Make one on Flowith', home: 'Flowith community',
     back: '← All categories', catIntro: (n, make) => `**${n} projects**, sorted by engagement. Make one on Flowith: ${make}`,
     tools: (l) => l.join(', '), vs: (l) => `vs ${l.join(', ')}`, says: (l) => `Author says: ${l.join('; ')}`,
-    preNote: (r) => `Posts dated before ${L.en.time(r.at)} went up before the public release.`,
+    preNote: (r) => `“Early access” marks posts from before the release (${L.en.time(r.at)}).`,
+    early: 'Early access, posted before launch',
     remakesText: 'We remake the best of these on Flowith and publish each one in full: the prompt, the code and the finished film. None is finished yet.',
     rulesList: (r) => [
       'The post, or the author\'s own reply, says GPT‑6.3 Astra made it. GPT‑6, 6.1, 6.2 or an unnamed model do not count.',
       'There is something to see: a video, a playable link or a repository.',
       'The author is credited and the original post is linked. Covers and videos are shown from X\'s own addresses; no one\'s video or picture is copied into this repo.',
       'Numbers are X\'s, with the time we read them. On the entries we annotated, what the author says about their own work is marked as their claim, and we say when the author works at OpenAI or had the model before launch.',
-      `New entries are posted on or after the release (${L.en.time(r.at)}) and have at least 50,000 views or 1,000 likes. Entries from the 12-12 collection that miss either rule are kept and flagged in \`data/projects.json\`.`,
+      `At least ${BAR.views.toLocaleString('en-US')} views or ${BAR.likes} likes on X. Posts from the testing days before the release (${L.en.time(r.at)}) are kept and marked “Early access”.`,
     ],
     rulesCode: 'These rules are checked in `scripts/lint.mjs`.',
     contributeText: 'Suggest a project with the **Suggest a project** issue form, or edit `data/projects.json` and open a pull request; `node scripts/build.mjs` rebuilds every page. Are you an author who wants your post out of this list? Use the **Take my post down** form, or email support@flowith.cc. See [CONTRIBUTING.md](CONTRIBUTING.md).',
-    more: 'More from Flowith', footer: 'The list text is CC0. Every work belongs to its author; follow the links to see it where they posted it. Maintained by [Flowith](FLOWITH).',
+    more: 'More from Flowith', footer: 'CC0 covers the list text and scripts in this repo. The works, posts, covers and videos belong to their authors: they are shown from X and are not part of this repo or its license. Maintained by [Flowith](FLOWITH).',
   },
   zh: {
     suffix: '.zh-CN', other: (f) => `[English](${f.replace('.zh-CN.md', '.md')})`,
@@ -92,24 +93,25 @@ const L = {
     makeOne: '在 Flowith 做一个', add: '投稿',
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
     asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
-    model: (r, f) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。有些帖子发在这之前，看日期就知道。${f.has63 ? `Flowith 的 Codex 已经可以用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。`}`,
+    model: (r, f) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${f.has63 ? `Flowith 的 Codex 已经可以用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。`}`,
     categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在下面各分类页里。',
     catCols: ['分类', '条数', '在 Flowith 做一个'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
     views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: '在 Flowith 做一个', home: 'Flowith 社区',
     back: '← 全部分类', catIntro: (n, make) => `**共 ${n} 条**，按互动热度排序。在 Flowith 做一个：${make}`,
     tools: (l) => `用 ${l.join('、')}`, vs: (l) => `对比 ${l.join('、')}`, says: (l) => `作者自述：${l.join('；')}`,
-    preNote: (r) => `日期早于${L.zh.time(r.at)} 的帖子发在正式发布之前。`,
+    preNote: (r) => `标「发布前的测试帖」的发在正式发布（${L.zh.time(r.at)}）之前。`,
+    early: '发布前的测试帖',
     remakesText: '我们挑其中最好的在 Flowith 上复刻，每一个都完整开源：提示词、代码和成片。目前还没有做完的。',
     rulesList: (r) => [
       '原帖或作者自己的回复里说了是 GPT‑6.3 Astra 做的。GPT‑6、6.1、6.2 或没说模型的都不算。',
       '有东西可看：视频、能玩的链接或代码仓库。',
       '写明作者、附原帖链接。封面和视频直接用 X 自己的地址显示，不把任何人的视频或图片拷进仓库。',
       '数据用 X 的数，写明查的时间。我们标注过的条目里，作者自己说的数字标成「作者自述」；作者在 OpenAI 工作或发布前就拿到模型的，也会写明。',
-      `新收录的要发在模型发布之后（${L.zh.time(r.at)}），并且至少 5 万播放或 1,000 赞。12-12 整理进来的条目里不满足这两条的先保留，在 \`data/projects.json\` 里打了标记。`,
+      `X 上至少 ${BAR.views.toLocaleString('en-US')} 播放或 ${BAR.likes} 赞。正式发布（${L.zh.time(r.at)}）前测试期间发的帖子也收，标「发布前的测试帖」。`,
     ],
     rulesCode: '这些标准写在 `scripts/lint.mjs` 里，自动检查。',
     contributeText: '用 **Suggest a project** 表单开一个 issue，或者改 `data/projects.json` 后提 PR；`node scripts/build.mjs` 会重新生成所有页面。如果你是作者、不想被收录，用 **Take my post down** 表单，或发邮件到 support@flowith.cc。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。',
-    more: 'Flowith 的其他开源项目', footer: '清单文字以 CC0 发布。每件作品归原作者所有，请点链接去原帖看。由 [Flowith](FLOWITH) 维护。',
+    more: 'Flowith 的其他开源项目', footer: '本仓库的清单文字和脚本以 CC0 发布。作品、帖子、封面和视频归原作者所有，直接从 X 显示，不属于本仓库，也不在这个许可证范围内。由 [Flowith](FLOWITH) 维护。',
   },
 };
 
@@ -144,6 +146,7 @@ function card(p, lang, { full }) {
     if (p.authorSays?.length) facts.push(t.says(p.authorSays.map((c) => pick(c, lang))));
     if (facts.length) out.push(`<sub>${esc(facts.join(' · '))}</sub><br>`);
   }
+  if (Date.parse(p.x.posted) < Date.parse(data.release.at)) out.push(`<sub><code>${t.early}</code></sub><br>`);
   const stats = [t.unit(t.num(p.stats.views), t.views), t.unit(t.num(p.stats.likes), t.likes), t.day(p.x.posted)];
   out.push(`<sub><a href="https://x.com/${esc(p.x.handle.slice(1))}">${esc(p.x.handle)}</a> · ${stats.join(' · ')}</sub><br>`);
   const links = [`<a href="${esc(p.x.url)}">${t.post}</a>`];

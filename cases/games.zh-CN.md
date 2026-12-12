@@ -5,7 +5,7 @@
 
 **共 36 条**，按互动热度排序。在 Flowith 做一个：[一张图，一个 IP：Nano Banana 3 角色全家桶](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games)
 
-<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 日期早于北京时间 12 月 12 日 03:11 的帖子发在正式发布之前。</sub>
+<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -129,6 +129,7 @@
 <a href="https://x.com/VraserX/status/2131466276329455851"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg" width="260" alt="I was an early tester of GPT-6.3 Astra."></a><br>
 <sub>「I was an early tester of GPT-6.3 Astra. I honestly didn’t expect to come out of it with a game I love playing this much. GPT-6.3 Astra is extremely…」</sub><br>
 <sub>用 Codex</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/VraserX">@VraserX</a> · 1.3 万播放 · 154 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/VraserX/status/2131466276329455851">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131466002604933120/vid/avc1/2560x1440/yQka3iuXaqmVie4D.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=vraserx-455851"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -163,6 +164,7 @@
 <a href="https://x.com/vib3coded/status/2130774108917150079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130773935562149888/img/SVi0jEkjaOkvL2xZ.jpg" width="260" alt="ChatGPT-6.3 Astra + Tripo = pure rally chaos I built a winter rally game…"></a><br>
 <sub>「ChatGPT-6.3 Astra + Tripo = pure rally chaos I built a winter rally game GPT-6.3 Astra (XHigh) + Tripo - 33 minutes and $18.86 OpenAI, isn’t it time to show…」</sub><br>
 <sub>用 Tripo</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2,790 播放 · 80 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2130774108917150079">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130773935562149888/vid/avc1/2560x1440/mfJjKGbE_T9yx4Cn.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=vib3coded-150079"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -193,6 +195,7 @@
 <a href="https://x.com/N1njaCodex/status/2130261947807588796"><img src="https://pbs.twimg.com/amplify_video_thumb/2130261287430995969/img/Mj6yHSbCNGy3TEQ3.jpg" width="260" alt="GPT-6.3 + Tripo - this combo is insane I built a gravel rally game with Astra…"></a><br>
 <sub>「GPT-6.3 + Tripo - this combo is insane I built a gravel rally game with Astra and added a 3D car from Tripo ChatGPT-6.3 Astra (XHigh) + Tripo - 32 minutes and…」</sub><br>
 <sub>用 Tripo</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,700 播放 · 57 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130261947807588796">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130261287430995969/vid/avc1/2560x1440/rej9wXqDy8UoMAfs.mp4">▶ 看视频 (MP4)</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;utm_source=impact&amp;utm_medium=affiliate&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">演示</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=n1njacodex-588796"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -214,6 +217,7 @@
 <a href="https://x.com/shmopixbzn/status/2129524252688748721"><img src="https://pbs.twimg.com/amplify_video_thumb/2129524188079599618/img/_QkMAEiTWaXEcN4k.jpg" width="260" alt="One of these games cost $23.73."></a><br>
 <sub>「One of these games cost $23.73. The other cost $4.41 Same idea: a freeride ski game with a 5-rider cup, kickers, spins and flips, all in Three.js Top…」</sub><br>
 <sub>用 Three.js · 对比 MiniMax M4</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,256 播放 · 53 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2129524252688748721">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129524188079599618/vid/avc1/1080x1412/ZCagk8mdSgf60fCz.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=shmopixbzn-748721"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -242,6 +246,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Maxq5xs/status/2129594724462022978"><img src="https://pbs.twimg.com/amplify_video_thumb/2129594598171512832/img/CCB5GeIiavXJC_4C.jpg" width="260" alt="GPT-6.3 Astra 生成小游戏 《越轨》，提示词放下面👇"></a><br>
 <sub>「GPT-6.3 Astra 生成小游戏 《越轨》，提示词放下面👇」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2,312 播放 · 35 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2129594724462022978">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129594598171512832/vid/avc1/1920x948/80jTtu7ZAjmj4vSu.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=maxq5xs-022978"><b>在 Flowith 做一个</b></a></sub>
 </td>

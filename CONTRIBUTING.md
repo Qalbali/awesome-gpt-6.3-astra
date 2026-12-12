@@ -9,8 +9,8 @@ A project is listed when all of these hold. `scripts/lint.mjs` checks each one, 
 | # | Rule | Field it is checked on |
 |---|---|---|
 | 1 | Made with **GPT‑6.3 Astra**, and the post or the author's own reply says so. GPT‑6, 6.1, 6.2 or an unnamed model do not count. | `proof` quotes the words that say 6.3 |
-| 2 | Posted on or after the release: 2026-12-11 19:11 UTC. | `x.posted` |
-| 3 | At least **50,000 views or 1,000 likes** on X when we read it. | `stats` |
+| 2 | Posted on or after the release (2026-12-11 19:11 UTC), or else marked **Early access**: posts from the testing days before it are kept with the `pre-release` flag and shown as “Early access, posted before launch”. | `x.posted`, `flags` |
+| 3 | At least **1,000 views or 50 likes** on X when we read it. | `stats` |
 | 4 | Something to see: a video, a playable link or a repository. A claim without the work does not count. | `media`, `links` |
 | 5 | The author is credited and the original post is linked. | `x.url`, `x.handle`, `x.name` |
 | 6 | Nobody's video or picture is copied into this repo. Covers and videos are shown from X's own addresses (`pbs.twimg.com`, `video.twimg.com`), and only from `media.cover` and `media.mp4`. Files in `assets/` come only from our own finished remakes, under `assets/remakes/<id>/`. | `media` |
@@ -18,14 +18,14 @@ A project is listed when all of these hold. `scripts/lint.mjs` checks each one, 
 | 8 | Context that matters is shown: when the author's X bio says they work at OpenAI, or they had the model before launch, the entry says so. | `note` |
 | 9 | Plain words in what we write. Say what it is; no slogans ("insane", "game-changer", 炸裂, 王炸 …). Quotes from authors are left as they wrote them. | `title`, `hook`, `what` |
 
-### Flags: entries kept while they miss a rule
+### Flags
 
-Posts that came in through a collected list (`source` other than `curated`) are kept even when they miss rule 2 or 3, but only with a flag that says so. `scripts/refresh.mjs` sets these flags and writes why in `flagNotes`; lint fails on any miss without its flag.
+A post that misses rule 2 or 3 is listed only with a flag that says so, so an exception is always visible in the data. `scripts/refresh.mjs` sets these flags and writes why in `flagNotes`; lint fails on any miss without its flag.
 
 | Flag | Meaning |
 |---|---|
-| `pre-release` | Posted before the release time |
-| `below-bar` | Under 50,000 views and under 1,000 likes |
+| `pre-release` | Posted before the release time; the card says “Early access, posted before launch” |
+| `below-bar` | Under 1,000 views and under 50 likes |
 | `post-unavailable` | X no longer shows the post |
 | `stats-unverified` | Numbers come from the list, not read from X |
 | `link-broken` | A code or demo link does not open |
@@ -82,7 +82,6 @@ Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign
 ```sh
 node scripts/build.mjs --batch --out batch.json          # projects with board.export: true, newest first
 node scripts/build.mjs --batch --ids a,b --out batch.json  # or just these
-python3 tools/trends.py plan batch.json                    # in x-trend-hourly: dry run of the board
 ```
 
 Projects built on someone's likeness, broadcast footage or a franchise stay off the board (`board.export: false`).
@@ -98,8 +97,8 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 全部写在 `scripts/lint.mjs` 里自动检查，这里只是说明。
 
 1. 是用 **GPT‑6.3 Astra** 做的，并且原帖或作者自己的回复里这么说了。GPT‑6、6.1、6.2 或没说模型的都不算。`proof` 字段原样引用说 6.3 的那句话。
-2. 发布时间不早于模型发布（2026-12-11 19:11 UTC，北京时间 12-12 03:11）。
-3. 查数据时 X 上至少 **5 万播放或 1,000 赞**。
+2. 发在模型发布（2026-12-11 19:11 UTC，北京时间 12-12 03:11）之后；发布前测试期间发的也收，带 `pre-release` 标记，卡片上标「发布前的测试帖」。
+3. 查数据时 X 上至少 **1,000 播放或 50 赞**。
 4. 有东西可看：视频、能玩的链接或代码仓库。只有说法没有作品的不收。
 5. 写明作者，附原帖链接。
 6. 不把任何人的视频或图片拷进仓库。封面和视频直接用 X 自己的地址（`pbs.twimg.com`、`video.twimg.com`）显示，只能写在 `media.cover` 和 `media.mp4` 里。`assets/` 里的文件只来自我们自己做完的复刻，放在 `assets/remakes/<id>/`。
@@ -107,9 +106,9 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 8. 作者的 X 简介写着在 OpenAI 工作，或者发布前就拿到了模型，条目里用 `note` 写明。
 9. 我们自己写的部分说人话，说清楚是什么，不写口号（炸裂、王炸、颠覆、insane……）。引用作者原话时保留原样。
 
-### 标记：不满足某条但先保留的条目
+### 标记
 
-从整理清单导入的条目（`source` 不是 `curated`）不满足第 2、3 条时也先保留，但必须带上对应标记。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前）、`below-bar`（不到 5 万播放也不到 1,000 赞）、`post-unavailable`（X 上看不到了）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
+不满足第 2、3 条的条目必须带上对应标记，例外在数据里一眼能看到。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前，卡片上标「发布前的测试帖」）、`below-bar`（不到 1,000 播放也不到 50 赞）、`post-unavailable`（X 上看不到了）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
 
 ### 页面
 
@@ -131,4 +130,4 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 ### 和板块共用一份数据
 
-`data/projects.json` 里的 `id`、`title`、`hook`、`state`、`slug`、`alike` 就是板块的字段。`node scripts/build.mjs --batch --out batch.json` 导出板块批次，交给 x-trend-hourly 的 `trends.py`。涉及真人肖像、比赛转播画面或他人 IP 的不上板块（`board.export: false`）。
+`data/projects.json` 里的 `id`、`title`、`hook`、`state`、`slug`、`alike` 就是板块的字段。`node scripts/build.mjs --batch --out batch.json` 导出板块批次，交给板块的发布工具。涉及真人肖像、比赛转播画面或他人 IP 的不上板块（`board.export: false`）。

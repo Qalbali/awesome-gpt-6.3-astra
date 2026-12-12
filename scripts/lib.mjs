@@ -7,7 +7,7 @@ export const DATA = path.join(ROOT, 'data/projects.json');
 
 // Every link back to Flowith carries these, plus utm_content = the project id (or the spot on the page).
 export const UTM = { utm_source: 'github', utm_medium: 'awesome', utm_campaign: 'awesome-gpt-6-3-astra' };
-export const BAR = { views: 50000, likes: 1000 };
+export const BAR = { views: 1000, likes: 50 };
 
 export const loadData = () => JSON.parse(fs.readFileSync(DATA, 'utf8'));
 export const saveData = (d) => fs.writeFileSync(DATA, JSON.stringify(d, null, 2) + '\n');

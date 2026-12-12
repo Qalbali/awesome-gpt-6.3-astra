@@ -5,7 +5,7 @@
 
 **共 11 条**，按互动热度排序。在 Flowith 做一个：[VIRGO1302：穿过双黑洞的引力光环](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals)
 
-<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 日期早于北京时间 12 月 12 日 03:11 的帖子发在正式发布之前。</sub>
+<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -13,12 +13,14 @@
 <a href="https://x.com/RJasonHA/status/2130566768867635367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130552511086182400/img/KKL-iYJfNT2b5ssV.jpg" width="260" alt="这下真是看完之后，如同看见原子弹爆炸瘫坐在地了！！"></a><br>
 <sub>「这下真是看完之后，如同看见原子弹爆炸瘫坐在地了！！ 你们都说GPT 6.3 Astra 目前排第一 但我认为不是，至少在我这它没有赢Sonnet 5.6 我觉得Sonnet 5.6彻底杀死了比赛！ 这个质感和画面我认为不输视频模型！！ 在Opus 5.6和Fable 5.5没有灰测之前，这就是我心中目前最强的模型！！」</sub><br>
 <sub>对比 Opus 5.6、Sonnet 5.6、Claude Fable</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 3.7 万播放 · 341 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/RJasonHA/status/2130566768867635367">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130552511086182400/vid/avc1/3840x2160/Dg2-xt433ryhzUkx.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rjasonha-635367"><b>在 Flowith 做一个</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/FiniYang/status/2129611977307643910"><img src="https://pbs.twimg.com/amplify_video_thumb/2129611279174082560/img/cKfq5dg808VnoVn-.jpg" width="260" alt="🔥我靠这也太可爱了吧，这谁能忍住不伸手戳它一下啊 🐡 看过 6.3 Astra 硬核科幻表现，来看把萌化人的风格 纯代码直出的 594 KB 单文件…"></a><br>
 <sub>「🔥我靠这也太可爱了吧，这谁能忍住不伸手戳它一下啊 🐡 看过 6.3 Astra 硬核科幻表现，来看把萌化人的风格 纯代码直出的 594 KB 单文件，零外部贴图，60 帧丝滑跑 平时呆萌眨着两颗水润大眼珠，一戳直接原地气成 2.5 倍大的水晶刺球 191 根半透明果冻软刺全炸起来，还会皱着两条小眉毛生闷气…」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/FiniYang">@FiniYang</a> · 3.6 万播放 · 132 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129611977307643910">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129611279174082560/vid/avc1/1440x810/HpFo5DileIVwbGkr.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=finiyang-643910"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -45,6 +47,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/VeknQAQ/status/2129575644241772815"><img src="https://pbs.twimg.com/amplify_video_thumb/2129574468599283713/img/9P17fHP-lLXc8ppZ.jpg" width="260" alt="我给这哥们挑了个视野最好的地方看星星 现在想想有点对不起他 😭 用 6.3 Astra 做了个 20 秒的科幻短片，画面和配乐全是用代码写的"></a><br>
 <sub>「我给这哥们挑了个视野最好的地方看星星 现在想想有点对不起他 😭 用 6.3 Astra 做了个 20 秒的科幻短片，画面和配乐全是用代码写的」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/VeknQAQ">@VeknQAQ</a> · 7,418 播放 · 70 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/VeknQAQ/status/2129575644241772815">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129574468599283713/vid/avc1/1920x1080/FCmML-6fhmP--Yjd.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=veknqaq-772815"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -54,6 +57,7 @@
 <a href="https://x.com/leo114119/status/2129813638718644615"><img src="https://pbs.twimg.com/amplify_video_thumb/2129813327723552768/img/8Ndv8nByvYd_dYkt.jpg" width="260" alt="Codex 疑似已经在灰度 GPT-6.3 Astra（代号 Astra Next）了 不得不说，这个 Astra 6.3 或者说 Astra next…"></a><br>
 <sub>「Codex 疑似已经在灰度 GPT-6.3 Astra（代号 Astra Next）了 不得不说，这个 Astra 6.3 或者说 Astra next 的模型 生成的动画，比 fable 5.2的审美要好得多啊。。」</sub><br>
 <sub>用 Codex · 对比 Claude Fable</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/leo114119">@leo114119</a> · 1.2 万播放 · 30 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/leo114119/status/2129813638718644615">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129813327723552768/vid/avc1/1920x2280/283V0gw8QklsAnfm.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=leo114119-644615"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -61,6 +65,7 @@
 <a href="https://x.com/piazzzzzz/status/2129225143725719981"><img src="https://pbs.twimg.com/amplify_video_thumb/2129223800797732864/img/8TDoIq6o3AQFXTaQ.jpg" width="260" alt="GPT-6.3 Astra 实测来了，速度翻倍，画质也明显提升 🔥🔥 同样的提示词，Codex 最高推理档位👉 ▸ GPT-6.2 Astra：超过…"></a><br>
 <sub>「GPT-6.3 Astra 实测来了，速度翻倍，画质也明显提升 🔥🔥 同样的提示词，Codex 最高推理档位👉 ▸ GPT-6.2 Astra：超过 60 分钟 ▸ 新版 Astra：约 30 分钟 新版生成的鹈鹕羽毛、自行车结构、光影和场景细节都更加精致 目前疑似仅向极少数用户灰度测试👀」</sub><br>
 <sub>用 Codex · 对比 GPT-6.2</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/piazzzzzz">@piazzzzzz</a> · 7,747 播放 · 42 赞 · 12-05</sub><br>
 <sub><a href="https://x.com/piazzzzzz/status/2129225143725719981">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=piazzzzzz-719981"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -75,6 +80,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/VeknQAQ/status/2129584618701824156"><img src="https://pbs.twimg.com/amplify_video_thumb/2129581863014719488/img/10eCziWPOugzStc-.jpg" width="260" alt="这次想找几个幼儿园的小朋友，帮我测一下 6.3 Astra 🤓 我用它做了部 3 分钟的动画片，画面和配乐全是代码写的，一句台词都没有 家里有小朋友的…"></a><br>
 <sub>「这次想找几个幼儿园的小朋友，帮我测一下 6.3 Astra 🤓 我用它做了部 3 分钟的动画片，画面和配乐全是代码写的，一句台词都没有 家里有小朋友的，先别给他讲，等他看完，让他给你讲讲这只小飞蛾在干嘛 要是没看懂，扣 6.3 Astra 的分 🤣」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/VeknQAQ">@VeknQAQ</a> · 4,878 播放 · 39 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/VeknQAQ/status/2129584618701824156">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129581863014719488/vid/avc1/2048x858/405Vhugf669ZUrbu.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=veknqaq-824156"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -82,6 +88,7 @@
 <a href="https://x.com/0xOrionVega/status/2129901818486407602"><img src="https://pbs.twimg.com/amplify_video_thumb/2129900530793140225/img/n2bsxPvzjdPzcfl2.jpg" width="260" alt="GPT-6.3 Astra 永远的神。Opus 5.6 光会吹 同一个巫女初音。Astra 雕塑、开模、喷笔上色、一根根画睫毛，最后她双手合十鞠了个躬…"></a><br>
 <sub>「GPT-6.3 Astra 永远的神。Opus 5.6 光会吹 同一个巫女初音。Astra 雕塑、开模、喷笔上色、一根根画睫毛，最后她双手合十鞠了个躬，冲我眨眼笑了 Opus 给她的双马尾是两根泳池浮条 连输两场了，Opus 粉还在吗？」</sub><br>
 <sub>对比 Opus 5.6</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6,039 播放 · 34 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2129901818486407602">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129900530793140225/vid/avc1/1080x1350/u1a-d61Xir6RG2Ql.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0xorionvega-407602"><b>在 Flowith 做一个</b></a></sub>
 </td>

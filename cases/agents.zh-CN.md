@@ -5,7 +5,7 @@
 
 **共 11 条**，按互动热度排序。在 Flowith 做一个：[从终端跑到整面视频墙](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents)
 
-<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 日期早于北京时间 12 月 12 日 03:11 的帖子发在正式发布之前。</sub>
+<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -47,6 +47,7 @@
 <a href="https://x.com/RezAIT00/status/2131033790231240850"><img src="https://pbs.twimg.com/amplify_video_thumb/2131033045322936320/img/86CFo4nuUSoCqTD2.jpg" width="260" alt="I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D…"></a><br>
 <sub>「I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D film called &quot;Mogged&quot; It worked completely alone for 3 hours 33 minutes with…」</sub><br>
 <sub>对比 Sonnet 5.6</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 3,266 播放 · 105 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131033790231240850">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131033045322936320/vid/avc1/1080x1350/yX5LkuKrB41or78H.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rezait00-240850"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -68,6 +69,7 @@
 <a href="https://x.com/heRiverYY/status/2129584147786248199"><img src="https://pbs.twimg.com/amplify_video_thumb/2129572631662002176/img/N0H-HGg8q0A501nb.jpg" width="260" alt="打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图…"></a><br>
 <sub>「打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图 重新复刻了一遍《天气之子》“天台雨停放晴”名场面，和下午的差别太大了 如果看过大佬用 GPT-6.3 Astra 灰测跑出来的《天气之子》云端名场面，这个效果确实还到不了这个高度…」</sub><br>
 <sub>用 Codex · 对比 MiniMax M4</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8,410 播放 · 35 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/heRiverYY/status/2129584147786248199">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129572631662002176/vid/avc1/1920x1080/20RzUGOJ0EizluZX.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=heriveryy-248199"><b>在 Flowith 做一个</b></a></sub>
 </td>

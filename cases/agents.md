@@ -5,7 +5,7 @@
 
 **11 projects**, sorted by engagement. Make one on Flowith: [From Terminal to a Wall of Videos](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents)
 
-<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · Posts dated before Dec 11, 19:11 UTC went up before the public release.</sub>
+<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <table>
 <tr>
@@ -47,6 +47,7 @@
 <a href="https://x.com/RezAIT00/status/2131033790231240850"><img src="https://pbs.twimg.com/amplify_video_thumb/2131033045322936320/img/86CFo4nuUSoCqTD2.jpg" width="260" alt="I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D…"></a><br>
 <sub>“I asked the routed Sonnet 5.5 (Sonnet 5.6 next) to make a 40-second looping 3D film called &quot;Mogged&quot; It worked completely alone for 3 hours 33 minutes with…”</sub><br>
 <sub>vs Sonnet 5.6</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 3.3K views · 105 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131033790231240850">Post</a> · <a href="https://video.twimg.com/amplify_video/2131033045322936320/vid/avc1/1080x1350/yX5LkuKrB41or78H.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rezait00-240850"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -68,6 +69,7 @@
 <a href="https://x.com/heRiverYY/status/2129584147786248199"><img src="https://pbs.twimg.com/amplify_video_thumb/2129572631662002176/img/N0H-HGg8q0A501nb.jpg" width="260" alt="打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图…"></a><br>
 <sub>“打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图 重新复刻了一遍《天气之子》“天台雨停放晴”名场面，和下午的差别太大了 如果看过大佬用 GPT-6.3 Astra 灰测跑出来的《天气之子》云端名场面，这个效果确实还到不了这个高度…”</sub><br>
 <sub>Codex · vs MiniMax M4</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8.4K views · 35 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/heRiverYY/status/2129584147786248199">Post</a> · <a href="https://video.twimg.com/amplify_video/2129572631662002176/vid/avc1/1920x1080/20RzUGOJ0EizluZX.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=heriveryy-248199"><b>Make one on Flowith</b></a></sub>
 </td>

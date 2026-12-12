@@ -5,7 +5,7 @@
 
 **共 16 条**，按互动热度排序。在 Flowith 做一个：[App 界面动效演示](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-ui)
 
-<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 日期早于北京时间 12 月 12 日 03:11 的帖子发在正式发布之前。</sub>
+<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -25,6 +25,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2129359644329910463"><img src="https://pbs.twimg.com/amplify_video_thumb/2129358793242787840/img/vz7BJFNKjlW6KcL6.jpg" width="260" alt="GPT-6.3 Astra the new jelly king?"></a><br>
 <sub>「GPT-6.3 Astra the new jelly king? I gave Astra one task: make a jelly squid ChatGPT-6.3 Astra (routed) - 13 minutes, $5.57 Is OpenAI quietly testing a new…」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2.2 万播放 · 226 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2129359644329910463">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129358793242787840/vid/avc1/1920x1080/qErKIOfHHCMFdXEo.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=vib3coded-910463"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -34,6 +35,7 @@
 <a href="https://x.com/JaydenDavisNC/status/2129442062491959653"><img src="https://pbs.twimg.com/amplify_video_thumb/2129441985085775873/img/cqADaqFY_Jp0dewl.jpg" width="260" alt="An Award Winning Website by GPT 6.3 Astra Yeah it is a night and day…"></a><br>
 <sub>「An Award Winning Website by GPT 6.3 Astra Yeah it is a night and day improvement and about Opus 5.5 level in my opinion. Congrats OpenAI, you finally are…」</sub><br>
 <sub>对比 Opus 5.5</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · 1.5 万播放 · 256 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/JaydenDavisNC/status/2129442062491959653">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129441985085775873/vid/avc1/1570x1080/KmLY5F1KkgGYvtbp.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=jaydendavisnc-959653"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -54,6 +56,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/FiniYang/status/2130657478895685831"><img src="https://pbs.twimg.com/amplify_video_thumb/2130656173070368768/img/ZQphc7Vp2ga4ebWX.jpg" width="260" alt="我宣布，这一刻 6.3 Astra 吊打所有模型，不服来辩❗️❗️❗️"></a><br>
 <sub>「我宣布，这一刻 6.3 Astra 吊打所有模型，不服来辩❗️❗️❗️」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/FiniYang">@FiniYang</a> · 2.7 万播放 · 72 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2130657478895685831">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130656173070368768/vid/avc1/1920x1080/7p_DcYn1AcKeonX8.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=finiyang-685831"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -61,6 +64,7 @@
 <a href="https://x.com/0xOrionVega/status/2129521973642580065"><img src="https://pbs.twimg.com/amplify_video_thumb/2129521851034370048/img/FhMDQSeHtkiIhQU9.jpg" width="260" alt="Opus 5.6，我一直站你这边的..."></a><br>
 <sub>「Opus 5.6，我一直站你这边的... 但这次真的帮不了你。同一张图，GPT-6.3 Astra 雕塑、开模、喷笔上色，最后她还冲我眨了眨眼 你给她戴了一顶自行车头盔 是我的提示词问题，还是 Opus 5.6 就到这了？」</sub><br>
 <sub>对比 Opus 5.6</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2 万播放 · 57 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2129521973642580065">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129521851034370048/vid/avc1/1080x1350/mS0lWtP7mS9Mk7km.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0xorionvega-580065"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -76,6 +80,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/mirochill/status/2129626507878256878"><img src="https://pbs.twimg.com/amplify_video_thumb/2129626442589761536/img/VmIgY5c3z7Bw4x9H.jpg" width="260" alt="🚨 GPT 6.3 Astra va enfin corriger le design slop des modèles d'OpenAI !"></a><br>
 <sub>「🚨 GPT 6.3 Astra va enfin corriger le design slop des modèles d'OpenAI ! Regardez-moi ça : ce n'est pas parfait, mais c'est au moins 100 fois mieux que tout…」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/mirochill">@mirochill</a> · 3,768 播放 · 65 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/mirochill/status/2129626507878256878">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129626442589761536/vid/avc1/1920x1080/QvxPxte6aYbsZUXn.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mirochill-256878"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -97,6 +102,7 @@
 <a href="https://x.com/MichaelLee009/status/2129438056877048079"><img src="https://pbs.twimg.com/amplify_video_thumb/2129349512040747008/img/vQ4z98adBS11EPnY.jpg" width="260" alt="卧槽！GPT-6.3 Astra 直接把我看炸了！！！"></a><br>
 <sub>「卧槽！GPT-6.3 Astra 直接把我看炸了！！！ 对比下面 6.2，细节完全是本质的飞跃 最离谱的是它还少跑了 12 分钟。。。。」</sub><br>
 <sub>对比 GPT-6.2</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 5,520 播放 · 28 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/MichaelLee009/status/2129438056877048079">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129349512040747008/vid/avc1/1440x1796/a6E3tw5fIazQ3jk8.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=michaellee009-048079"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -109,6 +115,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/0xnormal_/status/2131359743134282099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131336490646904832/img/u_owTAJaNDc3GHXW.jpg" width="260" alt="🚨BREAKING: OpenAI's latest ChatGPT build just added a &quot;Persistent&quot; mode."></a><br>
 <sub>「🚨BREAKING: OpenAI's latest ChatGPT build just added a &quot;Persistent&quot; mode. It sits right after Ultra on the effort slider, with an infinite symbol. The model…」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 3,533 播放 · 28 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0xnormal_/status/2131359743134282099">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131336490646904832/vid/avc1/3334x2160/Enwf7Yynefd7BWCT.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0xnormal-282099"><b>在 Flowith 做一个</b></a></sub>
 </td>

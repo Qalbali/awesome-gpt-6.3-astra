@@ -5,7 +5,7 @@
 
 **共 9 条**，按互动热度排序。在 Flowith 做一个：[满血 Claude Code、Codex、Gemini 发布片](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official)
 
-<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 日期早于北京时间 12 月 12 日 03:11 的帖子发在正式发布之前。</sub>
+<sub>查于北京时间 12 月 12 日 11:25 至 12 月 12 日 11:26 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -57,6 +57,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Mr_nexp/status/2131104363183481048"><img src="https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg" width="260" alt="Meet GPT-6.3 astra"></a><br>
 <sub>「Meet GPT-6.3 astra」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/Mr_nexp">@Mr_nexp</a> · 6,127 播放 · 55 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/Mr_nexp/status/2131104363183481048">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mr-nexp-481048"><b>在 Flowith 做一个</b></a></sub>
 </td>
@@ -69,6 +70,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/HarshithLucky3/status/2131464672671056178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464556270784512/img/rTdaWuzxCFi752PX.jpg" width="260" alt="GPT 6.3 Astra official launch video on YouTube"></a><br>
 <sub>「GPT 6.3 Astra official launch video on YouTube」</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
 <sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2,678 播放 · 57 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2131464672671056178">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131464556270784512/vid/avc1/1920x1080/oWwcc4w9OslWR7tE.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=harshithlucky3-056178"><b>在 Flowith 做一个</b></a></sub>
 </td>

@@ -5,7 +5,7 @@
 
 **9 projects**, sorted by engagement. Make one on Flowith: [The Claude Code, Codex and Gemini launch film](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official)
 
-<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · Posts dated before Dec 11, 19:11 UTC went up before the public release.</sub>
+<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <table>
 <tr>
@@ -57,6 +57,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Mr_nexp/status/2131104363183481048"><img src="https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg" width="260" alt="Meet GPT-6.3 astra"></a><br>
 <sub>“Meet GPT-6.3 astra”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Mr_nexp">@Mr_nexp</a> · 6.1K views · 55 likes · Dec 10</sub><br>
 <sub><a href="https://x.com/Mr_nexp/status/2131104363183481048">Post</a> · <a href="https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mr-nexp-481048"><b>Make one on Flowith</b></a></sub>
 </td>
@@ -69,6 +70,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/HarshithLucky3/status/2131464672671056178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464556270784512/img/rTdaWuzxCFi752PX.jpg" width="260" alt="GPT 6.3 Astra official launch video on YouTube"></a><br>
 <sub>“GPT 6.3 Astra official launch video on YouTube”</sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2.7K views · 57 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2131464672671056178">Post</a> · <a href="https://video.twimg.com/amplify_video/2131464556270784512/vid/avc1/1920x1080/oWwcc4w9OslWR7tE.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=harshithlucky3-056178"><b>Make one on Flowith</b></a></sub>
 </td>
