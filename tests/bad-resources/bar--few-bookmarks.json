@@ -1,0 +1,34 @@
+{
+  "id": "example-tips-thread",
+  "category": "guides",
+  "added": "2026-12-12",
+  "kind": "x",
+  "title": {
+    "en": "Example styles",
+    "zh": "示例风格库"
+  },
+  "what": {
+    "en": "A set of reusable looks for code videos.",
+    "zh": "一套代码视频可以复用的画面风格。"
+  },
+  "how": {
+    "en": "Point your agent at the repository and pick a style.",
+    "zh": "把仓库地址给 Agent，挑一个风格。"
+  },
+  "url": "https://x.com/example_user/status/2131482853779349679",
+  "links": [],
+  "by": {
+    "name": "Example User",
+    "url": "https://x.com/example_user"
+  },
+  "stats": {
+    "bookmarks": 40,
+    "likes": 90,
+    "views": 27196,
+    "at": "2026-12-12T04:30:00Z",
+    "from": "x"
+  },
+  "license": null,
+  "evidence": "re-usable styles for you to create C++ videos with GPT-6.3-Astra",
+  "flags": []
+}

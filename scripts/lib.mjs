@@ -42,6 +42,24 @@ export function flowithLinks(p, data) {
   return out;
 }
 
+// Resources (docs, style libraries, code, tools, guides, benchmarks, reading) have their own bar:
+// what people save or star, since a resource is something you use rather than watch.
+export const RBAR = { stars: 50, bookmarks: 200, likes: 500 };
+// Quotes from other people's text (evidence, prompts) stay short: at most this many words.
+export const QUOTE_WORDS = 25;
+export const words = (s) => {
+  const t = String(s || '').trim();
+  const cjk = (t.match(/[぀-ヿ㐀-鿿가-힯]/g) || []).length;
+  return t.replace(/[぀-ヿ㐀-鿿가-힯]/g, ' ').split(/\s+/).filter(Boolean).length + Math.ceil(cjk / 2);
+};
+
+// Where a resource sends people on Flowith: its own target if set, else its category's.
+export function resourceUse(r, data) {
+  const cat = (data.resourceCategories || []).find((c) => c.id === r.category) || {};
+  const use = r.flowith?.path ? r.flowith : cat.use || { path: '/' };
+  return { url: flowithUrl(use.path, r.id), en: use.en, zh: use.zh };
+}
+
 // Turn a post's text into a short quote: no t.co links, one line, cut on a word.
 export function excerpt(text, max) {
   const clean = String(text || '').replace(/https?:\/\/t\.co\/\S+/g, '').replace(/\s+/g, ' ').trim();

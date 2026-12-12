@@ -1,0 +1,32 @@
+name: Suggest a resource
+description: A guide, style or prompt library, repository, tool, benchmark or article for GPT-6.3 Astra
+title: "[resource] "
+labels: [suggestion]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://github.com/<owner>/<repo> or https://x.com/<user>/status/<id>
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: What kind of resource is it?
+      options: ["Official", "Styles, skills & prompt libraries", "Open-source code", "Tools & integrations", "Guides, tips & workflows", "Benchmarks & evaluations", "Articles & videos"]
+    validations: { required: true }
+  - type: textarea
+    id: proof
+    attributes:
+      label: Where does it say it is for, or made with, GPT-6.3 Astra?
+      description: Quote a short line (25 words at most).
+    validations: { required: true }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: A repository has at least 50 stars, or a post at least 200 bookmarks or 500 likes.
+          required: true
+        - label: I am fine with it being described in a sentence or two, with a link to the original.
+          required: true

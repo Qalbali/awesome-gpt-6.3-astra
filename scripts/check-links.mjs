@@ -1,4 +1,5 @@
-// Open every link and picture in the READMEs, the category pages and CONTRIBUTING.md and say which ones fail.
+// Open every link and picture in the READMEs, resources, changelog, category pages and CONTRIBUTING.md and say
+// which ones fail.
 //   node scripts/check-links.mjs              everything (about 3 minutes: X posts are read a few at a time)
 //   node scripts/check-links.mjs --x 40       only 40 X posts, picked at random, when X is rate-limiting
 // Rules on top of "it opens":
@@ -17,7 +18,7 @@ import { ROOT, UTM, getJson, opens, pool } from './lib.mjs';
 const args = process.argv.slice(2);
 const xSample = args.includes('--x') ? Number(args[args.indexOf('--x') + 1]) : Infinity;
 const EDGE = process.env.FLOWITH_EDGE || 'https://edge.flowith.io';
-const FILES = ['README.md', 'README.zh-CN.md', 'CONTRIBUTING.md',
+const FILES = ['README.md', 'README.zh-CN.md', 'RESOURCES.md', 'RESOURCES.zh-CN.md', 'CHANGELOG.md', 'CONTRIBUTING.md',
   ...fs.readdirSync(path.join(ROOT, 'cases')).filter((f) => f.endsWith('.md')).sort().map((f) => `cases/${f}`)];
 
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');

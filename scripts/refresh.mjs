@@ -5,10 +5,14 @@
 //   - which projects are on Flowith's "Trending on X" board right now (public GET /hub/remix)
 //   - title and remix count of every Flowith community work the data links to
 //   - the automatic flags (pre-release, below-bar, post-unavailable, stats-unverified, link-broken)
-// Reads only public endpoints, a few requests at a time; needs no sign-in.
-//   node scripts/refresh.mjs            refresh everything (about 2–3 minutes for 400 posts)
-//   node scripts/refresh.mjs --no-x     skip X and link checks (board, community and flags only)
-import { loadData, saveData, getJson, xPost, opens, pool, sleep, BAR } from './lib.mjs';
+//   - each resource's numbers: stars, forks and license of a repository (GitHub API), bookmarks, likes and
+//     views of a post (fxtwitter), and whether a web page still opens
+// Reads only public endpoints, a few requests at a time; needs no sign-in. With GITHUB_TOKEN set (as in the
+// daily job) the GitHub API allows more requests.
+//   node scripts/refresh.mjs                 refresh everything (about 3 minutes for 400 posts)
+//   node scripts/refresh.mjs --no-x          skip X and link checks (board, community and flags only)
+//   node scripts/refresh.mjs --resources     resources only
+import { loadData, saveData, getJson, xPost, opens, pool, sleep, BAR, RBAR, UA } from './lib.mjs';
 
 const EDGE = process.env.FLOWITH_EDGE || 'https://edge.flowith.io';
 const AUTO = new Set(['pre-release', 'below-bar', 'post-unavailable', 'stats-unverified', 'link-broken']);
@@ -17,7 +21,8 @@ const now = () => new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
 const problems = [];
 const status = new Map(); // id -> { x: 'ok' | 'gone' | 'failed', broken: [] }
 
-if (!process.argv.includes('--no-x')) {
+const ONLY_RESOURCES = process.argv.includes('--resources');
+if (!process.argv.includes('--no-x') && !ONLY_RESOURCES) {
   let done = 0;
   await pool(data.projects, 3, 350, async (p) => {
     const x = await xPost(p.x.url, { mp4: p.media?.mp4 });
@@ -62,6 +67,41 @@ for (const p of data.projects) {
   if (s) { if (s.broken.length) p.flagNotes = s.broken; else delete p.flagNotes; }
 }
 
+// ---------- resources ----------
+const gh = async (path) => {
+  const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
+  try {
+    const r = await fetch(`https://api.github.com/${path}`, { headers: { 'User-Agent': UA, Accept: 'application/vnd.github+json', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, signal: AbortSignal.timeout(20000) });
+    return { status: r.status, body: await r.json().catch(() => null) };
+  } catch (e) { return { status: 0, body: null, error: e.message }; }
+};
+if (!process.argv.includes('--no-x')) {
+  await pool(data.resources || [], 3, 350, async (r) => {
+    const keep = (r.flags || []).filter((f) => !AUTO.has(f));
+    const flags = new Set(keep);
+    if (r.kind === 'github') {
+      const [, owner, repo] = new URL(r.url).pathname.split('/');
+      const g = await gh(`repos/${owner}/${repo}`);
+      if (g.status === 200) {
+        r.stats = { stars: g.body.stargazers_count, forks: g.body.forks_count, at: now(), from: 'github' };
+        r.license = g.body.license?.spdx_id && g.body.license.spdx_id !== 'NOASSERTION' ? g.body.license.spdx_id : g.body.license ? 'Other' : null;
+        if (r.stats.stars < RBAR.stars) flags.add('below-bar');
+      } else { flags.add('link-broken'); problems.push(`resource ${r.id}: GitHub says ${g.status}`); }
+    } else if (r.kind === 'x') {
+      const x = await getJson(`https://api.fxtwitter.com/status/${r.url.split('/status/')[1]}`, 3);
+      const t = x.body?.tweet;
+      if (x.status === 200 && t) {
+        r.stats = { bookmarks: t.bookmarks ?? 0, likes: t.likes ?? 0, views: t.views ?? null, at: now(), from: 'x' };
+        if (r.stats.bookmarks < RBAR.bookmarks && r.stats.likes < RBAR.likes) flags.add('below-bar');
+      } else if (x.status === 404) { flags.add('post-unavailable'); } else problems.push(`resource ${r.id}: X read failed (${x.status})`);
+    } else {
+      const ok = await opens(r.url);
+      if (ok !== true) { await sleep(3000); if ((await opens(r.url)) !== true) { flags.add('link-broken'); problems.push(`resource ${r.id}: ${r.url} does not open (${ok})`); } }
+    }
+    r.flags = [...flags];
+  });
+}
+
 const board = await getJson(`${EDGE}/hub/remix`);
 if (board.status === 200 && board.body?.trends) {
   data.board = { checkedAt: now(), live: board.body.trends.items.map((i) => i.id).filter((id) => data.projects.some((p) => p.id === id)) };
@@ -85,5 +125,7 @@ saveData(data);
 const count = (f) => data.projects.filter((p) => p.flags.includes(f)).length;
 const xs = [...status.values()];
 console.log(`refreshed: ${data.projects.length} projects (X read ${xs.filter((s) => s.x === 'ok').length}, gone ${xs.filter((s) => s.x === 'gone').length}, failed ${xs.filter((s) => s.x === 'failed').length}), ${Object.keys(community).length} community works, on the board now: [${data.board.live.join(', ')}]`);
+const res = data.resources || [];
+if (res.length) console.log(`resources: ${res.length} (${['below-bar', 'link-broken', 'post-unavailable'].map((f) => `${f} ${res.filter((r) => r.flags.includes(f)).length}`).join(', ')})`);
 console.log(`flags: pre-release ${count('pre-release')}, below-bar ${count('below-bar')}, post-unavailable ${count('post-unavailable')}, stats-unverified ${count('stats-unverified')}, link-broken ${count('link-broken')}`);
 if (problems.length) { console.error(problems.map((s) => '! ' + s).join('\n')); process.exitCode = 1; }

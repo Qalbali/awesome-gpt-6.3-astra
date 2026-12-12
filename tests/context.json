@@ -37,5 +37,44 @@
   "sources": {
     "curated": "Picked and checked by hand",
     "dk-1212": "A collected list"
-  }
+  },
+  "resourceCategories": [
+    {
+      "id": "styles",
+      "icon": "🎨",
+      "en": "Styles, skills & prompt libraries",
+      "zh": "风格、Skill 与提示词库",
+      "use": {
+        "path": "/blank",
+        "en": "Open a Codex card on a canvas, give it the link and ask it to use a style in your scene.",
+        "zh": "在画布上开一张 Codex 卡，把链接给它，让它挑一个风格用在你的画面里。"
+      }
+    },
+    {
+      "id": "guides",
+      "icon": "📘",
+      "en": "Guides, tips & workflows",
+      "zh": "教程、技巧和工作流",
+      "use": {
+        "path": "/blank",
+        "en": "Try the steps in a Codex card on a Flowith canvas.",
+        "zh": "在 Flowith 画布的 Codex 卡里照着做一遍。"
+      }
+    },
+    {
+      "id": "benchmarks",
+      "icon": "📏",
+      "en": "Benchmarks & evaluations",
+      "zh": "评测与基准",
+      "note": {
+        "en": "Scores OpenAI published itself are marked “reported by OpenAI”; the rest are independent runs.",
+        "zh": "OpenAI 自己公布的分数标「OpenAI 自报」，其余是第三方跑的。"
+      },
+      "use": {
+        "path": "/models",
+        "en": "Compare GPT‑6.3 Astra with other models on Flowith.",
+        "zh": "在 Flowith 上把 GPT‑6.3 Astra 和其他模型放在一起比。"
+      }
+    }
+  ]
 }

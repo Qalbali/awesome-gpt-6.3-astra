@@ -31,14 +31,42 @@ A post that misses rule 2 or 3 is listed only with a flag that says so, so an ex
 | `link-broken` | A code or demo link does not open |
 | `needs-review` | Set by hand: someone should look at it |
 
+### How it was made
+
+A card says how a work was made only with what the author said, in the post or their own reply, and labels it as their claim. Nothing is guessed. The fields:
+
+- `tools`: tools the post names (Blender, three.js, Codex …).
+- `vs`: models the post compares against.
+- `authorSays`: the author's own claims about time, cost, number of prompts, settings, "one shot", each as `{en, zh}`.
+- `prompt`: a short quote of the prompt, at most 25 words, only when the author shared it.
+
+## Resources
+
+Resources are things you use to make something with GPT‑6.3 Astra: what OpenAI published, style and prompt libraries, the open-source code behind works, tools, guides, benchmarks and in-depth reading. They live in `resources` in the same data file, in the categories listed in `resourceCategories`.
+
+| # | Rule | Field |
+|---|---|---|
+| R1 | It is made for GPT‑6.3 Astra or with it, and says so. | `evidence` quotes where it says 6.3 |
+| R2 | A repository has at least **50 stars**; a post on X at least **200 bookmarks or 500 likes**; a web page names its publisher. Numbers carry the time they were read. | `stats`, `stats.at`, `by` |
+| R3 | The author or publisher is credited and the original is linked. A repository states its license, or "no license declared". | `by`, `url`, `license` |
+| R4 | We describe it in our own words: what it is and how to use it, one or two sentences each. From other people's text we quote at most 25 words, with a link. No files are copied into this repo. | `what`, `how`, `evidence` |
+| R5 | A benchmark says whether the score comes from OpenAI itself or from an independent run. | `selfReported` |
+| R6 | Each resource has a place to use it on Flowith (its category's, unless it sets its own), with `utm_content=<id>`. | `flowith.path`, `resourceCategories[].use` |
+
+`node scripts/refresh.mjs` re-reads stars, licenses, bookmarks and likes and checks that pages still open; anything that drops under the bar is flagged `below-bar` instead of silently staying.
+
 ## Pages
 
 `node scripts/build.mjs` writes every page from the data:
 
-- `README.md` (English, the default) and `README.zh-CN.md`: the category table and the 60 hottest, as a three-column grid of covers.
+- `README.md` (English, the default) and `README.zh-CN.md`: what is new this week, the 60 hottest as a three-column grid of covers, resources to start with, and the category table.
 - `cases/<category>.md` and `cases/<category>.zh-CN.md`: every project in that category, sorted the same way (`rank`, 1 = most engagement).
+- `RESOURCES.md` and `RESOURCES.zh-CN.md`: every resource, by category.
+- `CHANGELOG.md`: from `changelog` in the data, newest first.
 
-Each card: the post's cover, linked to the post; the author and numbers; the post, the MP4, any code or demo link; and **Make one on Flowith**.
+Each card: the post's cover, linked to the post; how it was made, when the author said; the author and numbers; the post, the MP4, any code or demo link; and **Make one on Flowith**.
+
+The numbers are refreshed every day by `ci/daily-refresh.yml` (it reads X and GitHub, re-checks links, rebuilds, and commits only if every check passes).
 
 ## Suggest a project
 
@@ -110,9 +138,26 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 不满足第 2、3 条的条目必须带上对应标记，例外在数据里一眼能看到。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前，卡片上标「发布前的测试帖」）、`below-bar`（不到 1,000 播放也不到 50 赞）、`post-unavailable`（X 上看不到了）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
 
+### 怎么做的
+
+卡片上的「怎么做的」只写作者自己说过的（原帖或作者自己的回复），标成「作者自述」，不猜。字段：`tools`（帖子里点名的工具）、`vs`（对比的模型）、`authorSays`（作者自己说的用时、花费、几句提示词、设置、「一次做成」）、`prompt`（作者公开的提示词，只引不超过 25 个词的短句）。
+
+### 资源
+
+资源是用 GPT‑6.3 Astra 做东西时用得上的东西：OpenAI 发布的文档、风格和提示词库、作品背后的开源代码、工具、教程、评测和深度文章。放在同一个数据文件的 `resources` 里，分类见 `resourceCategories`。
+
+1. 必须是为 GPT‑6.3 Astra 做的或用它做的，并且写明了。`evidence` 原样引用说 6.3 的那句。
+2. 代码仓库至少 **50 星**；X 帖子至少 **200 收藏或 500 赞**；网页要写明发布方。数字写明查的时间。
+3. 写明作者或发布方，附原链接。仓库写清许可证，没有的标「未声明许可证」。
+4. 用我们自己的话写一两句「这是什么、怎么用」。引用别人的原文不超过 25 个英文词，附链接。不往仓库里拷任何文件。
+5. 评测写明分数是 OpenAI 自报还是第三方跑的（`selfReported`）。
+6. 每份资源都有一个「在 Flowith 上用」的去处（默认用分类的），链接带 `utm_content=<id>`。
+
+`refresh.mjs` 每天重新读星数、许可证、收藏和赞，检查网页还能不能打开；掉到门槛以下的打 `below-bar` 标记。
+
 ### 页面
 
-`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放分类目录和最热的 60 条（三列封面网格）；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及「在 Flowith 做一个」。
+`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、资源入门和分类目录；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及「在 Flowith 做一个」。
 
 ### 投稿
 

@@ -1,0 +1,41 @@
+{
+  "id": "example-style-library",
+  "category": "styles",
+  "added": "2026-12-12",
+  "kind": "github",
+  "title": {
+    "en": "Example styles",
+    "zh": "示例风格库"
+  },
+  "what": {
+    "en": "A set of reusable looks for code videos.",
+    "zh": "一套代码视频可以复用的画面风格。"
+  },
+  "how": {
+    "en": "Point your agent at the repository and pick a style.",
+    "zh": "把仓库地址给 Agent，挑一个风格。"
+  },
+  "url": "https://github.com/example-user/example-styles",
+  "links": [
+    {
+      "label": {
+        "en": "Post",
+        "zh": "原帖"
+      },
+      "url": "https://x.com/example_user/status/2131482853779349679"
+    }
+  ],
+  "by": {
+    "name": "Example User",
+    "url": "https://x.com/example_user"
+  },
+  "stats": {
+    "stars": 181,
+    "forks": 12,
+    "at": "2026-12-12T04:30:00Z",
+    "from": "github"
+  },
+  "license": null,
+  "evidence": "GPT-6.3 Astra word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+  "flags": []
+}

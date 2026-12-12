@@ -1,22 +1,27 @@
 // Everything here is generated from data/projects.json. Change the data or this script, never the output.
-//   node scripts/build.mjs            write README.md, README.zh-CN.md and cases/<category>[.zh-CN].md
+//   node scripts/build.mjs            write README.md, README.zh-CN.md, RESOURCES[.zh-CN].md, CHANGELOG.md
+//                                     and cases/<category>[.zh-CN].md
 //   node scripts/build.mjs --check    fail if any of them is out of date
 //   node scripts/build.mjs --batch [--ids a,b] [--out file.json]
 //       print (or write) a batch for the Trending on X board's tool: the projects marked board.export
 //       (or the ids given), newest post first, in the same shape the "Trending on X" board takes.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, BAR, loadData, flowithLinks, flowithUrl, excerpt } from './lib.mjs';
+import { ROOT, BAR, RBAR, loadData, flowithLinks, flowithUrl, resourceUse, excerpt } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const data = loadData();
 const TOP = 60;
-const byRank = [...data.projects].sort((a, b) => a.rank - b.rank);
+// A project flagged needs-review (for example, the video may show another model's work) stays in the data
+// until someone decides, but is not shown.
+const shown = data.projects.filter((p) => !(p.flags || []).includes('needs-review'));
+const byRank = [...shown].sort((a, b) => a.rank - b.rank);
+const resources = data.resources || [];
 
 // ---------- board batch ----------
 function batch(ids) {
-  const pick = ids ? ids.map((id) => data.projects.find((p) => p.id === id) || die(`no project "${id}"`)) : data.projects.filter((p) => p.board?.export);
+  const pick = ids ? ids.map((id) => data.projects.find((p) => p.id === id) || die(`no project "${id}"`)) : shown.filter((p) => p.board?.export);
   const add = [...pick].sort((a, b) => b.x.posted.localeCompare(a.x.posted)).map((p) => {
     const t = { id: p.id, url: p.x.url, handle: p.x.handle, title: p.title, hook: p.hook, state: p.flowith.state };
     if (p.flowith.state === 'in') t.slug = p.flowith.slug;
@@ -51,17 +56,21 @@ const L = {
     day(iso) { const d = new Date(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; },
     unit: (n, w) => `${n} ${w}`,
     title: 'Awesome GPT‑6.3 Astra',
-    tagline: (n) => `${n} things people made with GPT‑6.3 Astra and posted on X: videos, 3D, games, demos and model comparisons.`,
+    tagline: (n, r) => `${n} things people made with GPT‑6.3 Astra and posted on X, and ${r} resources to make your own.`,
     promise: 'Every card shows the post\'s own cover and links the original post, the MP4, the code or demo when there is one, and a way to make one yourself on Flowith.',
-    makeOne: 'Make one on Flowith', add: 'Add a project',
+    makeOne: 'Make one on Flowith', add: 'Add a project', resources: 'Resources',
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
     asOf: (a, b) => (a === b ? `at ${a}` : `between ${a} and ${b}`),
-    model: (r, f) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${f.has63 ? `It is in Flowith's Codex (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}); “Make one on Flowith” runs on it until 6.3 arrives.`}`,
+    model: (r, f, tx) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${tx?.has63 ? `On Flowith it is a text model since ${L.en.time(tx.since)}. ` : ''}${f.has63 ? `Flowith's Codex runs it too (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}); “Make one on Flowith” runs on it until 6.3 arrives there.`}`,
     categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is on its category page below.',
     catCols: ['Category', 'Projects', 'Make one on Flowith'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
     views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: 'Make one on Flowith', home: 'Flowith community',
     back: '← All categories', catIntro: (n, make) => `**${n} projects**, sorted by engagement. Make one on Flowith: ${make}`,
-    tools: (l) => l.join(', '), vs: (l) => `vs ${l.join(', ')}`, says: (l) => `Author says: ${l.join('; ')}`,
+    tools: (l) => l.join(', '), vs: (l) => `vs ${l.join(', ')}`, says: (l) => `author says: ${l.join('; ')}`, how: 'How it was made', prompt: 'prompt',
+    week: 'This week', changelog: 'Changelog', startHere: 'Resources: start here', allResources: (n) => `All ${n} resources`,
+    resTitle: 'Resources for GPT‑6.3 Astra', resIntro: (n) => `**${n} resources** to make things with GPT‑6.3 Astra: what OpenAI published, style and prompt libraries, open-source code, tools, guides, benchmarks and reading.`,
+    resRule: `Each one is about GPT‑6.3 Astra or made with it. Repositories have at least ${RBAR.stars} stars, posts at least ${RBAR.bookmarks} bookmarks or ${RBAR.likes} likes; numbers are read at the time shown. We describe each in our own words and quote at most a short line.`,
+    by: 'by', stars: 'stars', bookmarks: 'bookmarks', license: 'license', noLicense: 'no license declared', asOfShort: 'as of', use: 'Use it on Flowith', selfReported: 'reported by OpenAI', independent: 'independent', back2: '← Back to the list', resCol: ['Resource', 'What it is', 'Use it on Flowith'],
     preNote: (r) => `“Early access” marks posts from before the release (${L.en.time(r.at)}).`,
     early: 'Early access, posted before launch',
     remakesText: 'We remake the best of these on Flowith and publish each one in full: the prompt, the code and the finished film. None is finished yet.',
@@ -71,6 +80,7 @@ const L = {
       'The author is credited and the original post is linked. Covers and videos are shown from X\'s own addresses; no one\'s video or picture is copied into this repo.',
       'Numbers are X\'s, with the time we read them. On the entries we annotated, what the author says about their own work is marked as their claim, and we say when the author works at OpenAI or had the model before launch.',
       `At least ${BAR.views.toLocaleString('en-US')} views or ${BAR.likes} likes on X. Posts from the testing days before the release (${L.en.time(r.at)}) are kept and marked “Early access”.`,
+      `Resources have their own bar: made for or with GPT‑6.3 Astra, and at least ${RBAR.stars} stars for a repository or ${RBAR.bookmarks} bookmarks or ${RBAR.likes} likes for a post. See [RESOURCES.md](RESOURCES.md).`,
     ],
     rulesCode: 'These rules are checked in `scripts/lint.mjs`.',
     contributeText: 'Suggest a project with the **Suggest a project** issue form, or edit `data/projects.json` and open a pull request; `node scripts/build.mjs` rebuilds every page. Are you an author who wants your post out of this list? Use the **Take my post down** form, or email support@flowith.cc. See [CONTRIBUTING.md](CONTRIBUTING.md).',
@@ -88,17 +98,21 @@ const L = {
     day(iso) { const d = bj(iso); return `${d.getUTCMonth() + 1}-${pad(d.getUTCDate())}`; },
     unit: (n, w) => (/[万亿]$/.test(n) ? n + w : `${n} ${w}`),
     title: 'Awesome GPT‑6.3 Astra',
-    tagline: (n) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品：视频、3D、游戏、demo 和模型对比。`,
+    tagline: (n, r) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品，加上 ${r} 份自己动手用得上的资源。`,
     promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话），还能在 Flowith 上自己做一个。',
-    makeOne: '在 Flowith 做一个', add: '投稿',
+    makeOne: '在 Flowith 做一个', add: '投稿', resources: '资源',
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
     asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
-    model: (r, f) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${f.has63 ? `Flowith 的 Codex 已经可以用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），「在 Flowith 做一个」在 6.3 上线前都用它跑。`}`,
+    model: (r, f, tx) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${tx?.has63 ? `Flowith 从${L.zh.time(tx.since)} 起可以在文字卡里用它。` : ''}${f.has63 ? `Flowith 的 Codex 也能用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查），「在 Flowith 做一个」在 Codex 换上 6.3 前都用它跑。`}`,
     categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在下面各分类页里。',
     catCols: ['分类', '条数', '在 Flowith 做一个'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
     views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: '在 Flowith 做一个', home: 'Flowith 社区',
     back: '← 全部分类', catIntro: (n, make) => `**共 ${n} 条**，按互动热度排序。在 Flowith 做一个：${make}`,
-    tools: (l) => `用 ${l.join('、')}`, vs: (l) => `对比 ${l.join('、')}`, says: (l) => `作者自述：${l.join('；')}`,
+    tools: (l) => `用 ${l.join('、')}`, vs: (l) => `对比 ${l.join('、')}`, says: (l) => `作者自述：${l.join('；')}`, how: '怎么做的', prompt: '提示词',
+    week: '本周新增', changelog: '更新日志', startHere: '资源：从这里开始', allResources: (n) => `全部 ${n} 份资源`,
+    resTitle: 'GPT‑6.3 Astra 资源', resIntro: (n) => `**${n} 份资源**，用 GPT‑6.3 Astra 做东西时用得上：OpenAI 发布的文档、风格和提示词库、开源代码、工具、教程、评测和深度文章。`,
+    resRule: `每一份都是为 GPT‑6.3 Astra 做的或用它做的。代码仓库至少 ${RBAR.stars} 星，帖子至少 ${RBAR.bookmarks} 收藏或 ${RBAR.likes} 赞，数字写明查的时间。介绍都是我们自己写的，引用原文不超过一句。`,
+    by: '作者', stars: '星', bookmarks: '收藏', license: '许可证', noLicense: '未声明许可证', asOfShort: '截至', use: '在 Flowith 上用', selfReported: 'OpenAI 自报', independent: '第三方', back2: '← 回到清单', resCol: ['资源', '是什么', '在 Flowith 上用'],
     preNote: (r) => `标「发布前的测试帖」的发在正式发布（${L.zh.time(r.at)}）之前。`,
     early: '发布前的测试帖',
     remakesText: '我们挑其中最好的在 Flowith 上复刻，每一个都完整开源：提示词、代码和成片。目前还没有做完的。',
@@ -108,6 +122,7 @@ const L = {
       '写明作者、附原帖链接。封面和视频直接用 X 自己的地址显示，不把任何人的视频或图片拷进仓库。',
       '数据用 X 的数，写明查的时间。我们标注过的条目里，作者自己说的数字标成「作者自述」；作者在 OpenAI 工作或发布前就拿到模型的，也会写明。',
       `X 上至少 ${BAR.views.toLocaleString('en-US')} 播放或 ${BAR.likes} 赞。正式发布（${L.zh.time(r.at)}）前测试期间发的帖子也收，标「发布前的测试帖」。`,
+      `资源另有门槛：为 GPT‑6.3 Astra 做的或用它做的，代码仓库至少 ${RBAR.stars} 星，帖子至少 ${RBAR.bookmarks} 收藏或 ${RBAR.likes} 赞。见 [RESOURCES.zh-CN.md](RESOURCES.zh-CN.md)。`,
     ],
     rulesCode: '这些标准写在 `scripts/lint.mjs` 里，自动检查。',
     contributeText: '用 **Suggest a project** 表单开一个 issue，或者改 `data/projects.json` 后提 PR；`node scripts/build.mjs` 会重新生成所有页面。如果你是作者、不想被收录，用 **Take my post down** 表单，或发邮件到 support@flowith.cc。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。',
@@ -139,13 +154,8 @@ function card(p, lang, { full }) {
     out.push(`<sub>${esc(pick(p.what, lang))}</sub><br>`);
     if (p.note) out.push(`<sub><i>${esc(pick(p.note, lang))}</i></sub><br>`);
   }
-  if (full) {
-    const facts = [];
-    if (p.tools?.length) facts.push(t.tools(p.tools));
-    if (p.vs?.length) facts.push(t.vs(p.vs));
-    if (p.authorSays?.length) facts.push(t.says(p.authorSays.map((c) => pick(c, lang))));
-    if (facts.length) out.push(`<sub>${esc(facts.join(' · '))}</sub><br>`);
-  }
+  const how = howMade(p, lang, full);
+  if (how && (full || p.prompt || p.authorSays?.length)) out.push(`<sub>${how}</sub><br>`);
   if (Date.parse(p.x.posted) < Date.parse(data.release.at)) out.push(`<sub><code>${t.early}</code></sub><br>`);
   const stats = [t.unit(t.num(p.stats.views), t.views), t.unit(t.num(p.stats.likes), t.likes), t.day(p.x.posted)];
   out.push(`<sub><a href="https://x.com/${esc(p.x.handle.slice(1))}">${esc(p.x.handle)}</a> · ${stats.join(' · ')}</sub><br>`);
@@ -157,6 +167,19 @@ function card(p, lang, { full }) {
   links.push(`<a href="${esc(f.best.url)}"><b>${t.make}</b></a>`);
   out.push(`<sub>${links.join(' · ')}</sub>`);
   return `<td width="33%" valign="top">\n${out.join('\n')}\n</td>`;
+}
+
+// What the author said about how they made it: tools, compared models, their own claims, a short prompt quote.
+function howMade(p, lang, full = true) {
+  const t = L[lang];
+  const facts = [];
+  if (p.tools?.length) facts.push(esc(t.tools(p.tools)));
+  if (p.vs?.length) facts.push(esc(t.vs(p.vs)));
+  // The homepage grid keeps cards short: the first claim only; the category page has them all.
+  const says = (p.authorSays || []).map((c) => pick(c, lang)).slice(0, full ? undefined : 1);
+  if (says.length) facts.push(esc(t.says(says.map((x) => (full ? x : excerpt(x, 70))))));
+  if (p.prompt) facts.push(`${t.prompt}: <i>${esc(quoted(p.prompt, lang))}</i>`);
+  return facts.length ? `<b>${t.how}</b>: ${facts.join(' · ')}` : '';
 }
 
 function grid(list, lang, opts) {
@@ -183,28 +206,30 @@ function catMake(c, lang, content) {
 function readme(lang) {
   const t = L[lang];
   const file = lang === 'en' ? 'README.md' : 'README.zh-CN.md';
-  const n = data.projects.length;
+  const n = shown.length;
   const out = [];
   out.push('<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->');
   out.push('<div align="center">\n');
   out.push(`# ${t.title}\n`);
-  out.push(`**${t.tagline(n)}**<br>\n${t.promise}\n`);
-  out.push(`${t.other(file)} · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [${t.add}](CONTRIBUTING.md)\n`);
-  out.push(`<sub>${t.stamp(n, asOf(lang, data.projects))}</sub>\n`);
+  out.push(`**${t.tagline(n, resources.length)}**<br>\n${t.promise}\n`);
+  out.push(`${t.other(file)} · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [📚 ${t.resources}](${resFile(lang)}) · [${t.changelog}](CHANGELOG.md) · [${t.add}](CONTRIBUTING.md)\n`);
+  out.push(`<sub>${t.stamp(n, asOf(lang, shown))}</sub>\n`);
   // One line of categories up top, so the covers start on the first screen; the full table comes after them.
   out.push(`<sub>${usedCats().map((c) => `${c.icon} [${esc(c[lang])}](${catFile(c, lang)})`).join(' · ')}</sub>\n`);
   out.push('</div>\n');
+  out.push(thisWeek(lang));
 
   const top = byRank.slice(0, TOP);
   out.push(`<a id="top"></a>\n## 🔥 ${t.top(top.length)}\n`);
   out.push(grid(top, lang, { full: false }) + '\n');
   out.push(t.topMore + '\n');
+  out.push(startHere(lang));
 
   out.push(`<a id="categories"></a>\n## ${t.categories}\n`);
   out.push(`| ${t.catCols.join(' | ')} |\n|---|---:|---|`);
   for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`)} |`);
   out.push('');
-  out.push(t.model(data.release, data.flowithCodex) + '\n');
+  out.push(t.model(data.release, data.flowithCodex, data.flowithText) + '\n');
 
   out.push(`<a id="remakes"></a>\n## 🛠 ${t.remakes}\n`);
   out.push(t.remakesText + '\n');
@@ -235,7 +260,77 @@ function categoryPage(c, lang) {
   return out.join('\n');
 }
 
-const outputs = { 'README.md': readme('en'), 'README.zh-CN.md': readme('zh') };
+// ---------- resources, changelog, this week ----------
+const resFile = (lang) => (lang === 'en' ? 'RESOURCES.md' : 'RESOURCES.zh-CN.md');
+const rcats = () => (data.resourceCategories || []).filter((c) => resources.some((r) => r.category === c.id));
+function resStats(r, lang) {
+  const t = L[lang], s = r.stats || {}, bits = [];
+  if (s.stars != null) bits.push(`★ ${t.unit(t.num(s.stars), t.stars)}`);
+  if (s.bookmarks != null) bits.push(t.unit(t.num(s.bookmarks), t.bookmarks));
+  if (s.likes != null && r.kind === 'x') bits.push(t.unit(t.num(s.likes), t.likes));
+  if (s.views != null && r.kind !== 'github') bits.push(t.unit(t.num(s.views), t.views));
+  if (r.kind === 'github') bits.push(r.license ? `${t.license} ${esc(r.license)}` : t.noLicense);
+  if (r.selfReported != null) bits.push(r.selfReported ? t.selfReported : t.independent);
+  if (s.at && bits.length) bits.push(`${t.asOfShort} ${t.time(s.at)}`);
+  return bits;
+}
+function resItem(r, lang) {
+  const t = L[lang], use = resourceUse(r, data);
+  const by = r.by?.url ? `[${esc(r.by.name)}](${r.by.url})` : esc(r.by?.name || '');
+  const meta = [`${t.by} ${by}`, ...resStats(r, lang), ...(r.links || []).map((l) => `[${esc(pick(l.label, lang))}](${l.url})`), `[**${t.use}**](${use.url})`];
+  // The how-to-use-it-on-Flowith line is said once per category; a resource repeats it only when it has its own.
+  const tip = r.flowith?.en ? ` <sub>(${esc(pick(r.flowith, lang))})</sub>` : '';
+  return `- **[${esc(pick(r.title, lang))}](${r.url})**: ${esc(pick(r.what, lang))} ${esc(pick(r.how, lang))}<br>\n  <sub>${meta.join(' · ')}</sub>${tip}`;
+}
+function resourcesPage(lang) {
+  const t = L[lang], out = [];
+  out.push('<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->');
+  out.push(`[${t.back2}](${lang === 'en' ? 'README.md' : 'README.zh-CN.md'}) · ${lang === 'en' ? '[简体中文](RESOURCES.zh-CN.md)' : '[English](RESOURCES.md)'}\n`);
+  out.push(`# 📚 ${t.resTitle}\n`);
+  out.push(`${t.resIntro(resources.length)}\n`);
+  out.push(`<sub>${t.resRule}</sub>\n`);
+  out.push(rcats().map((c) => `${c.icon} [${esc(c[lang])}](#${c.id}) (${resources.filter((r) => r.category === c.id).length})`).join(' · ') + '\n');
+  for (const c of rcats()) {
+    out.push(`<a id="${c.id}"></a>\n## ${c.icon} ${esc(c[lang])}\n`);
+    const notes = [pick(c.note, lang), c.use && `${t.use}: ${pick(c.use, lang)}`].filter(Boolean);
+    if (notes.length) out.push(`<sub>${esc(notes.join(' · '))}</sub>\n`);
+    out.push(resources.filter((r) => r.category === c.id).map((r) => resItem(r, lang)).join('\n') + '\n');
+  }
+  out.push(`[${t.back2}](${lang === 'en' ? 'README.md' : 'README.zh-CN.md'})\n`);
+  return out.join('\n');
+}
+function startHere(lang) {
+  const t = L[lang];
+  const picks = resources.filter((r) => r.pick);
+  if (!picks.length) return '';
+  const out = [`<a id="resources"></a>\n## 📚 ${t.startHere}\n`, `| ${t.resCol.join(' | ')} |\n|---|---|---|`];
+  for (const r of picks) {
+    const c = data.resourceCategories.find((x) => x.id === r.category);
+    out.push(`| ${c.icon} **[${esc(pick(r.title, lang))}](${r.url})** | ${esc(pick(r.what, lang))} | [${t.use}](${resourceUse(r, data).url}) |`);
+  }
+  out.push('', `[${t.allResources(resources.length)} →](${resFile(lang)})\n`);
+  return out.join('\n');
+}
+const changelog = [...(data.changelog || [])].sort((a, b) => b.date.localeCompare(a.date));
+function thisWeek(lang) {
+  const t = L[lang];
+  if (!changelog.length) return '';
+  const last = Date.parse(changelog[0].date);
+  const recent = changelog.filter((e) => Date.parse(e.date) > last - 7 * 864e5).slice(0, 4);
+  const day = (d) => (lang === 'en' ? L.en.day(`${d}T12:00:00Z`) : `${+d.slice(5, 7)}-${d.slice(8, 10)}`);
+  return [`<a id="this-week"></a>\n## 🆕 ${t.week}\n`, ...recent.map((e) => `- **${day(e.date)}**: ${pick(e, lang)}`), '', `[${t.changelog} →](CHANGELOG.md)\n`].join('\n');
+}
+function changelogPage() {
+  const out = ['<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->', '[README](README.md) · [简体中文](README.zh-CN.md)\n', '# Changelog · 更新日志\n'];
+  for (const d of [...new Set(changelog.map((e) => e.date))]) {
+    out.push(`## ${d}\n`);
+    for (const e of changelog.filter((x) => x.date === d)) out.push(`- ${e.en}<br>\n  ${e.zh}`);
+    out.push('');
+  }
+  return out.join('\n');
+}
+
+const outputs = { 'README.md': readme('en'), 'README.zh-CN.md': readme('zh'), 'RESOURCES.md': resourcesPage('en'), 'RESOURCES.zh-CN.md': resourcesPage('zh'), 'CHANGELOG.md': changelogPage() };
 for (const c of usedCats()) for (const lang of ['en', 'zh']) outputs[catFile(c, lang)] = categoryPage(c, lang);
 
 let stale = 0;
@@ -253,4 +348,4 @@ for (const [file, body] of Object.entries(outputs)) {
   } else fs.writeFileSync(p, body);
 }
 if (stale) process.exit(1);
-console.log(`${CHECK ? 'checked' : 'built'}: ${data.projects.length} projects, ${Object.keys(outputs).length} pages`);
+console.log(`${CHECK ? 'checked' : 'built'}: ${shown.length} projects shown (${data.projects.length - shown.length} under review), ${resources.length} resources, ${Object.keys(outputs).length} pages`);

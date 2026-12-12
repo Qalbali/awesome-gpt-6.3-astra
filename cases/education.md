@@ -5,14 +5,15 @@
 
 **1 projects**, sorted by engagement. Make one on Flowith: [Interactive Science Lab](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education)
 
-<sub>at Dec 12, 03:26 UTC</sub>
+<sub>at Dec 12, 05:19 UTC</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2131489733289414974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486017995870208/img/QjwLH7aNUR4Lr6TT.jpg" width="260" alt="GPT-6.3 Astra on the Bach Benchmark."></a><br>
 <sub>“GPT-6.3 Astra on the Bach Benchmark. Not perfect -- the passing tone in the tenor in m. 6 creates parallel fifths with the bass. But the bass’s eighth notes…”</sub><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 4K views · 112 likes · Dec 11</sub><br>
+<sub><b>How it was made</b>: LilyPond · author says: Written in LilyPond 2.24 · prompt: <i>“In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor.”</i></sub><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 4.2K views · 113 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/aug5thmusic/status/2131489733289414974">Post</a> · <a href="https://video.twimg.com/amplify_video/2131486017995870208/vid/avc1/1920x1080/S890whmGcbvEs-CV.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/interactive-science-lab?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=aug5thmusic-414974"><b>Make one on Flowith</b></a></sub>
 </td>
 </tr>

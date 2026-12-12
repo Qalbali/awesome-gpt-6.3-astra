@@ -5,29 +5,30 @@
 
 **11 projects**, sorted by engagement. Make one on Flowith: [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals)
 
-<sub>between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
+<sub>between Dec 12, 05:18 UTC and Dec 12, 05:20 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RJasonHA/status/2130566768867635367"><img src="https://pbs.twimg.com/amplify_video_thumb/2130552511086182400/img/KKL-iYJfNT2b5ssV.jpg" width="260" alt="这下真是看完之后，如同看见原子弹爆炸瘫坐在地了！！"></a><br>
 <sub>“这下真是看完之后，如同看见原子弹爆炸瘫坐在地了！！ 你们都说GPT 6.3 Astra 目前排第一 但我认为不是，至少在我这它没有赢Sonnet 5.6 我觉得Sonnet 5.6彻底杀死了比赛！ 这个质感和画面我认为不输视频模型！！ 在Opus 5.6和Fable 5.5没有灰测之前，这就是我心中目前最强的模型！！”</sub><br>
-<sub>vs Opus 5.6, Sonnet 5.6, Claude Fable</sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6, Sonnet 5.6, Claude Fable</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 36.8K views · 341 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 37.7K views · 343 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/RJasonHA/status/2130566768867635367">Post</a> · <a href="https://video.twimg.com/amplify_video/2130552511086182400/vid/avc1/3840x2160/Dg2-xt433ryhzUkx.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rjasonha-635367"><b>Make one on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/FiniYang/status/2129611977307643910"><img src="https://pbs.twimg.com/amplify_video_thumb/2129611279174082560/img/cKfq5dg808VnoVn-.jpg" width="260" alt="🔥我靠这也太可爱了吧，这谁能忍住不伸手戳它一下啊 🐡 看过 6.3 Astra 硬核科幻表现，来看把萌化人的风格 纯代码直出的 594 KB 单文件…"></a><br>
 <sub>“🔥我靠这也太可爱了吧，这谁能忍住不伸手戳它一下啊 🐡 看过 6.3 Astra 硬核科幻表现，来看把萌化人的风格 纯代码直出的 594 KB 单文件，零外部贴图，60 帧丝滑跑 平时呆萌眨着两颗水润大眼珠，一戳直接原地气成 2.5 倍大的水晶刺球 191 根半透明果冻软刺全炸起来，还会皱着两条小眉毛生闷气…”</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 35.9K views · 132 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 36K views · 132 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129611977307643910">Post</a> · <a href="https://video.twimg.com/amplify_video/2129611279174082560/vid/avc1/1440x810/HpFo5DileIVwbGkr.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=finiyang-643910"><b>Make one on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552503330463744/img/HFbVRItfwD_1pWF_.jpg" width="260" alt="GPT-6.3 Astraが30分ほどでポン出ししたオリジナル漫画のOP（って何？）"></a><br>
 <sub>“GPT-6.3 Astraが30分ほどでポン出ししたオリジナル漫画のOP（って何？）”</sub><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · 15K views · 186 likes · Dec 12</sub><br>
+<sub><b>How it was made</b>: author says: About 30 minutes, in one go</sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · 23.5K views · 269 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/studiomasakaki/status/2131552933556977959">Post</a> · <a href="https://video.twimg.com/amplify_video/2131552503330463744/vid/avc1/1920x1080/jzsx1HAmefpP-S8d.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=studiomasakaki-977959"><b>Make one on Flowith</b></a></sub>
 </td>
 </tr>
@@ -35,13 +36,15 @@
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494024603484160/img/fS-u7B7DEpodKetq.jpg" width="260" alt="6.3 Astra 控制我的鼠标在 windows 画图中进行作画，主题为 伦敦街头。全程三十几分钟，开了 6.5倍速。"></a><br>
 <sub>“6.3 Astra 控制我的鼠标在 windows 画图中进行作画，主题为 伦敦街头。全程三十几分钟，开了 6.5倍速。 这次作画能力也全面升级了，作画手法和思路越来越像人了，对透视的理解也精进了一大截，这进化的速度着实让人震惊瘫坐 😱”</sub><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 18.9K views · 168 likes · Dec 11</sub><br>
+<sub><b>How it was made</b>: Microsoft Paint · author says: Drew in Windows Paint by controlling the mouse; Thirty-some minutes in total</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 24.8K views · 224 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/UFO2002616/status/2131494081184567652">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1920x1080/PqUEA-9phiv8bciY.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=ufo2002616-567652"><b>Make one on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131486336083509299"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486295264579584/img/N4QvhlpsYF-Ek6Au.jpg" width="260" alt="GPT 6.3 Astra 控制鼠标在 Windows 画图里进行绘画创作 我给他下达了任务，然后小睡了一会，醒来之后已经达到这种程度了。和上一代相比…"></a><br>
 <sub>“GPT 6.3 Astra 控制鼠标在 Windows 画图里进行绘画创作 我给他下达了任务，然后小睡了一会，醒来之后已经达到这种程度了。和上一代相比，提升相当巨大，你敢相信这是一个透视都画不准的初学者，三星期之后的样子？？？”</sub><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 12.2K views · 94 likes · Dec 11</sub><br>
+<sub><b>How it was made</b>: Microsoft Paint · author says: Painted in Windows Paint by controlling the mouse</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 13.4K views · 110 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/UFO2002616/status/2131486336083509299">Post</a> · <a href="https://video.twimg.com/amplify_video/2131486295264579584/vid/avc1/1920x1080/Gv9ea-_hnfpvWTac.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=ufo2002616-509299"><b>Make one on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
@@ -56,7 +59,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2129813638718644615"><img src="https://pbs.twimg.com/amplify_video_thumb/2129813327723552768/img/8Ndv8nByvYd_dYkt.jpg" width="260" alt="Codex 疑似已经在灰度 GPT-6.3 Astra（代号 Astra Next）了 不得不说，这个 Astra 6.3 或者说 Astra next…"></a><br>
 <sub>“Codex 疑似已经在灰度 GPT-6.3 Astra（代号 Astra Next）了 不得不说，这个 Astra 6.3 或者说 Astra next 的模型 生成的动画，比 fable 5.2的审美要好得多啊。。”</sub><br>
-<sub>Codex · vs Claude Fable</sub><br>
+<sub><b>How it was made</b>: Codex · vs Claude Fable · author says: Ran in Codex (early test as &quot;Astra Next&quot;)</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/leo114119">@leo114119</a> · 12.4K views · 30 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/leo114119/status/2129813638718644615">Post</a> · <a href="https://video.twimg.com/amplify_video/2129813327723552768/vid/avc1/1920x2280/283V0gw8QklsAnfm.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=leo114119-644615"><b>Make one on Flowith</b></a></sub>
@@ -64,15 +67,16 @@
 <td width="33%" valign="top">
 <a href="https://x.com/piazzzzzz/status/2129225143725719981"><img src="https://pbs.twimg.com/amplify_video_thumb/2129223800797732864/img/8TDoIq6o3AQFXTaQ.jpg" width="260" alt="GPT-6.3 Astra 实测来了，速度翻倍，画质也明显提升 🔥🔥 同样的提示词，Codex 最高推理档位👉 ▸ GPT-6.2 Astra：超过…"></a><br>
 <sub>“GPT-6.3 Astra 实测来了，速度翻倍，画质也明显提升 🔥🔥 同样的提示词，Codex 最高推理档位👉 ▸ GPT-6.2 Astra：超过 60 分钟 ▸ 新版 Astra：约 30 分钟 新版生成的鹈鹕羽毛、自行车结构、光影和场景细节都更加精致 目前疑似仅向极少数用户灰度测试👀”</sub><br>
-<sub>Codex · vs GPT-6.2</sub><br>
+<sub><b>How it was made</b>: Codex · vs GPT-6.2 · author says: Codex, highest reasoning level; Took about 30 minutes</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/piazzzzzz">@piazzzzzz</a> · 7.7K views · 42 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/piazzzzzz">@piazzzzzz</a> · 7.8K views · 42 likes · Dec 5</sub><br>
 <sub><a href="https://x.com/piazzzzzz/status/2129225143725719981">Post</a> · <a href="https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=piazzzzzz-719981"><b>Make one on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ZSS_HK/status/2131530287490486357"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528015125610496/img/PwJEREtTBsMYjziW.jpg" width="260" alt="分享用 6.3 Astra 一句话生成的动画视频，仅仅消耗 1% 额度，这个模型我想我会玩得非常开心！！"></a><br>
 <sub>“分享用 6.3 Astra 一句话生成的动画视频，仅仅消耗 1% 额度，这个模型我想我会玩得非常开心！！”</sub><br>
-<sub><a href="https://x.com/ZSS_HK">@ZSS_HK</a> · 2.1K views · 44 likes · Dec 11</sub><br>
+<sub><b>How it was made</b>: author says: One sentence, used only 1% of the quota</sub><br>
+<sub><a href="https://x.com/ZSS_HK">@ZSS_HK</a> · 2.4K views · 54 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ZSS_HK/status/2131530287490486357">Post</a> · <a href="https://video.twimg.com/amplify_video/2131528015125610496/vid/avc1/2560x1200/DbhNh0tFQK50wj5L.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=zss-hk-486357"><b>Make one on Flowith</b></a></sub>
 </td>
 </tr>
@@ -87,7 +91,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/0xOrionVega/status/2129901818486407602"><img src="https://pbs.twimg.com/amplify_video_thumb/2129900530793140225/img/n2bsxPvzjdPzcfl2.jpg" width="260" alt="GPT-6.3 Astra 永远的神。Opus 5.6 光会吹 同一个巫女初音。Astra 雕塑、开模、喷笔上色、一根根画睫毛，最后她双手合十鞠了个躬…"></a><br>
 <sub>“GPT-6.3 Astra 永远的神。Opus 5.6 光会吹 同一个巫女初音。Astra 雕塑、开模、喷笔上色、一根根画睫毛，最后她双手合十鞠了个躬，冲我眨眼笑了 Opus 给她的双马尾是两根泳池浮条 连输两场了，Opus 粉还在吗？”</sub><br>
-<sub>vs Opus 5.6</sub><br>
+<sub><b>How it was made</b>: vs Opus 5.6</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6K views · 34 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2129901818486407602">Post</a> · <a href="https://video.twimg.com/amplify_video/2129900530793140225/vid/avc1/1080x1350/u1a-d61Xir6RG2Ql.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0xorionvega-407602"><b>Make one on Flowith</b></a></sub>

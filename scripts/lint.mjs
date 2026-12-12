@@ -1,12 +1,12 @@
 // Every rule for a project lives here as code, so CONTRIBUTING.md cannot drift from what is enforced.
 //   node scripts/lint.mjs              check data/projects.json and assets/
-//   node scripts/lint.mjs --selftest   every file in tests/bad/ must break the rule its name starts with,
-//                                      and tests/good/ must pass
+//   node scripts/lint.mjs --selftest   every file in tests/bad/ and tests/bad-resources/ must break the rule its
+//                                      name starts with; tests/good/ and tests/good-resources/ must pass
 // The entry rules (release, bar) may be waived only by a flag on the project, so an exception is always
 // visible in the data and in reports; refresh.mjs sets those flags.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, BAR, loadData } from './lib.mjs';
+import { ROOT, BAR, RBAR, QUOTE_WORDS, words, loadData } from './lib.mjs';
 
 // Words we do not use in our own titles, hooks and descriptions. Quotes from authors are not checked.
 const HYPE = ['insane', 'mind-blowing', 'mind blowing', 'jaw-dropping', 'game-changer', 'game changer', 'revolutionary', 'unbelievable', 'unreal', 'groundbreaking', 'next-level', 'epic',
@@ -57,6 +57,9 @@ export function lintProject(p, ctx) {
   if (!Array.isArray(p.tools) || p.tools.some((x) => typeof x !== 'string' || !x)) err('text', 'tools must be a list of names (empty when the author does not say)');
   if (p.vs != null && (!Array.isArray(p.vs) || p.vs.some((x) => typeof x !== 'string' || !x))) err('text', 'vs must be a list of the model names the post compares against');
   if (!Array.isArray(p.authorSays) || p.authorSays.some((c) => !both(c))) err('claims', 'authorSays is a list of {en, zh}: what the author says about their own work');
+  else if (p.authorSays.some((c) => c.evidence != null && (typeof c.evidence !== 'string' || words(c.evidence) > QUOTE_WORDS))) err('quote', `authorSays evidence is the author's own words, at most ${QUOTE_WORDS} words`);
+  if (flags.has('needs-review') && !both(p.reviewNote)) err('flags', 'needs-review needs a reviewNote in en and zh saying what to check');
+  if (p.prompt != null && (typeof p.prompt !== 'string' || !p.prompt.trim() || words(p.prompt) > QUOTE_WORDS)) err('quote', `prompt is a short quote of the author's prompt, at most ${QUOTE_WORDS} words`);
   for (const k of ['links', 'related']) {
     if (!Array.isArray(p[k]) || p[k].some((l) => !both(l.label) || !https(l.url))) err('links', `${k} is a list of {label: {en, zh}, url: https}`);
   }
@@ -78,6 +81,44 @@ export function lintProject(p, ctx) {
     if (!ctx.community?.[slug]) err('community', `community work "${slug}" is not verified; run node scripts/refresh.mjs (it may not exist or not be public)`);
   }
   if (typeof p.board?.export !== 'boolean') err('board', 'board.export must be true or false');
+  return errs;
+}
+
+// A resource is described in our own words; from other people's text only a short quote (evidence) is kept.
+export function lintResource(r, ctx) {
+  const errs = [];
+  const err = (rule, msg) => errs.push({ rule, msg: `resource ${r?.id || '?'}: ${msg}` });
+  if (!/^[a-z0-9][a-z0-9-]{2,60}$/.test(r.id || '')) err('id', 'id must be 3–61 lowercase letters, digits and dashes');
+  if (!ctx.rcats.has(r.category)) err('category', `category must be one of ${[...ctx.rcats].join(', ')}`);
+  if (!/^\d{4}-\d\d-\d\d$/.test(r.added || '')) err('id', 'added must be a date like 2026-12-12');
+  for (const k of ['title', 'what', 'how']) if (!both(r[k])) err('text', `${k} needs both en and zh`);
+  if (!https(r.url)) err('links', 'url must be https');
+  if (!Array.isArray(r.links) || r.links.some((l) => !both(l.label) || !https(l.url))) err('links', 'links is a list of {label: {en, zh}, url: https}');
+  if (!r.by?.name) err('credit', 'by.name (the author or publisher) is required');
+  if (r.by?.url != null && !https(r.by.url)) err('credit', 'by.url must be https');
+  if (typeof r.evidence !== 'string' || !/6\.3/.test(r.evidence)) err('proof', 'evidence must quote where it says GPT-6.3 (Astra)');
+  else if (words(r.evidence) > QUOTE_WORDS) err('quote', `evidence is a quote of at most ${QUOTE_WORDS} words`);
+  const ours = ['title', 'what', 'how'].flatMap((k) => [r[k]?.en, r[k]?.zh]).filter(Boolean).join(' ').toLowerCase();
+  for (const w of HYPE) if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(ours)) err('hype', `"${w}" is a slogan word; say what it is instead`);
+  const s = r.stats || {};
+  if (!['github', 'x', 'web'].includes(r.kind)) err('kind', 'kind must be github, x or web');
+  if (r.kind === 'github') {
+    if (!/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/?$/.test(r.url || '')) err('links', 'a github resource links the repository itself');
+    if (!('license' in r) || (r.license !== null && typeof r.license !== 'string')) err('license', 'license is the SPDX id, or null when the repository declares none');
+    if (!Number.isInteger(s.stars)) err('stats', 'stats.stars is required for a repository');
+    else if (s.stars < RBAR.stars && !(r.flags || []).includes('below-bar')) err('bar', `under ${RBAR.stars} stars and not flagged below-bar`);
+  }
+  if (r.kind === 'x') {
+    if (!/^https:\/\/x\.com\/[A-Za-z0-9_]{1,15}\/status\/\d+$/.test(r.url || '')) err('links', 'an x resource links the post itself');
+    if (!Number.isInteger(s.bookmarks) || !Number.isInteger(s.likes)) err('stats', 'stats.bookmarks and stats.likes are required for a post');
+    else if (s.bookmarks < RBAR.bookmarks && s.likes < RBAR.likes && !(r.flags || []).includes('below-bar')) err('bar', `under ${RBAR.bookmarks} bookmarks and ${RBAR.likes} likes and not flagged below-bar`);
+  }
+  if (r.kind === 'web' && !r.by?.name) err('credit', 'a web resource names its publisher');
+  if ((r.kind === 'github' || r.kind === 'x') && !iso(s.at)) err('stats', 'stats.at (when the numbers were read) is required');
+  if (r.category === 'benchmarks' && typeof r.selfReported !== 'boolean') err('benchmark', 'a benchmark says whether the score is reported by OpenAI (selfReported)');
+  if (r.flowith?.path != null && !/^\/[\w\-/]*$/.test(r.flowith.path)) err('flowith', 'flowith.path is a path on flowith.io');
+  if (!Array.isArray(r.flags) || r.flags.some((f) => !FLAGS.has(f))) err('flags', `flags must be a list of: ${[...FLAGS].join(', ')}`);
+  if (/(pbs|video)\.twimg\.com/.test(JSON.stringify(r))) err('media', 'resources link pages, not X media files');
   return errs;
 }
 
@@ -113,6 +154,17 @@ export function lintData(data) {
     }
   }
   for (const id of data.board?.live || []) if (!data.projects.some((p) => p.id === id)) errs.push({ rule: 'board', msg: `board.live has unknown id ${id}` });
+  const rctx = { rcats: new Set((data.resourceCategories || []).map((c) => c.id)) };
+  for (const c of data.resourceCategories || []) {
+    if (!c.id || !c.en || !c.zh || !c.icon) errs.push({ rule: 'category', msg: `resource category ${c.id}: needs id, icon, en and zh` });
+    if (!c.use?.path || !both(c.use)) errs.push({ rule: 'flowith', msg: `resource category ${c.id}: use needs a path and en/zh text` });
+  }
+  const rseen = new Set();
+  for (const r of data.resources || []) {
+    errs.push(...lintResource(r, rctx));
+    for (const k of [r.id, r.url]) { if (rseen.has(k)) errs.push({ rule: 'duplicate', msg: `resource ${r.id}: ${k} appears twice` }); rseen.add(k); }
+  }
+  for (const e of data.changelog || []) if (!/^\d{4}-\d\d-\d\d$/.test(e.date || '') || !both(e)) errs.push({ rule: 'changelog', msg: `changelog entries need a date and en/zh text` });
   return errs;
 }
 
@@ -124,6 +176,16 @@ if (process.argv.includes('--selftest')) {
     const p = JSON.parse(fs.readFileSync(path.join(ROOT, 'tests/bad', f), 'utf8'));
     const got = lintData({ ...base, projects: [p] }).map((e) => e.rule);
     if (got.includes(want)) caught++; else { problems++; console.error(`selftest: ${f} should break "${want}" but got [${got.join(', ') || 'nothing'}]`); }
+  }
+  // Resources: tests/bad-resources/<rule>--*.json must break <rule>; tests/good-resources/ must pass.
+  for (const [dir, bad] of [['bad-resources', true], ['good-resources', false]]) {
+    for (const f of fs.readdirSync(path.join(ROOT, 'tests', dir)).filter((n) => n.endsWith('.json'))) {
+      const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'tests', dir, f), 'utf8'));
+      const got = lintData({ ...base, projects: [], resources: [r] }).map((e) => e.rule);
+      if (bad && got.includes(f.split('--')[0])) caught++;
+      else if (!bad && !got.length) continue;
+      else { problems++; console.error(`selftest: tests/${dir}/${f} ${bad ? `should break "${f.split('--')[0]}"` : 'should pass'} but got [${got.join(', ') || 'nothing'}]`); }
+    }
   }
   for (const f of fs.readdirSync(path.join(ROOT, 'tests/good')).filter((n) => n.endsWith('.json'))) {
     const p = JSON.parse(fs.readFileSync(path.join(ROOT, 'tests/good', f), 'utf8'));
@@ -139,5 +201,5 @@ const errs = [...lintData(data), ...lintAssets(data)];
 if (errs.length) console.error(errs.slice(0, 60).map((e) => `✗ [${e.rule}] ${e.msg}`).join('\n') + (errs.length > 60 ? `\n… and ${errs.length - 60} more` : ''));
 const flagged = {};
 for (const p of data.projects) for (const f of p.flags || []) flagged[f] = (flagged[f] || 0) + 1;
-console.log(`lint: ${data.projects.length} projects, ${errs.length} problems; flagged ${JSON.stringify(flagged)}`);
+console.log(`lint: ${data.projects.length} projects, ${(data.resources || []).length} resources, ${errs.length} problems; flagged ${JSON.stringify(flagged)}`);
 process.exit(errs.length ? 1 : 0);

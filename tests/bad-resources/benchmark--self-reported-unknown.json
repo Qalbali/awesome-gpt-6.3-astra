@@ -1,0 +1,28 @@
+{
+  "id": "example-benchmark",
+  "category": "benchmarks",
+  "added": "2026-12-12",
+  "kind": "web",
+  "title": {
+    "en": "Example styles",
+    "zh": "示例风格库"
+  },
+  "what": {
+    "en": "A set of reusable looks for code videos.",
+    "zh": "一套代码视频可以复用的画面风格。"
+  },
+  "how": {
+    "en": "Point your agent at the repository and pick a style.",
+    "zh": "把仓库地址给 Agent，挑一个风格。"
+  },
+  "url": "https://example.com/leaderboard",
+  "links": [],
+  "by": {
+    "name": "Example User",
+    "url": "https://x.com/example_user"
+  },
+  "stats": {},
+  "license": null,
+  "evidence": "GPT-6.3 Astra scores 71.2%",
+  "flags": []
+}
