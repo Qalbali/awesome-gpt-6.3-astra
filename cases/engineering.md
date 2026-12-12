@@ -5,7 +5,7 @@
 
 **6 projects**, sorted by engagement. Make one like these on Flowith: [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering)
 
-<sub>between Dec 12, 05:18 UTC and Dec 12, 05:20 UTC</sub>
+<sub>between Dec 12, 08:57 UTC and Dec 12, 08:58 UTC</sub>
 
 <table>
 <tr>
@@ -15,21 +15,21 @@
 <sub>A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.</sub><br>
 <sub><i>The author's X bio: “research @openai”.</i></sub><br>
 <sub><b>How it was made</b>: ARM assembly · author says: “The first model that writes better assembly than me”; Written in one go (“one-shot”)</sub><br>
-<sub><a href="https://x.com/0x00B1">@0x00B1</a> · 159K views · 4.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0x00B1">@0x00B1</a> · 196K views · 5K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/0x00B1/status/2131492760255369600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=arm-assembly-64k-demo"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
 <sub>“GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code”</sub><br>
 <sub><b>How it was made</b>: C++ · author says: Made in C++, 100% in code</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 280K views · 3.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 348K views · 3.7K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131487507871322476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131473225012134377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470008664440832/img/KIiWERwFq8tVr01m.jpg" width="260" alt="Movie I created with GPT-6.3-Astra by using C++"></a><br>
 <sub>“Movie I created with GPT-6.3-Astra by using C++”</sub><br>
 <sub><b>How it was made</b>: C++ · author says: Made with C++</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 48.7K views · 385 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 59.8K views · 424 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131473225012134377">Post</a> · <a href="https://video.twimg.com/amplify_video/2131470008664440832/vid/avc1/2076x1080/1ql_0-63JfGM4ril.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -37,21 +37,21 @@
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了"></a><br>
 <sub>“GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了”</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 53.4K views · 504 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 90.1K views · 796 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131519395314925694">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131504229978435618"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501157050929152/img/BwkjcWXWPoHW_nOo.jpg" width="260" alt="这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？"></a><br>
 <sub>“这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？”</sub><br>
 <sub><b>How it was made</b>: author says: One round only</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 6.9K views · 63 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 7.4K views · 67 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131504229978435618">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501157050929152/vid/avc1/3840x1920/BrVzNJ50p5oskb_D.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131550071242281022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" width="260" alt="提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇"></a><br>
 <sub>“提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇”</sub><br>
 <sub><b>How it was made</b>: prompt: <i>“请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》”</i></sub><br>
-<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 7.6K views · 60 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 9K views · 71 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/shenfanlaogou/status/2131550071242281022">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>

@@ -5,7 +5,7 @@
 
 **共 2 条**，按互动热度排序。
 
-<sub>查于北京时间 12 月 12 日 13:19 至 12 月 12 日 13:20</sub>
+<sub>截至北京时间 12 月 12 日 16:58</sub>
 
 <table>
 <tr>
@@ -13,14 +13,14 @@
 <a href="https://x.com/AiBattle_/status/2131493531911090261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493148580835328/img/3hHjzoE2lk5MxDev.jpg" width="260" alt="GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire…"></a><br>
 <sub>「GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用 xHigh 档；用了 25 分钟</sub><br>
-<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 2,883 播放 · 78 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 3,220 播放 · 79 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AiBattle_/status/2131493531911090261">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="260" alt="The next generation of GPT Astra has arrived, and Databricks customers can…"></a><br>
 <sub>「The next generation of GPT Astra has arrived, and Databricks customers can start using GPT-6.3 Astra today. GPT-6.3 Astra sets a new state of the art on…」</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/databricks">@databricks</a> · 3,223 播放 · 42 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/databricks">@databricks</a> · 3,453 播放 · 45 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/databricks/status/2131476511865590013">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>

@@ -165,7 +165,11 @@ export function lintData(data) {
     errs.push(...lintResource(r, rctx));
     for (const k of [r.id, r.url]) { if (rseen.has(k)) errs.push({ rule: 'duplicate', msg: `resource ${r.id}: ${k} appears twice` }); rseen.add(k); }
   }
-  for (const e of data.changelog || []) if (!/^\d{4}-\d\d-\d\d$/.test(e.date || '') || !both(e)) errs.push({ rule: 'changelog', msg: `changelog entries need a date and en/zh text` });
+  for (const e of data.changelog || []) {
+    if (!/^\d{4}-\d\d-\d\d$/.test(e.date || '') || !both(e)) errs.push({ rule: 'changelog', msg: `changelog entries need a date and en/zh text` });
+    // The short form is what the README header shows under "This week"; housekeeping entries leave it out.
+    if (e.short !== undefined && !both(e.short)) errs.push({ rule: 'changelog', msg: `changelog ${e.date}: short needs en and zh` });
+  }
   return errs;
 }
 

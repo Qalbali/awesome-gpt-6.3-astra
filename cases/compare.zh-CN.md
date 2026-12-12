@@ -5,7 +5,7 @@
 
 **共 80 条**，按互动热度排序。
 
-<sub>查于北京时间 12 月 12 日 13:18 至 12 月 12 日 13:20 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>查于北京时间 12 月 12 日 16:57 至 12 月 12 日 16:58 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -14,7 +14,7 @@
 <sub>「Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt. Just: make my favorite cat. exact same job Astra wrapped up in 61 min for $4.20 Opus needed 83 min…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 61 分钟，花费 $4.20 · 提示词: <i>「make my favorite cat.」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 299 万播放 · 502 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 303 万播放 · 505 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/Lumesssss/status/2130421958408044773">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -22,7 +22,7 @@
 <sub>「ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra, 15 minutes and $5.38 Opus 5.6, 21 minutes and $7.98 Whose toy soldier looks…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 15 分钟，花费 $5.38</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 52.3 万播放 · 993 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 52.4 万播放 · 993 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -30,7 +30,7 @@
 <sub>「对不起Opus 5.6 ... 这一次我要站GPT-6.3 Astra这边了，没想到差距也太大了 这真的是Opus 5.6的实测能力吗？」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 53.3 万播放 · 951 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 53.4 万播放 · 952 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -39,7 +39,7 @@
 <a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg" width="260" alt="我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界..."></a><br>
 <sub>「我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界... 美的我想哭，而且还远远不是极限，还可以开着持续模式继续迭代... 这次我真的眩晕瘫坐了...」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 3 小时</sub><br>
-<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · 32 万播放 · 2,444 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · 48.5 万播放 · 3,435 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Khazix0918/status/2131535183144996911">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -54,7 +54,7 @@
 <a href="https://x.com/motion_so/status/2131491238235025830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg" width="260" alt="GPT 6.3 Astra vs GPT 6.2 vs Opus 5.5 on video editing."></a><br>
 <sub>「GPT 6.3 Astra vs GPT 6.2 vs Opus 5.5 on video editing. same video. same prompt. same Motion harness. -&gt; GPT 6.3 Astra: native video understanding capabilities…」</sub><br>
 <sub><b>怎么做的</b>: 用 Motion · 对比 Opus 5.5、GPT-6.2 · 作者自述：在 Motion 里跑的</sub><br>
-<sub><a href="https://x.com/motion_so">@motion_so</a> · 9.2 万播放 · 933 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/motion_so">@motion_so</a> · 10.8 万播放 · 1,092 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/motion_so/status/2131491238235025830">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131491206672842752/vid/avc1/1920x1080/zHKrWPCwzALpwRGx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -71,13 +71,13 @@
 <a href="https://x.com/liu8in/status/2131468278065397812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468061320581120/img/1249NFca5t2uLJWj.jpg" width="260" alt="GPT-6.3 astra slaughtered opus 5.5 - by a mile original video reference from…"></a><br>
 <sub>「GPT-6.3 astra slaughtered opus 5.5 - by a mile original video reference from @TheRocketPanda」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5</sub><br>
-<sub><a href="https://x.com/liu8in">@liu8in</a> · 7.8 万播放 · 765 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/liu8in">@liu8in</a> · 9 万播放 · 868 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/liu8in/status/2131468278065397812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131468061320581120/vid/avc1/1080x1920/ShMWXwRnsqSycwIB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/elietoubiana/status/2131530157823594789"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530101099773952/img/pF2p7S7xNnwMOQXV.jpg" width="260" alt="Is this radiology's Deep Blue moment?"></a><br>
 <sub>「Is this radiology's Deep Blue moment? I tested GPT-6.3 Astra on our hardest set of radiology images. It got all 20 cases right, the first model we've tested…」</sub><br>
-<sub><a href="https://x.com/elietoubiana">@elietoubiana</a> · 7.3 万播放 · 1,361 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/elietoubiana">@elietoubiana</a> · 10.7 万播放 · 1,851 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/elietoubiana/status/2131530157823594789">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131530101099773952/vid/avc1/1920x1080/36d7YWd7k9-TQl9Z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -87,14 +87,14 @@
 <sub>「GPT-6.3 Astra still outclasses Opus 5.6 3x cheaper and 2x faster, what are these results? GPT-6.3 Astra (routed) - $3.44, 15 min Opus 5.6 (routed) - $9.22, 31…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $3.44，用了 15 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6 万播放 · 424 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6.4 万播放 · 432 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2131348975219519627">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131346770114318336/vid/avc1/1440x1796/xrRLT5vFPuFeVBqU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/BackplaneWorks/status/2131511128861888772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510699100651520/img/MOJ4hHOEI0zF8xRE.jpg" width="260" alt="We compared GPT-6.3 Astra to the other models near the SotA."></a><br>
 <sub>「We compared GPT-6.3 Astra to the other models near the SotA. Nothing else comes close in competency of design, speed, or token efficiency. We tasked Astra…」</sub><br>
 <sub><b>怎么做的</b>: 用 Backplane · 对比 Claude Fable · 作者自述：在 Backplane 里设计</sub><br>
-<sub><a href="https://x.com/BackplaneWorks">@BackplaneWorks</a> · 6.6 万播放 · 588 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BackplaneWorks">@BackplaneWorks</a> · 8.7 万播放 · 708 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BackplaneWorks/status/2131511128861888772">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510699100651520/vid/avc1/1080x1080/ckaBMiGPqX1V1i0f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -120,7 +120,7 @@
 <sub>「Astra 6.3 and Opus 5.6 pulled off the impossible Best quality I've seen, and that fast? GPT-6.3 Astra (routed) - 26 min (XHigh) Opus 5.6 (routed) - 39 min…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 26 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.9 万播放 · 302 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.9 万播放 · 304 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130331962069917927">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130329539121168385/vid/avc1/1440x1796/6aWuOYWpD1YffZqF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -138,7 +138,7 @@
 <sub>「ChatGPT 6.3 Astra vs Claude Opus 5.6 I'm on early access to both. Same reference, same task GPT 6.3 Astra, 60 minutes and $4.20 Opus 5.6, 66 minutes and $9.80…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 60 分钟，花费 $4.20</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.1 万播放 · 296 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.1 万播放 · 297 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/andreysuperior/status/2129701397130358853">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129697672768438272/vid/avc1/1920x1080/EHfLQxZLuEv_iDem.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -146,14 +146,14 @@
 <sub>「THIS IS F*CKING INSANE GPT fans, explain this one GPT-6.3 was 2x faster and 2x cheaper. Still lost Christmas train, same prompt, built stage by stage Fable…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：用了 52 分钟，花费 $2.31</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 11.5 万播放 · 207 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 12.6 万播放 · 243 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/NoirConseil/status/2130389986650513766">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130389494679445504/vid/avc1/1080x1920/IIICYdfvtQLX2kXr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131480840492421453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480632995766272/img/YOUzRWBXSMWPobBP.jpg" width="260" alt="GPT-6.3 Astra vs GPT-6.2 Astra GPT-6.3 is so much better!"></a><br>
 <sub>「GPT-6.3 Astra vs GPT-6.2 Astra GPT-6.3 is so much better!」</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 1.9 万播放 · 401 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 2 万播放 · 434 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131480840492421453">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131480632995766272/vid/avc1/1920x1080/_dZLmaTOShxLsrcQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -189,7 +189,7 @@
 <sub>「ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task - carve a Christmas tree from a block of ice GPT-6.3 Astra - 14 minutes and $4.49 Opus 5.6 - 20…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 14 分钟，花费 $4.49</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.6 万播放 · 174 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.7 万播放 · 174 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129530007483515107">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129529832308420609/vid/avc1/1080x1504/HgNEgdi72SL41GON.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -197,7 +197,7 @@
 <sub>「Sent Astra 6.3 and Opus 5.6 into the mountains Same route, same car, same prompt GPT-6.3 Astra (routed) - $14.55, 34 min (XHigh) Opus 5.6 (routed) - $10.16…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $14.55，用了 34 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.4 万播放 · 143 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.5 万播放 · 143 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130689591766405136">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130686975866732544/vid/avc1/1440x1796/hjB8Pk10Ono-_O5p.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -215,21 +215,21 @@
 <sub>「Sonnet 5.6 in Three.js is insanee!! no way this is actually looking better than the GPT 6.3 Astra crazy output for just 51 minutes of work wtf... Anthropic is…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Sonnet 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 3,086 播放 · 141 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 3,222 播放 · 149 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0xtobiet_/status/2131340989289927019">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131318476291588097/vid/avc1/1920x1080/Ebbsp-CE1Movo-rw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2131478128111354271"><img src="https://pbs.twimg.com/amplify_video_thumb/2131477849756340224/img/G6gs6T6fzJK2vzB8.jpg" width="260" alt="GPT 6.3 ASTRA VS OPUS 5.5 OPUS GETS NO DIFFED, CRUSHED, DESTRYOED."></a><br>
 <sub>「GPT 6.3 ASTRA VS OPUS 5.5 OPUS GETS NO DIFFED, CRUSHED, DESTRYOED. HOW IS THIS POSSIBLE? Why does it look like Opus doesn't use any color? OPENAI WHAT DID YOU…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.2 万播放 · 207 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.3 万播放 · 211 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131478128111354271">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131477849756340224/vid/avc1/1920x960/dBUWsGKh2Bl5XEXb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131496869192769783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496468389285888/img/Xf9X2ZUJTrn5XcZ8.jpg" width="260" alt="🚨CLAUDE FABLE 5.2 VS GPT-6.3 ASTRA: GLASS POOL Fable 5.2: ⏱1 hr 30 min…"></a><br>
 <sub>「🚨CLAUDE FABLE 5.2 VS GPT-6.3 ASTRA: GLASS POOL Fable 5.2: ⏱1 hr 30 min 💰$38.15 Astra 6.3: ⏱36 min 💰$12.47 Same prompt, both on High, both built it solo in…」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable · 作者自述：用了 36 分钟，花费 $12.47；用 High 档；自己用 three.js 做</sub><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 4.2 万播放 · 161 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 4.8 万播放 · 195 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MrTacticalX/status/2131496869192769783">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131496468389285888/vid/avc1/1080x1216/P9J1Clk6o7gEwB59.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -238,7 +238,7 @@
 <a href="https://x.com/athensxbt/status/2131474505310577138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474418257756161/img/OL_Aw_PR4wp0a070.jpg" width="260" alt="ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game same…"></a><br>
 <sub>「ChatGPT 6.3 Astra just made Claude Opus 5.6 look like a f*cking PS1 game same prompt: a christmas train at night. over the viaduct, through the snow, into the…」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Opus 5.6 · 作者自述：Three.js（提示词里指定） · 提示词: <i>「a christmas train at night. over the viaduct, through the snow, into the village. three.js, 20 seconds」</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 5 万播放 · 100 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 5.3 万播放 · 104 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/athensxbt/status/2131474505310577138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131474418257756161/vid/avc1/1080x1350/E1GXy4Pxd66qLzec.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -246,7 +246,7 @@
 <sub>「Sonnet 5.6/Next DESTOYS GPT 6.3 Astra No 3D models, no textures, no audio files. Pure code with 3js. $20 plan, approximately 60% of my weekly usage, was it…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Sonnet 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/GrandVisionsAI">@GrandVisionsAI</a> · 3.2 万播放 · 150 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/GrandVisionsAI">@GrandVisionsAI</a> · 3.4 万播放 · 162 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/GrandVisionsAI/status/2131410478731530256">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131410171557548032/vid/avc1/3840x2160/hP8Xtf55hdx8LOx3.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/grandvisionsai/Skyfire-Descent">代码</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -278,7 +278,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AdamHoltererer/status/2131484907197333872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484891577495552/img/mxZXZjY7ND6DVNYn.jpg" width="260" alt="GPT-6.3 Astra Frontend Test: Without Skills vs."></a><br>
 <sub>「GPT-6.3 Astra Frontend Test: Without Skills vs. With Skills」</sub><br>
-<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 1.3 万播放 · 162 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 1.4 万播放 · 177 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AdamHoltererer/status/2131484907197333872">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484891577495552/vid/avc1/1280x720/Lkq-8MN8GlfxJ6am.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 <sub>「I gave ChatGPT-6.3 Astra and Opus 5.6 the exact same prompt &quot;a red supercar driving home on christmas night, three.js, 20 seconds&quot; Astra built a movie, and…」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Opus 5.6 · 作者自述：Three.js（提示词里指定） · 提示词: <i>「a red supercar driving home on christmas night, three.js, 20 seconds」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 3,916 播放 · 104 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 3,965 播放 · 104 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/smartcoin69/status/2131063895494140111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131053614953029632/vid/avc1/1080x1350/x6xh6xOA7KTL1W_9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -303,7 +303,7 @@
 <a href="https://x.com/AmirMushich/status/2131503993704816766"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501039333330944/img/xyQpmv_ODwYQuIXA.jpg" width="260" alt="GPT-6.3 Astra vs GPT-6.2 Astra / Blender test I asked both models to build and…"></a><br>
 <sub>「GPT-6.3 Astra vs GPT-6.2 Astra / Blender test I asked both models to build and animate this robotic hand on my RTX 4070 laptop. Same prompt, slightly…」</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Claude Fable、GPT-6.2 · 作者自述：在 RTX 4070 笔记本上用 Blender 建模和做动画；5 秒动画用了 21 分 10 秒；输入 token 约 8M；在本地用 Blender Cycles 渲染；一次跑完，含渲染和检查</sub><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · 2.5 万播放 · 141 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · 3 万播放 · 157 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AmirMushich/status/2131503993704816766">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501039333330944/vid/avc1/1920x1080/a48o8FIAJQFg_PkX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -321,14 +321,14 @@
 <sub>「MiniMax M4 is giving GPT-6.3 Astra serious competition Same jelly island challenge, both models on XHigh MiniMax M4 - 45 minutes and $1.32 GPT-6.3 Astra…」</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：用了 28 分钟，花费 $8.57；用 XHigh 档</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5,572 播放 · 109 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5,598 播放 · 109 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2130625902057070867">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130625676256464896/vid/avc1/1280x1592/wZirWN3bI7i2rr_o.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/karanC_12/status/2131465179930227118"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465154881806336/img/HhDW79BQk7TT9ni_.jpg" width="260" alt="Dario: After seeing GPT-6.3 Astra."></a><br>
 <sub>「Dario: After seeing GPT-6.3 Astra.」</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/karanC_12">@karanC_12</a> · 4,410 播放 · 163 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/karanC_12">@karanC_12</a> · 6,213 播放 · 203 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/karanC_12/status/2131465179930227118">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131465154881806336/vid/avc1/1280x650/NNCs-Su7Fu_8aV5A.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -337,7 +337,7 @@
 <a href="https://x.com/AI_Screening/status/2131479410520010844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131479335064489984/img/0wUzhUBGKavnoS1v.jpg" width="260" alt="GPT-6.3 Astra vs."></a><br>
 <sub>「GPT-6.3 Astra vs. Claude Fable 5.2 vs. Gemini 4 Neon vs. GPT-6.3 Astra(medium) &gt;With GPT-6.3 Astra OpenAI made come back,The outputs are cool」</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4、Claude Fable</sub><br>
-<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 4.4 万播放 · 96 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 5.5 万播放 · 114 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AI_Screening/status/2131479410520010844">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131479335064489984/vid/avc1/2160x3840/JbaKzUw3RFuV14NH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -345,7 +345,7 @@
 <sub>「I GOT EARLY ACCESS TO GPT-6.3 ASTRA. SAME R34, SAME PROMPT AS OPUS 5.6. ONE OF THEM FORGOT THE F*CKING ENGINE PIPING TOP → Astra 6.3. Black block, chrome…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6,279 播放 · 90 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6,288 播放 · 90 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/zuvexxx/status/2130339384364876007">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130339271508635648/vid/avc1/1080x1350/4hUj_oa4SZU0wmQf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -353,7 +353,7 @@
 <sub>「Opus 5.6 cost 3x more than GPT-6.3 Astra and made the creepier cat Opus 5.6: 83 min, $13.60 GPT-6.3 Astra: 61 min, $4.20 Neon 4: 44 min, $2.90 Neon 4's cat…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 61 分钟，花费 $4.20</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2 万播放 · 97 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.1 万播放 · 97 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2130680651338637604">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130680619155800064/vid/avc1/1080x1920/RjfToo_H_Fi2eeTk.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -362,7 +362,7 @@
 <a href="https://x.com/AI_Screening/status/2131496431597019283"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496364161064960/img/DUuDYwycPiBhp07B.jpg" width="260" alt="GPT-6.3 Astra vs."></a><br>
 <sub>「GPT-6.3 Astra vs. Fable 5.2 vs. Neon vs. Opus 5.5 &gt;GPT-6.3 Astra Outperformed all models in the world &gt;We are very close to AGI」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5、Claude Fable</sub><br>
-<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 3 万播放 · 127 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 4.7 万播放 · 159 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AI_Screening/status/2131496431597019283">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131496364161064960/vid/avc1/2160x3840/AONBTVzbcFqtc_G9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -370,7 +370,7 @@
 <sub>「Opus 5.6 and Astra 6.3 are still crushing the competition Best model, or best price? Opus 5.6 (routed) - $17.33, 1h 13min (XHigh) GPT-6.3 Astra (routed) -…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $14.33，用了 26 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 8,887 播放 · 82 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 8,915 播放 · 82 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130421837179806111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421691452968961/vid/avc1/1440x1796/lU2tgFbG8-x0Hu-z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -387,7 +387,7 @@
 <a href="https://x.com/EnvolDev/status/2131503961979212154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503855028600832/img/oxBbpjL8khzghwDV.jpg" width="260" alt="𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 vs Fable 5.2 🧊 Oh my God, it was worth the wait 🤯…"></a><br>
 <sub>「𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 vs Fable 5.2 🧊 Oh my God, it was worth the wait 🤯 OpenAI is so f*cking back. I was already impressed with 6.2, but 6.3 is something…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable、GPT-6.2 · 作者自述：花费 $10.95，用了 1 小时 1 分 39 秒</sub><br>
-<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 2.2 万播放 · 96 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 2.5 万播放 · 108 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/EnvolDev/status/2131503961979212154">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503855028600832/vid/avc1/2880x2880/BXl-o53b2j-ohxpI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -395,14 +395,14 @@
 <sub>「Is the new GPT-6.3 Astra already beating the much-hyped Opus 5.6? Same prompt, same reference, one block of ice GPT-6.3 Astra - $5.48 and 17 minutes Opus 5.6…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $5.48，用了 17 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,047 播放 · 59 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,065 播放 · 59 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130975859112890827">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130975799159193600/vid/avc1/1080x1408/NLD3j8kto9ultszR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2131469609093984621"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469573023027200/img/M2UpL6Op2vWkUUDU.jpg" width="260" alt="Astra 6.3 is finally here I asked both models to make the same Christmas cake…"></a><br>
 <sub>「Astra 6.3 is finally here I asked both models to make the same Christmas cake GPT-6.3 Astra - $5.33 and 16 min Opus 5.6 - $7.22 and 22 min So who didn’t…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $5.33，用了 16 分钟</sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.5 万播放 · 48 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.6 万播放 · 53 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2131469609093984621">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131469573023027200/vid/avc1/1080x1408/3rTw8TTlcXMq2K_f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -420,14 +420,14 @@
 <sub>「MiniMax M4 硬撼 GPT-6.3 Astra（惨败版） 作为本来就不富裕 Go 用户，硬是搭进去 4 张重置卡， 在提示词深度优化了七八次的情况下...浪墙顶部还是像塑料膜， 音效更是拉垮到我不想放原声🤡 这次算是体会到了国产模型和美国顶级模型在 3D 渲染上的差距 M4 尽力了…」</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 8,110 播放 · 55 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 8,122 播放 · 55 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/YxzRainy/status/2130328926413345196">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130325459170992128/vid/avc1/1700x1080/iKccSxMMBY4mqmve.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/devdivygoyal/status/2131476264276140538"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476168146857984/img/MYbc4RrQKs4e5ECY.jpg" width="260" alt="Chatgpt 6.3 Astra vs Opus 5.6 (routed) guess who win ?"></a><br>
 <sub>「Chatgpt 6.3 Astra vs Opus 5.6 (routed) guess who win ?」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
-<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 2.1 万播放 · 76 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 2.5 万播放 · 96 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/devdivygoyal/status/2131476264276140538">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476168146857984/vid/avc1/1280x720/7Wpl1Z7DPr6_bLNw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -445,13 +445,13 @@
 <sub>「Can Tripo boost GPT-6.3 Astra's results? Same model, same task, but only one used Tripo 1. GPT-6.3 Astra (routed): 18 min (XHigh) 2. GPT-6.3 Astra (routed) +…」</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo · 作者自述：不用 Tripo：18 分钟（XHigh）；用 Tripo：24 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5,361 播放 · 60 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5,378 播放 · 60 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130054677752385612">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130054112532131840/vid/avc1/1440x1796/sdbQ4PPjKOPhp8vm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/CryptoJobOrg/status/2131468297409610146"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468257076903936/img/4m3lqeC9p607faCE.jpg" width="260" alt="@OpenAIDevs How GPT-6.3 Astra feels like"></a><br>
 <sub>「@OpenAIDevs How GPT-6.3 Astra feels like」</sub><br>
-<sub><a href="https://x.com/CryptoJobOrg">@CryptoJobOrg</a> · 1.3 万播放 · 88 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/CryptoJobOrg">@CryptoJobOrg</a> · 1.3 万播放 · 92 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/CryptoJobOrg/status/2131468297409610146">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131468257076903936/vid/avc1/678x536/ks0v0jEB38Qn2vaZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -461,7 +461,7 @@
 <sub>「在 GPT-6.3 Astra 到来之前，给Astra 6.2 的最后一件作品留个档 同一座城市，下一代模型，希望你不负众望......」</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 5,287 播放 · 57 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 5,320 播放 · 57 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/YxzRainy/status/2131052828454236551">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131050298877894657/vid/avc1/1920x1080/Ow7zvvU3GZeOfcU8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -469,7 +469,7 @@
 <sub>「GPT-6.3 Astra (XHigh) vs MiniMax M4 (XHigh) I gave both models the same prompt GPT-6.3 Astra (XHigh) - 24 minutes and $5.67 MiniMax M4 (XHigh) - 42 minutes…」</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：XHigh 档，用了 24 分钟，花费 $5.67</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3,410 播放 · 57 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3,420 播放 · 57 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131142618591777056">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131140460231942144/vid/avc1/1280x1440/l0mQdlpJQTXPjFPv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -477,7 +477,7 @@
 <sub>「ChatGPT-6.3 Astra vs Claude Opus 5.6??? Same reference, same task GPT-6.3 Astra, 15 minutes and $5.20 Opus 5.6, 21 minutes and $7.83 Whose toy soldier looks…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 15 分钟，花费 $5.20</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7,015 播放 · 50 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7,026 播放 · 50 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2129765339265175809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129611883317690368/vid/avc1/1080x1080/16wxk9AaxFOHiaqY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -487,7 +487,7 @@
 <sub>「GPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task - carve a castle from a single block of ice GPT-6.3 Astra - $5.22 and 16 min Claude Opus 5.6 -…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $5.22，用了 16 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3,895 播放 · 38 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3,900 播放 · 38 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130385069491548496">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130384919318736896/vid/avc1/1080x1416/UqERanB91MFk61kg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -495,7 +495,7 @@
 <sub>「HOLY F*CK. OPENAI'S SECRET GPT-6.3 ASTRA FRIED A REAL DONUT. OPUS 5.6 MADE A PINK TIRE astra rolled the dough, fried it in 180° oil, dipped it in glaze and…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 8,584 播放 · 58 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 8,662 播放 · 58 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/0chob/status/2129323669235101932">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129322854239916032/vid/avc1/1080x1350/W_LfOGrmvuI9WwmJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -503,7 +503,7 @@
 <sub>「ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task Astra 6.3 (routed), 14 minutes and $5.21 (XHigh) Opus 5.6 (routed), 20 minutes and $8.24…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 14 分钟，花费 $5.21（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4,394 播放 · 37 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4,397 播放 · 37 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129630992201658439">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129630941425369089/vid/avc1/1080x1504/LhpjlmUBFG_R1iyb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -513,7 +513,7 @@
 <sub>「ChatGPT-6.3 Astra built a gingerbread house with 8 gingerbread men and a crane. Claude Opus 5.6's crew made a f*cking break room astra's crew wore candy hard…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,298 播放 · 55 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,309 播放 · 55 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2129535772889956676">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129534046963154944/vid/avc1/1080x1350/R0DfYQiTMBoHqaTZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -521,7 +521,7 @@
 <sub>「看看 GPT-6.3 Astra 捏的这张脸... 再看看 Opus 5.6，它直接忘了给她做脸 同一个红发女英雄。Astra 做了挑眉、铜红色头发、束腰和过膝袜，披风跟着她走秀一样飘起来 Opus 做了一个穿 cos 服的碰撞测试假人，披风是一块三角板 你选哪个？」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 1.1 万播放 · 53 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 1.2 万播放 · 53 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2130031460044165227">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130031062210289665/vid/avc1/1080x1350/yfBfFfO7lslcffps.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -529,7 +529,7 @@
 <sub>「ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking fish tank same prompt: a snow globe with two snowmen, from one photo. 20 seconds opus drowned the…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 提示词: <i>「a snow globe with two snowmen, from one photo. 20 seconds」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8,504 播放 · 57 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8,592 播放 · 57 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130984564638310755">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130982909477601280/vid/avc1/1080x1350/f5LksOiDIH7k8ShR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -539,7 +539,7 @@
 <sub>「I asked GPT-6.3 Astra and Fable 5.2 for a spider knitting a Christmas sweater with eight sleeves 🕷️ Fable 5.2: 57 min, $12.73 GPT-6.3 Astra: 43 min, routed…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：用了 43 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 5,837 播放 · 58 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 5,861 播放 · 59 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2130623130024423434">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130623090728087552/vid/avc1/1200x1200/f-C5ePTrdYnTMLny.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -555,7 +555,7 @@
 <sub>「Is GPT-6.3 Astra really worth $4 more than Claude 5.6? Same prompt: a 5-chapter story racing game in the browser. Two completely different results. GPT-6.3…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：花费 $16.31</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,477 播放 · 29 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,483 播放 · 29 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2130425115158655402">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130424488390950912/vid/avc1/1920x2160/ltUDhZm6kbc1BBSF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -565,7 +565,7 @@
 <sub>「chatgpt-6.3 astra vs opus 5.6. 2026 vs 2003. look at the f*cking quality gap top: chatgpt-6.3 astra. gold trim on every edge, rows of glowing bulbs, jewels…」</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Opus 5.6 · 作者自述：用 Blender 跑的</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 7,571 播放 · 51 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 7,695 播放 · 51 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2129908523702030669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129908432203386880/vid/avc1/1080x1350/DQe-3TH7u_ft4dN-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -573,14 +573,14 @@
 <sub>「Opus 5.6 vs ChatGPT 6.3 Astra Both are in early access for me so I gave them the exact same job Astra wrapped up in 52 min for $3.70 Opus needed 71 min and…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 52 分钟，花费 $3.70</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 7,888 播放 · 50 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 7,898 播放 · 50 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/Lumesssss/status/2130060387878084683">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130059994808700929/vid/avc1/1920x1080/oy0eJ5V0EoCKq1l_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/IryhaCodex/status/2131479522776416305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131479136573026304/img/9Woaf7iQwbAdmTUP.jpg" width="260" alt="We finally waited for it: GPT-6.3 Astra is now officially available I asked…"></a><br>
 <sub>「We finally waited for it: GPT-6.3 Astra is now officially available I asked both models to make a 3D monkey with the same prompt GPT-6.3 Astra (XHigh) - 13…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：XHigh 档，用了 13 分钟，花费 $3.44</sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 2,743 播放 · 26 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 2,839 播放 · 26 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131479136573026304/vid/avc1/1280x1440/2SYUjN4jhVy6ZD40.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -590,7 +590,7 @@
 <sub>「openai says gpt-6.3 astra isn't released. so what f*cking model built the bottom one the clip on rednote is labeled 6.2 astra on xhigh vs &quot;6.3 astra&quot; on max…」</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 · 作者自述：用 max 档，一次跑完；用了 51 分 03 秒</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0X_Vetra">@0X_Vetra</a> · 5,477 播放 · 49 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/0X_Vetra">@0X_Vetra</a> · 5,483 播放 · 49 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/0X_Vetra/status/2130427524874109124">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130427492309610497/vid/avc1/720x882/bLm__9BJy0dJav7i.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -598,7 +598,7 @@
 <sub>「GPT-6.3 Astra vs Opus 5.6: red hot ball vs 9 Christmas objects 🎄 Same prompt. Pure three.js code, no assets GPT-6.3 Astra: 37 min, $7.21 Opus 5.6: 46 min…」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Opus 5.6 · 作者自述：纯 three.js 代码，无素材；用了 37 分钟，花费 $7.21</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3,836 播放 · 50 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3,839 播放 · 50 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2129573576575758528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129571210727993344/vid/avc1/1200x1200/PzaYYfve4waAYNWX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -606,7 +606,7 @@
 <sub>「what the f*ck, is this openai's secret gpt-6.3 astra? same gingerbread house, against claude opus 5.6 next to astra, opus looks like last year's model which…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 5,516 播放 · 44 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 5,570 播放 · 44 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130764580137619715">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130764400969539584/vid/avc1/1080x1350/-ilyNDhdmIgZAMQy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -614,7 +614,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/mylifcc/status/2131484160024010801"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483874966601728/img/Wa79-aA6G8wbDHyW.jpg" width="260" alt="GPT-6.3 Astra解锁了OpenAI无法制作前端的魔咒 如果早点上线这个模型，谁会去当赌徒也要用Opus5.5？"></a><br>
 <sub>「GPT-6.3 Astra解锁了OpenAI无法制作前端的魔咒 如果早点上线这个模型，谁会去当赌徒也要用Opus5.5？」</sub><br>
-<sub><a href="https://x.com/mylifcc">@mylifcc</a> · 4,350 播放 · 39 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mylifcc">@mylifcc</a> · 4,551 播放 · 40 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mylifcc/status/2131484160024010801">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131483874966601728/vid/avc1/3840x1668/bajFZuNlVumPS7al.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -622,14 +622,14 @@
 <sub>「同一段提示词鹈鹕测试，GPT-6.3 Astra 灰测， MiniMax M4 必须承认GPT 6.3Astra 灰测现在就是断档级的存在，光影细节质感直接拉满 不过国模也一直在追赶，能跑出这水准也已很不错了加油💪」</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 3,379 播放 · 33 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 3,516 播放 · 33 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2129581718898454555">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129581617555628033/vid/avc1/1920x2160/uiYQroi0aWJD-Tpp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LDT0545/status/2131484542577856665"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484194291265536/img/JAF8ibogDUycp-cq.jpg" width="260" alt="GPT-6.3 ASTRA vs GPT-6.2 ASTRA 🚀"></a><br>
 <sub>「GPT-6.3 ASTRA vs GPT-6.2 ASTRA 🚀」</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 4,861 播放 · 53 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 5,438 播放 · 60 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/LDT0545/status/2131484542577856665">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484194291265536/vid/avc1/1920x1080/ke3k2B7g4X835QBA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -638,7 +638,7 @@
 <a href="https://x.com/sergeybunas/status/2131525423385464877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524112178900992/img/dUO_tuItwHdSx073.jpg" width="260" alt="GPT-6.3 Astra vs Claude Opus 5.5"></a><br>
 <sub>「GPT-6.3 Astra vs Claude Opus 5.5」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5</sub><br>
-<sub><a href="https://x.com/sergeybunas">@sergeybunas</a> · 3,238 播放 · 61 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sergeybunas">@sergeybunas</a> · 4,569 播放 · 75 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sergeybunas/status/2131525423385464877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524112178900992/vid/avc1/1080x1686/jn3ZrjnKxtYEq-wD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -646,7 +646,7 @@
 <sub>「I wasn't ready for this one GPT fans, you might want to sit down Claude Opus 5.6 finished 9 minutes faster. And somehow looks better. Fighter jet through a…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 26 分 10 秒</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9,064 播放 · 20 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9,088 播放 · 20 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/NoirConseil/status/2130765307757330760">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130765185585422336/vid/avc1/1080x1920/ocH8oBLZ27DE8-TU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -654,7 +654,7 @@
 <sub>「Gave Claude Opus 5.6 and GPT-6.3 Astra a photo of a Krampus figurine and asked them to sculpt it in Blender and bring it to life. GPT-6.3 Astra built a gym…」</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Opus 5.6 · 作者自述：在 Blender 里雕刻</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 4,914 播放 · 29 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 5,143 播放 · 30 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2131006910203662646">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131006429137928192/vid/avc1/1080x1282/eZnW-zs5oYkr5jcN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -664,7 +664,7 @@
 <sub>「gpt-6.3 astra just f*cking destroyed opus 5.6 with excalibur same sword in the stone for both. astra cracked the rock open with gold light, cleaned up the…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 3,898 播放 · 33 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 3,910 播放 · 34 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130374207041093877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130373591417966592/vid/avc1/1080x1350/Ku367pMqPoPwPGJv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -672,7 +672,7 @@
 <sub>「🔥 据说明天先发 6.3 Sol ? 不好意思我还有 6.3 Astra 的灰度测试存货呢 😈 「戴森环 · 赤道太空电梯与同步轨道船坞」 单文件 600 多 KB，让两家一次直出手搓「36,000 km 赤道太空电梯 + 同步轨道星舰船坞 + 戴森蜂群镜阵」 上屏 GPT-6.3 Astra…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 · 作者自述：用 max 档；一次直出</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,197 播放 · 26 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,271 播放 · 26 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2130973288642031721">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130970901500051457/vid/avc1/1280x1568/bzm22seQRzmRMvxF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
