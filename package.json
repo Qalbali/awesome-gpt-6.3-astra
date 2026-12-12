@@ -3,9 +3,12 @@
   "private": true,
   "type": "module",
   "description": "What people made with GPT-6.3 Astra that took off on X. Generated from data/projects.json.",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "refresh": "node scripts/refresh.mjs",
+    "import": "node scripts/import-csv.mjs",
     "build": "node scripts/build.mjs",
     "lint": "node scripts/lint.mjs && node scripts/lint.mjs --selftest",
     "links": "node scripts/check-links.mjs",

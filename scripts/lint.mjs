@@ -2,15 +2,16 @@
 //   node scripts/lint.mjs              check data/projects.json and assets/
 //   node scripts/lint.mjs --selftest   every file in tests/bad/ must break the rule its name starts with,
 //                                      and tests/good/ must pass
+// The entry rules (release, bar) may be waived only by a flag on the project, so an exception is always
+// visible in the data and in reports; refresh.mjs sets those flags.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, TYPES, loadData } from './lib.mjs';
+import { ROOT, BAR, loadData } from './lib.mjs';
 
-const TYPE_IDS = new Set(TYPES.map((t) => t.id));
-export const BAR = { views: 50000, likes: 1000 };
 // Words we do not use in our own titles, hooks and descriptions. Quotes from authors are not checked.
 const HYPE = ['insane', 'mind-blowing', 'mind blowing', 'jaw-dropping', 'game-changer', 'game changer', 'revolutionary', 'unbelievable', 'unreal', 'groundbreaking', 'next-level', 'epic',
   '炸裂', '震撼', '颠覆', '史诗级', '王炸', '封神', '吊打', '逆天', '杀疯', '天花板', '绝绝子', 'yyds'];
+const FLAGS = new Set(['pre-release', 'below-bar', 'post-unavailable', 'stats-unverified', 'link-broken', 'needs-review']);
 const https = (u) => typeof u === 'string' && /^https:\/\/\S+$/.test(u);
 const iso = (s) => typeof s === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d)?Z$/.test(s) && !Number.isNaN(Date.parse(s));
 const both = (o) => o && typeof o.en === 'string' && o.en.trim() && typeof o.zh === 'string' && o.zh.trim();
@@ -19,8 +20,12 @@ export function lintProject(p, ctx) {
   const errs = [];
   const err = (rule, msg) => errs.push({ rule, msg: `${p?.id || '?'}: ${msg}` });
   if (!p || typeof p !== 'object') { err('parse', 'not an object'); return errs; }
+  const flags = new Set(Array.isArray(p.flags) ? p.flags : []);
+  if (!Array.isArray(p.flags) || p.flags.some((f) => !FLAGS.has(f))) err('flags', `flags must be a list of: ${[...FLAGS].join(', ')}`);
   if (!/^[a-z0-9][a-z0-9-]{2,60}$/.test(p.id || '')) err('id', 'id must be 3–61 lowercase letters, digits and dashes (it is also the board id)');
-  if (!TYPE_IDS.has(p.type)) err('type', `type must be one of ${[...TYPE_IDS].join(', ')}`);
+  if (!ctx.categories.has(p.category)) err('category', `category must be one of ${[...ctx.categories].join(', ')}`);
+  if (typeof p.rank !== 'number' || !(p.rank > 0)) err('rank', 'rank (engagement order, 1 = hottest) must be a positive number');
+  if (!ctx.sources[p.source]) err('source', `source must be one of ${Object.keys(ctx.sources).join(', ')}`);
 
   const x = p.x || {};
   const m = String(x.url || '').match(/^https:\/\/x\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d+)$/);
@@ -28,37 +33,48 @@ export function lintProject(p, ctx) {
   else if ((x.handle || '').toLowerCase() !== '@' + m[1].toLowerCase()) err('x', `x.handle must be @${m[1]}`);
   if (!x.name) err('x', 'x.name (the author\'s display name) is required');
   if (!iso(x.posted)) err('x', 'x.posted must be an ISO time in UTC, like 2026-12-11T19:16:23Z');
-  else if (Date.parse(x.posted) < Date.parse(ctx.release.at)) err('release', `posted before GPT-6.3 Astra was released (${ctx.release.at})`);
+  else if (Date.parse(x.posted) < Date.parse(ctx.release.at) && !flags.has('pre-release')) err('release', `posted before GPT-6.3 Astra was released (${ctx.release.at}) and not flagged pre-release`);
 
   if (!/(^|[^\d.])6\.3([^\d]|$)/.test(p.proof || '')) err('proof', 'proof must quote the post (or the author\'s reply) where it says 6.3');
 
   const s = p.stats || {};
-  for (const k of ['views', 'likes', 'reposts']) if (!Number.isInteger(s[k]) || s[k] < 0) err('stats', `stats.${k} must be a whole number read from X`);
-  if (!iso(s.at)) err('stats', 'stats.at must say when the numbers were read (ISO, UTC)');
-  else if (iso(x.posted) && Date.parse(s.at) < Date.parse(x.posted)) err('stats', 'stats.at is before the post went up');
-  if (Number.isInteger(s.views) && Number.isInteger(s.likes) && s.views < BAR.views && s.likes < BAR.likes) err('bar', `below the bar: needs ${BAR.views.toLocaleString('en')} views or ${BAR.likes.toLocaleString('en')} likes`);
+  for (const k of ['views', 'likes', 'reposts']) if (!(s[k] === null && k === 'views') && (!Number.isInteger(s[k]) || s[k] < 0)) err('stats', `stats.${k} must be a whole number`);
+  if (s.from === 'x') {
+    if (!iso(s.at)) err('stats', 'numbers read from X need stats.at, the time they were read (ISO, UTC)');
+    else if (iso(x.posted) && Date.parse(s.at) < Date.parse(x.posted)) err('stats', 'stats.at is before the post went up');
+  } else if (!ctx.sources[s.from] || !flags.has('stats-unverified')) err('stats', 'numbers not read from X must name their source (stats.from) and carry the stats-unverified flag');
+  if (Number.isInteger(s.likes) && (s.views ?? 0) < BAR.views && s.likes < BAR.likes && !flags.has('below-bar')) err('bar', `below the bar (${BAR.views.toLocaleString('en')} views or ${BAR.likes.toLocaleString('en')} likes) and not flagged below-bar`);
 
-  for (const k of ['title', 'hook', 'what']) if (!both(p[k])) err('text', `${k} needs both en and zh`);
-  if (p.note !== undefined && !both(p.note)) err('text', 'note (context such as the author\'s employer or early access) needs both en and zh');
+  for (const k of ['title', 'what']) if (!both(p[k])) err('text', `${k} needs both en and zh`);
+  if (p.board?.export && !both(p.hook)) err('text', 'a project for the board needs a hook in en and zh');
   if (both(p.hook) && (p.hook.en.length > 90 || p.hook.zh.length > 40)) err('text', 'hook is a one-line card text: at most 90 characters in English, 40 in Chinese');
-  const ours = ['title', 'hook', 'what'].flatMap((k) => [p[k]?.en, p[k]?.zh]).filter(Boolean).join(' ').toLowerCase();
-  for (const w of HYPE) if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(ours)) err('hype', `"${w}" is a slogan word; say what it is instead`);
+  if (p.note !== undefined && !both(p.note)) err('text', 'note (context such as the author\'s employer or early access) needs both en and zh');
+  if (p.source === 'curated') {
+    const ours = ['title', 'hook', 'what'].flatMap((k) => [p[k]?.en, p[k]?.zh]).filter(Boolean).join(' ').toLowerCase();
+    for (const w of HYPE) if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(ours)) err('hype', `"${w}" is a slogan word; say what it is instead`);
+  }
 
-  if (!Array.isArray(p.tools)) err('text', 'tools must be a list (empty when the author does not say)');
+  if (!Array.isArray(p.tools) || p.tools.some((x) => typeof x !== 'string' || !x)) err('text', 'tools must be a list of names (empty when the author does not say)');
+  if (p.vs != null && (!Array.isArray(p.vs) || p.vs.some((x) => typeof x !== 'string' || !x))) err('text', 'vs must be a list of the model names the post compares against');
   if (!Array.isArray(p.authorSays) || p.authorSays.some((c) => !both(c))) err('claims', 'authorSays is a list of {en, zh}: what the author says about their own work');
   for (const k of ['links', 'related']) {
     if (!Array.isArray(p[k]) || p[k].some((l) => !both(l.label) || !https(l.url))) err('links', `${k} is a list of {label: {en, zh}, url: https}`);
   }
-  if (JSON.stringify(p).match(/(pbs|video)\.twimg\.com|r2-bucket\.flowith\.net\/community\/x\//)) err('media', 'no copies of or hotlinks to other people\'s media: link the post instead');
+  // Other people's media is only ever referenced where X serves it, from these two fields, never copied or rehosted.
+  const md = p.media || {};
+  if (md.cover != null && !/^https:\/\/pbs\.twimg\.com\/\S+$/.test(md.cover)) err('media', 'media.cover must be X\'s own image address (pbs.twimg.com)');
+  if (md.mp4 != null && !/^https:\/\/video\.twimg\.com\/\S+\.mp4(\?\S*)?$/.test(md.mp4)) err('media', 'media.mp4 must be X\'s own video address (video.twimg.com/….mp4)');
+  const rest = JSON.stringify({ ...p, media: undefined });
+  if (/(pbs|video)\.twimg\.com|r2-bucket\.flowith\.net\/community\/x\//.test(rest)) err('media', 'X media may appear only in media.cover and media.mp4; link the post anywhere else');
 
   const f = p.flowith || {};
   if (!['idea', 'in'].includes(f.state)) err('flowith', 'flowith.state must be idea or in');
   if (f.state === 'in' && !f.slug) err('flowith', 'flowith.state in needs the community slug');
   if (!Array.isArray(f.alike)) err('flowith', 'flowith.alike must be a list of community slugs (may be empty)');
-  const rm = f.remake || {};
-  if (!['wanted', 'planned', 'done'].includes(rm.status)) err('remake', 'flowith.remake.status must be wanted, planned or done');
-  if (rm.status === 'done' && (!rm.slug || !/^https:\/\/github\.com\/flowith-ai\/[\w.-]+/.test(rm.repo || ''))) err('remake', 'a done remake needs its community slug and its flowith-ai repo');
-  for (const slug of [f.slug, rm.slug, ...(f.alike || [])].filter(Boolean)) {
+  const rm = f.remake;
+  if (rm !== undefined && !['wanted', 'planned', 'done'].includes(rm?.status)) err('remake', 'flowith.remake.status must be wanted, planned or done');
+  if (rm?.status === 'done' && (!rm.slug || !/^https:\/\/github\.com\/flowith-ai\/[\w.-]+/.test(rm.repo || ''))) err('remake', 'a done remake needs its community slug and its flowith-ai repo');
+  for (const slug of [f.slug, rm?.slug, ...(f.alike || [])].filter(Boolean)) {
     if (!ctx.community?.[slug]) err('community', `community work "${slug}" is not verified; run node scripts/refresh.mjs (it may not exist or not be public)`);
   }
   if (typeof p.board?.export !== 'boolean') err('board', 'board.export must be true or false');
@@ -75,14 +91,18 @@ function lintAssets(data) {
     const rel = path.relative(dir, file);
     const [top, id] = rel.split(path.sep);
     if (top === 'brand') continue; // Flowith's own marks
-    if (top !== 'remakes' || !done.has(id)) errs.push({ rule: 'media', msg: `assets/${rel}: pictures here may only come from our own finished remakes (assets/remakes/<id>/)` });
+    if (top !== 'remakes' || !done.has(id)) errs.push({ rule: 'media', msg: `assets/${rel}: files here may only come from our own finished remakes (assets/remakes/<id>/)` });
   }
   return errs;
 }
 
 export function lintData(data) {
   const errs = [];
-  const ctx = { release: data.release, community: data.community };
+  const ctx = { release: data.release, community: data.community, categories: new Set(data.categories.map((c) => c.id)), sources: data.sources || {} };
+  for (const c of data.categories) {
+    if (!c.id || !c.en || !c.zh || !c.icon) errs.push({ rule: 'category', msg: `category ${c.id}: needs id, icon, en and zh` });
+    if (c.flowith && !data.community?.[c.flowith]) errs.push({ rule: 'community', msg: `category ${c.id}: community work "${c.flowith}" is not verified` });
+  }
   const seen = new Map();
   for (const p of data.projects) {
     errs.push(...lintProject(p, ctx));
@@ -116,6 +136,8 @@ if (process.argv.includes('--selftest')) {
 
 const data = loadData();
 const errs = [...lintData(data), ...lintAssets(data)];
-if (errs.length) console.error(errs.map((e) => `✗ [${e.rule}] ${e.msg}`).join('\n'));
-console.log(`lint: ${data.projects.length} projects, ${errs.length} problems`);
+if (errs.length) console.error(errs.slice(0, 60).map((e) => `✗ [${e.rule}] ${e.msg}`).join('\n') + (errs.length > 60 ? `\n… and ${errs.length - 60} more` : ''));
+const flagged = {};
+for (const p of data.projects) for (const f of p.flags || []) flagged[f] = (flagged[f] || 0) + 1;
+console.log(`lint: ${data.projects.length} projects, ${errs.length} problems; flagged ${JSON.stringify(flagged)}`);
 process.exit(errs.length ? 1 : 0);

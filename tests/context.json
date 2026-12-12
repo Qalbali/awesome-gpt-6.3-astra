@@ -23,5 +23,19 @@
       "uses": 6,
       "checkedAt": "2026-12-12T03:00:00Z"
     }
+  },
+  "categories": [
+    {
+      "id": "3d",
+      "icon": "🧊",
+      "csv": "3D与物理仿真",
+      "en": "3D & physics",
+      "zh": "3D 与物理仿真",
+      "flowith": "castle-at-sunset"
+    }
+  ],
+  "sources": {
+    "curated": "Picked and checked by hand",
+    "dk-1212": "A collected list"
   }
 }

@@ -1,7 +1,9 @@
 {
   "id": "example-blender-scene",
-  "type": "3d",
+  "category": "3d",
+  "rank": 1,
   "added": "2026-12-12",
+  "source": "curated",
   "x": {
     "url": "https://x.com/example_user/status/2131468152685121921",
     "handle": "@example_user",
@@ -12,12 +14,18 @@
     "views": 12000,
     "likes": 300,
     "reposts": 329,
-    "at": "2026-12-12T02:21:32Z"
+    "at": "2026-12-12T02:21:32Z",
+    "replies": 40,
+    "from": "x"
   },
   "video": {
     "seconds": 60,
     "width": 3840,
     "height": 1608
+  },
+  "media": {
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/1/img/a.jpg",
+    "mp4": "https://video.twimg.com/amplify_video/1/vid/avc1/1920x1080/a.mp4?tag=16"
   },
   "proof": "Welcome to GPT-6.3 Astra! The first demo I want to show you is a Blender scene.",
   "title": {
@@ -35,6 +43,7 @@
   "tools": [
     "Blender"
   ],
+  "vs": [],
   "authorSays": [
     {
       "en": "Built in 4 hours",
@@ -55,5 +64,6 @@
   "board": {
     "export": true
   },
+  "flags": [],
   "caveats": ""
 }

@@ -3,359 +3,463 @@
 
 # Awesome GPT‑6.3 Astra
 
-**What people made with GPT‑6.3 Astra that took off on X: 3D, code video, games, demos.**<br>
-Each entry credits its author, links the original post, shows X's own numbers with the time we read them, and gives you a way to make one yourself on Flowith.
+**403 things people made with GPT‑6.3 Astra and posted on X: videos, 3D, games, demos and model comparisons.**<br>
+Every card shows the post's own cover and links the original post, the MP4, the code or demo when there is one, and a way to make one yourself on Flowith.
 
 [简体中文](README.zh-CN.md) · [Make one on Flowith](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header) · [Add a project](CONTRIBUTING.md)
 
-<sub>18 projects · numbers read from X at Dec 12, 02:43 UTC</sub>
+<sub>403 projects · sorted by engagement · numbers read from X between Dec 12, 03:25 UTC and Dec 12, 03:26 UTC</sub>
 
 </div>
 
-> **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)). Its API name is `gpt-6.3-astra`. Flowith's Codex runs GPT-6.2 Astra for now (checked Dec 12, 01:57 UTC); remixes below run on it until 6.3 arrives.
+> **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)); its API name is `gpt-6.3-astra`. Some posts here went up before that; their dates show it. Flowith's Codex runs GPT-6.2 Astra for now (checked Dec 12, 01:57 UTC); “Make one on Flowith” runs on it until 6.3 arrives.
 
-## Contents
+<a id="categories"></a>
+## Browse by category
 
-- [🔥 Top by views](#top)
-- [🧊 3D: Blender & three.js](#3d) (3)
-- [🎬 Code video & vibe video](#video) (4)
-- [🎮 Games & simulations](#game) (5)
-- [🧠 Watch a video, explain it](#explainer) (2)
-- [💾 Demoscene & tiny code](#demo) (1)
-- [✨ More](#more) (3)
-- [🛠 Our remakes](#remakes)
-- [✅ How a project gets in](#rules)
-- [🙌 Add one, or ask us to take one down](#contribute)
+| Category | Projects | Make one on Flowith |
+|---|---:|---|
+| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 112 | [Clean Talking-Head Cut with Subtitles](https://flowith.io/community/talking-head-cut?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) |
+| ⚖️ [Model comparisons](cases/compare.md) | 82 | [The Last Good Pelican](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-compare) |
+| 🧊 [3D &amp; physics](cases/3d.md) | 80 | [Walking Block](https://flowith.io/community/walking-block?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) |
+| 🎮 [Games &amp; interactive](cases/games.md) | 36 | [One Picture, One IP: the Nano Banana 3 Character Suite](https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) |
+| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 16 | [App UI Motion Showcase: Exploded Colour Blocks](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-ui) |
+| 🤖 [Agents &amp; automation](cases/agents.md) | 11 | [From Terminal to a Wall of Videos](https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) |
+| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 11 | [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals) |
+| 🚀 [Official launch &amp; benchmark demos](cases/official.md) | 9 | [The Claude Code, Codex and Gemini launch film](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) |
+| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 6 | [One Maze, Two Search Patterns — BFS vs DFS](https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) |
+| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 2 | [Year in Numbers: Brindle Tea Bar](https://flowith.io/community/year-in-numbers-brindle-tea-bar?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) |
+| 🧪 [Education &amp; science simulations](cases/education.md) | 1 | [Interactive Science Lab](https://flowith.io/community/interactive-science-lab?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) |
+| ✨ [More standouts](cases/more.md) | 37 | [Flowith community](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
 
 <a id="top"></a>
-## 🔥 Top by views
-
-| # | Project | By | Views | Likes | On Flowith |
-|---:|---|---|---:|---:|---|
-| 1 | [The launch film 6.3 Astra made itself](#gpt-6-3-astra-launch-film) | [@OpenAI](https://x.com/OpenAI) | 9.22M | 63K | [▶ Make a similar one](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) |
-| 2 | [A goal, broken down with arrows and a voiceover](#goal-breakdown-explainer-6-3) | [@TheMoustafa_](https://x.com/TheMoustafa_) | 1.19M | 10.6K | Remake wanted |
-| 3 | [A destruction game from one prompt](#aftershock-destruction-game) | [@mattshumer_](https://x.com/mattshumer_) | 1.16M | 8.4K | Remake wanted |
-| 4 | [6.3 Astra recreates the Sutro Baths in Blender](#sutro-baths-blender-6-3) | [@sharifshameem](https://x.com/sharifshameem) | 1.01M | 9.1K | [▶ Make a similar one](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) |
-| 5 | [Sci-fi worlds, ships and a dungeon game, every asset made from scratch](#sci-fi-worlds-thread-6-3) | [@davis7](https://x.com/davis7) | 698K | 3.8K | Remake wanted |
-| 6 | [6.3 Astra rebuilds the Crystal Palace in Blender](#crystal-palace-blender-6-3) | [@Dimillian](https://x.com/Dimillian) | 432K | 4.9K | [▶ Make a similar one](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) |
-| 7 | [A racing game from one prompt, built over 24 hours](#linea-gt-racing-game) | [@skirano](https://x.com/skirano) | 387K | 5.2K | Remake wanted |
-| 8 | [Slopwater, an underwater game you can play in the browser](#slopwater-underwater-game) | [@theo](https://x.com/theo) | 368K | 5.7K | Remake wanted |
-| 9 | [“Make the most AI-slop video you possibly can”](#most-ai-slop-video-6-3) | [@MatthewBerman](https://x.com/MatthewBerman) | 310K | 5.1K | Remake wanted |
-| 10 | [A liquid-glass iOS welcome screen, side by side with another model](#liquid-glass-welcome-screen) | [@jaimintf](https://x.com/jaimintf) | 126K | 781 | [▶ Make a similar one](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) |
-
-<a id="3d"></a>
-## 🧊 3D: Blender & three.js
-
-<a id="sutro-baths-blender-6-3"></a>
-### 6.3 Astra recreates the Sutro Baths in Blender
-
-[@sharifshameem](https://x.com/sharifshameem) (Sharif Shameem) · [Watch on X](https://x.com/sharifshameem/status/2131470229683548483) · posted Dec 11, 19:24 UTC · 60 s video · **1.01M views · 9.1K likes**
-
-San Francisco's Sutro Baths, destroyed by fire in 1966, rebuilt as a Blender scene and shown in a 60-second 4K flythrough.
-
-<sub>The author's X bio: “making models @openai”.</sub>
-
-- **Made with**: Blender
-- **The author says**: The model found historic building plans and hundreds of old photos to get the scene right *(author's claim)*
-- **The author says**: Two prompts: one to recreate it, one to keep improving it until it looked photorealistic *(author's claim)*
-- **Also**: [The author's reply with the two prompts](https://x.com/sharifshameem/status/2131472455046930477)
-- **Make a similar one on Flowith**: [▶ Machu Picchu — Through the City Gate](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) · [Castle at Sunset](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) · [Epic Journey Documentary](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=sutro-baths-blender-6-3) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="sci-fi-worlds-thread-6-3"></a>
-### Sci-fi worlds, ships and a dungeon game, every asset made from scratch
-
-[@davis7](https://x.com/davis7) (Ben Davis) · [Watch on X](https://x.com/davis7/status/2131482130106773628) · posted Dec 11, 20:11 UTC · 172 s video · **698K views · 3.8K likes**
-
-A 7-post thread. It opens with a 172-second 4K sci-fi concept film, then shows a stealth ship flying through a hangar, a first-person dungeon with three-player support, and more.
-
-<sub>The author had access before launch; OpenAI's Tibo says this was 24 hours of work.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: Every asset is custom, made from scratch *(author's claim)*
-- **The author says**: Hundreds of 6.3 instances running at once, with 3D renders spread over a home server *(author's claim)*
-- **The author says**: Hopes to release the dungeon as a playable demo this weekend *(author's claim)*
-- **Also**: [OpenAI's Tibo: “I couldn't quite believe what he was able to do with the model in just 24 hours”](https://x.com/thsottiaux/status/2131491903376175315)
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="crystal-palace-blender-6-3"></a>
-### 6.3 Astra rebuilds the Crystal Palace in Blender
-
-[@Dimillian](https://x.com/Dimillian) (Thomas Ricouard) · [Watch on X](https://x.com/Dimillian/status/2131468152685121921) · posted Dec 11, 19:16 UTC · 60 s video · **432K views · 4.9K likes**
-
-London's Crystal Palace, destroyed by fire in 1936, rebuilt by the model as a Blender scene and shown in a 60-second 4K film.
-
-<sub>The author's X bio: “Developer Experience, Codex @OpenAI”.</sub>
-
-- **Made with**: Blender
-- **The author says**: “One of the most impressive Blender scenes I ever saw a model build”, and a demo of video and audio understanding for animation *(author's claim)*
-- **Make a similar one on Flowith**: [▶ Epic Journey Documentary](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) · [Castle at Sunset](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) · [Lighthouse turntable](https://flowith.io/community/lighthouse-turntable?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=crystal-palace-blender-6-3) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="video"></a>
-## 🎬 Code video & vibe video
-
-<a id="gpt-6-3-astra-launch-film"></a>
-### The launch film 6.3 Astra made itself
-
-[@OpenAI](https://x.com/OpenAI) · [Watch on X](https://x.com/OpenAI/status/2131466959531442389) · posted Dec 11, 19:11 UTC · 129 s video · **9.22M views · 63K likes**
-
-OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it. Official OpenAI post.
-
-- **Made with**: *not stated by the author*
-- **Also**: [Sam Altman: “It made its own launch video and I love it.”](https://x.com/sama/status/2131470192236515461)
-- **Make a similar one on Flowith**: [▶ Product Launch Film: Your Service as a World](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) · [The Claude Code, Codex and Gemini launch film](https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=gpt-6-3-astra-launch-film) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="most-ai-slop-video-6-3"></a>
-### “Make the most AI-slop video you possibly can”
-
-[@MatthewBerman](https://x.com/MatthewBerman) (Matthew Berman) · [Watch on X](https://x.com/MatthewBerman/status/2131483662709592168) · posted Dec 11, 20:18 UTC · 60 s video, vertical · **310K views · 5.1K likes**
-
-A 60-second vertical video from a one-line prompt, posted without changes. How it was rendered is not stated.
-
-- **Made with**: *not stated by the author*
-- **The author says**: Prompt: “Make the most AI-slop video you possibly can”, and “No notes” *(author's claim)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="cat-glass-test-6-3"></a>
-### A new pelican test: a cat pushes a glass off the table
-
-[@gabrielchua](https://x.com/gabrielchua) (Gabriel Chua) · [Watch on X](https://x.com/gabrielchua/status/2131479019971555620) · posted Dec 11, 19:59 UTC · 27 s video · **83.9K views · 1.1K likes**
-
-A 26-second animated clip of a cat pushing a glass of water off a table, offered as a new version of the “pelican on a bicycle” test.
-
-<sub>The author's X bio: “DX Engineer @OpenAI”.</sub>
-
-- **Made with**: *not stated by the author*
-- **Make a similar one on Flowith**: [▶ The Last Good Pelican](https://flowith.io/community/the-last-good-pelican?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) · [Pelican Test — Six Thousand Years on a Bicycle](https://flowith.io/community/pelican-test-six-thousand-years-on-a-bicycle?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) · [A Cat’s Journey](https://flowith.io/community/a-cat-s-journey?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=cat-glass-test-6-3) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="music-video-cut-to-melody"></a>
-### A whole music video, edited to follow the melody
-
-[@romainhuet](https://x.com/romainhuet) (Romain Huet) · [Watch on X](https://x.com/romainhuet/status/2131499393945899177) · posted Dec 11, 21:20 UTC · 151 s video · **50.7K views · 700 likes**
-
-A 150-second 4K music video, cut by the model to follow the melody. Made as an experiment at OpenAI's office.
-
-<sub>The author's X bio: “Head of Developer Experience @OpenAI”.</sub>
-
-- **Made with**: *not stated by the author*
-- **Make a similar one on Flowith**: [▶ Cut a Moon Into the Timeline](https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=music-video-cut-to-melody) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="game"></a>
-## 🎮 Games & simulations
-
-<a id="aftershock-destruction-game"></a>
-### A destruction game from one prompt
-
-[@mattshumer_](https://x.com/mattshumer_) (Matt Shumer) · [Watch on X](https://x.com/mattshumer_/status/2131474253505573013) · posted Dec 11, 19:40 UTC · 57 s video · **1.16M views · 8.4K likes**
-
-A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.
-
-<sub>The author's X bio lists an investment in Spawn, where the game is hosted.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: Made in one go (“one-shotted”) *(author's claim)*
-- **The author says**: Tested the model for a week before release *(author's claim)*
-- **Links**: [Play it](https://www.spawn.co/@mattshumer/aftershock)
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="linea-gt-racing-game"></a>
-### A racing game from one prompt, built over 24 hours
-
-[@skirano](https://x.com/skirano) (Pietro Schirano) · [Watch on X](https://x.com/skirano/status/2131468244158726622) · posted Dec 11, 19:16 UTC · 75 s video · **387K views · 5.2K likes**
-
-A 3D racing game called LINEA GT: a garage, circuits from snow to canyon to a night city, rain, a cockpit camera and pit stops.
-
-<sub>Posted five minutes after the release, so it was built with access before launch.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: One prompt, 24 hours of work in “persistence mode” *(author's claim)*
-- **The author says**: 8 cars, 8 circuits, 32 career events, licence tests, endurance races with tyre wear and pit stops, and split-screen multiplayer *(author's claim)*
-- **Also**: [The author's reply listing what is in the game](https://x.com/skirano/status/2131468246654054596)
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="slopwater-underwater-game"></a>
-### Slopwater, an underwater game you can play in the browser
-
-[@theo](https://x.com/theo) (Theo - t3.gg) · [Watch on X](https://x.com/theo/status/2131472985521607127) · posted Dec 11, 19:35 UTC · 30 s video · **368K views · 5.7K likes**
-
-A 3D game about exploring under the sea, made as a step up from the author's earlier “Fishslop” model test. It is live in the browser.
-
-<sub>Posted 24 minutes after the release, so it was built with access before launch.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: “A genuinely good game I have spent hours playing” *(author's claim)*
-- **Links**: [Play it](https://games.tslop.org/slopwater/)
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="gilt-tide-open-world-game"></a>
-### An open-world beach-town game from one prompt and one follow-up
-
-[@kimmonismus](https://x.com/kimmonismus) (Chubby♨️) · [Watch on X](https://x.com/kimmonismus/status/2131522912675156443) · posted Dec 11, 22:53 UTC · 120 s video · **81.3K views · 1.3K likes**
-
-An open-world game set in a beach town, with missions, a minimap, people on the street and cars you can get into. It runs on three.js.
-
-- **Made with**: Blender (Python), three.js
-- **The author says**: One prompt and one follow-up *(author's claim)*
-- **The author says**: All 35 3D models were made from scratch in Blender with Python *(author's claim)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="paris-metro-simulator"></a>
-### The Paris Métro as a browser simulation, on live data
-
-[@Dimillian](https://x.com/Dimillian) (Thomas Ricouard) · [Watch on X](https://x.com/Dimillian/status/2131480908460957867) · posted Dec 11, 20:07 UTC · 53 s video · **61.3K views · 944 likes**
-
-A browser simulation of the Paris Métro fed by live traffic data, with a map and a HUD. You can ride along as a passenger or drive the train. It is online.
-
-<sub>The author's X bio: “Developer Experience, Codex @OpenAI”.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: Built almost in one go, in one persistent run *(author's claim)*
-- **The author says**: The prompt asks for “all 16 lines, the real tracks and stations” *(author's claim)*
-- **Links**: [Open it](https://metro-paris-simulator.openai.chatgpt.site/)
-- **Also**: [The prompt, in the author's reply](https://x.com/Dimillian/status/2131480914714931497)
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="explainer"></a>
-## 🧠 Watch a video, explain it
-
-<a id="goal-breakdown-explainer-6-3"></a>
-### A goal, broken down with arrows and a voiceover
-
-[@TheMoustafa_](https://x.com/TheMoustafa_) (Moustafa Elhadary) · [Watch on X](https://x.com/TheMoustafa_/status/2131471102853722370) · posted Dec 11, 19:28 UTC · 90 s video · **1.19M views · 10.6K likes**
-
-The author gave the model a clip of a goal and asked where the defence went wrong. It graded each player and returned a 90-second explainer with arrows, player highlights, a voiceover and a piano score.
-
-<sub>The author's X bio lists @openAI.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: Done in 30 minutes *(author's claim)*
-- **The author says**: Editing, splicing, highlights, analysis, distance measurements, voiceover and the piano score were all done by the model *(author's claim)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="little-wing-guitar-lesson"></a>
-### A live recording turned into a note-by-note guitar lesson
-
-[@gakonst](https://x.com/gakonst) (Georgios Konstantopoulos) · [Watch on X](https://x.com/gakonst/status/2131513729556815971) · posted Dec 11, 22:17 UTC · 279 s video · **92.2K views · 1.9K likes**
-
-The author asked for a lesson on Jimi Hendrix's “Little Wing” from a 1969 live show, with annotations on the video synced to a fretboard and tab. The result is a 4.6-minute lesson.
-
-- **Made with**: *not stated by the author*
-- **The author says**: “The best lesson I've ever seen on it”, from someone who has played guitar for 22 years *(author's claim)*
-- **The author says**: About 99% of the way there *(author's claim)*
-- **Also**: [The prompt, in the author's reply](https://x.com/gakonst/status/2131516434417398239)
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="demo"></a>
-## 💾 Demoscene & tiny code
-
-<a id="arm-assembly-64k-demo"></a>
-### A 64 KiB demo in ARM assembly
-
-[@0x00B1](https://x.com/0x00B1) (Allen Goodman) · [Watch on X](https://x.com/0x00B1/status/2131492760255369600) · posted Dec 11, 20:54 UTC · 38 s video · **120K views · 3.4K likes**
-
-A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.
-
-<sub>The author's X bio: “research @openai”.</sub>
-
-- **Made with**: ARM assembly
-- **The author says**: “The first model that writes better assembly than me” *(author's claim)*
-- **The author says**: Written in one go (“one-shot”) *(author's claim)*
-- **Make a similar one on Flowith**: [▶ VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) · [Until — FMS_Cat](https://flowith.io/community/until-fms-cat?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) · [Astra — DarkCenobyte / GPT-6 Astra](https://flowith.io/community/astra-darkcenobyte-gpt-6-astra?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=arm-assembly-64k-demo) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="more"></a>
-## ✨ More
-
-<a id="liquid-glass-welcome-screen"></a>
-### A liquid-glass iOS welcome screen, side by side with another model
-
-[@jaimintf](https://x.com/jaimintf) (jaimin) · [Watch on X](https://x.com/jaimintf/status/2131503341771645090) · posted Dec 11, 21:36 UTC · 15 s video · **126K views · 781 likes**
-
-An iOS welcome screen with a liquid-glass displacement effect, shown next to Claude Fable's attempt from the same prompt.
-
-<sub>The prompt uses tools from appllama, which the author founded.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: 7 minutes for 6.3, 2 h 10 min for Fable, same prompt *(author's claim)*
-- **Also**: [The prompt, in the author's reply](https://x.com/jaimintf/status/2131504810549711274)
-- **Make a similar one on Flowith**: [▶ Aurora — Think in Light](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) · [App UI Motion Showcase: Exploded Colour Blocks](https://flowith.io/community/app-ui-motion-showcase-exploded-colour-blocks?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=liquid-glass-welcome-screen) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="phone-audio-cleanup-6-3"></a>
-### Phone audio, isolated and cleaned up
-
-[@nickbaumann_](https://x.com/nickbaumann_) (Nick) · [Watch on X](https://x.com/nickbaumann_/status/2131481862354723192) · posted Dec 11, 20:10 UTC · 19 s video · **110K views · 1.3K likes**
-
-A before-and-after clip: a low-quality phone recording, isolated and cleaned up using the model's audio understanding.
-
-<sub>The author's X bio: “everything @openAI”.</sub>
-
-- **Made with**: *not stated by the author*
-- **The author says**: The result sounds “studio-quality” *(author's claim)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
-
-<a id="soda-brand-in-one-prompt"></a>
-### A made-up business, built end to end: brand, store and ads
-
-[@gregisenberg](https://x.com/gregisenberg) (GREG ISENBERG) · [Watch on X](https://x.com/gregisenberg/status/2131501087408407006) · posted Dec 11, 21:27 UTC · 48 s video, vertical · **63.1K views · 474 likes**
-
-Asked to invent a business worth $10M a year and demo a product that does not exist, the model sketched a soda can, designed the packaging, built a store, wrote the post and made ads.
-
-- **Made with**: *not stated by the author*
-- **The author says**: 108 ads in 3 languages *(author's claim)*
-- **The author says**: At 0:26 it spots a mistake on its own site and fixes it *(author's claim)*
-- **Make a similar one on Flowith**: [▶ How a Logo Becomes a Brand Film](https://flowith.io/community/how-a-logo-becomes-a-brand-film?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=soda-brand-in-one-prompt) · [Product Launch Film: Your Service as a World](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=soda-brand-in-one-prompt) *(similar community works you can remix, not the same piece)*
-- **Remake**: wanted. When we remake it on Flowith, the full project goes here, open source.
+## 🔥 The 60 hottest
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAI/status/2131466959531442389"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="260" alt="The launch film 6.3 Astra made itself"></a><br>
+<b><a href="https://x.com/OpenAI/status/2131466959531442389">The launch film 6.3 Astra made itself</a></b><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 9.68M views · 65.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAI/status/2131466959531442389">Post</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gpt-6-3-astra-launch-film"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg" width="260" alt="A goal, broken down with arrows and a voiceover"></a><br>
+<b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">A goal, broken down with arrows and a voiceover</a></b><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · 1.27M views · 11.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/TheMoustafa_/status/2131471102853722370">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/2160x1080/LLbJheHKu5Jqv2dP.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=goal-breakdown-explainer-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131467777986945381">“GPT-6.3 Astra is our new flagship model for coding, professional work, and design.”</a></b><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 1.35M views · 8.7K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs/status/2131467777986945381">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=openaidevs-945381"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg" width="260" alt="6.3 Astra recreates the Sutro Baths in Blender"></a><br>
+<b><a href="https://x.com/sharifshameem/status/2131470229683548483">6.3 Astra recreates the Sutro Baths in Blender</a></b><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · 1.07M views · 9.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/sharifshameem/status/2131470229683548483">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sutro-baths-blender-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mattshumer_/status/2131474253505573013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg" width="260" alt="A destruction game from one prompt"></a><br>
+<b><a href="https://x.com/mattshumer_/status/2131474253505573013">A destruction game from one prompt</a></b><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 1.29M views · 8.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=aftershock-destruction-game"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/theo/status/2131469258349818179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468711362252800/img/AhKN3kf-1N7TLcn4.jpg" width="260" alt="GPT-6.3 Astra is the best model ever made."></a><br>
+<b><a href="https://x.com/theo/status/2131469258349818179">“GPT-6.3 Astra is the best model ever made.”</a></b><br>
+<sub><a href="https://x.com/theo">@theo</a> · 913K views · 7.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/theo/status/2131469258349818179">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468711362252800/vid/avc1/3840x2160/beoJC4yBYTh1ZEmi.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=theo-818179"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="GPT-6.3 Astra is all you need."></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131482018211140040">“GPT-6.3 Astra is all you need.”</a></b><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 366K views · 6.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ChatGPT/status/2131482018211140040">Post</a> · <a href="https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=chatgpt-140040"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/theo/status/2131472985521607127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg" width="260" alt="Slopwater, an underwater game you can play in the browser"></a><br>
+<b><a href="https://x.com/theo/status/2131472985521607127">Slopwater, an underwater game you can play in the browser</a></b><br>
+<sub><a href="https://x.com/theo">@theo</a> · 386K views · 5.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=slopwater-underwater-game"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483325835694080/img/1x9RnV1okX7XhD6d.jpg" width="260" alt="“Make the most AI-slop video you possibly can”"></a><br>
+<b><a href="https://x.com/MatthewBerman/status/2131483662709592168">“Make the most AI-slop video you possibly can”</a></b><br>
+<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · 335K views · 5.3K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/MatthewBerman/status/2131483662709592168">Post</a> · <a href="https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=most-ai-slop-video-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/skirano/status/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="260" alt="A racing game from one prompt, built over 24 hours"></a><br>
+<b><a href="https://x.com/skirano/status/2131468244158726622">A racing game from one prompt, built over 24 hours</a></b><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · 399K views · 5.3K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/skirano/status/2131468244158726622">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=linea-gt-racing-game"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAI/status/2131478217202823298"><img src="https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg" width="260" alt="For the first time, GPT-6.3 Astra can perceive motion and sound directly."></a><br>
+<b><a href="https://x.com/OpenAI/status/2131478217202823298">“For the first time, GPT-6.3 Astra can perceive motion and sound directly.”</a></b><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 642K views · 5.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAI/status/2131478217202823298">Post</a> · <a href="https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=openai-823298"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dimillian/status/2131468152685121921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg" width="260" alt="6.3 Astra rebuilds the Crystal Palace in Blender"></a><br>
+<b><a href="https://x.com/Dimillian/status/2131468152685121921">6.3 Astra rebuilds the Crystal Palace in Blender</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · 450K views · 5K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Dimillian/status/2131468152685121921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=crystal-palace-blender-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt."></a><br>
+<b><a href="https://x.com/Lumesssss/status/2130421958408044773">“Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt.”</a></b><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 2.9M views · 501 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Lumesssss/status/2130421958408044773">Post</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=lumesssss-044773"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/davis7/status/2131482130106773628"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474850430803968/img/xU4ScYseW2Dnz86M.jpg" width="260" alt="Sci-fi worlds, ships and a dungeon game, every asset made from scratch"></a><br>
+<b><a href="https://x.com/davis7/status/2131482130106773628">Sci-fi worlds, ships and a dungeon game, every asset made from scratch</a></b><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · 749K views · 3.9K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/davis7/status/2131482130106773628">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474850430803968/vid/avc1/3840x2160/L6apaRaLcaEkwkj8.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sci-fi-worlds-thread-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0x00B1/status/2131492760255369600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg" width="260" alt="A 64 KiB demo in ARM assembly"></a><br>
+<b><a href="https://x.com/0x00B1/status/2131492760255369600">A 64 KiB demo in ARM assembly</a></b><br>
+<sub><a href="https://x.com/0x00B1">@0x00B1</a> · 133K views · 3.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0x00B1/status/2131492760255369600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=arm-assembly-64k-demo"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2131464827134759407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg" width="260" alt="what the FUCK, GPT 6.3 Astra made this"></a><br>
+<b><a href="https://x.com/LexnLin/status/2131464827134759407">“what the FUCK, GPT 6.3 Astra made this”</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · 195K views · 2.8K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/LexnLin/status/2131464827134759407">Post</a> · <a href="https://video.twimg.com/amplify_video/2131464699619250176/vid/avc1/1920x1080/0u6Q3yeJCgDPxpnh.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=lexnlin-759407"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
+<b><a href="https://x.com/petergostev/status/2131487507871322476">“GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code”</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 235K views · 2.8K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/petergostev/status/2131487507871322476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-maze-two-search-patterns-bfs-vs-dfs?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=petergostev-322476"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="We’re watching (and listening to!) all the incredible things you’re building…"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131516978896703535">“We’re watching (and listening to!) all the incredible things you’re building with…”</a></b><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 108K views · 2.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ChatGPT/status/2131516978896703535">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-claude-code-codex-and-gemini-launch-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=chatgpt-703535"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487703510523904/img/PaRDKIz5_lOjjfhF.jpg" width="260" alt="GPT-6.3 Astra introduces itself."></a><br>
+<b><a href="https://x.com/rohit3a/status/2131487814206493130">“GPT-6.3 Astra introduces itself.”</a></b><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · 81.2K views · 2.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/rohit3a/status/2131487814206493130">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487703510523904/vid/avc1/1080x1080/Qv6Nq06EDXKxhW5H.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rohit3a-493130"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gakonst/status/2131513729556815971"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513622597890048/img/wU_D1kxWik3LcG82.jpg" width="260" alt="A live recording turned into a note-by-note guitar lesson"></a><br>
+<b><a href="https://x.com/gakonst/status/2131513729556815971">A live recording turned into a note-by-note guitar lesson</a></b><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · 111K views · 2.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/gakonst/status/2131513729556815971">Post</a> · <a href="https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=little-wing-guitar-lesson"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/N1njaCodex/status/2129369655806713966"><img src="https://pbs.twimg.com/amplify_video_thumb/2129369366990872576/img/u9z17X6qN7q72HCV.jpg" width="260" alt="ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra…"></a><br>
+<b><a href="https://x.com/N1njaCodex/status/2129369655806713966">“ChatGPT-6.3 Astra vs Claude Opus 5.6 Same reference, same task GPT-6.3 Astra, 15 minutes…”</a></b><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 523K views · 992 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">Post</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=n1njacodex-713966"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/HHAJIMINB/status/2129348166936039480"><img src="https://pbs.twimg.com/amplify_video_thumb/2129304467287748608/img/l6KtzvZIMWESNkpX.jpg" width="260" alt="对不起Opus 5.6 ..."></a><br>
+<b><a href="https://x.com/HHAJIMINB/status/2129348166936039480">“对不起Opus 5.6 ...”</a></b><br>
+<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 532K views · 951 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">Post</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=hhajiminb-039480"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131539183445446770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg" width="260" alt="I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a…"></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2131539183445446770">“I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic…”</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 155K views · 2.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-446770"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/LuminaBench/status/2131497875796533381"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497242775240704/img/CQ1FtsDkuhIiBRUx.jpg" width="260" alt="GPT-6.3 Astra is actually cracked The best model at 3D by far, it's impeccable…"></a><br>
+<b><a href="https://x.com/LuminaBench/status/2131497875796533381">“GPT-6.3 Astra is actually cracked The best model at 3D by far, it's impeccable with…”</a></b><br>
+<sub><a href="https://x.com/LuminaBench">@LuminaBench</a> · 129K views · 1.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/LuminaBench/status/2131497875796533381">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497242775240704/vid/avc1/1800x1272/YkQ28xqzZlGwQDbG.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=luminabench-533381"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="260" alt="I'm speechless."></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2131546330287784256">“I'm speechless.”</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 157K views · 2K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TokenGremlin/status/2131546330287784256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ Watch (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">Demo</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-784256"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0chob/status/2130723847787712981"><img src="https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg" width="260" alt="ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt…"></a><br>
+<b><a href="https://x.com/0chob/status/2130723847787712981">“ChatGPT-6.3 Astra just made Opus 5.6 look like a f*cking PS2 game same prompt: a red…”</a></b><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 384K views · 831 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/0chob/status/2130723847787712981">Post</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0chob-712981"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAIDevs/status/2131497013447729453"><img src="https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg" width="260" alt="What will you build now that your projects can see and hear?"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131497013447729453">“What will you build now that your projects can see and hear?”</a></b><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 113K views · 1.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs/status/2131497013447729453">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4">▶ Watch (MP4)</a> · <a href="https://developers.openai.com/api/docs/guides/audio-understanding?utm_source">Demo</a> · <a href="https://developers.openai.com/api/docs/guides/tools-video-understanding">Demo</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=openaidevs-729453"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg" width="260" alt="我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界..."></a><br>
+<b><a href="https://x.com/Khazix0918/status/2131535183144996911">“我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界...”</a></b><br>
+<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · 211K views · 1.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Khazix0918/status/2131535183144996911">Post</a> · <a href="https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=khazix0918-996911"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nickbaumann_/status/2131481862354723192"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481831237136384/img/wD2KzpLRA8iZR2E3.jpg" width="260" alt="Phone audio, isolated and cleaned up"></a><br>
+<b><a href="https://x.com/nickbaumann_/status/2131481862354723192">Phone audio, isolated and cleaned up</a></b><br>
+<sub><a href="https://x.com/nickbaumann_">@nickbaumann_</a> · 118K views · 1.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/nickbaumann_/status/2131481862354723192">Post</a> · <a href="https://video.twimg.com/amplify_video/2131481831237136384/vid/avc1/960x960/kPgCLFWCQJ3_siRN.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=phone-audio-cleanup-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg" width="260" alt="An open-world beach-town game from one prompt and one follow-up"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131522912675156443">An open-world beach-town game from one prompt and one follow-up</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 87.4K views · 1.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/kimmonismus/status/2131522912675156443">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gilt-tide-open-world-game"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131374224128307200/img/fjBGLK7KnGXDUSdB.jpg" width="260" alt="GPT 6.3 Astra made PS5 3D model from scratch."></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">“GPT 6.3 Astra made PS5 3D model from scratch.”</a></b><br>
+<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · 66.1K views · 1.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131374224128307200/vid/avc1/3420x1974/44w7m9e1bZiHaUDj.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=jaydendavisnc-618921"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg" width="260" alt="A new pelican test: a cat pushes a glass off the table"></a><br>
+<b><a href="https://x.com/gabrielchua/status/2131479019971555620">A new pelican test: a cat pushes a glass off the table</a></b><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · 88.4K views · 1.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/gabrielchua/status/2131479019971555620">Post</a> · <a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=cat-glass-test-6-3"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488419553452032/img/kIS0vNXuqkS3oVCh.jpg" width="260" alt="GPT-6.3 Astra Minecraft clone It's been a while since I last tested a model…"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2131488533055463558">“GPT-6.3 Astra Minecraft clone It's been a while since I last tested a model and wow All…”</a></b><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 62K views · 1.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Angaisb_/status/2131488533055463558">Post</a> · <a href="https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=angaisb-463558"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2131475030559293931"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474947445075968/img/2F3XoBLKQWimHS4C.jpg" width="260" alt="GPT-6.3 Astra doesn't transcribe audio anymore it reads raw sound directly as…"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131475030559293931">“GPT-6.3 Astra doesn't transcribe audio anymore it reads raw sound directly as tokens.”</a></b><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 130K views · 1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/SadAlbert10/status/2131475030559293931">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474947445075968/vid/avc1/1920x1080/-7c68AIkZv9jErY-.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sadalbert10-293931"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/buzzberg_ai/status/2131471831517614480"><img src="https://pbs.twimg.com/amplify_video_thumb/2131471760017215488/img/g-LIgWxdtSDxpIpe.jpg" width="260" alt="@OpenAI me with gpt 6.3 astra"></a><br>
+<b><a href="https://x.com/buzzberg_ai/status/2131471831517614480">“@OpenAI me with gpt 6.3 astra”</a></b><br>
+<sub><a href="https://x.com/buzzberg_ai">@buzzberg_ai</a> · 96K views · 1.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/buzzberg_ai/status/2131471831517614480">Post</a> · <a href="https://video.twimg.com/amplify_video/2131471760017215488/vid/avc1/1920x1080/5wvVdTPbMnQ9SsZp.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=buzzberg-ai-614480"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507245624279040/img/6ylH_g_o0JFZv-yo.jpg" width="260" alt="GPT-6.3 Astraは動きと音を理解できます。試しに、大相撲の一番を解説してもらいました。"></a><br>
+<b><a href="https://x.com/ctgptlb/status/2131508442670227759">“GPT-6.3 Astraは動きと音を理解できます。試しに、大相撲の一番を解説してもらいました。”</a></b><br>
+<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · 109K views · 1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ctgptlb/status/2131508442670227759">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507245624279040/vid/avc1/1312x1024/iAOp2QVM5XQnpPCt.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=ctgptlb-227759"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2131490871396663501"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490352137646080/img/lGs-sf2kwV26eIiC.jpg" width="260" alt="GPT 6.3 Astra makes a FPS in 18mins, yes 18mins...."></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131490871396663501">“GPT 6.3 Astra makes a FPS in 18mins, yes 18mins....”</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 90K views · 989 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/RezAIT00/status/2131490871396663501">Post</a> · <a href="https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1920x1080/U5Y5mBKZrEgelhHZ.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=rezait00-663501"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sjparthi93/status/2129932613246996714"><img src="https://pbs.twimg.com/amplify_video_thumb/2129932562391035905/img/vFfmvCuTnACoBzF8.jpg" width="260" alt="It's OpenAI vs Anthropic again I asked chatgpt astra 6.2 and claude Opus 5.5…"></a><br>
+<b><a href="https://x.com/sjparthi93/status/2129932613246996714">“It's OpenAI vs Anthropic again I asked chatgpt astra 6.2 and claude Opus 5.5 to create a…”</a></b><br>
+<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 139K views · 890 likes · Dec 7</sub><br>
+<sub><a href="https://x.com/sjparthi93/status/2129932613246996714">Post</a> · <a href="https://video.twimg.com/amplify_video/2129932562391035905/vid/avc1/1440x1796/rfyZEXrgVdrFRAo2.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sjparthi93-996714"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dimillian/status/2131480908460957867"><img src="https://pbs.twimg.com/amplify_video_thumb/2131296453607690240/img/5d1q9G9L0mdOLcHX.jpg" width="260" alt="The Paris Métro as a browser simulation, on live data"></a><br>
+<b><a href="https://x.com/Dimillian/status/2131480908460957867">The Paris Métro as a browser simulation, on live data</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · 62.8K views · 954 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Dimillian/status/2131480908460957867">Post</a> · <a href="https://video.twimg.com/amplify_video/2131296453607690240/vid/avc1/3840x1800/kr6atGJPJoUCX6xQ.mp4">▶ Watch (MP4)</a> · <a href="https://metro-paris-simulator.openai.chatgpt.site/">Open it</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=paris-metro-simulator"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/mylesBaiM/status/2129258230702583829"><img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="260" alt="6.3 Astra 灰测和 Opus 5.6灰测 同一段提示词2个效果同时复刻&lt;&lt;天气之子&gt;&gt; 6.3Astra的效果说实话已经震惊到我了 ！！"></a><br>
+<b><a href="https://x.com/mylesBaiM/status/2129258230702583829">“6.3 Astra 灰测和 Opus 5.6灰测 同一段提示词2个效果同时复刻&lt;&lt;天气之子&gt;&gt; 6.3Astra的效果说实话已经震惊到我了 ！！”</a></b><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 210K views · 586 likes · Dec 5</sub><br>
+<sub><a href="https://x.com/mylesBaiM/status/2129258230702583829">Post</a> · <a href="https://video.twimg.com/amplify_video/2129257434007158784/vid/avc1/1920x1952/4tyQ2oEGXyfFnI9c.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mylesbaim-583829"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xfflock/status/2131480775543644203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480666055626752/img/oilnpNJP178pCbAe.jpg" width="260" alt="6.3 astra is the best model I've ever used but the most mindblowing thing is…"></a><br>
+<b><a href="https://x.com/0xfflock/status/2131480775543644203">“6.3 astra is the best model I've ever used but the most mindblowing thing is audio &amp;…”</a></b><br>
+<sub><a href="https://x.com/0xfflock">@0xfflock</a> · 67.2K views · 941 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xfflock/status/2131480775543644203">Post</a> · <a href="https://video.twimg.com/amplify_video/2131480666055626752/vid/avc1/1920x1080/uJhoS4R1V4WOwLNM.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=0xfflock-644203"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pter/status/2131511624758669562"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg" width="260" alt="Over the last week, I used GPT-6.3 Astra to build a realistic ocean simulator."></a><br>
+<b><a href="https://x.com/pter/status/2131511624758669562">“Over the last week, I used GPT-6.3 Astra to build a realistic ocean simulator.”</a></b><br>
+<sub><a href="https://x.com/pter">@pter</a> · 40.7K views · 1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/pter/status/2131511624758669562">Post</a> · <a href="https://video.twimg.com/amplify_video/2131508721465663488/vid/avc1/1920x1080/yqDuO436H0L32vGv.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=pter-669562"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Octoberry/status/2130941699446734966"><img src="https://pbs.twimg.com/amplify_video_thumb/2130939863222411265/img/3Yz3RWdNhBjM2QAK.jpg" width="260" alt="GPT 6.3 ASTRA IS A BEAST Built this entirely in Three.js in just an Hr This…"></a><br>
+<b><a href="https://x.com/Octoberry/status/2130941699446734966">“GPT 6.3 ASTRA IS A BEAST Built this entirely in Three.js in just an Hr This model is…”</a></b><br>
+<sub><a href="https://x.com/Octoberry">@Octoberry</a> · 82K views · 747 likes · Dec 10</sub><br>
+<sub><a href="https://x.com/Octoberry/status/2130941699446734966">Post</a> · <a href="https://video.twimg.com/amplify_video/2130939863222411265/vid/avc1/1920x1080/5qTH85hOZUorMpdz.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=octoberry-734966"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/jaimintf/status/2131503341771645090"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503077383618560/img/VHGLkpFYOkhFuCM8.jpg" width="260" alt="A liquid-glass iOS welcome screen, side by side with another model"></a><br>
+<b><a href="https://x.com/jaimintf/status/2131503341771645090">A liquid-glass iOS welcome screen, side by side with another model</a></b><br>
+<sub><a href="https://x.com/jaimintf">@jaimintf</a> · 137K views · 841 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/jaimintf/status/2131503341771645090">Post</a> · <a href="https://video.twimg.com/amplify_video/2131503077383618560/vid/avc1/2880x2160/X1OJInTzLgWlNK68.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/aurora-think-in-light?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=liquid-glass-welcome-screen"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131553197080576035"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553070819446785/img/o0dI1g4WJSqz8Q2_.jpg" width="260" alt="GPT-6.3 Astra solved game development."></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2131553197080576035">“GPT-6.3 Astra solved game development.”</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 69.9K views · 1.4K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/one-picture-one-ip-the-nano-banana-3-character-s?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-576035"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/motion_so/status/2131491238235025830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg" width="260" alt="GPT 6.3 Astra vs GPT 6.2 vs Opus 5.5 on video editing."></a><br>
+<b><a href="https://x.com/motion_so/status/2131491238235025830">“GPT 6.3 Astra vs GPT 6.2 vs Opus 5.5 on video editing.”</a></b><br>
+<sub><a href="https://x.com/motion_so">@motion_so</a> · 80.8K views · 832 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/motion_so/status/2131491238235025830">Post</a> · <a href="https://video.twimg.com/amplify_video/2131491206672842752/vid/avc1/1920x1080/zHKrWPCwzALpwRGx.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=motion-so-025830"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/emollick/status/2131471744556802165"><img src="https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg" width="260" alt="I did some early testing and GPT-6.3 Astra is a big improvement in…"></a><br>
+<b><a href="https://x.com/emollick/status/2131471744556802165">“I did some early testing and GPT-6.3 Astra is a big improvement in steerability over…”</a></b><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · 46.1K views · 789 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/emollick/status/2131471744556802165">Post</a> · <a href="https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=emollick-802165"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/romainhuet/status/2131499393945899177"><img src="https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg" width="260" alt="A whole music video, edited to follow the melody"></a><br>
+<b><a href="https://x.com/romainhuet/status/2131499393945899177">A whole music video, edited to follow the melody</a></b><br>
+<sub><a href="https://x.com/romainhuet">@romainhuet</a> · 53.8K views · 726 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/romainhuet/status/2131499393945899177">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=music-video-cut-to-melody"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507766837530624/img/yU1vZXQi-b-nWIjz.jpg" width="260" alt="GPT-6.3 Astra created what I believe is the most complex immune cell signaling…"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">“GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator…”</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 24.4K views · 811 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DeryaTR_/status/2131507984966504682">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1920x1080/KOtcT6b5U1RLTYs1.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=deryatr-504682"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sjparthi93/status/2129602056902353148"><img src="https://pbs.twimg.com/amplify_video_thumb/2129602020621574144/img/quBpxZhJ1pPoa5dp.jpg" width="260" alt="ChatGPT-6.3 Astra just f*cking beat Opus 5.6."></a><br>
+<b><a href="https://x.com/sjparthi93/status/2129602056902353148">“ChatGPT-6.3 Astra just f*cking beat Opus 5.6.”</a></b><br>
+<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 128K views · 642 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/sjparthi93/status/2129602056902353148">Post</a> · <a href="https://video.twimg.com/amplify_video/2129602020621574144/vid/avc1/1080x1350/wgtBdLcj36ygTQ2E.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sjparthi93-353148"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524507374694400/img/POpu6fyC_XrC-sGQ.jpg" width="260" alt="GPT-6.3 Astra が動画読めるようになったということで… スト6の対戦動画を解説動画にしてもらった え？普通にすごすぎてビビってる…"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2131524861654876578">“GPT-6.3 Astra が動画読めるようになったということで… スト6の対戦動画を解説動画にしてもらった え？普通にすごすぎてビビってる…”</a></b><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 114K views · 946 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/gamemangaanime/status/2131524861654876578">Post</a> · <a href="https://video.twimg.com/amplify_video/2131524507374694400/vid/avc1/1366x768/ix_ebtEGn65D6UIt.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gamemangaanime-876578"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/liu8in/status/2131468278065397812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468061320581120/img/1249NFca5t2uLJWj.jpg" width="260" alt="GPT-6.3 astra slaughtered opus 5.5 - by a mile original video reference from…"></a><br>
+<b><a href="https://x.com/liu8in/status/2131468278065397812">“GPT-6.3 astra slaughtered opus 5.5 - by a mile original video reference from…”</a></b><br>
+<sub><a href="https://x.com/liu8in">@liu8in</a> · 71.2K views · 719 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/liu8in/status/2131468278065397812">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468061320581120/vid/avc1/1080x1920/ShMWXwRnsqSycwIB.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=liu8in-397812"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Khazix0918/status/2131536108823662964"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535849691209728/img/rjWzKf0jfwkPeWcN.jpg" width="260" alt="以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效..."></a><br>
+<b><a href="https://x.com/Khazix0918/status/2131536108823662964">“以及GPT-6.3 Astra大人，花了两个小时，用Blender做出来的《流浪地球2》那经典的太空电梯特效...”</a></b><br>
+<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · 90.2K views · 840 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Khazix0918/status/2131536108823662964">Post</a> · <a href="https://video.twimg.com/amplify_video/2131535849691209728/vid/avc1/1920x1080/rdNOl6qkUb7PI8vO.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=khazix0918-662964"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/higgsfield_ai/status/2131507598625255747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505715110191104/img/Oo4LJCttZftDf_oy.jpg" width="260" alt="GPT-6.3 Astra animates entirely in code This shot has 0% video generation."></a><br>
+<b><a href="https://x.com/higgsfield_ai/status/2131507598625255747">“GPT-6.3 Astra animates entirely in code This shot has 0% video generation.”</a></b><br>
+<sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 35.2K views · 566 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/higgsfield_ai/status/2131507598625255747">Post</a> · <a href="https://video.twimg.com/amplify_video/2131505715110191104/vid/avc1/1440x1080/W3fvvClvzMnY3ltD.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=higgsfield-ai-255747"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AutismCapital/status/2131545847477465272"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545718532042752/img/pUmi3rT6nU7PNCVk.jpg" width="260" alt="GPT-6.3 Astra generated this."></a><br>
+<b><a href="https://x.com/AutismCapital/status/2131545847477465272">“GPT-6.3 Astra generated this.”</a></b><br>
+<sub><a href="https://x.com/AutismCapital">@AutismCapital</a> · 52.6K views · 772 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AutismCapital/status/2131545847477465272">Post</a> · <a href="https://video.twimg.com/amplify_video/2131545718532042752/vid/avc1/1290x678/Zio6GXZP-eIZ_hpG.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=autismcapital-465272"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Bhavani_00007/status/2131466738634252528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465892349558784/img/4cdYrKXavemHFjPC.jpg" width="260" alt="Holy shit! GPT-6.3 Astra made this scene in Blender."></a><br>
+<b><a href="https://x.com/Bhavani_00007/status/2131466738634252528">“Holy shit! GPT-6.3 Astra made this scene in Blender.”</a></b><br>
+<sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 41.4K views · 670 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Bhavani_00007/status/2131466738634252528">Post</a> · <a href="https://video.twimg.com/amplify_video/2131465892349558784/vid/avc1/1920x1080/3mgHaGXQ9dW_kn0W.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/walking-block?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=bhavani-00007-252528"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/topgamerely/status/2131538301098090747"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131538274065809408/pu/img/UAMv1BpdayyMdx6C.jpg" width="260" alt="xQc says he already loaded GPT 6.3 Astra and maxed out the credit card……"></a><br>
+<b><a href="https://x.com/topgamerely/status/2131538301098090747">“xQc says he already loaded GPT 6.3 Astra and maxed out the credit card… &quot;Fucking company…”</a></b><br>
+<sub><a href="https://x.com/topgamerely">@topgamerely</a> · 38.5K views · 1.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/topgamerely/status/2131538301098090747">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131538274065809408/pu/vid/avc1/1280x720/50bCepSf2foCyEuH.mp4?tag=12">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=topgamerely-090747"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAIDevs/status/2131467829304320247"><img src="https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg" width="260" alt="With the new persistent mode in Codex and the API, set a deadline or let…"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131467829304320247">“With the new persistent mode in Codex and the API, set a deadline or let GPT-6.3 Astra…”</a></b><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 56.9K views · 614 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs/status/2131467829304320247">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">Demo</a> · <a href="https://flowith.io/community/from-terminal-to-a-wall-of-videos?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=openaidevs-320247"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nayuengin/status/2131495293971832968"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495228163162112/img/hCihff3y3LXsPsYk.jpg" width="260" alt="…。 何も言わん。 み て く れ GPT-6.3 Astraに与えたプロンプトはこうです。"></a><br>
+<b><a href="https://x.com/nayuengin/status/2131495293971832968">“…。 何も言わん。 み て く れ GPT-6.3 Astraに与えたプロンプトはこうです。”</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · 57.3K views · 574 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/nayuengin/status/2131495293971832968">Post</a> · <a href="https://video.twimg.com/amplify_video/2131495228163162112/vid/avc1/1920x1080/0JxBwgnwTb31GBSj.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/talking-head-cut?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=nayuengin-832968"><b>Make one on Flowith</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TokenGremlin/status/2131479284850335892"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468793260179456/img/Ssfva52DK7TUBZOh.jpg" width="260" alt="GPT-6.3 Astra one-shotted this in 18 minutes."></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2131479284850335892">“GPT-6.3 Astra one-shotted this in 18 minutes.”</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 21.1K views · 678 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/TokenGremlin/status/2131479284850335892">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468793260179456/vid/avc1/1920x1080/CHzdvcRSBGtMJoM4.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-335892"><b>Make one on Flowith</b></a></sub>
+</td>
+</tr>
+</table>
+
+Every project, sorted the same way, is in its category page above.
 
 <a id="remakes"></a>
 ## 🛠 Our remakes
 
-We remake the best of these on Flowith and publish each one in full: the prompt, the code and the finished film. Pictures in this repo come only from those remakes.
-
-**Done:** none yet
-
-**Wanted next (ideas and help welcome):**
-
-- [The launch film 6.3 Astra made itself](#gpt-6-3-astra-launch-film)
-- [A goal, broken down with arrows and a voiceover](#goal-breakdown-explainer-6-3)
-- [A destruction game from one prompt](#aftershock-destruction-game)
-- [6.3 Astra recreates the Sutro Baths in Blender](#sutro-baths-blender-6-3)
-- [Sci-fi worlds, ships and a dungeon game, every asset made from scratch](#sci-fi-worlds-thread-6-3)
-- [6.3 Astra rebuilds the Crystal Palace in Blender](#crystal-palace-blender-6-3)
-- [A racing game from one prompt, built over 24 hours](#linea-gt-racing-game)
-- [Slopwater, an underwater game you can play in the browser](#slopwater-underwater-game)
-- [“Make the most AI-slop video you possibly can”](#most-ai-slop-video-6-3)
-- [A liquid-glass iOS welcome screen, side by side with another model](#liquid-glass-welcome-screen)
-- [A 64 KiB demo in ARM assembly](#arm-assembly-64k-demo)
-- [Phone audio, isolated and cleaned up](#phone-audio-cleanup-6-3)
-- [A live recording turned into a note-by-note guitar lesson](#little-wing-guitar-lesson)
-- [A new pelican test: a cat pushes a glass off the table](#cat-glass-test-6-3)
-- [An open-world beach-town game from one prompt and one follow-up](#gilt-tide-open-world-game)
-- [A made-up business, built end to end: brand, store and ads](#soda-brand-in-one-prompt)
-- [The Paris Métro as a browser simulation, on live data](#paris-metro-simulator)
-- [A whole music video, edited to follow the melody](#music-video-cut-to-melody)
+We remake the best of these on Flowith and publish each one in full: the prompt, the code and the finished film. None is finished yet.
 
 <a id="rules"></a>
 ## ✅ How a project gets in
 
-1. It was made with GPT‑6.3 Astra, and the post or the author's own reply says so. GPT‑6, 6.1, 6.2 or an unnamed model do not count.
-2. It was posted on or after the release, Dec 11, 19:11 UTC.
-3. It had at least 50,000 views or 1,000 likes on X when we read it.
-4. There is something to see: a video, a playable link or a repository. A claim without the work does not count.
-5. The author is credited and the original post is linked. We never copy anyone's video or screenshots into this repo.
-6. Numbers are X's, with the time we read them. Anything the author says about their own work (hours, shots, prompts) is marked as their claim.
-7. When the author's X bio says they work at OpenAI, or they had the model before launch, the entry says so.
+1. The post, or the author's own reply, says GPT‑6.3 Astra made it. GPT‑6, 6.1, 6.2 or an unnamed model do not count.
+2. There is something to see: a video, a playable link or a repository.
+3. The author is credited and the original post is linked. Covers and videos are shown from X's own addresses; no one's video or picture is copied into this repo.
+4. Numbers are X's, with the time we read them. On the entries we annotated, what the author says about their own work is marked as their claim, and we say when the author works at OpenAI or had the model before launch.
+5. New entries are posted on or after the release (Dec 11, 19:11 UTC) and have at least 50,000 views or 1,000 likes. Entries from the 12-12 collection that miss either rule are kept and flagged in `data/projects.json`.
 
 These rules are checked in `scripts/lint.mjs`.
 
 <a id="contribute"></a>
 ## 🙌 Add one, or ask us to take one down
 
-Suggest a project with the **Suggest a project** issue form, or edit `data/projects.json` and open a pull request; `node scripts/build.mjs` rebuilds both READMEs. Are you an author who wants your post out of this list? Use the **Take my post down** form, or email support@flowith.cc. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Suggest a project with the **Suggest a project** issue form, or edit `data/projects.json` and open a pull request; `node scripts/build.mjs` rebuilds every page. Are you an author who wants your post out of this list? Use the **Take my post down** form, or email support@flowith.cc. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## More from Flowith
 

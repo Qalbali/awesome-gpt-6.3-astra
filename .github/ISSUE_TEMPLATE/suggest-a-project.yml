@@ -19,7 +19,7 @@ body:
     id: type
     attributes:
       label: What kind of project is it?
-      options: [3D (Blender, three.js), Code video / vibe video, Game or physics, Watch a video and explain it, Demoscene or tiny code, Something else]
+      options: ["Audio, video & multimodal", "Model comparisons", "3D & physics", "Games & interactive", "Front-end UI & web design", "Agents & automation", "Creative visuals, SVG & shaders", "Official launch & benchmark demos", "Code engineering & algorithms", "Data visualization & animation", "Education & science simulations", "More standouts"]
     validations: { required: true }
   - type: input
     id: links
