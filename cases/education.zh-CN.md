@@ -3,9 +3,9 @@
 
 # 🧪 教育与科学模拟
 
-**共 1 条**，按互动热度排序。
+**共 5 条**，按互动热度排序。
 
-<sub>截至北京时间 12 月 12 日 23:39</sub>
+<sub>查于北京时间 12 月 12 日 23:56 至 12 月 12 日 23:58 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -13,8 +13,39 @@
 <a href="https://x.com/aug5thmusic/status/2131489733289414974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486017995870208/img/QjwLH7aNUR4Lr6TT.jpg" width="260" alt="GPT-6.3 Astra on the Bach Benchmark."></a><br>
 <sub>「GPT-6.3 Astra on the Bach Benchmark. Not perfect -- the passing tone in the tenor in m. 6 creates parallel fifths with the bass. But the bass’s eighth notes…」</sub><br>
 <sub><b>怎么做的</b>: 用 LilyPond · 作者自述：用 LilyPond 2.24 写 · 提示词: <i>「In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor.」</i></sub><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 5,600 播放 · 137 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 5,636 播放 · 137 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aug5thmusic/status/2131489733289414974">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486017995870208/vid/avc1/1920x1080/S890whmGcbvEs-CV.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Genzoh1/status/2131542419326071204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131541546881454080/img/_xWQVaiDuh5wy5js.jpg" width="260" alt="GPT 6.3 Astraテスト!!"></a><br>
+<sub>「GPT 6.3 Astraテスト!! AIの歴史を動画化してもらいました✨✨ 構成・演出などもすべてAstraさん考案です 演出力が向上してるかな!? ところで、科学の歴史って面白いですよね🥰 たくさんの専門領域の小さな積み重なりが、大きな歴史を作る... すごくエモーショナルッ!!🤩🤩」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：构成和演出全由 Astra 设计</sub><br>
+<sub><a href="https://x.com/Genzoh1">@Genzoh1</a> · 874 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Genzoh1/status/2131542419326071204">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131541546881454080/vid/avc1/1920x1080/pNo4R2CemJzv-v5s.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Ethanm876/status/2130330579807908079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330447930691584/img/alY0fVEKPQ1mhjDv.jpg" width="260" alt="ChatGPT-6.3 Astra just f*cking humbled Opus 5.6."></a><br>
+<sub>「ChatGPT-6.3 Astra just f*cking humbled Opus 5.6. Never thought I'd say that about Opus. One prompt: Build Stonehenge from a single photo, the way they did it…」</sub><br>
+<sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：一张照片一句提示词；两边都没重试 · 提示词: <i>「Build Stonehenge from a single photo, the way they did it 4,500 years ago.」</i></sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
+<sub><a href="https://x.com/Ethanm876">@Ethanm876</a> · 525 播放 · 7 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/Ethanm876/status/2130330579807908079">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130330447930691584/vid/avc1/1080x1350/AYM4pym__8NNGPab.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="260" alt="I asked GPT 6.3 Astra to make me a cinematic explainer video on red-black trees."></a><br>
+<sub>「I asked GPT 6.3 Astra to make me a cinematic explainer video on red-black trees. The results are honestly mind blowing! I told it that it has complete…」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：自己从零写 3D 渲染引擎；两个对话共用周额度 1%；分别用 Max 和 Ultra 跑</sub><br>
+<sub><a href="https://x.com/AbhineetBiju">@AbhineetBiju</a> · 503 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AbhineetBiju/status/2131507483747536963">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131494166647738368/vid/avc1/3840x2160/ep8vlnyQQ0hItuJU.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="260" alt="I asked GPT-6.3 Astra in Codex to teach me how transformers work."></a><br>
+<sub>「I asked GPT-6.3 Astra in Codex to teach me how transformers work. It built one from scratch, trained it on my Mac, and visualized every attention head inside…」</sub><br>
+<sub><b>怎么做的</b>: 用 Codex · 作者自述：在 Codex 里跑；从零搭建并在 Mac 上训练</sub><br>
+<sub><a href="https://x.com/okbinnie">@okbinnie</a> · 409 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504209774403584/vid/avc1/1440x1440/uGcgFIbiKd_OxiJX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

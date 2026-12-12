@@ -30,7 +30,7 @@ body:
     attributes:
       label: Checks
       options:
-        - label: It has at least 1,000 views or 50 likes (posts from before 2026-12-11 19:11 UTC are listed as Early access).
+        - label: It has at least 200 views or 10 likes (posts from before 2026-12-11 19:11 UTC are listed as Early access).
           required: true
         - label: I am not attaching anyone's video or screenshots here; the link is enough.
           required: true

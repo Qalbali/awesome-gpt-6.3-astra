@@ -35,9 +35,9 @@
 - **[GPT‑6.3 Astra system card](https://deploymentsafety.openai.com/gpt-6-3-astra)**: OpenAI’s safety report: Preparedness ratings, and jailbreak, alignment, audio and video safety, prompt injection and hallucination tests. Read it before giving the model autonomous access; it reports the model is more likely to go ahead without asking.<br>
   <sub>by [OpenAI](https://openai.com)</sub>
 - **[OpenAI Developers: audio and video in Codex and the API](https://x.com/OpenAIDevs/status/2131497013447729453)**: A demo video, example tasks and links to the two developer guides. Watch the demo, then follow the guides to build your own audio or video feature.<br>
-  <sub>by [OpenAI Developers](https://x.com/OpenAIDevs) · 426 bookmarks · 1.9K likes · 163K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [OpenAI Developers](https://x.com/OpenAIDevs) · 427 bookmarks · 1.9K likes · 165K views · as of Dec 12, 16:01 UTC</sub>
 - **[OpenAI Developers: persistent mode](https://x.com/OpenAIDevs/status/2131467829304320247)**: A short post on persistent mode, with example uses such as migrating a large codebase or simulating many app sessions. Share it with your team as the short version, then turn the mode on through the docs.<br>
-  <sub>by [OpenAI Developers](https://x.com/OpenAIDevs) · 107 bookmarks · 696 likes · 74.2K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [OpenAI Developers](https://x.com/OpenAIDevs) · 108 bookmarks · 698 likes · 74.9K views · as of Dec 12, 16:01 UTC</sub>
 
 <a id="styles"></a>
 ## 🎨 Styles, skills &amp; prompt libraries
@@ -45,15 +45,15 @@
 <sub>[**Use it on Flowith**](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-styles): Open a Codex card on a canvas, give it the link and ask it to use a style in your scene.</sub>
 
 - **[C++ 3D styles: 630 looks for code videos](https://github.com/petergpt/cpp-3d-styles)**: 630 animation styles, each with a six-second film, a look recipe and the C++ that rendered it, plus a Code to Video agent skill. Pick a style on the site, then point your agent at the repository to adapt it to your scene.<br>
-  <sub>by [Peter Gostev](https://x.com/petergostev) · ★ 447 stars · no license declared · as of Dec 12, 15:41 UTC · [Site](https://cpp-3d-styles.petergostev.chatgpt.site/) · [Post](https://x.com/petergostev/status/2131482853779349679)</sub>
+  <sub>by [Peter Gostev](https://x.com/petergostev) · ★ 454 stars · no license declared · as of Dec 12, 16:01 UTC · [Site](https://cpp-3d-styles.petergostev.chatgpt.site/) · [Post](https://x.com/petergostev/status/2131482853779349679)</sub>
 - **[The “master prompt” that cuts a project back to what you meant](https://x.com/owengretzinger/status/2131496499033022704)**: Owen Gretzinger’s pick: a prompt by gabriel1 that has the agent reread every earlier prompt, find the real intent and cut the project down. Open gabriel1’s post, run the prompt on an existing project with GPT‑6.3 Astra, and review what it proposes to remove.<br>
-  <sub>by [Owen Gretzinger](https://x.com/owengretzinger) · 6.4K bookmarks · 3K likes · 666K views · as of Dec 12, 15:41 UTC · [gabriel1’s prompt](https://x.com/gabriel1/status/2130749150522114306)</sub>
+  <sub>by [Owen Gretzinger](https://x.com/owengretzinger) · 6.5K bookmarks · 3K likes · 678K views · as of Dec 12, 16:01 UTC · [gabriel1’s prompt](https://x.com/gabriel1/status/2130749150522114306)</sub>
 - **[One persistent-mode prompt: write a GPU renderer, render a 40-second drive](https://x.com/dkundel/status/2131537806073684464)**: The full prompt an OpenAI developer-experience engineer gave GPT‑6.3 Astra in persistent mode, with a 6-hour budget. Read it as a model for one long run toward a single goal.<br>
-  <sub>by [Dominik Kundel](https://x.com/dkundel) · 776 bookmarks · 1K likes · 68.3K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Dominik Kundel](https://x.com/dkundel) · 781 bookmarks · 1K likes · 69.3K views · as of Dec 12, 16:01 UTC</sub>
 - **[HyperFrames’ /reverse-any-video skill with GPT‑6.3 Astra](https://x.com/Miguel07Code/status/2131476115395063990)**: A run of HyperFrames’ skill that rebuilds a launch video as code from one prompt; the author says it took under 30 minutes. Install HyperFrames and run /reverse-any-video on a video you have the rights to.<br>
-  <sub>by [Miguel Ángel](https://x.com/Miguel07Code) · 387 bookmarks · 393 likes · 18.5K views · as of Dec 12, 15:41 UTC · [HyperFrames](https://hyperframes.studio/download)</sub>
+  <sub>by [Miguel Ángel](https://x.com/Miguel07Code) · 387 bookmarks · 394 likes · 18.7K views · as of Dec 12, 16:01 UTC · [HyperFrames](https://hyperframes.studio/download)</sub>
 - **[gpt-review: a second-opinion code review skill](https://github.com/davidondrej/skills)**: A set of agent skills; gpt-review launches an independent GPT‑6.3 Astra code review and returns it as is. Add the gpt-review skill to your agent and call it before you merge a change.<br>
-  <sub>by [David Ondrej](https://github.com/davidondrej) · ★ 4.4K stars · license MIT · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [David Ondrej](https://github.com/davidondrej) · ★ 4.4K stars · license MIT · as of Dec 12, 16:01 UTC</sub>
 
 <a id="code"></a>
 ## 📦 Open-source code
@@ -61,11 +61,11 @@
 <sub>[**Use it on Flowith**](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-code): Open a Codex card, give it the repository link and ask it to run the project and change it.</sub>
 
 - **[agent-demos: prompts and full outputs of 6.3 builds](https://github.com/RezAIT00/agent-demos)**: Fixed prompts for coding agents and each model’s full output (HTML, video, notes), including GPT‑6.3 Astra’s Rose Window and Lanternfall builds. Open a demo’s folder, run its prompt in your own agent and compare with the saved output.<br>
-  <sub>by [RezAIT00](https://x.com/RezAIT00) · ★ 353 stars · no license declared · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [RezAIT00](https://x.com/RezAIT00) · ★ 353 stars · no license declared · as of Dec 12, 16:01 UTC</sub>
 - **[Mossmere: a town simulator, with its prompt and code](https://x.com/emollick/status/2131471744556802165)**: Ethan Mollick’s fantasy town simulator from early testing; his replies share the full prompt and the open-source code. Read the prompt in his replies, then run the code or ask your agent to extend it.<br>
-  <sub>by [Ethan Mollick](https://x.com/emollick) · 295 bookmarks · 929 likes · 60.1K views · as of Dec 12, 15:41 UTC · [Code](https://github.com/emollick/mossmere) · [Play it](https://mossmere.netlify.app/)</sub>
+  <sub>by [Ethan Mollick](https://x.com/emollick) · 297 bookmarks · 933 likes · 60.4K views · as of Dec 12, 16:01 UTC · [Code](https://github.com/emollick/mossmere) · [Play it](https://mossmere.netlify.app/)</sub>
 - **[OpenShanshui: a 3D ink-landscape world in Blender Python](https://x.com/DerekNee/status/2131346725185175783)**: An open-source kit that turns Nano Banana 3 paintings into a 3D ink-landscape world; GPT‑6.3 Astra in Codex and Claude Code built it together. It is ours. Clone the repository and follow its examples to build your own scene.<br>
-  <sub>by [Derek Nee (Flowith)](https://x.com/DerekNee) · 360 bookmarks · 560 likes · 50.4K views · as of Dec 12, 15:41 UTC · [Code](https://github.com/flowith-ai/OpenShanshui) · [Web demo](https://flowith-ai.github.io/OpenShanshui/examples/web/)</sub>
+  <sub>by [Derek Nee (Flowith)](https://x.com/DerekNee) · 367 bookmarks · 566 likes · 51.1K views · as of Dec 12, 16:01 UTC · [Code](https://github.com/flowith-ai/OpenShanshui) · [Web demo](https://flowith-ai.github.io/OpenShanshui/examples/web/)</sub>
 
 <a id="tools"></a>
 ## 🔧 Tools &amp; integrations
@@ -73,13 +73,13 @@
 <sub>[**Use it on Flowith**](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-tools): See how Codex and Claude Code cards work on Flowith.</sub>
 
 - **[Codex CLI](https://github.com/openai/codex)**: OpenAI’s open-source coding agent; from release 0.177.3 its default model is GPT‑6.3 Astra. Update to the latest release and choose GPT‑6.3 Astra with /model.<br>
-  <sub>by [OpenAI](https://openai.com) · ★ 138K stars · license Apache-2.0 · as of Dec 12, 15:41 UTC · [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.177.3)</sub>
+  <sub>by [OpenAI](https://openai.com) · ★ 138K stars · license Apache-2.0 · as of Dec 12, 16:01 UTC · [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.177.3)</sub>
 - **[Math-To-Manim: math animations, with a 6.3 package](https://github.com/HarleyCoops/Math-To-Manim)**: A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra package plans the concepts, storyboards them and checks the renders. Download the 6.3 package from the README, or render on Codex Cloud as it describes.<br>
-  <sub>by [HarleyCoops](https://github.com/HarleyCoops) · ★ 3.2K stars · license MIT · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [HarleyCoops](https://github.com/HarleyCoops) · ★ 3.2K stars · license MIT · as of Dec 12, 16:01 UTC</sub>
 - **[A Fable of Codexes: Claude runs a team of 6.3 workers](https://github.com/jvogan/a-fable-of-codexes)**: Claude Code skills in which Claude Fable 5.2 plans the work and hands it to parallel Codex workers running GPT‑6.3 Astra, with a review before each merge. Install the skills in Claude Code and start with a small task to see how the workers and reviews run.<br>
-  <sub>by [jvogan](https://github.com/jvogan) · ★ 56 stars · license MIT · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [jvogan](https://github.com/jvogan) · ★ 56 stars · license MIT · as of Dec 12, 16:01 UTC</sub>
 - **[antigravity-codex-worker](https://github.com/lbc9168/antigravity-codex-worker)**: An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using GPT‑6.3 Astra at medium effort by default. Install it in Antigravity and change the model or effort per task when needed.<br>
-  <sub>by [lbc9168](https://github.com/lbc9168) · ★ 243 stars · license MIT · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [lbc9168](https://github.com/lbc9168) · ★ 243 stars · license MIT · as of Dec 12, 16:01 UTC</sub>
 
 <a id="guides"></a>
 ## 📘 Guides, tips &amp; workflows
@@ -87,13 +87,13 @@
 <sub>[**Use it on Flowith**](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-guides): Try the steps in a Codex card on a Flowith canvas.</sub>
 
 - **[OpenAI’s 6.3 guide in short, with a prompt to audit your setup](https://x.com/Voxyz_ai/status/2131467351472365956)**: The migration guide boiled down (persistent mode, audio and video, the removed Pro and Ultrafast modes) and a prompt that checks your setup against it. Paste the prompt into your agent inside the project you want to upgrade.<br>
-  <sub>by [Vox](https://x.com/Voxyz_ai) · 1.7K bookmarks · 1K likes · 129K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Vox](https://x.com/Voxyz_ai) · 1.7K bookmarks · 1K likes · 130K views · as of Dec 12, 16:01 UTC</sub>
 - **[Using 6.3’s hearing for music practice](https://x.com/sound4movement/status/2131466762399162531)**: An article by a musician from the early test group: practice feedback, ear-training tools he built, and Blender animations of hands and piano action made from performance video. Read it for ideas on turning recordings of your own playing into feedback and practice tools.<br>
-  <sub>by [Michael Wall](https://x.com/sound4movement) · 2.3K bookmarks · 1.7K likes · 281K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Michael Wall](https://x.com/sound4movement) · 2.4K bookmarks · 1.7K likes · 286K views · as of Dec 12, 16:01 UTC</sub>
 - **[The two prompts behind the Sutro Baths Blender scene](https://x.com/sharifshameem/status/2131472455046930477)**: The author explains the method: one prompt to recreate the building, a second telling the model to keep improving it until it looked photorealistic. His X bio says he works at OpenAI. Try the same two steps on your own scene: build it first, then ask it to keep improving toward a clear target.<br>
-  <sub>by [Sharif Shameem](https://x.com/sharifshameem) · 866 bookmarks · 798 likes · 84K views · as of Dec 12, 15:41 UTC · [The work](https://x.com/sharifshameem/status/2131470229683548483)</sub>
+  <sub>by [Sharif Shameem](https://x.com/sharifshameem) · 874 bookmarks · 806 likes · 84.9K views · as of Dec 12, 16:01 UTC · [The work](https://x.com/sharifshameem/status/2131470229683548483)</sub>
 - **[Directing GPT‑6.3 Astra to make its own launch video](https://x.com/dkundel/status/2131522632688291959)**: An article by an OpenAI developer-experience engineer: the concept brief, a HyperFrames motion library, and the rounds of feedback in one Codex thread. Follow the same order for your own film: brief first, then a motion library, then feedback in one thread.<br>
-  <sub>by [Dominik Kundel](https://x.com/dkundel) · 684 bookmarks · 360 likes · 140K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Dominik Kundel](https://x.com/dkundel) · 704 bookmarks · 369 likes · 145K views · as of Dec 12, 16:01 UTC</sub>
 
 <a id="benchmarks"></a>
 ## 📏 Benchmarks &amp; evaluations
@@ -105,21 +105,21 @@
 - **[Vals AI: results on about 27 benchmarks](https://www.vals.ai/models/openai_gpt-6.3-astra)**: Vals AI’s own runs: first of 31 models on the Vals Index (71.74%), with weaker ranks on some tasks, such as tax work. Look up the benchmark closest to your own work instead of one overall score.<br>
   <sub>by [Vals AI](https://www.vals.ai) · independent</sub>
 - **[Arena: first in Code Arena WebDev](https://x.com/arena/status/2131473765905363080)**: From people voting between two models’ builds, GPT‑6.3 Astra (Max) ranked first on the WebDev board with 1829 points. Treat it as a preference signal for front-end work; the live board is on arena.ai.<br>
-  <sub>by [Arena](https://x.com/arena) · 232 bookmarks · 2.3K likes · 142K views · independent · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Arena](https://x.com/arena) · 232 bookmarks · 2.3K likes · 143K views · independent · as of Dec 12, 16:01 UTC</sub>
 - **[CodeRabbit: 6.3 as a code reviewer](https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review)**: A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two runs, and comment precision rose from 12.2% (6.2) to 31.5%. If you use it to review pull requests, first try it on a past one whose bug you already know.<br>
   <sub>by [CodeRabbit](https://www.coderabbit.ai) · independent</sub>
 - **[Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench)**: 105 real bugs in two production repositories; GPT‑6.3 Astra at max effort leads with 64.7, with the time and cost of each run. Check the time and cost columns before you choose an effort level.<br>
-  <sub>by [phuryn](https://github.com/phuryn) · ★ 252 stars · no license declared · independent · as of Dec 12, 15:41 UTC · [Site](https://bughunt.productcompass.pm)</sub>
+  <sub>by [phuryn](https://github.com/phuryn) · ★ 252 stars · no license declared · independent · as of Dec 12, 16:01 UTC · [Site](https://bughunt.productcompass.pm)</sub>
 - **[Creative-writing benchmark](https://github.com/lechmazur/writing)**: Stories must use ten required elements; GPT‑6.3 Astra (high) ranks first. Use it to compare models for fiction writing.<br>
-  <sub>by [Lech Mazur](https://github.com/lechmazur) · ★ 490 stars · no license declared · independent · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Lech Mazur](https://github.com/lechmazur) · ★ 490 stars · no license declared · independent · as of Dec 12, 16:01 UTC</sub>
 - **[NYT Connections benchmark](https://github.com/lechmazur/nyt-connections)**: 940 NYT Connections puzzles with extra trick words; GPT‑6.3 Astra (high) scores 98.58%. Use it as a reasoning check, and look at the cost column too.<br>
-  <sub>by [Lech Mazur](https://github.com/lechmazur) · ★ 253 stars · no license declared · independent · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Lech Mazur](https://github.com/lechmazur) · ★ 253 stars · no license declared · independent · as of Dec 12, 16:01 UTC</sub>
 - **[Blood on the Clocktower eval](https://github.com/dwarkeshsp/clocktower)**: A social-deduction game eval; GPT‑6.3 Astra tops the table after 226 games played on release day. Read it as a signal for multi-agent and persuasion tasks.<br>
-  <sub>by [Dwarkesh Patel](https://github.com/dwarkeshsp) · ★ 66 stars · license Other · independent · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Dwarkesh Patel](https://github.com/dwarkeshsp) · ★ 66 stars · license Other · independent · as of Dec 12, 16:01 UTC</sub>
 - **[NAGI Bench: one prompt, many models](https://github.com/nagi-studio/nagi-bench)**: The same prompt across models and harnesses, with runnable outputs side by side, including 35 GPT‑6.3 Astra runs in Codex CLI. Open the outputs for a case you care about and compare them yourself.<br>
-  <sub>by [NAGI STUDIO](https://github.com/nagi-studio) · ★ 86 stars · license MIT · independent · as of Dec 12, 15:41 UTC · [Site](https://bench.nagi.fun/)</sub>
+  <sub>by [NAGI STUDIO](https://github.com/nagi-studio) · ★ 86 stars · license MIT · independent · as of Dec 12, 16:01 UTC · [Site](https://bench.nagi.fun/)</sub>
 - **[Pelecanus: the same 3D scene across models](https://github.com/niaonao/pelecanus)**: A gallery of three.js “pelican riding a bicycle” scenes from many models, with GPT‑6.3 Astra Ultra and Max builds added on Dec 12. Open the scenes side by side to see how models differ on one 3D task.<br>
-  <sub>by [niaonao](https://github.com/niaonao) · ★ 60 stars · license Apache-2.0 · independent · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [niaonao](https://github.com/niaonao) · ★ 60 stars · license Apache-2.0 · independent · as of Dec 12, 16:01 UTC</sub>
 
 <a id="reading"></a>
 ## 📰 Articles &amp; videos
@@ -141,6 +141,6 @@
 - **[The Verge: native video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)**: A short news report: audio and video input, persistent mode, the cybersecurity rating, and OpenAI’s note that the model sometimes did more than asked. Share it with readers who don’t follow developer docs.<br>
   <sub>by [Emma Roth (The Verge)](https://www.theverge.com)</sub>
 - **[Matthew Berman: notes from early access](https://x.com/MatthewBerman/status/2131467187487752305)**: Short notes: a better personality than 6.2, willing to push back, strong at optimization and 3D, and sometimes too eager with unrelated local files. Keep the last point in mind before letting it work in a folder with other files.<br>
-  <sub>by [Matthew Berman](https://x.com/MatthewBerman) · 225 bookmarks · 1.3K likes · 126K views · as of Dec 12, 15:41 UTC</sub>
+  <sub>by [Matthew Berman](https://x.com/MatthewBerman) · 225 bookmarks · 1.3K likes · 126K views · as of Dec 12, 16:01 UTC</sub>
 
 [← Back to the list](README.md)

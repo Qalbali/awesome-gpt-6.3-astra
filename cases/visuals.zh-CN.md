@@ -3,9 +3,9 @@
 
 # 🎨 创意视觉与 SVG/Shader
 
-**共 14 条**，按互动热度排序。
+**共 20 条**，按互动热度排序。
 
-<sub>查于北京时间 12 月 12 日 23:39 至 12 月 12 日 23:40 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>查于北京时间 12 月 12 日 23:55 至 12 月 12 日 23:59 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -14,7 +14,7 @@
 <sub>「这下真是看完之后，如同看见原子弹爆炸瘫坐在地了！！ 你们都说GPT 6.3 Astra 目前排第一 但我认为不是，至少在我这它没有赢Sonnet 5.6 我觉得Sonnet 5.6彻底杀死了比赛！ 这个质感和画面我认为不输视频模型！！ 在Opus 5.6和Fable 5.5没有灰测之前，这就是我心中目前最强的模型！！」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6、Sonnet 5.6、Claude Fable</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 3.9 万播放 · 343 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 3.9 万播放 · 344 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/RJasonHA/status/2130566768867635367">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130552511086182400/vid/avc1/3840x2160/Dg2-xt433ryhzUkx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -28,7 +28,7 @@
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552503330463744/img/HFbVRItfwD_1pWF_.jpg" width="260" alt="GPT-6.3 Astraが30分ほどでポン出ししたオリジナル漫画のOP（って何？）"></a><br>
 <sub>「GPT-6.3 Astraが30分ほどでポン出ししたオリジナル漫画のOP（って何？）」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：约 30 分钟，一次直出</sub><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · 4 万播放 · 406 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · 4 万播放 · 408 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/studiomasakaki/status/2131552933556977959">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131552503330463744/vid/avc1/1920x1080/jzsx1HAmefpP-S8d.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -37,7 +37,7 @@
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494024603484160/img/fS-u7B7DEpodKetq.jpg" width="260" alt="6.3 Astra 控制我的鼠标在 windows 画图中进行作画，主题为 伦敦街头。全程三十几分钟，开了 6.5倍速。"></a><br>
 <sub>「6.3 Astra 控制我的鼠标在 windows 画图中进行作画，主题为 伦敦街头。全程三十几分钟，开了 6.5倍速。 这次作画能力也全面升级了，作画手法和思路越来越像人了，对透视的理解也精进了一大截，这进化的速度着实让人震惊瘫坐 😱」</sub><br>
 <sub><b>怎么做的</b>: 用 Microsoft Paint · 作者自述：控制鼠标在 Windows 画图里画；全程三十几分钟</sub><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 5 万播放 · 460 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 5.1 万播放 · 466 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/UFO2002616/status/2131494081184567652">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1920x1080/PqUEA-9phiv8bciY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -69,14 +69,14 @@
 <sub>「GPT-6.3 Astra 实测来了，速度翻倍，画质也明显提升 🔥🔥 同样的提示词，Codex 最高推理档位👉 ▸ GPT-6.2 Astra：超过 60 分钟 ▸ 新版 Astra：约 30 分钟 新版生成的鹈鹕羽毛、自行车结构、光影和场景细节都更加精致 目前疑似仅向极少数用户灰度测试👀」</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 对比 GPT-6.2 · 作者自述：Codex 最高推理档位；用了约 30 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/piazzzzzz">@piazzzzzz</a> · 7,788 播放 · 42 赞 · 12-05</sub><br>
+<sub><a href="https://x.com/piazzzzzz">@piazzzzzz</a> · 7,789 播放 · 42 赞 · 12-05</sub><br>
 <sub><a href="https://x.com/piazzzzzz/status/2129225143725719981">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ZSS_HK/status/2131530287490486357"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528015125610496/img/PwJEREtTBsMYjziW.jpg" width="260" alt="分享用 6.3 Astra 一句话生成的动画视频，仅仅消耗 1% 额度，这个模型我想我会玩得非常开心！！"></a><br>
 <sub>「分享用 6.3 Astra 一句话生成的动画视频，仅仅消耗 1% 额度，这个模型我想我会玩得非常开心！！」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话生成，只用了 1% 额度</sub><br>
-<sub><a href="https://x.com/ZSS_HK">@ZSS_HK</a> · 2,658 播放 · 61 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ZSS_HK">@ZSS_HK</a> · 2,666 播放 · 61 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ZSS_HK/status/2131530287490486357">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131528015125610496/vid/avc1/2560x1200/DbhNh0tFQK50wj5L.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -93,31 +93,78 @@
 <sub>「GPT-6.3 Astra 永远的神。Opus 5.6 光会吹 同一个巫女初音。Astra 雕塑、开模、喷笔上色、一根根画睫毛，最后她双手合十鞠了个躬，冲我眨眼笑了 Opus 给她的双马尾是两根泳池浮条 连输两场了，Opus 粉还在吗？」</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6,082 播放 · 34 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6,083 播放 · 34 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2129901818486407602">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129900530793140225/vid/avc1/1080x1350/u1a-d61Xir6RG2Ql.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131520787115049238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520587231076352/img/LXr74Wafn3AqKpm5.jpg" width="260" alt="🚨GPT-6.3 ASTRA HAS REPLACED ARTISTS Astra painted this oil painting stroke by…"></a><br>
 <sub>「🚨GPT-6.3 ASTRA HAS REPLACED ARTISTS Astra painted this oil painting stroke by stroke ➜⏱21 min ➜💰$3.89 69,208 brush strokes...」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 21 分钟；花费 3.89 美元；逐笔画出，共 69,208 笔</sub><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 1,822 播放 · 37 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 1,831 播放 · 37 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MrTacticalX/status/2131520787115049238">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131520587231076352/vid/avc1/1080x1350/h_zLXFSetNkDdk97.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/RainG999/status/2129230692219564295"><img src="https://pbs.twimg.com/amplify_video_thumb/2129227347039784961/img/lhUXtmcitoeqmzar.jpg" width="260" alt="GPT 6.3 Astra 灰测开始流出了,看这纯 SVG 代码手搓出来的鹈鹕骑车动画,审美和细节直接拉满 😂…"></a><br>
+<sub>「GPT 6.3 Astra 灰测开始流出了,看这纯 SVG 代码手搓出来的鹈鹕骑车动画,审美和细节直接拉满 😂 纯代码前端和审美这个动态感觉不错,真让人有点期待正式版了 👀」</sub><br>
+<sub><i>@RainG999 转发分享的，作品是别人做的。</i></sub><br>
+<sub><b>怎么做的</b>: 作者自述：纯 SVG 代码写的动画</sub><br>
+<sub><code>发布前的测试帖</code></sub><br>
+<sub><a href="https://x.com/RainG999">@RainG999</a> · 2,129 播放 · 17 赞 · 12-05</sub><br>
+<sub><a href="https://x.com/RainG999/status/2129230692219564295">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Densitylucky/status/2131479428744319343"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478755516502016/img/GfjSWsYtrx0PXnG_.jpg" width="260" alt="美到失语了,这 44 秒的“天空之镜”星光鲸鱼,竟然也是 GPT-6.3 Astra one shot搓出来的!!🤯…"></a><br>
 <sub>「美到失语了,这 44 秒的“天空之镜”星光鲸鱼,竟然也是 GPT-6.3 Astra one shot搓出来的!!🤯 整段画面从暖色调的日落晚霞无缝过渡到静谧的月夜星空,光影氛围和视觉审美直接拉满…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,476 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,479 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131479428744319343">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478755516502016/vid/avc1/1920x1080/IDXW0tj7LI4wJt97.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/darustudio/status/2131492075908542688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490868481630208/img/oxrpZxpQ8I0EV2iE.jpg" width="260" alt="New vibe check is live: GPT-6.3 Astra."></a><br>
+<sub>「New vibe check is live: GPT-6.3 Astra. made the hero with unicorn's new oil paint effect, but tbh the cover should've been a koi fish」</sub><br>
+<sub><a href="https://x.com/darustudio">@darustudio</a> · 1,235 播放 · 18 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/darustudio/status/2131492075908542688">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490868481630208/vid/avc1/3760x2160/wJU15uuMj87fvdlO.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Densitylucky/status/2131476112069079207"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475828898971648/img/22ggzBreRn9Wk7c_.jpg" width="260" alt="GPT-6.3 Astra 的经典“鹈鹕骑自行车” SVG 实测抢先看,这审美和结构直接起飞了 🤯…"></a><br>
 <sub>「GPT-6.3 Astra 的经典“鹈鹕骑自行车” SVG 实测抢先看,这审美和结构直接起飞了 🤯 看看这细节:随风飘动的红围巾、翅膀稳稳扶着车把、脚蹼精准踩在踏板上,连车架涂装、链条辐条、远山和落日渐变都严丝合缝。 以前模型画这题不是轮子错位就是腿长在车把上,现在纯代码直出的 SVG」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码直接输出 SVG</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,892 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,895 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131476112069079207">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131475828898971648/vid/avc1/1600x1200/6Wjaob_7B704wbe1.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lepadphone/status/2131520908150067623"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520802348818432/img/aY25_prZpmwQNimD.jpg" width="260" alt="GPT-6.3 Astra Crazy!!!"></a><br>
+<sub>「GPT-6.3 Astra Crazy!!! Realtime! An entire floating Chinese palace, built purely with code. No Blender. No Maya. No imported 3D models. • 100% procedural 3D…」</sub><br>
+<sub><b>怎么做的</b>: 用 Three.js、WebGL · 作者自述：全部程序化生成；无 Blender、Maya 或外部模型；自写 GLSL 着色器</sub><br>
+<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 744 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lepadphone/status/2131520908150067623">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131520802348818432/vid/avc1/1384x1080/80LJ1eCDHnDlkXvU.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ai_teikoku/status/2131555385811341375"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555284053336064/img/M5y3h_ew6UpU9Ox-.jpg" width="260" alt="早速、GPT-6.3 Astraで3分間の漫画動画を作ってみました。"></a><br>
+<sub>「早速、GPT-6.3 Astraで3分間の漫画動画を作ってみました。 これ、ポン出しです。笑 「題材はお任せで、吹き出し付きのアクション多めのファンタジー漫画動画を作って」 とお願いしただけ。 ストーリーも原画も動画編集もBGMも効果音も全部お任せです。 いや、ここまで来ましたか...。」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：一次出片，未修改；故事、原画、剪辑、配乐、音效全交给它 · 提示词: <i>「題材はお任せで、吹き出し付きのアクション多めのファンタジー漫画動画を作って」</i></sub><br>
+<sub><a href="https://x.com/ai_teikoku">@ai_teikoku</a> · 1,273 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ai_teikoku/status/2131555385811341375">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131555284053336064/vid/avc1/1920x1080/afDe2kvpD6uZS3Dq.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/leonyann777/status/2131563045885514203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561945623093248/img/at_6R50LdENPFiEq.jpg" width="260" alt="水墨杭州。GPT 6.3 Astra纯代码直出,还不错"></a><br>
+<sub>「水墨杭州。GPT 6.3 Astra纯代码直出,还不错」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：纯代码直出</sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · 9,485 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leonyann777/status/2131563045885514203">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561945623093248/vid/avc1/3840x1920/pO8voF-cGTty5STr.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wes_walke/status/2131494198415151387"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493547295576064/img/_OIBV0YkqlYZm0B5.jpg" width="260" alt="GPT-6.3 Astra is insane."></a><br>
+<sub>「GPT-6.3 Astra is insane. This was the result of it working for 15 minutes. No assets provided. Just told it to create a stardew valley/wow mashup with pixel…」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：跑了 15 分钟；没给任何素材</sub><br>
+<sub><a href="https://x.com/wes_walke">@wes_walke</a> · 1,382 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/wes_walke/status/2131494198415151387">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493547295576064/vid/avc1/3248x1952/fJNsp_X32CQxn15u.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

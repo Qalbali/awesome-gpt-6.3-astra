@@ -35,9 +35,9 @@
 - **[GPT‑6.3 Astra 系统卡](https://deploymentsafety.openai.com/gpt-6-3-astra)**: OpenAI 的安全报告：Preparedness 评级，以及越狱、对齐、音视频安全、提示词注入和幻觉测试。 让模型自主操作前先读；报告里说它更容易不问就直接动手。<br>
   <sub>作者 [OpenAI](https://openai.com)</sub>
 - **[OpenAI Developers：Codex 和 API 里的音视频理解](https://x.com/OpenAIDevs/status/2131497013447729453)**: 一段演示视频、示例任务，以及两份开发者指南的链接。 先看演示，再照指南做自己的音视频功能。<br>
-  <sub>作者 [OpenAI Developers](https://x.com/OpenAIDevs) · 426 收藏 · 1,886 赞 · 16.3 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [OpenAI Developers](https://x.com/OpenAIDevs) · 427 收藏 · 1,898 赞 · 16.5 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[OpenAI Developers：持续模式](https://x.com/OpenAIDevs/status/2131467829304320247)**: 一条讲持续模式的短帖，举了迁移大型代码库、模拟大量 App 会话等例子。 当简版发给团队，再照文档打开。<br>
-  <sub>作者 [OpenAI Developers](https://x.com/OpenAIDevs) · 107 收藏 · 696 赞 · 7.4 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [OpenAI Developers](https://x.com/OpenAIDevs) · 108 收藏 · 698 赞 · 7.5 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 
 <a id="styles"></a>
 ## 🎨 风格、Skill 与提示词库
@@ -45,15 +45,15 @@
 <sub>[**在 Flowith 上用**](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-styles): 在画布上开一张 Codex 卡，把链接给它，让它挑一个风格用在你的画面里。</sub>
 
 - **[C++ 3D 风格库：630 种代码视频画风](https://github.com/petergpt/cpp-3d-styles)**: 630 种动画风格，每种都有一段 6 秒样片、画风配方和渲染它的 C++ 代码，另附一个「代码转视频」Agent skill。 在网站上挑一个风格，再把仓库地址给 Agent，让它改成你的画面。<br>
-  <sub>作者 [Peter Gostev](https://x.com/petergostev) · ★ 447 星 · 未声明许可证 · 截至 北京时间 12 月 12 日 23:41 · [网站](https://cpp-3d-styles.petergostev.chatgpt.site/) · [原帖](https://x.com/petergostev/status/2131482853779349679)</sub>
+  <sub>作者 [Peter Gostev](https://x.com/petergostev) · ★ 454 星 · 未声明许可证 · 截至 北京时间 12 月 13 日 00:01 · [网站](https://cpp-3d-styles.petergostev.chatgpt.site/) · [原帖](https://x.com/petergostev/status/2131482853779349679)</sub>
 - **[「主提示词」：把项目砍回你真正想要的样子](https://x.com/owengretzinger/status/2131496499033022704)**: Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之前所有提示，找出真正的意图，再把项目砍到该有的样子。 打开 gabriel1 的原帖，在已有项目上用 GPT‑6.3 Astra 跑这段提示词，再看它建议删掉什么。<br>
-  <sub>作者 [Owen Gretzinger](https://x.com/owengretzinger) · 6,399 收藏 · 3,009 赞 · 66.6 万播放 · 截至 北京时间 12 月 12 日 23:41 · [gabriel1 的提示词](https://x.com/gabriel1/status/2130749150522114306)</sub>
+  <sub>作者 [Owen Gretzinger](https://x.com/owengretzinger) · 6,488 收藏 · 3,041 赞 · 67.8 万播放 · 截至 北京时间 12 月 13 日 00:01 · [gabriel1 的提示词](https://x.com/gabriel1/status/2130749150522114306)</sub>
 - **[一条持续模式提示词：自写 GPU 渲染器，渲染 40 秒林间驾驶](https://x.com/dkundel/status/2131537806073684464)**: 一位 OpenAI 开发者体验工程师在持续模式下给 GPT‑6.3 Astra 的完整提示词，预算 6 小时。 当作「一个目标跑到底」的长任务提示词范本来读。<br>
-  <sub>作者 [Dominik Kundel](https://x.com/dkundel) · 776 收藏 · 1,027 赞 · 6.8 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Dominik Kundel](https://x.com/dkundel) · 781 收藏 · 1,033 赞 · 6.9 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[HyperFrames 的 /reverse-any-video skill 配 GPT‑6.3 Astra](https://x.com/Miguel07Code/status/2131476115395063990)**: 演示用 HyperFrames 的 skill 从一句提示词把一支发布视频重做成代码；作者说不到 30 分钟。 装上 HyperFrames，对一支你有权使用的视频运行 /reverse-any-video。<br>
-  <sub>作者 [Miguel Ángel](https://x.com/Miguel07Code) · 387 收藏 · 393 赞 · 1.8 万播放 · 截至 北京时间 12 月 12 日 23:41 · [HyperFrames](https://hyperframes.studio/download)</sub>
+  <sub>作者 [Miguel Ángel](https://x.com/Miguel07Code) · 387 收藏 · 394 赞 · 1.9 万播放 · 截至 北京时间 12 月 13 日 00:01 · [HyperFrames](https://hyperframes.studio/download)</sub>
 - **[gpt-review：找第二意见的代码审查 skill](https://github.com/davidondrej/skills)**: 一组 Agent skill；其中 gpt-review 会另起一个 GPT‑6.3 Astra 做独立代码审查，原样返回结果。 把 gpt-review 加进你的 Agent，合并改动前调用一次。<br>
-  <sub>作者 [David Ondrej](https://github.com/davidondrej) · ★ 4,419 星 · 许可证 MIT · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [David Ondrej](https://github.com/davidondrej) · ★ 4,419 星 · 许可证 MIT · 截至 北京时间 12 月 13 日 00:01</sub>
 
 <a id="code"></a>
 ## 📦 开源代码
@@ -61,11 +61,11 @@
 <sub>[**在 Flowith 上用**](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-code): 开一张 Codex 卡，把仓库地址给它，让它跑起来再改成你要的样子。</sub>
 
 - **[agent-demos：6.3 作品的提示词和完整产出](https://github.com/RezAIT00/agent-demos)**: 给编程 Agent 的固定提示词，以及各模型的完整产出（HTML、视频、笔记），包括 GPT‑6.3 Astra 做的 Rose Window 和 Lanternfall。 打开一个 demo 的文件夹，在你的 Agent 里跑同一段提示词，和存档的产出对比。<br>
-  <sub>作者 [RezAIT00](https://x.com/RezAIT00) · ★ 353 星 · 未声明许可证 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [RezAIT00](https://x.com/RezAIT00) · ★ 353 星 · 未声明许可证 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[Mossmere：小镇模拟器，附提示词和代码](https://x.com/emollick/status/2131471744556802165)**: Ethan Mollick 在早期测试时做的奇幻小镇模拟器；他在回复里公开了完整提示词和开源代码。 看他回复里的提示词，再跑代码，或让 Agent 在上面继续加。<br>
-  <sub>作者 [Ethan Mollick](https://x.com/emollick) · 295 收藏 · 929 赞 · 6 万播放 · 截至 北京时间 12 月 12 日 23:41 · [代码](https://github.com/emollick/mossmere) · [试玩](https://mossmere.netlify.app/)</sub>
+  <sub>作者 [Ethan Mollick](https://x.com/emollick) · 297 收藏 · 933 赞 · 6 万播放 · 截至 北京时间 12 月 13 日 00:01 · [代码](https://github.com/emollick/mossmere) · [试玩](https://mossmere.netlify.app/)</sub>
 - **[OpenShanshui：用 Blender Python 搭的 3D 山水世界](https://x.com/DerekNee/status/2131346725185175783)**: 把 Nano Banana 3 画作变成 3D 山水世界的开源工具，由 Codex 里的 GPT‑6.3 Astra 和 Claude Code 一起搭成。这是我们自己的项目。 克隆仓库，照示例搭你自己的场景。<br>
-  <sub>作者 [Derek Nee (Flowith)](https://x.com/DerekNee) · 360 收藏 · 560 赞 · 5 万播放 · 截至 北京时间 12 月 12 日 23:41 · [代码](https://github.com/flowith-ai/OpenShanshui) · [网页版](https://flowith-ai.github.io/OpenShanshui/examples/web/)</sub>
+  <sub>作者 [Derek Nee (Flowith)](https://x.com/DerekNee) · 367 收藏 · 566 赞 · 5.1 万播放 · 截至 北京时间 12 月 13 日 00:01 · [代码](https://github.com/flowith-ai/OpenShanshui) · [网页版](https://flowith-ai.github.io/OpenShanshui/examples/web/)</sub>
 
 <a id="tools"></a>
 ## 🔧 工具与接法
@@ -73,13 +73,13 @@
 <sub>[**在 Flowith 上用**](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-tools): 看看 Flowith 上的 Codex 和 Claude Code 卡怎么用。</sub>
 
 - **[Codex CLI](https://github.com/openai/codex)**: OpenAI 开源的编程 Agent；0.177.3 版起默认模型就是 GPT‑6.3 Astra。 升级到最新版，用 /model 选 GPT‑6.3 Astra。<br>
-  <sub>作者 [OpenAI](https://openai.com) · ★ 13.8 万星 · 许可证 Apache-2.0 · 截至 北京时间 12 月 12 日 23:41 · [更新说明](https://github.com/openai/codex/releases/tag/rust-v0.177.3)</sub>
+  <sub>作者 [OpenAI](https://openai.com) · ★ 13.8 万星 · 许可证 Apache-2.0 · 截至 北京时间 12 月 13 日 00:01 · [更新说明](https://github.com/openai/codex/releases/tag/rust-v0.177.3)</sub>
 - **[Math-To-Manim：数学动画，附 6.3 部署包](https://github.com/HarleyCoops/Math-To-Manim)**: 从文字生成 Manim 数学和物理动画的流水线；GPT‑6.3 Astra 版负责梳理概念、画分镜、检查渲染结果。 从 README 下载 6.3 部署包，或照说明在 Codex Cloud 上渲染。<br>
-  <sub>作者 [HarleyCoops](https://github.com/HarleyCoops) · ★ 3,226 星 · 许可证 MIT · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [HarleyCoops](https://github.com/HarleyCoops) · ★ 3,226 星 · 许可证 MIT · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[A Fable of Codexes：Claude 指挥一队 6.3 Codex 工人](https://github.com/jvogan/a-fable-of-codexes)**: 一组 Claude Code skill：让 Claude Fable 5.2 拆分任务，派给并行跑 GPT‑6.3 Astra 的 Codex 工人，每次合并前都有审查。 在 Claude Code 里装上这些 skill，先拿小任务试，看工人和审查怎么跑。<br>
-  <sub>作者 [jvogan](https://github.com/jvogan) · ★ 56 星 · 许可证 MIT · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [jvogan](https://github.com/jvogan) · ★ 56 星 · 许可证 MIT · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[antigravity-codex-worker](https://github.com/lbc9168/antigravity-codex-worker)**: 一个 Antigravity skill：把本地 Codex CLI 当作沙箱里的工人来调用，默认用 GPT‑6.3 Astra、medium 推理强度。 装进 Antigravity，需要时按任务改模型或推理强度。<br>
-  <sub>作者 [lbc9168](https://github.com/lbc9168) · ★ 243 星 · 许可证 MIT · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [lbc9168](https://github.com/lbc9168) · ★ 243 星 · 许可证 MIT · 截至 北京时间 12 月 13 日 00:01</sub>
 
 <a id="guides"></a>
 ## 📘 教程、技巧和工作流
@@ -87,13 +87,13 @@
 <sub>[**在 Flowith 上用**](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=resources-guides): 在 Flowith 画布的 Codex 卡里照着做一遍。</sub>
 
 - **[6.3 官方指南速读，附一段自查提示词](https://x.com/Voxyz_ai/status/2131467351472365956)**: 把官方迁移指南浓缩成要点（持续模式、音视频、去掉的 Pro 和 Ultrafast 模式），再给一段对照它检查你现有配置的提示词。 在要升级的项目里，把这段提示词发给你的 Agent。<br>
-  <sub>作者 [Vox](https://x.com/Voxyz_ai) · 1,745 收藏 · 1,000 赞 · 12.9 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Vox](https://x.com/Voxyz_ai) · 1,747 收藏 · 1,001 赞 · 13 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[用 6.3 的听觉练琴](https://x.com/sound4movement/status/2131466762399162531)**: 早期测试组里一位音乐人的长文：练琴反馈、他自己做的练耳工具，以及根据演奏视频做的手部和钢琴机械 Blender 动画。 读它，看怎么把自己的演奏录音变成反馈和练习工具。<br>
-  <sub>作者 [Michael Wall](https://x.com/sound4movement) · 2,329 收藏 · 1,717 赞 · 28.1 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Michael Wall](https://x.com/sound4movement) · 2,365 收藏 · 1,735 赞 · 28.6 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[苏特罗浴场 Blender 场景背后的两句提示词](https://x.com/sharifshameem/status/2131472455046930477)**: 作者讲做法：一句让模型复原建筑，第二句让它一直改到像照片为止。他的 X 简介写着在 OpenAI 工作。 在你的场景上试同样的两步：先搭出来，再让它朝一个明确的目标一直改。<br>
-  <sub>作者 [Sharif Shameem](https://x.com/sharifshameem) · 866 收藏 · 798 赞 · 8.4 万播放 · 截至 北京时间 12 月 12 日 23:41 · [作品](https://x.com/sharifshameem/status/2131470229683548483)</sub>
+  <sub>作者 [Sharif Shameem](https://x.com/sharifshameem) · 874 收藏 · 806 赞 · 8.5 万播放 · 截至 北京时间 12 月 13 日 00:01 · [作品](https://x.com/sharifshameem/status/2131470229683548483)</sub>
 - **[指挥 GPT‑6.3 Astra 给自己做发布视频](https://x.com/dkundel/status/2131522632688291959)**: 一位 OpenAI 开发者体验工程师的长文：创意简报、HyperFrames 动效库，以及在同一个 Codex 线程里一轮轮给反馈的过程。 做自己的片子时照这个顺序：先写简报，再定动效库，然后在同一个线程里给反馈。<br>
-  <sub>作者 [Dominik Kundel](https://x.com/dkundel) · 684 收藏 · 360 赞 · 14 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Dominik Kundel](https://x.com/dkundel) · 704 收藏 · 369 赞 · 14.5 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 
 <a id="benchmarks"></a>
 ## 📏 评测与基准
@@ -105,21 +105,21 @@
 - **[Vals AI：约 27 项评测结果](https://www.vals.ai/models/openai_gpt-6.3-astra)**: Vals AI 自己跑的结果：Vals 指数 31 个模型里排第一（71.74%），个别项目如税务排名靠后。 找和你工作最接近的那项看，别只看总分。<br>
   <sub>作者 [Vals AI](https://www.vals.ai) · 第三方</sub>
 - **[Arena：Code Arena WebDev 第一](https://x.com/arena/status/2131473765905363080)**: 按人们在两个模型作品之间的投票，GPT‑6.3 Astra（Max）在 WebDev 榜上以 1829 分排第一。 当作前端方向的人类偏好参考；实时榜单在 arena.ai。<br>
-  <sub>作者 [Arena](https://x.com/arena) · 232 收藏 · 2,319 赞 · 14.2 万播放 · 第三方 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Arena](https://x.com/arena) · 232 收藏 · 2,333 赞 · 14.3 万播放 · 第三方 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[CodeRabbit：用 6.3 做代码审查](https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review)**: 在 69 个已知开源 bug 上的审查测试：两次分别抓到 65.2% 和 72.5%，评论准确率从 6.2 的 12.2% 升到 31.5%。 如果用它审 PR，先拿一个你已知 bug 的旧 PR 试。<br>
   <sub>作者 [CodeRabbit](https://www.coderabbit.ai) · 第三方</sub>
 - **[Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench)**: 两个真实生产仓库里的 105 个 bug；GPT‑6.3 Astra（max）以 64.7 分领先，附每次运行的时间和花费。 选推理强度前，先看时间和花费两列。<br>
-  <sub>作者 [phuryn](https://github.com/phuryn) · ★ 252 星 · 未声明许可证 · 第三方 · 截至 北京时间 12 月 12 日 23:41 · [网站](https://bughunt.productcompass.pm)</sub>
+  <sub>作者 [phuryn](https://github.com/phuryn) · ★ 252 星 · 未声明许可证 · 第三方 · 截至 北京时间 12 月 13 日 00:01 · [网站](https://bughunt.productcompass.pm)</sub>
 - **[创意写作评测](https://github.com/lechmazur/writing)**: 故事必须用上 10 个指定元素；GPT‑6.3 Astra（high）排第一。 用来比较各模型写小说的水平。<br>
-  <sub>作者 [Lech Mazur](https://github.com/lechmazur) · ★ 490 星 · 未声明许可证 · 第三方 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Lech Mazur](https://github.com/lechmazur) · ★ 490 星 · 未声明许可证 · 第三方 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[NYT Connections 评测](https://github.com/lechmazur/nyt-connections)**: 940 道加了干扰词的 NYT Connections 谜题；GPT‑6.3 Astra（high）得分 98.58%。 当推理能力的参考，也看看花费那一列。<br>
-  <sub>作者 [Lech Mazur](https://github.com/lechmazur) · ★ 253 星 · 未声明许可证 · 第三方 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Lech Mazur](https://github.com/lechmazur) · ★ 253 星 · 未声明许可证 · 第三方 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[Blood on the Clocktower 评测](https://github.com/dwarkeshsp/clocktower)**: 社交推理桌游评测；发布当天打了 226 局，GPT‑6.3 Astra 排第一。 当作多 Agent 博弈、说服类任务的参考。<br>
-  <sub>作者 [Dwarkesh Patel](https://github.com/dwarkeshsp) · ★ 66 星 · 许可证 Other · 第三方 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Dwarkesh Patel](https://github.com/dwarkeshsp) · ★ 66 星 · 许可证 Other · 第三方 · 截至 北京时间 12 月 13 日 00:01</sub>
 - **[NAGI Bench：同一提示词，多个模型](https://github.com/nagi-studio/nagi-bench)**: 同一段提示词交给不同模型和框架，产出可以直接打开对比，其中有 35 次 GPT‑6.3 Astra 在 Codex CLI 里的运行。 挑你关心的题目，把各家产出打开自己比。<br>
-  <sub>作者 [NAGI STUDIO](https://github.com/nagi-studio) · ★ 86 星 · 许可证 MIT · 第三方 · 截至 北京时间 12 月 12 日 23:41 · [网站](https://bench.nagi.fun/)</sub>
+  <sub>作者 [NAGI STUDIO](https://github.com/nagi-studio) · ★ 86 星 · 许可证 MIT · 第三方 · 截至 北京时间 12 月 13 日 00:01 · [网站](https://bench.nagi.fun/)</sub>
 - **[Pelecanus：各模型做的同一个 3D 场景](https://github.com/niaonao/pelecanus)**: 各模型做的 three.js「鹈鹕骑车」场景合集，12 月 12 日加入了 GPT‑6.3 Astra Ultra 和 Max 两版。 把各家场景并排打开，看同一个 3D 任务上谁做得怎样。<br>
-  <sub>作者 [niaonao](https://github.com/niaonao) · ★ 60 星 · 许可证 Apache-2.0 · 第三方 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [niaonao](https://github.com/niaonao) · ★ 60 星 · 许可证 Apache-2.0 · 第三方 · 截至 北京时间 12 月 13 日 00:01</sub>
 
 <a id="reading"></a>
 ## 📰 深度文章和视频
@@ -141,6 +141,6 @@
 - **[The Verge：原生看视频、听声音](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)**: 简短新闻：音视频输入、持续模式、网络安全评级，以及 OpenAI 提到模型有时会做超出要求的事。 转给不看开发者文档的人。<br>
   <sub>作者 [Emma Roth (The Verge)](https://www.theverge.com)</sub>
 - **[Matthew Berman：早期测试笔记](https://x.com/MatthewBerman/status/2131467187487752305)**: 简短笔记：性格比 6.2 好、会反驳、擅长优化和 3D，但有时会对无关的本地文件太主动。 让它在有其他文件的目录里干活前，记住最后一点。<br>
-  <sub>作者 [Matthew Berman](https://x.com/MatthewBerman) · 225 收藏 · 1,288 赞 · 12.6 万播放 · 截至 北京时间 12 月 12 日 23:41</sub>
+  <sub>作者 [Matthew Berman](https://x.com/MatthewBerman) · 225 收藏 · 1,289 赞 · 12.6 万播放 · 截至 北京时间 12 月 13 日 00:01</sub>
 
 [← 回到清单](README.zh-CN.md)

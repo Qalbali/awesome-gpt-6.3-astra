@@ -3,9 +3,9 @@
 
 # 🧪 Education &amp; science simulations
 
-**1 projects**, sorted by engagement.
+**5 projects**, sorted by engagement.
 
-<sub>at Dec 12, 15:39 UTC</sub>
+<sub>between Dec 12, 15:56 UTC and Dec 12, 15:58 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <table>
 <tr>
@@ -15,6 +15,37 @@
 <sub><b>How it was made</b>: LilyPond · author says: Written in LilyPond 2.24 · prompt: <i>“In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor.”</i></sub><br>
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · 5.6K views · 137 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/aug5thmusic/status/2131489733289414974">Post</a> · <a href="https://video.twimg.com/amplify_video/2131486017995870208/vid/avc1/1920x1080/S890whmGcbvEs-CV.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Genzoh1/status/2131542419326071204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131541546881454080/img/_xWQVaiDuh5wy5js.jpg" width="260" alt="GPT 6.3 Astraテスト!!"></a><br>
+<sub>“GPT 6.3 Astraテスト!! AIの歴史を動画化してもらいました✨✨ 構成・演出などもすべてAstraさん考案です 演出力が向上してるかな!? ところで、科学の歴史って面白いですよね🥰 たくさんの専門領域の小さな積み重なりが、大きな歴史を作る... すごくエモーショナルッ!!🤩🤩”</sub><br>
+<sub><b>How it was made</b>: author says: Structure and direction all by Astra</sub><br>
+<sub><a href="https://x.com/Genzoh1">@Genzoh1</a> · 874 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Genzoh1/status/2131542419326071204">Post</a> · <a href="https://video.twimg.com/amplify_video/2131541546881454080/vid/avc1/1920x1080/pNo4R2CemJzv-v5s.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Ethanm876/status/2130330579807908079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330447930691584/img/alY0fVEKPQ1mhjDv.jpg" width="260" alt="ChatGPT-6.3 Astra just f*cking humbled Opus 5.6."></a><br>
+<sub>“ChatGPT-6.3 Astra just f*cking humbled Opus 5.6. Never thought I'd say that about Opus. One prompt: Build Stonehenge from a single photo, the way they did it…”</sub><br>
+<sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: One prompt from a single photo; No second tries for either model · prompt: <i>“Build Stonehenge from a single photo, the way they did it 4,500 years ago.”</i></sub><br>
+<sub><code>Early access, posted before launch</code></sub><br>
+<sub><a href="https://x.com/Ethanm876">@Ethanm876</a> · 525 views · 7 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/Ethanm876/status/2130330579807908079">Post</a> · <a href="https://video.twimg.com/amplify_video/2130330447930691584/vid/avc1/1080x1350/AYM4pym__8NNGPab.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="260" alt="I asked GPT 6.3 Astra to make me a cinematic explainer video on red-black trees."></a><br>
+<sub>“I asked GPT 6.3 Astra to make me a cinematic explainer video on red-black trees. The results are honestly mind blowing! I told it that it has complete…”</sub><br>
+<sub><b>How it was made</b>: author says: Wrote its own 3D rendering engine; Two chats used 1% of weekly limit; Ran on Max and Ultra</sub><br>
+<sub><a href="https://x.com/AbhineetBiju">@AbhineetBiju</a> · 503 views · 6 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AbhineetBiju/status/2131507483747536963">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494166647738368/vid/avc1/3840x2160/ep8vlnyQQ0hItuJU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="260" alt="I asked GPT-6.3 Astra in Codex to teach me how transformers work."></a><br>
+<sub>“I asked GPT-6.3 Astra in Codex to teach me how transformers work. It built one from scratch, trained it on my Mac, and visualized every attention head inside…”</sub><br>
+<sub><b>How it was made</b>: Codex · author says: Run in Codex; Built and trained a transformer on a Mac</sub><br>
+<sub><a href="https://x.com/okbinnie">@okbinnie</a> · 409 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/okbinnie/status/2131504412111818797">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504209774403584/vid/avc1/1440x1440/uGcgFIbiKd_OxiJX.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 </table>

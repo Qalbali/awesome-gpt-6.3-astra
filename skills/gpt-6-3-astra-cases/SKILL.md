@@ -44,6 +44,7 @@ Categories: `av` (audio, video and multimodal), `compare` (model comparisons), `
 | `tools`, `vs` | Tools the author says they used; models the post compares it with |
 | `authorSays` | What the author says about how it was made (`{en, zh, evidence}`; `evidence` is their own words) |
 | `prompt` | A short quote of the prompt, when the author shared it |
+| `note` | Context such as "the author works at OpenAI" or "shared by someone who didn't make it" ({en, zh}), or `null` |
 | `makeOnFlowith` | A matching project on Flowith to make your own, or `null` |
 | `page` | The list's page for its category |
 

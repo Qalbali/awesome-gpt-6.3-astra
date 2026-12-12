@@ -3,29 +3,29 @@
 
 # 🤖 Agent 与自动化工作流
 
-**共 11 条**，按互动热度排序。
+**共 23 条**，按互动热度排序。
 
-<sub>查于北京时间 12 月 12 日 23:39 至 12 月 12 日 23:40 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>查于北京时间 12 月 12 日 23:55 至 12 月 12 日 23:58 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467829304320247"><img src="https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg" width="260" alt="With the new persistent mode in Codex and the API, set a deadline or let…"></a><br>
 <sub>「With the new persistent mode in Codex and the API, set a deadline or let GPT-6.3 Astra work uninterrupted until the task is done. Use it to migrate a large…」</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 7.4 万播放 · 696 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 7.5 万播放 · 698 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467829304320247">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">演示</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506281412210688/img/rWdPLI4Fqe1zgG7K.jpg" width="260" alt="GPT-6.3 Astra in DaVinci via MCP."></a><br>
 <sub>「GPT-6.3 Astra in DaVinci via MCP.」</sub><br>
 <sub><b>怎么做的</b>: 用 DaVinci Resolve · 作者自述：通过 MCP 在 DaVinci 里做</sub><br>
-<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · 6.8 万播放 · 1,096 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · 6.9 万播放 · 1,115 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ForwardEditor/status/2131506886113427584">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131506281412210688/vid/avc1/1920x1080/e46A6FcZ9qFyZRQ0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/adamdotnew/status/2131552297465581998"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550707866275840/img/5ad7CAcINVBVuBZL.jpg" width="260" alt="GPT-6.3 Astra is the new SOTA at physical engineering."></a><br>
 <sub>「GPT-6.3 Astra is the new SOTA at physical engineering. The first model to seamlessly unify mechanical, electrical, and simulation workflows.」</sub><br>
-<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · 7.3 万播放 · 1,332 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · 7.4 万播放 · 1,345 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/adamdotnew/status/2131552297465581998">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131550707866275840/vid/avc1/3370x2160/IkXcAElnt-P_Ekqd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -46,7 +46,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AgentMsgr/status/2131471114606112920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470663953035264/img/bjeWOPEV1vkbAWOl.jpg" width="260" alt="NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents!"></a><br>
 <sub>「NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents! (How to set it up) &gt; Create 4 muse side chats &gt; Put them in a group chat (free…」</sub><br>
-<sub><a href="https://x.com/AgentMsgr">@AgentMsgr</a> · 3 万播放 · 273 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AgentMsgr">@AgentMsgr</a> · 3 万播放 · 274 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AgentMsgr/status/2131471114606112920">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131470663953035264/vid/avc1/1920x1080/XqxotPbOvSE9sceX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -55,7 +55,7 @@
 <a href="https://x.com/studio_yebisu/status/2131501783684182393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499947669573632/img/biT5FLj4Dw4QUF-m.jpg" width="260" alt="まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。"></a><br>
 <sub>「まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。 作曲センス、イかれてるよこいつ」</sub><br>
 <sub><b>怎么做的</b>: 用 NereoMCP · 作者自述：只给了 NereoMCP，全交给它</sub><br>
-<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 1.3 万播放 · 146 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 1.3 万播放 · 149 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131501783684182393">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499947669573632/vid/avc1/1080x1920/yOdyB1ZY8HHFTt1a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -70,7 +70,7 @@
 <a href="https://x.com/banteg/status/2131525062448853061"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525020782383104/img/49AoCiwzfHLonWMw.jpg" width="260" alt="gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes…"></a><br>
 <sub>「gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes faster than claude fable 5.2, at nearly half the cost. the penultimate room took…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：用了 2 小时 49 分钟，花费 $29.44；不用工具，只靠截图和按键</sub><br>
-<sub><a href="https://x.com/banteg">@banteg</a> · 5,639 播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/banteg">@banteg</a> · 5,669 播放 · 58 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/banteg/status/2131525062448853061">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131525020782383104/vid/avc1/1080x1080/i4s43TusclmN49GX.mp4">▶ 看视频 (MP4)</a> · <a href="https://soko.banteg.xyz">演示</a></sub>
 </td>
 </tr>
@@ -79,15 +79,105 @@
 <a href="https://x.com/yatorodogg/status/2131494003598405796"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493732394430464/img/bQvd6PbsfEmtNWAp.jpg" width="260" alt="This is f*cking insane..."></a><br>
 <sub>「This is f*cking insane... Sam Altman shared the exact moment new GPT-6.3 Astra blew him away on Fox Business: it downloaded software and ran a simulation…」</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable</sub><br>
-<sub><a href="https://x.com/yatorodogg">@yatorodogg</a> · 1.4 万播放 · 40 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/yatorodogg">@yatorodogg</a> · 1.4 万播放 · 41 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/yatorodogg/status/2131494003598405796">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493732394430464/vid/avc1/1920x1080/0ilQdKO96eQjpwub.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/atomicagent_io/status/2131471866619441641"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470348939837440/img/oBnIXTA615iA6kVW.jpg" width="260" alt="GPT-6.3 Astra was 3x cheaper in Atomic Agent Fusion!"></a><br>
+<sub>「GPT-6.3 Astra was 3x cheaper in Atomic Agent Fusion! Astra planned the scene and local Qwen 4 built it. Four seasons of a bonsai came in at $2.89 in 46 min…」</sub><br>
+<sub><b>怎么做的</b>: 用 Atomic Agent Fusion · 作者自述：Astra 规划，Qwen 4 搭建；花费 2.89 美元，用时 46 分钟</sub><br>
+<sub><a href="https://x.com/atomicagent_io">@atomicagent_io</a> · 1,530 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/atomicagent_io/status/2131471866619441641">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131470348939837440/vid/avc1/1384x1384/QDZ3Ee91AfKEnibR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Tao100086/status/2131507973969289453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505455042318336/img/1WJCg5mK2uvixstQ.jpg" width="260" alt="6.3 Astra版本的百变鹈鹕来了,孩子做的不错了,看的出来中间过程很有Agentic的自主性,自我思考修正。"></a><br>
 <sub>「6.3 Astra版本的百变鹈鹕来了,孩子做的不错了,看的出来中间过程很有Agentic的自主性,自我思考修正。 最后出片用了Plus账号的30%的5H limits,5%的周额度。」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：5h 额度 30%，周额度 5%</sub><br>
-<sub><a href="https://x.com/Tao100086">@Tao100086</a> · 4,817 播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Tao100086">@Tao100086</a> · 4,880 播放 · 31 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Tao100086/status/2131507973969289453">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131505455042318336/vid/avc1/1920x1080/YnI2Tfokq-AbiAAT.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="260" alt="i ordered an XLeRobot and while i wait for it to arrive i had GPT-6.3 Astra…"></a><br>
+<sub>「i ordered an XLeRobot and while i wait for it to arrive i had GPT-6.3 Astra build a MuJoCo sim of my apartment and a control harness that mimics the hardware…」</sub><br>
+<sub><b>怎么做的</b>: 用 MuJoCo · 作者自述：控制框架模拟实际硬件</sub><br>
+<sub><a href="https://x.com/kmushegi">@kmushegi</a> · 330 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kmushegi/status/2131472645778784422">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131472109763485696/vid/avc1/1204x644/W-OhRLhAJHLrstXk.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pridgenmd/status/2131540283368341835"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535831353671680/img/Vkd-lMgMg-hGrpKC.jpg" width="260" alt="I asked @OpenAI’s brand new GPT-6.3 Astra to pass a block between two robotic…"></a><br>
+<sub>「I asked @OpenAI’s brand new GPT-6.3 Astra to pass a block between two robotic arms in a surgical training simulator. It succeeded 9 out of 10 times! Astra 6.2…」</sub><br>
+<sub><a href="https://x.com/pridgenmd">@pridgenmd</a> · 2,423 播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/pridgenmd/status/2131540283368341835">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131535831353671680/vid/avc1/1920x1080/mMZuT5pIwasNdkf7.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/imikerussell/status/2131510278424551483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg" width="260" alt="This is insane."></a><br>
+<sub>「This is insane. I gave GPT-6.3 Astra one prompt in persistent mode. Make a 90 second film called One Day in Cyprus. There is no video model here. It wrote its…」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：持续模式下一个提示词；没用视频模型，自写 3D 渲染器；用时一小时</sub><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 583 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/imikerussell/status/2131510278424551483">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510101483585536/vid/avc1/1920x1080/qArCnFgsppJBU6jd.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ThirdPlayerAI/status/2131499750847602819"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499716714299393/img/S9nDVoIGNROOSs1K.jpg" width="260" alt="我用 6.3 astra试做个机器人短片 灵感来源于马斯克说的 机器人造机器人 机器人再给人类提供物质 人类就可以闲了"></a><br>
+<sub>「我用 6.3 astra试做个机器人短片 灵感来源于马斯克说的 机器人造机器人 机器人再给人类提供物质 人类就可以闲了」</sub><br>
+<sub><a href="https://x.com/ThirdPlayerAI">@ThirdPlayerAI</a> · 637 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ThirdPlayerAI/status/2131499750847602819">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499716714299393/vid/avc1/1280x720/80DAbwWeU2uguLFd.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tlakomy/status/2131551614444208489"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551532378103808/img/9XvR9EZIVaKy4sYm.jpg" width="260" alt="I was told AI would never get this good."></a><br>
+<sub>「I was told AI would never get this good. GPT-6.3 Astra + Runway MCP」</sub><br>
+<sub><b>怎么做的</b>: 用 Runway MCP</sub><br>
+<sub><a href="https://x.com/tlakomy">@tlakomy</a> · 1,011 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tlakomy/status/2131551614444208489">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551532378103808/vid/avc1/960x540/j_L9qRD6pUK_aFVu.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/jerrod_lew/status/2131558758761517287"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558649650974720/img/uQZ2fWnVgQypqDaL.jpg" width="260" alt="GPT-6.3 Astra and the Magnific MCP is fantastic."></a><br>
+<sub>「GPT-6.3 Astra and the Magnific MCP is fantastic. ChatGPT created a 3D scene in Magnific, generated images with Nano Banana 3 and then used Seedance 2.5 to…」</sub><br>
+<sub><b>怎么做的</b>: 用 Magnific、Nano Banana 3、Seedance 2.5 · 作者自述：在 Magnific 里搭 3D 场景；图片用 Nano Banana 3；用 Seedance 2.5 做动态</sub><br>
+<sub><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · 1,366 播放 · 26 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jerrod_lew/status/2131558758761517287">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131558649650974720/vid/avc1/1920x1080/mJHY4zXe8G6mWz-M.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/xiaomovps/status/2131565486416752714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564764715499520/img/eiuJ8_sVJt1fbVJY.jpg" width="260" alt="卧槽,GPT-6.3 Astra 复刻了 SpaceX 海上火箭回收,太震撼了🔥 OpenAI 刚发布新一代旗舰 GPT-6.3…"></a><br>
+<sub>「卧槽,GPT-6.3 Astra 复刻了 SpaceX 海上火箭回收,太震撼了🔥 OpenAI 刚发布新一代旗舰 GPT-6.3 Astra,我第一时间塞进 Pi Agent 开 high 档实测了一把,感觉一切都回来了 我直接跑了一个 SpaceX 火箭回收,直接是用代码生成的,整体全靠一个个 40 KB 的…」</sub><br>
+<sub><b>怎么做的</b>: 用 Pi Agent、Chrome · 作者自述：在 Pi Agent 里不到16分钟；31轮对话，57次工具调用，2.10美元；自查37张渲染图，返修3轮</sub><br>
+<sub><a href="https://x.com/xiaomovps">@xiaomovps</a> · 1,851 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tianren/status/2131554486267126240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553389553074176/img/5kBuxe-2-JQazlx2.jpg" width="260" alt="gpt 6.3 astra has something truly unique: a sense of when things happened in…"></a><br>
+<sub>「gpt 6.3 astra has something truly unique: a sense of when things happened in audio i tested astra against other audio native models like gemini 4 neon and…」</sub><br>
+<sub><b>怎么做的</b>: 对比 Gemini 4 Neon、Qwen3-Omni · 作者自述：任务：数说话间的声音</sub><br>
+<sub><a href="https://x.com/tianren">@tianren</a> · 709 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tianren/status/2131554486267126240">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553389553074176/vid/avc1/1080x1350/SJJHT1BS8so3A-m4.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/mikefutia/status/2131548458892812633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131547577065652224/img/bTLTMfclxauKEG8_.jpg" width="260" alt="blown away by GPT 6.3 Astra for spying on competitor meta ads."></a><br>
+<sub>「blown away by GPT 6.3 Astra for spying on competitor meta ads. connect to ScaleBot MCP, ask Astra to find scaling AI drama ads from Resilia, and let it cook.」</sub><br>
+<sub><b>怎么做的</b>: 用 ScaleBot MCP</sub><br>
+<sub><a href="https://x.com/mikefutia">@mikefutia</a> · 2,002 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mikefutia/status/2131548458892812633">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131547577065652224/vid/avc1/1280x720/hZUkegpTo1XLETVm.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Arm4x/status/2131532273795408077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531627570376704/img/dyV6NbIyvnE56Kud.jpg" width="260" alt="GPT-6.3 Astra is amazing, this is about 20 minutes into building a Log Horizon…"></a><br>
+<sub>「GPT-6.3 Astra is amazing, this is about 20 minutes into building a Log Horizon MMO in Unreal Engine 5.9 with persistent reasoning. The goal is to match the…」</sub><br>
+<sub><b>怎么做的</b>: 用 Unreal Engine · 作者自述：开工约 20 分钟时的进度；开了持续推理</sub><br>
+<sub><a href="https://x.com/Arm4x">@Arm4x</a> · 712 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Arm4x/status/2131532273795408077">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131531627570376704/vid/avc1/1920x1044/fFgbouWYgejYsBSw.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="260" alt="GPT-6.3 Astra + Runway MCP experiments"></a><br>
+<sub>「GPT-6.3 Astra + Runway MCP experiments」</sub><br>
+<sub><b>怎么做的</b>: 用 Runway MCP</sub><br>
+<sub><a href="https://x.com/tlakomy">@tlakomy</a> · 704 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tlakomy/status/2131544982393925922">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131544923526586368/vid/avc1/1280x720/_a0R_u5b3GS1vea9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

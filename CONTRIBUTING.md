@@ -10,7 +10,7 @@ A project is listed when all of these hold. `scripts/lint.mjs` checks each one, 
 |---|---|---|
 | 1 | Made with **GPT‑6.3 Astra**, and the post or the author's own reply says so. GPT‑6, 6.1, 6.2 or an unnamed model do not count. | `proof` quotes the words that say 6.3 |
 | 2 | Posted on or after the release (2026-12-11 19:11 UTC), or else marked **Early access**: posts from the testing days before it are kept with the `pre-release` flag and shown as “Early access, posted before launch”. | `x.posted`, `flags` |
-| 3 | At least **1,000 views or 50 likes** on X when we read it. | `stats` |
+| 3 | At least **200 views or 10 likes** on X when we read it. | `stats` |
 | 4 | Something to see: a video, a playable link or a repository. A claim without the work does not count. | `media`, `links` |
 | 5 | The author is credited and the original post is linked. | `x.url`, `x.handle`, `x.name` |
 | 6 | Nobody's video or picture is copied into this repo. Covers and videos are shown from X's own addresses (`pbs.twimg.com`, `video.twimg.com`), and only from `media.cover` and `media.mp4`. Files in `assets/` come only from our own finished remakes, under `assets/remakes/<id>/`. | `media` |
@@ -25,7 +25,7 @@ A post that misses rule 2 or 3 is listed only with a flag that says so, so an ex
 | Flag | Meaning |
 |---|---|
 | `pre-release` | Posted before the release time; the card says “Early access, posted before launch” |
-| `below-bar` | Under 1,000 views and under 50 likes |
+| `below-bar` | Under 200 views and under 10 likes |
 | `post-unavailable` | X no longer shows the post |
 | `stats-unverified` | Numbers come from the list, not read from X |
 | `link-broken` | A code or demo link does not open |
@@ -131,7 +131,7 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 1. 是用 **GPT‑6.3 Astra** 做的，并且原帖或作者自己的回复里这么说了。GPT‑6、6.1、6.2 或没说模型的都不算。`proof` 字段原样引用说 6.3 的那句话。
 2. 发在模型发布（2026-12-11 19:11 UTC，北京时间 12-12 03:11）之后；发布前测试期间发的也收，带 `pre-release` 标记，卡片上标「发布前的测试帖」。
-3. 查数据时 X 上至少 **1,000 播放或 50 赞**。
+3. 查数据时 X 上至少 **200 播放或 10 赞**。
 4. 有东西可看：视频、能玩的链接或代码仓库。只有说法没有作品的不收。
 5. 写明作者，附原帖链接。
 6. 不把任何人的视频或图片拷进仓库。封面和视频直接用 X 自己的地址（`pbs.twimg.com`、`video.twimg.com`）显示，只能写在 `media.cover` 和 `media.mp4` 里。`assets/` 里的文件只来自我们自己做完的复刻，放在 `assets/remakes/<id>/`。
@@ -141,7 +141,7 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 ### 标记
 
-不满足第 2、3 条的条目必须带上对应标记，例外在数据里一眼能看到。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前，卡片上标「发布前的测试帖」）、`below-bar`（不到 1,000 播放也不到 50 赞）、`post-unavailable`（X 上看不到了）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
+不满足第 2、3 条的条目必须带上对应标记，例外在数据里一眼能看到。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前，卡片上标「发布前的测试帖」）、`below-bar`（不到 200 播放也不到 10 赞）、`post-unavailable`（X 上看不到了）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
 
 ### 怎么做的
 

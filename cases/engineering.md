@@ -3,9 +3,9 @@
 
 # ⚙️ Code engineering &amp; algorithms
 
-**7 projects**, sorted by engagement. Make one like these on Flowith: [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering)
+**8 projects**, sorted by engagement. Make one like these on Flowith: [VIRGO1302 — Bercon / dixan](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering)
 
-<sub>between Dec 12, 15:39 UTC and Dec 12, 15:40 UTC</sub>
+<sub>between Dec 12, 15:55 UTC and Dec 12, 15:58 UTC</sub>
 
 <table>
 <tr>
@@ -15,21 +15,21 @@
 <sub>A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.</sub><br>
 <sub><i>The author's X bio: “research @openai”.</i></sub><br>
 <sub><b>How it was made</b>: ARM assembly · author says: “The first model that writes better assembly than me”; Written in one go (“one-shot”)</sub><br>
-<sub><a href="https://x.com/0x00B1">@0x00B1</a> · 264K views · 6.2K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0x00B1">@0x00B1</a> · 268K views · 6.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/0x00B1/status/2131492760255369600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=arm-assembly-64k-demo"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
 <sub>“GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code”</sub><br>
 <sub><b>How it was made</b>: C++ · author says: Made in C++, 100% in code</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 452K views · 4.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 456K views · 4.4K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131487507871322476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131473225012134377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470008664440832/img/KIiWERwFq8tVr01m.jpg" width="260" alt="Movie I created with GPT-6.3-Astra by using C++"></a><br>
 <sub>“Movie I created with GPT-6.3-Astra by using C++”</sub><br>
 <sub><b>How it was made</b>: C++ · author says: Made with C++</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 74.8K views · 453 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 75.3K views · 455 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131473225012134377">Post</a> · <a href="https://video.twimg.com/amplify_video/2131470008664440832/vid/avc1/2076x1080/1ql_0-63JfGM4ril.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -37,7 +37,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了"></a><br>
 <sub>“GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了”</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 126K views · 1.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 127K views · 1.1K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131519395314925694">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -51,7 +51,7 @@
 <a href="https://x.com/shenfanlaogou/status/2131550071242281022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" width="260" alt="提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇"></a><br>
 <sub>“提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇”</sub><br>
 <sub><b>How it was made</b>: prompt: <i>“请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》”</i></sub><br>
-<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 10.6K views · 92 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 10.7K views · 92 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/shenfanlaogou/status/2131550071242281022">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -60,8 +60,15 @@
 <a href="https://x.com/startvoyager/status/2131502380827164701"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501669250928640/img/goTF3L-FF1Sv0vbn.jpg" width="260" alt="We gave GPT‐6.3 Astra the Voyager CLI and asked it to build four worlds in…"></a><br>
 <sub>“We gave GPT‐6.3 Astra the Voyager CLI and asked it to build four worlds in Blender. Voyager Cloud split 480 frames across 13 GPU jobs. All four shots were…”</sub><br>
 <sub><b>How it was made</b>: Voyager CLI, Blender, Voyager Cloud · author says: Built four worlds in Blender via the Voyager CLI; Voyager Cloud rendered 480 frames across 13 GPU jobs; Four 1080p shots returned in 14m 24s</sub><br>
-<sub><a href="https://x.com/startvoyager">@startvoyager</a> · 41.2K views · 33 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/startvoyager">@startvoyager</a> · 41.8K views · 34 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/startvoyager/status/2131502380827164701">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501669250928640/vid/avc1/1920x1080/PoSHNn3dW_yuxWEq.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="260" alt="I've been enjoying GPT 6.3 so far in my testing!"></a><br>
+<sub>“I've been enjoying GPT 6.3 so far in my testing! I tasked 6.3 Astra with making a simple, fun enclosure and test pattern set for a new display + driver board…”</sub><br>
+<sub><b>How it was made</b>: author says: About 1.5 hours of model work, 15 minutes guidance; Looked up the parts from the author's email; Printed in about 2 hours on a Bambu Lab P2S</sub><br>
+<sub><a href="https://x.com/rameadows">@rameadows</a> · 1.6K views · 38 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/rameadows/status/2131555190398660619">Post</a> · <a href="https://video.twimg.com/amplify_video/2131554121492914176/vid/avc1/1600x1600/hEVOwoyjNtS_-JRK.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 </table>
