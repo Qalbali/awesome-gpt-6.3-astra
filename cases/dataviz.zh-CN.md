@@ -3,30 +3,52 @@
 
 # 📊 数据可视化与动画
 
-**共 5 条**，按互动热度排序。
+**共 8 条**，按互动热度排序。
 
-<sub>查于北京时间 12 月 12 日 23:56 至 12 月 12 日 23:57</sub>
+<sub>X 数据查于北京时间 12 月 14 日 00:50 至 12 月 14 日 01:01</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Opi/status/2131805509443580335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805398827237376/img/ZCZcoeqgHexfTZbP.jpg" width="260" alt="Astraが出てから、たくさんの人がMusic Videoを作っていて楽しいですね!"></a><br>
+<sub>「Astraが出てから、たくさんの人がMusic Videoを作っていて楽しいですね! 僕もやりたくなってしまったので、ポン出しではなく、ちゃんとコンテを切って作ってみました。作っているうちに楽しくなってしまい、まさかのフル尺をやってしまったよ! 今回はタイポグラフィなしで、映像だけで頑張りました(字幕は別ね)…」</sub><br>
+<sub><b>怎么做的</b>: 用 Suno、Midjourney、Nano Banana 3、Python、NumPy、Pillow、HappyWan、Higgsfield、FFmpeg、OpenCV、Real-ESRGAN、PyTorch · 作者自述：Astra 用代码做 58 镜预演到放大；预演用 Python，非 Blender；音乐和人声用 Suno</sub><br>
+<sub><a href="https://x.com/Opi">@Opi</a> · 19.4 万播放 · 481 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Opi/status/2131805509443580335">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131805398827237376/vid/avc1/1920x1080/bpkUGsuOSIUjkfMs.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cshapiro/status/2131853995526504647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853981013987328/img/ZnW0sz6eu-8YCgWI.jpg" width="260" alt="Asked GPT-6.3 Astra to animate the famous LEGO brick patent."></a><br>
+<sub>「Asked GPT-6.3 Astra to animate the famous LEGO brick patent. Literally just uploaded the patent PDF and it made this explainer video with the animation and…」</sub><br>
+<sub><b>怎么做的</b>: 作者自述：上传专利 PDF 生成；不到 7 分钟</sub><br>
+<sub><a href="https://x.com/cshapiro">@cshapiro</a> · 2.7 万播放 · 65 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/cshapiro/status/2131853995526504647">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131853981013987328/vid/avc1/848x480/HFiRoPKtDk2-IZ7P.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/AiBattle_/status/2131493531911090261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493148580835328/img/3hHjzoE2lk5MxDev.jpg" width="260" alt="GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire…"></a><br>
 <sub>「GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用 xHigh 档；用了 25 分钟</sub><br>
-<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 3,531 播放 · 85 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 4,023 播放 · 87 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AiBattle_/status/2131493531911090261">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="260" alt="The next generation of GPT Astra has arrived, and Databricks customers can…"></a><br>
 <sub>「The next generation of GPT Astra has arrived, and Databricks customers can start using GPT-6.3 Astra today. GPT-6.3 Astra sets a new state of the art on…」</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/databricks">@databricks</a> · 3,748 播放 · 49 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/databricks">@databricks</a> · 4,242 播放 · 55 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/databricks/status/2131476511865590013">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="260" alt="sheet music visualization x gpt 6.3 astra goes crazy"></a><br>
+<sub>「sheet music visualization x gpt 6.3 astra goes crazy」</sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · 1,221 播放 · 24 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/rvm0n_/status/2131885467742453979">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883250029064194/vid/avc1/2160x3840/rXfDBxlLxwOzffUZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="260" alt="Persistent mode animation of GPT 6.3 ASTRA is insane"></a><br>
 <sub>「Persistent mode animation of GPT 6.3 ASTRA is insane」</sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 2,857 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 3,376 播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131489734124040660">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131489572886585345/vid/avc1/1032x476/Sz857CUWJHcBW2OG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -34,14 +56,14 @@
 <td width="33%" valign="top">
 <a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="260" alt="Asked 6.3 Astra to make my scatterplot a little more interesting."></a><br>
 <sub>「Asked 6.3 Astra to make my scatterplot a little more interesting. Give it a second 🐋 @OpenAI #astra」</sub><br>
-<sub><a href="https://x.com/zswang24">@zswang24</a> · 563 播放 · 18 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/zswang24">@zswang24</a> · 606 播放 · 18 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/zswang24/status/2131504274060480616">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131502862706581504/vid/avc1/1920x1080/GhkDZTvYb3OEAvPH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/rivkalipko/status/2131530829511762120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528549412597760/img/cMPvugAI3HFVXqSx.jpg" width="260" alt="I participated in a research study this morning that let me keep the MRI scans…"></a><br>
 <sub>「I participated in a research study this morning that let me keep the MRI scans of my (apparently 1.23-liter) brain, so I had GPT-6.3 Astra analyze them and…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：基于作者本人的脑部 MRI</sub><br>
-<sub><a href="https://x.com/rivkalipko">@rivkalipko</a> · 471 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/rivkalipko">@rivkalipko</a> · 569 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/rivkalipko/status/2131530829511762120">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131528549412597760/vid/avc1/1080x1350/Jdmy2RCgvpz1rm7u.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>

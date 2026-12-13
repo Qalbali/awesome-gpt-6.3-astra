@@ -60,7 +60,7 @@ Resources are things you use to make something with GPT‑6.3 Astra: what OpenAI
 `node scripts/build.mjs` writes every page from the data:
 
 - `README.md` (English, the default) and `README.zh-CN.md`: what is new this week, the 60 hottest as a three-column grid of covers, resources to start with, and the category table.
-- `cases/<category>.md` and `cases/<category>.zh-CN.md`: every project in that category, sorted the same way (`rank`, 1 = most engagement).
+- `cases/<category>.md` and `cases/<category>.zh-CN.md`: every project in that category, sorted the same way (`rank`, 1 = most engagement), 300 to a page; later pages are `cases/<category>-2.md` and so on.
 - `RESOURCES.md` and `RESOURCES.zh-CN.md`: every resource, by category.
 - `CHANGELOG.md`: from `changelog` in the data, newest first.
 
@@ -162,7 +162,7 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 ### 页面
 
-`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、资源入门和分类目录；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及 Flowith 上有对应作品时的「在 Flowith 做同款」或「在 Flowith 做个类似的」。
+`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、资源入门和分类目录；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排，每页 300 条，后面的页是 `cases/<分类>-2.md` 等。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及 Flowith 上有对应作品时的「在 Flowith 做同款」或「在 Flowith 做个类似的」。
 
 ### 投稿
 

@@ -3,6 +3,11 @@
 
 # Changelog · 更新日志
 
+## 2026-12-13
+
+- Added 1,845 works from a third collected list of 4,277 posts (2,908 in all). Category pages now come 300 works to a page. Held back for review: 264 near-identical sponsored posts from one ad campaign, and 72 whose post shows no work, another model’s work, or a repost of OpenAI’s launch film.<br>
+  从第三份收集清单（4,277 条）加入 1,845 个作品（共 2,908 个）。分类页改成每页 300 条。先不展示、待复核的有：同一个广告活动里内容几乎一样的 264 条推广帖，以及 72 条帖子里没有作品、是别的模型做的，或是转发 OpenAI 的发布片。
+
 ## 2026-12-12
 
 - Added 665 works from a second collected list (1,063 in all). The bar is now 200 views or 10 likes, so smaller posts get in too. 58 are held back for review: their post shows no work, another model’s work, or a repost of OpenAI’s launch film. Works someone shared but didn’t make say so on the card.<br>

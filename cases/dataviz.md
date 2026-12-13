@@ -3,30 +3,52 @@
 
 # 📊 Data visualization &amp; animation
 
-**5 projects**, sorted by engagement.
+**8 projects**, sorted by engagement.
 
-<sub>between Dec 12, 15:56 UTC and Dec 12, 15:57 UTC</sub>
+<sub>Numbers read from X between Dec 13, 16:50 UTC and Dec 13, 17:01 UTC</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Opi/status/2131805509443580335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805398827237376/img/ZCZcoeqgHexfTZbP.jpg" width="260" alt="Astraが出てから、たくさんの人がMusic Videoを作っていて楽しいですね!"></a><br>
+<sub>“Astraが出てから、たくさんの人がMusic Videoを作っていて楽しいですね! 僕もやりたくなってしまったので、ポン出しではなく、ちゃんとコンテを切って作ってみました。作っているうちに楽しくなってしまい、まさかのフル尺をやってしまったよ! 今回はタイポグラフィなしで、映像だけで頑張りました(字幕は別ね)…”</sub><br>
+<sub><b>How it was made</b>: Suno, Midjourney, Nano Banana 3, Python, NumPy, Pillow, HappyWan, Higgsfield, FFmpeg, OpenCV, Real-ESRGAN, PyTorch · author says: Astra did 58-cut previz, edit and upscale in code; Previz designed in Python, not Blender; Music and vocals by Suno</sub><br>
+<sub><a href="https://x.com/Opi">@Opi</a> · 194K views · 481 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Opi/status/2131805509443580335">Post</a> · <a href="https://video.twimg.com/amplify_video/2131805398827237376/vid/avc1/1920x1080/bpkUGsuOSIUjkfMs.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/cshapiro/status/2131853995526504647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853981013987328/img/ZnW0sz6eu-8YCgWI.jpg" width="260" alt="Asked GPT-6.3 Astra to animate the famous LEGO brick patent."></a><br>
+<sub>“Asked GPT-6.3 Astra to animate the famous LEGO brick patent. Literally just uploaded the patent PDF and it made this explainer video with the animation and…”</sub><br>
+<sub><b>How it was made</b>: author says: Made from the uploaded patent PDF; Took under 7 minutes</sub><br>
+<sub><a href="https://x.com/cshapiro">@cshapiro</a> · 26.8K views · 65 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cshapiro/status/2131853995526504647">Post</a> · <a href="https://video.twimg.com/amplify_video/2131853981013987328/vid/avc1/848x480/HFiRoPKtDk2-IZ7P.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/AiBattle_/status/2131493531911090261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493148580835328/img/3hHjzoE2lk5MxDev.jpg" width="260" alt="GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire…"></a><br>
 <sub>“GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25…”</sub><br>
 <sub><b>How it was made</b>: author says: Ran at xHigh effort; Took 25 minutes</sub><br>
-<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 3.5K views · 85 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 4K views · 87 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/AiBattle_/status/2131493531911090261">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="260" alt="The next generation of GPT Astra has arrived, and Databricks customers can…"></a><br>
 <sub>“The next generation of GPT Astra has arrived, and Databricks customers can start using GPT-6.3 Astra today. GPT-6.3 Astra sets a new state of the art on…”</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
-<sub><a href="https://x.com/databricks">@databricks</a> · 3.7K views · 49 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/databricks">@databricks</a> · 4.2K views · 55 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/databricks/status/2131476511865590013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="260" alt="sheet music visualization x gpt 6.3 astra goes crazy"></a><br>
+<sub>“sheet music visualization x gpt 6.3 astra goes crazy”</sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · 1.2K views · 24 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/rvm0n_/status/2131885467742453979">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883250029064194/vid/avc1/2160x3840/rXfDBxlLxwOzffUZ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="260" alt="Persistent mode animation of GPT 6.3 ASTRA is insane"></a><br>
 <sub>“Persistent mode animation of GPT 6.3 ASTRA is insane”</sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 2.9K views · 28 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 3.4K views · 30 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131489734124040660">Post</a> · <a href="https://video.twimg.com/amplify_video/2131489572886585345/vid/avc1/1032x476/Sz857CUWJHcBW2OG.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -34,14 +56,14 @@
 <td width="33%" valign="top">
 <a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="260" alt="Asked 6.3 Astra to make my scatterplot a little more interesting."></a><br>
 <sub>“Asked 6.3 Astra to make my scatterplot a little more interesting. Give it a second 🐋 @OpenAI #astra”</sub><br>
-<sub><a href="https://x.com/zswang24">@zswang24</a> · 563 views · 18 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/zswang24">@zswang24</a> · 606 views · 18 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/zswang24/status/2131504274060480616">Post</a> · <a href="https://video.twimg.com/amplify_video/2131502862706581504/vid/avc1/1920x1080/GhkDZTvYb3OEAvPH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/rivkalipko/status/2131530829511762120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528549412597760/img/cMPvugAI3HFVXqSx.jpg" width="260" alt="I participated in a research study this morning that let me keep the MRI scans…"></a><br>
 <sub>“I participated in a research study this morning that let me keep the MRI scans of my (apparently 1.23-liter) brain, so I had GPT-6.3 Astra analyze them and…”</sub><br>
 <sub><b>How it was made</b>: author says: Built from the author's own brain MRI scans</sub><br>
-<sub><a href="https://x.com/rivkalipko">@rivkalipko</a> · 471 views · 11 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/rivkalipko">@rivkalipko</a> · 569 views · 11 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/rivkalipko/status/2131530829511762120">Post</a> · <a href="https://video.twimg.com/amplify_video/2131528549412597760/vid/avc1/1080x1350/Jdmy2RCgvpz1rm7u.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
