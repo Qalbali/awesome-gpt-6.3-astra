@@ -3,7 +3,7 @@
 
 # 🚀 Official launch &amp; benchmark demos
 
-**11 projects**, sorted by engagement. Make one like these on Flowith: [Product Launch Film: Your Service as a World](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official)
+**11 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) Code, Blender and every media model on one canvas.
 
 <sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 16:56 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
@@ -14,7 +14,7 @@
 <b><a href="https://x.com/OpenAI/status/2131466959531442389">The launch film 6.3 Astra made itself</a></b><br>
 <sub>OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it.</sub><br>
 <sub><a href="https://x.com/OpenAI">@OpenAI</a> · 18.7M views · 90.3K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/OpenAI/status/2131466959531442389">Post</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gpt-6-3-astra-launch-film"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/OpenAI/status/2131466959531442389">Post</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>

@@ -94,15 +94,15 @@ If you made something listed here and want it out, open an issue with the **Take
 
 ## Links back to Flowith
 
-A card links Flowith only when Flowith has a work that matches it, so a click never lands on something unrelated (`flowithLinks` in `scripts/lib.mjs`):
+The list reaches Flowith in three places, and nowhere else:
 
-1. **Make the same on Flowith**: our remake, or the community work it already is (`flowith.remake` done, or `flowith.state: in`), `flowith.io/community/<slug>`.
-2. **Make one like it on Flowith**: a public community work paired with it (`flowith.alike`), never presented as the same piece. `refresh.mjs` adds the pairs Flowith's Trending on X board makes, so the card and its board entry point to the same work, and still do after the post leaves the board.
-3. Otherwise **no Flowith link** on the card. There is no category default, and no link to a board card: a board card only links back to X and is gone when the week's list changes.
+1. **The top and the bottom of the README** say what Flowith adds to works like these (code with Codex or Claude Code, Blender on a cloud Mac, and the top models for pictures, video, voice and music, on one canvas), with three ways in: start on Flowith, Codex and Claude Code on Flowith, or add Flowith to the agent you already use. The share of works that used a separate AI tool for media is computed from `tools`, so the line stays true.
+2. **A card links Flowith only while its work is on Flowith's Trending on X board**: "Make one like it on Flowith", to that work's own page there (`flowith.io/community/x/<id>`). `refresh.mjs` reads the board, and `check-links.mjs` fails a link to a work that has left it. No card links a different work, and there is no category default (`flowithLinks` in `scripts/lib.mjs`).
+3. **Each category page** has one line to start on Flowith.
 
-A category page lists the community works its cards link, most linked first. Every link is to a public community page (`check-links.mjs` checks each one), and only to pages the Flowith app has: it sends unknown paths such as `/models` to the home page.
+Links go only to pages the Flowith app has (`check-links.mjs` keeps a list): it sends unknown paths such as `/models` to the home page. Every flowith.io link is labelled as Flowith; there are no pop-ups or tracking pixels.
 
-Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra` and `utm_content=<id>` (or `category-<id>`, `resources-<category>`, `header`, `footer`), so we can tell which project brought whom. `check-links.mjs` fails on any flowith.io link without them.
+Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra` and `utm_content=<id>` (or `studio-*`, `footer-*`, `category-<id>`, `resources-<category>`, `header`), so we can tell which part brought whom. `check-links.mjs` fails on any flowith.io link without them.
 
 ## For agents
 
@@ -176,7 +176,7 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 ### 怎么带回 Flowith
 
-卡片只在 Flowith 上有对应作品时才链过去，点进去不会是不相干的东西：我们自己的复刻或社区里已有的这件作品写「在 Flowith 做同款」；社区里配好的相近作品（`flowith.alike`，包括「X 上正火」板块配的，`refresh.mjs` 会同步过来，下榜后也还在）写「在 Flowith 做个类似的」；都没有就不放 Flowith 链接。不按分类兜底，也不链板块卡片（板块卡片只链回 X，换榜后就没了）。分类页列出本类卡片链到的社区作品。链接只指向公开的社区页和 Flowith 真有的页面（Flowith 会把 `/models` 这类不存在的地址送回首页）。所有 flowith.io 链接都带 `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra`，外加 `utm_content=<id>`（或 `category-<分类>`、`resources-<分类>`、`header`、`footer`）。
+清单只在三个地方链到 Flowith：① README 开头和末尾，讲清楚 Flowith 能给这类作品补上什么（Codex 或 Claude Code 写代码、云端 Mac 上的 Blender、图片视频配音音乐的主流模型，全在一张画布上），给三个入口：在 Flowith 开始做、Flowith 上的 Codex 和 Claude Code、把 Flowith 装进你在用的 Agent；「另开 AI 工具做素材」的比例按 `tools` 现算。② 卡片只在作品正在 Flowith「X 上正火」板块上时才链，写「在 Flowith 做个类似的」，指向这件作品在板块上自己的页面（`flowith.io/community/x/<id>`）；`refresh.mjs` 读板块，下榜了 `check-links.mjs` 会报错。不链别的作品，不按分类兜底。③ 每个分类页有一句在 Flowith 开始做的入口。链接只指向 Flowith 真有的页面（Flowith 会把 `/models` 这类不存在的地址送回首页），都写明是 Flowith，不弹窗、不加追踪像素。所有 flowith.io 链接都带 `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra`，外加 `utm_content`（`<id>`、`studio-*`、`footer-*`、`category-<分类>`、`resources-<分类>` 或 `header`）。
 
 ### 给 Agent 用
 

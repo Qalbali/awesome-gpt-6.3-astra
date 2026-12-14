@@ -21,10 +21,8 @@ export function flowithUrl(pathname, content) {
   return u.toString();
 }
 
-// Where a project sends people on Flowith (see CONTRIBUTING.md, "Links back to Flowith"), or nowhere:
-//   1. our own open-source remake, or the community work it already is (state "in"): "Make the same"
-//   2. a community work paired with it ("alike"): "Make one like it". refresh.mjs adds the pairs the Trending on X
-//      board makes, so a card and its board entry point to the same work.
+// Where a project sends people on Flowith (see CONTRIBUTING.md, "Links back to Flowith"), or nowhere. own and alike
+// are kept for the data (our remake, the community works the board pairs with it); only best is shown on a card.
 export function flowithLinks(p, data) {
   const f = p.flowith || {};
   const out = { own: null, alike: [] };
@@ -33,10 +31,12 @@ export function flowithLinks(p, data) {
   if (own) out.own = { slug: own, url: flowithUrl(`/community/${own}`, p.id), title: title(own) };
   // Only public community works we checked (data.community): a link never lands on a page that is gone.
   out.alike = (f.alike || []).filter((s) => s !== own && data.community?.[s]).map((s) => ({ slug: s, url: flowithUrl(`/community/${s}`, p.id), title: title(s) }));
-  // The one link a card shows, and only when Flowith has a matching work: our own remake ("Make the same"), or one
-  // the Trending on X board or our own pick pairs with it ("Make one like it"). No category default and no board
-  // card: a default sent people to unrelated work, and a board card only links back to X and expires with the week.
-  out.best = out.own ? { kind: 'own', ...out.own } : out.alike.length ? { kind: 'alike', ...out.alike[0] } : null;
+  // The one link a card shows (Break Du, 12-14): the work's own page on Flowith's Trending on X board, and only while
+  // it is on the board (data.board.live, read by refresh.mjs; check-links fails a board link that is off the board).
+  // Not a paired community work: that sent people to a different case. The rest of the list reaches Flowith through
+  // the README's top and bottom.
+  out.board = (data.board?.live || []).includes(p.id) ? { url: flowithUrl(`/community/x/${p.id}`, p.id) } : null;
+  out.best = out.board ? { kind: 'board', ...out.board } : null;
   return out;
 }
 

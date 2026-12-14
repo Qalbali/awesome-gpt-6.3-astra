@@ -3,7 +3,7 @@
 
 # ✨ 其他惊艳案例
 
-**共 741 条**，按互动热度排序。在 Flowith 做个类似的：[6:51 — 黎明的房间](https://flowith.io/community/6-51-a-room-at-dawn?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) · [Aurora：让思考发光](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more)
+**共 741 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) 写代码、Blender 和各类模型都在一张画布上。
 
 <sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
@@ -16,13 +16,13 @@
 <sub>「Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial goal was to make it implement a…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：起点是自研全局光照</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 128 万播放 · 1.1 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Dimillian/status/2131676819099361417">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/6-51-a-room-at-dawn?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dimillian-361417"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/Dimillian/status/2131676819099361417">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/dimillian-361417?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dimillian-361417"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg" width="260" alt="I made the most magical dark mode toggle you’ll see today Model: GPT-6.3 Astra"></a><br>
 <sub>「I made the most magical dark mode toggle you’ll see today Model: GPT-6.3 Astra」</sub><br>
 <sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · 61.1 万播放 · 1 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/matteodotsui/status/2131776178218561556">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/3840x2160/XOw_eTykq6zNxdVH.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/matteodotsui/status/2131776178218561556">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/3840x2160/XOw_eTykq6zNxdVH.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/matteodotsui-561556?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=matteodotsui-561556"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/aimikoda/status/2131560823101546625"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560308162383873/img/2lxWtyg69QfuW1SP.jpg" width="260" alt="Tried turning GPT-6.3 Astra into a lie detector."></a><br>
@@ -37,7 +37,7 @@
 <sub>「GPT-6.3 Astra one-shotted this btw」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
 <sub><a href="https://x.com/adrianabelarde">@adrianabelarde</a> · 99.5 万播放 · 8,014 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/adrianabelarde/status/2131606865507414464">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131606757634183168/vid/avc1/3840x1954/l0x7_fly_XYGP9ue.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/adrianabelarde/status/2131606865507414464">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131606757634183168/vid/avc1/3840x1954/l0x7_fly_XYGP9ue.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/adrianabelarde-414464?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=adrianabelarde-414464"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131469258349818179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468711362252800/img/AhKN3kf-1N7TLcn4.jpg" width="260" alt="GPT-6.3 Astra is the best model ever made."></a><br>
@@ -84,7 +84,7 @@
 <sub>「I used GPT 6.3 Astra to physically simulate the guitar solo in &quot;Beat It&quot; by Michael Jackson exactly how Eddie's fingers played it, running realtime in the…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Astra 从录音反推出吉他音色；在浏览器里实时运行</sub><br>
 <sub><a href="https://x.com/_mnat_">@_mnat_</a> · 31.7 万播放 · 3,550 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/_mnat_/status/2131961432640258138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131960696363765760/vid/avc1/1216x1024/k3Oc2V_lvnGzYYkA.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/_mnat_/status/2131961432640258138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131960696363765760/vid/avc1/1216x1024/k3Oc2V_lvnGzYYkA.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/mnat-258138?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mnat-258138"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/spacework3690/status/2131606249628369096"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606238437969920/img/qi8_i6dfLaoxaK64.jpg" width="260" alt="새로 나온 GPT 6.3 아스트라 그림 실력이라며 커뮤에서 난리 난 그림 과정 영상 ᄃᄃ 이제 사람이 직접 그린 건지 AI가 그린 건지…"></a><br>
@@ -285,7 +285,7 @@
 <sub><i>提示词里用的是作者自己创办的 appllama 的工具。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：同一句提示词，6.3 用了 7 分钟，Fable 用了 2 小时 10 分</sub><br>
 <sub><a href="https://x.com/jaimintf">@jaimintf</a> · 31.5 万播放 · 2,194 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/jaimintf/status/2131503341771645090">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503077383618560/vid/avc1/2880x2160/X1OJInTzLgWlNK68.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/aurora-think-in-light?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=liquid-glass-welcome-screen"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/jaimintf/status/2131503341771645090">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503077383618560/vid/avc1/2880x2160/X1OJInTzLgWlNK68.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/looper_in_time/status/2131687745214914763"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687434974830592/img/8lXd3Sgi_zNQCrby.jpg" width="260" alt="بازی که توی ۲۰ دقیقه با gpt 6.3 astra زدم ، همه چیو خودش ساخته."></a><br>

@@ -3,7 +3,7 @@
 
 # 🎮 Games &amp; interactive
 
-**357 projects**, sorted by engagement. Make one like these on Flowith: [Pirate and the Parrot](https://flowith.io/community/pirate-and-the-parrot?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [Castle at Sunset](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [Bike Ride — Pink Rider in Blue](https://flowith.io/community/bike-ride-pink-rider-in-blue?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games)
+**357 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) Code, Blender and every media model on one canvas.
 
 <sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
@@ -68,14 +68,14 @@
 <sub>“GPT 6.3 Astra これはあかんやろ。。。 海賊船で大砲で撃ち合うゲーム作ってって伝えたら20分で作ってきよった😅 Blender等は使わずThree.jsのコードのみです。 ここから遊べます⬇️⬇️”</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Built in 20 minutes; Three.js code only, no Blender · prompt: <i>“海賊船で大砲で撃ち合うゲーム作って”</i></sub><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 927K views · 3.1K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/pirate-and-the-parrot?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=akakuma0219-945746"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="260" alt="I gave GPT-6.3 Astra two prompts."></a><br>
 <sub>“I gave GPT-6.3 Astra two prompts. The entire project took just 1 hour and 2 minutes, and I used only 3.6% of my $200 Pro plan quota. First, I asked it to…”</sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js, WebGPU · author says: Two prompts, 1 hour 2 minutes; 3.6% of $200 Pro plan quota; Python scripts generated 10 Blender projects</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 197K views · 2.8K likes · Dec 13</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">Post</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ Watch (MP4)</a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">Post</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/mindblown_ai/status/2131832153688113499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg" width="260" alt="GPT 6.3 Astra x threejs one-shotted this mindblowing formula game."></a><br>
@@ -152,7 +152,7 @@
 <sub>“I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with…”</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: Built in Three.js; Under an hour, using 2% of the Pro plan quota; Some assets were built in Blender</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 612K views · 5.6K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/castle-at-sunset?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-446770"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -259,7 +259,7 @@
 <sub>“GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML…”</sub><br>
 <sub><b>How it was made</b>: author says: Took 1 hour 11 minutes</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.65M views · 9.7K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/bike-ride-pink-rider-in-blue?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-576035"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alin_zone/status/2131613273611247986"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612695732572161/img/lTIIihDhev0zFl7Y.jpg" width="260" alt="卡兹克大佬的这个提示词牛逼啊,可以让 GPT-6.3 Astra 做出来的内容更加真实 我直接用这个提示词优化了一个版本,大家可以看下是否变得真实了 提示词…"></a><br>

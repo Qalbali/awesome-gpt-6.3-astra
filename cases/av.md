@@ -3,7 +3,7 @@
 
 # 🎬 Audio, video &amp; multimodal
 
-**813 projects**, sorted by engagement. Make one like these on Flowith: [FilamentSweep — Copper in Motion](https://flowith.io/community/filamentsweep-copper-in-motion?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) · [Epic Journey Documentary](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) · [Cut a Moon Into the Timeline](https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av)
+**813 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) Code, Blender and every media model on one canvas.
 
 <sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
@@ -15,7 +15,7 @@
 <a href="https://x.com/Elizaveta_ai/status/2131841074440118479"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg" width="260" alt="This is wild."></a><br>
 <sub>“This is wild. GPT-6.3 Astra shotted this viral optical illusion. Pause the video. The dog disappears”</sub><br>
 <sub><a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a> · 6.57M views · 36.7K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">Post</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/filamentsweep-copper-in-motion?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">Post</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/x/elizaveta-ai-118479?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg" width="260" alt="A goal, broken down with arrows and a voiceover"></a><br>
@@ -31,7 +31,7 @@
 <sub>“GPT-6.3 Astra (max) が40分弱で出してきたもの・・・さっき夕飯を食べる前に初手の指示を出しておいて、食べ終わって確認してみたら、一発でこれ。ご丁寧に動画まで用意してくれてた。凄すぎて恐怖を感じる。”</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Max setting; finished in under 40 minutes; Came out in one shot from the first instruction</sub><br>
 <sub><a href="https://x.com/norio">@norio</a> · 1.31M views · 9.4K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/norio/status/2131707015533871262">Post</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ Watch (MP4)</a></sub>
+<sub><a href="https://x.com/norio/status/2131707015533871262">Post</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/x/norio-871262?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=norio-871262"><b>Make one like it on Flowith</b></a></sub>
 </td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@
 <sub><i>The author's X bio: “Developer Experience, Codex @OpenAI”.</i></sub><br>
 <sub><b>How it was made</b>: Blender · author says: “One of the most impressive Blender scenes I ever saw a model build”, and a demo of video and audio understanding for animation</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 847K views · 7K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/Dimillian/status/2131468152685121921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=crystal-palace-blender-6-3"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/Dimillian/status/2131468152685121921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795437103329280/img/j7m4qmHWrIfvTtQB.jpg" width="260" alt="This is unbelievable."></a><br>
@@ -287,7 +287,7 @@
 <sub>A 150-second 4K music video, cut by the model to follow the melody. Made as an experiment at OpenAI's office.</sub><br>
 <sub><i>The author's X bio: “Head of Developer Experience @OpenAI”.</i></sub><br>
 <sub><a href="https://x.com/romainhuet">@romainhuet</a> · 144K views · 1.4K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/romainhuet/status/2131499393945899177">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=music-video-cut-to-melody"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/romainhuet/status/2131499393945899177">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <sub>A 26-second animated clip of a cat pushing a glass of water off a table, offered as a new version of the “pelican on a bicycle” test.</sub><br>
 <sub><i>The author's X bio: “DX Engineer @OpenAI”.</i></sub><br>
 <sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · 125K views · 1.4K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/gabrielchua/status/2131479019971555620">Post</a> · <a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/the-last-good-pelican?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=cat-glass-test-6-3"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/gabrielchua/status/2131479019971555620">Post</a> · <a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -514,7 +514,7 @@
 <sub>Asked to invent a business worth $10M a year and demo a product that does not exist, the model sketched a soda can, designed the packaging, built a store, wrote the post and made ads.</sub><br>
 <sub><b>How it was made</b>: author says: 108 ads in 3 languages; At 0:26 it spots a mistake on its own site and fixes it</sub><br>
 <sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · 155K views · 920 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/gregisenberg/status/2131501087408407006">Post</a> · <a href="https://video.twimg.com/amplify_video/2131500757589401600/vid/avc1/1080x1350/jWvMrBBkDOw6ZiE_.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/how-a-logo-becomes-a-brand-film?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=soda-brand-in-one-prompt"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/gregisenberg/status/2131501087408407006">Post</a> · <a href="https://video.twimg.com/amplify_video/2131500757589401600/vid/avc1/1080x1350/jWvMrBBkDOw6ZiE_.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -1351,7 +1351,7 @@
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542619528556545/img/f26ZYLPuQabJVfuz.jpg" width="260" alt="asked 6.3 Astra to generate a video recreating &quot;one more time&quot; by daft punk…"></a><br>
 <sub>“asked 6.3 Astra to generate a video recreating &quot;one more time&quot; by daft punk from samples it could find online: seems to be an incredible model for visual +…”</sub><br>
 <sub><a href="https://x.com/_mnat_">@_mnat_</a> · 1.09M views · 7.8K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/_mnat_/status/2131543256177750305">Post</a> · <a href="https://video.twimg.com/amplify_video/2131542619528556545/vid/avc1/1080x1350/_7QlKpADzP-n_f1e.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/looproom-that-one-bit?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mnat-750305"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/_mnat_/status/2131543256177750305">Post</a> · <a href="https://video.twimg.com/amplify_video/2131542619528556545/vid/avc1/1080x1350/_7QlKpADzP-n_f1e.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lloydcreates/status/2131606584513933579"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606553748762624/img/Vf97CEvOuXx4lyI2.jpg" width="260" alt="GPT 6.3 Astra, WOAH!"></a><br>

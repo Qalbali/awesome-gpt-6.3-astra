@@ -3,7 +3,7 @@
 
 # 🎬 Audio, video &amp; multimodal · 2/3
 
-**813 projects**, sorted by engagement. Make one like these on Flowith: [FilamentSweep — Copper in Motion](https://flowith.io/community/filamentsweep-copper-in-motion?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) · [Epic Journey Documentary](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) · [Cut a Moon Into the Timeline](https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av)
+**813 projects**, sorted by engagement.
 
 <sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 

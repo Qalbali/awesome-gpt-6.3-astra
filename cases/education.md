@@ -3,7 +3,7 @@
 
 # 🧪 Education &amp; science simulations
 
-**34 projects**, sorted by engagement.
+**34 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-education) Code, Blender and every media model on one canvas.
 
 <sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:01 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 

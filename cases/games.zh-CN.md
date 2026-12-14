@@ -3,7 +3,7 @@
 
 # 🎮 游戏与交互娱乐
 
-**共 357 条**，按互动热度排序。在 Flowith 做个类似的：[海盗还在看海，鹦鹉已经上肩](https://flowith.io/community/pirate-and-the-parrot?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [暮色悬崖城堡](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [把晚风踩成粉紫色](https://flowith.io/community/bike-ride-pink-rider-in-blue?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games)
+**共 357 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) 写代码、Blender 和各类模型都在一张画布上。
 
 <sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
@@ -68,14 +68,14 @@
 <sub>「GPT 6.3 Astra これはあかんやろ。。。 海賊船で大砲で撃ち合うゲーム作ってって伝えたら20分で作ってきよった😅 Blender等は使わずThree.jsのコードのみです。 ここから遊べます⬇️⬇️」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：20 分钟做完；只用Three.js，不用Blender · 提示词: <i>「海賊船で大砲で撃ち合うゲーム作って」</i></sub><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 92.7 万播放 · 3,058 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/pirate-and-the-parrot?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=akakuma0219-945746"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="260" alt="I gave GPT-6.3 Astra two prompts."></a><br>
 <sub>「I gave GPT-6.3 Astra two prompts. The entire project took just 1 hour and 2 minutes, and I used only 3.6% of my $200 Pro plan quota. First, I asked it to…」</sub><br>
 <sub><b>怎么做的</b>: 用 Python、Blender、Three.js、WebGPU · 作者自述：两条提示词，1 小时 2 分；耗 200 美元 Pro 额度 3.6%；Python 脚本生成 10 个 Blender 工程</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 19.7 万播放 · 2,760 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/mindblown_ai/status/2131832153688113499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg" width="260" alt="GPT 6.3 Astra x threejs one-shotted this mindblowing formula game."></a><br>
@@ -152,7 +152,7 @@
 <sub>「I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with…」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 作者自述：用 Three.js 做的；不到一小时，用了 Pro 套餐 2% 的额度；部分素材在 Blender 里做</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 61.2 万播放 · 5,597 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/castle-at-sunset?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-446770"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -259,7 +259,7 @@
 <sub>「GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML…」</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 1 小时 11 分钟</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 165 万播放 · 9,695 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/bike-ride-pink-rider-in-blue?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-576035"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alin_zone/status/2131613273611247986"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612695732572161/img/lTIIihDhev0zFl7Y.jpg" width="260" alt="卡兹克大佬的这个提示词牛逼啊,可以让 GPT-6.3 Astra 做出来的内容更加真实 我直接用这个提示词优化了一个版本,大家可以看下是否变得真实了 提示词…"></a><br>

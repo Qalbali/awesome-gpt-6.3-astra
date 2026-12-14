@@ -4,9 +4,21 @@
 # Awesome GPT‑6.3 Astra
 
 **大家用 GPT‑6.3 Astra 做出来、发在 X 上的 2,908 个作品，加上 46 份自己动手用得上的资源。**<br>
-每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。Flowith 上有对应作品的，也附上链接。
+每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。
 
 **X 上有新作品就持续更新。** 点 ⭐ Star 或 👀 Watch，新案例第一时间看到。
+
+### 🧰 自己做一个，全在 Flowith 上
+
+这里写明了工具的作品里，每 5 个就有 1 个除了写代码的 Agent（常常还有 Blender），还另开了 AI 工具做画面、视频、配音或配乐（Suno、Nano Banana、Higgsfield、Seedance、ElevenLabs…）。[Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio) 把这些都放在同一张画布上：
+
+| 💻 写代码 | 🧊 3D 和渲染 | 🎬 图片、视频、配音和音乐 |
+|:---|:---|:---|
+| Codex（可用 GPT‑6.3 Astra）和 Claude Code | 每次运行一台云端 Mac，带 Blender、终端和浏览器 | 主流模型都在一处：GPT Image、Nano Banana、Seedream、Seedance、Kling、Veo |
+
+每一步做出来的东西都落在同一张画布上，下一步接着用。不用装任何东西。
+
+**[▶ 在 Flowith 开始做](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-start)** · **[💻 Flowith 上的 Codex 和 Claude Code](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-codex)** · **[🤖 已经在用 Codex 或 Claude Code？把 Flowith 装进去](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-agent)**
 
 [English](README.md) · [📚 资源](RESOURCES.zh-CN.md) · [🤖 给 Agent 用](#agents) · [Flowith 社区](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header) · [更新日志](CHANGELOG.md) · [投稿](CONTRIBUTING.md)
 
@@ -27,20 +39,20 @@
 <a href="https://x.com/OpenAI/status/2131466959531442389"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="260" alt="6.3 Astra 自己做的发布片"></a><br>
 <b><a href="https://x.com/OpenAI/status/2131466959531442389">6.3 Astra 自己做的发布片</a></b><br>
 <sub><a href="https://x.com/OpenAI">@OpenAI</a> · 1869 万播放 · 9 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/OpenAI/status/2131466959531442389">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">演示</a> · <a href="https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=gpt-6-3-astra-launch-film"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/OpenAI/status/2131466959531442389">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">演示</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg" width="260" alt="GPT 6.3 Astra."></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">「GPT 6.3 Astra.」</a></b><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、fal、Blender · 作者自述：做了 12 小时</sub><br>
 <sub><a href="https://x.com/xikhar">@xikhar</a> · 986 万播放 · 4 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/xikhar/status/2131710174582960467">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/xikhar/status/2131710174582960467">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/xikhar-960467?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=xikhar-960467"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Elizaveta_ai/status/2131841074440118479"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg" width="260" alt="This is wild."></a><br>
 <b><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">「This is wild.」</a></b><br>
 <sub><a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a> · 657 万播放 · 3.7 万赞 · 12-13</sub><br>
-<sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/filamentsweep-copper-in-motion?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/elizaveta-ai-118479?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 </tr>
 <tr>
@@ -57,7 +69,7 @@
 <b><a href="https://x.com/Dimillian/status/2131676819099361417">「Here is probably the most impressive demo you can experience right in your browser…」</a></b><br>
 <sub><b>怎么做的</b>: 作者自述：起点是自研全局光照</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 128 万播放 · 1.1 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Dimillian/status/2131676819099361417">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/6-51-a-room-at-dawn?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dimillian-361417"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/Dimillian/status/2131676819099361417">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/dimillian-361417?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dimillian-361417"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg" width="260" alt="一个进球，拆成带箭头和配音的解说片"></a><br>
@@ -74,7 +86,7 @@
 <b><a href="https://x.com/norio/status/2131707015533871262">「GPT-6.3 Astra (max) が40分弱で出してきたもの・・・さっき夕飯を食べる前に初手の指示を出しておいて、食べ終わって確認してみたら、一発でこれ…」</a></b><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：max 档，不到 40 分钟</sub><br>
 <sub><a href="https://x.com/norio">@norio</a> · 131 万播放 · 9,356 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/norio/status/2131707015533871262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/norio/status/2131707015533871262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/norio-871262?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=norio-871262"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>
@@ -88,7 +100,7 @@
 <sub><i>作者的 X 简介写着在 OpenAI 做模型。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：模型自己找到了历史图纸和几百张老照片，照着还原</sub><br>
 <sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · 239 万播放 · 1.5 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/sharifshameem/status/2131470229683548483">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=sutro-baths-blender-6-3"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/sharifshameem/status/2131470229683548483">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
@@ -96,7 +108,7 @@
 <a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg" width="260" alt="I made the most magical dark mode toggle you’ll see today Model: GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/matteodotsui/status/2131776178218561556">「I made the most magical dark mode toggle you’ll see today Model: GPT-6.3 Astra」</a></b><br>
 <sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · 61.1 万播放 · 1 万赞 · 12-12</sub><br>
-<sub><a href="https://x.com/matteodotsui/status/2131776178218561556">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/3840x2160/XOw_eTykq6zNxdVH.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/matteodotsui/status/2131776178218561556">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/3840x2160/XOw_eTykq6zNxdVH.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/matteodotsui-561556?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=matteodotsui-561556"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483325835694080/img/1x9RnV1okX7XhD6d.jpg" width="260" alt="「做一支 AI 味最重的视频」"></a><br>
@@ -118,7 +130,7 @@
 <b><a href="https://x.com/adrianabelarde/status/2131606865507414464">「GPT-6.3 Astra one-shotted this btw」</a></b><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
 <sub><a href="https://x.com/adrianabelarde">@adrianabelarde</a> · 99.5 万播放 · 8,014 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/adrianabelarde/status/2131606865507414464">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131606757634183168/vid/avc1/3840x1954/l0x7_fly_XYGP9ue.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/adrianabelarde/status/2131606865507414464">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131606757634183168/vid/avc1/3840x1954/l0x7_fly_XYGP9ue.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/adrianabelarde-414464?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=adrianabelarde-414464"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131469258349818179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468711362252800/img/AhKN3kf-1N7TLcn4.jpg" width="260" alt="GPT-6.3 Astra is the best model ever made."></a><br>
@@ -142,7 +154,7 @@
 <sub><i>作者的 X 简介写着在 OpenAI 做 Codex 开发者体验。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：「我见过模型搭出来的最厉害的 Blender 场景之一」，也展示了模型看懂视频和音频、用来做动画的能力</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 84.7 万播放 · 6,992 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Dimillian/status/2131468152685121921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=crystal-palace-blender-6-3"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/Dimillian/status/2131468152685121921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="260" alt="I'm speechless."></a><br>
@@ -172,7 +184,7 @@
 <b><a href="https://x.com/studio_yebisu/status/2131579293029597259">「GPT-6.3-Astraで作った、私の全力全開の日本ではまだ誰もやってない驚かせ映像をお見せするぜ。」</a></b><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：用 C++，零实拍素材</sub><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 50.2 万播放 · 5,224 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/window-seat?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=studio-yebisu-597259"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795437103329280/img/j7m4qmHWrIfvTtQB.jpg" width="260" alt="This is unbelievable."></a><br>
@@ -218,7 +230,7 @@
 <b><a href="https://x.com/krishnerkar/status/2131877531280347304">「i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse…」</a></b><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：一条提示词</sub><br>
 <sub><a href="https://x.com/krishnerkar">@krishnerkar</a> · 55.5 万播放 · 4,519 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/krishnerkar/status/2131877531280347304">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131872402816765952/vid/avc1/3840x2160/62bHuBUTasz0naNA.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/krishnerkar/status/2131877531280347304">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131872402816765952/vid/avc1/3840x2160/62bHuBUTasz0naNA.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/krishnerkar-347304?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=krishnerkar-347304"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt."></a><br>
@@ -295,7 +307,7 @@
 <b><a href="https://x.com/_mnat_/status/2131961432640258138">「I used GPT 6.3 Astra to physically simulate the guitar solo in &quot;Beat It&quot; by Michael…」</a></b><br>
 <sub><b>怎么做的</b>: 作者自述：Astra 从录音反推出吉他音色</sub><br>
 <sub><a href="https://x.com/_mnat_">@_mnat_</a> · 31.7 万播放 · 3,550 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/_mnat_/status/2131961432640258138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131960696363765760/vid/avc1/1216x1024/k3Oc2V_lvnGzYYkA.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/_mnat_/status/2131961432640258138">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131960696363765760/vid/avc1/1216x1024/k3Oc2V_lvnGzYYkA.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/mnat-258138?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mnat-258138"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 </tr>
 <tr>
@@ -357,7 +369,7 @@
 <sub><i>作者的 X 简介写着在 OpenAI 做研究。</i></sub><br>
 <sub><b>怎么做的</b>: 用 ARM assembly · 作者自述：「第一个汇编写得比我好的模型」</sub><br>
 <sub><a href="https://x.com/0x00B1">@0x00B1</a> · 56.3 万播放 · 8,590 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/0x00B1/status/2131492760255369600">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=arm-assembly-64k-demo"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/0x00B1/status/2131492760255369600">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/finnardley/status/2131719018994139469"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715365180723200/img/5pw7Gq8knyQ9bXct.jpg" width="260" alt="what the FUCK..."></a><br>
@@ -396,7 +408,7 @@
 <b><a href="https://x.com/akakuma0219/status/2131561938668945746">「GPT 6.3 Astra これはあかんやろ。。。」</a></b><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：20 分钟做完 · 提示词: <i>「海賊船で大砲で撃ち合うゲーム作って」</i></sub><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 92.7 万播放 · 3,058 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/pirate-and-the-parrot?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=akakuma0219-945746"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LanzhiAI/status/2131782281404506400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781736946077696/img/JxpjMruHuZ2RuxIO.jpg" width="260" alt="GPT-6.3 Astra 逐渐离谱了,我只甩了一句“给我生成一个周杰伦稻香的 MV”,它花 13 分 31 秒直接全自动端出了一支 3 分 43 秒的…"></a><br>
@@ -410,7 +422,7 @@
 <b><a href="https://x.com/TokenGremlin/status/2132062028676112460">「I gave GPT-6.3 Astra two prompts.」</a></b><br>
 <sub><b>怎么做的</b>: 用 Python、Blender、Three.js、WebGPU · 作者自述：两条提示词，1 小时 2 分</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 19.7 万播放 · 2,760 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 </tr>
 <tr>
@@ -504,22 +516,22 @@
 <a id="categories"></a>
 ## 按分类看
 
-| 分类 | 条数 | 在 Flowith 做个类似的 |
-|---|---:|---|
-| 🎬 [音视频与多模态](cases/av.zh-CN.md) | 813 | [四道力场，把铜丝拧成羽毛](https://flowith.io/community/filamentsweep-copper-in-motion?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) · [史诗感纪录片](https://flowith.io/community/epic-journey-documentary-8c7f?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) · [把月亮剪进时间线](https://flowith.io/community/cut-a-moon-into-the-timeline?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-av) |
-| ⚖️ [模型对比实测](cases/compare.zh-CN.md) | 262 | — |
-| 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) | 420 | [马丘比丘：从梯田走进城门](https://flowith.io/community/machu-picchu-through-the-city-gate?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) · [夜车，靠窗](https://flowith.io/community/window-seat?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-3d) |
-| 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) | 357 | [海盗还在看海，鹦鹉已经上肩](https://flowith.io/community/pirate-and-the-parrot?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [暮色悬崖城堡](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [把晚风踩成粉紫色](https://flowith.io/community/bike-ride-pink-rider-in-blue?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) |
-| 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) | 90 | — |
-| 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) | 97 | — |
-| 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) | 60 | — |
-| 🚀 [官方发布与基准演示](cases/official.zh-CN.md) | 11 | [产品发布宣传片：把服务做成一个世界](https://flowith.io/community/product-launch-film-your-service-as-a-world?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) |
-| ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) | 15 | [VIRGO1302：穿过双黑洞的引力光环](https://flowith.io/community/virgo1302-bercon-dixan?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) |
-| 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) | 8 | — |
-| 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 34 | — |
-| ✨ [其他惊艳案例](cases/more.zh-CN.md) | 741 | [6:51 — 黎明的房间](https://flowith.io/community/6-51-a-room-at-dawn?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) · [Aurora：让思考发光](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) |
+| 分类 | 条数 |
+|---|---:|
+| 🎬 [音视频与多模态](cases/av.zh-CN.md) | 813 |
+| ⚖️ [模型对比实测](cases/compare.zh-CN.md) | 262 |
+| 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) | 420 |
+| 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) | 357 |
+| 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) | 90 |
+| 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) | 97 |
+| 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) | 60 |
+| 🚀 [官方发布与基准演示](cases/official.zh-CN.md) | 11 |
+| ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) | 15 |
+| 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) | 8 |
+| 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 34 |
+| ✨ [其他惊艳案例](cases/more.zh-CN.md) | 741 |
 
-> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。发布前测试期间发的帖子标了「发布前的测试帖」。Flowith 从北京时间 12 月 12 日 11:09 起可以在文字卡里用它。Flowith 的 Codex 目前还是 GPT-6.2 Astra（北京时间 12 月 12 日 09:57 查）。
+> **关于模型：** OpenAI 在北京时间 12 月 12 日 03:11 发布了 GPT‑6.3 Astra（[官方帖](https://x.com/OpenAI/status/2131466959531442389)），API 名是 `gpt-6.3-astra`。发布前测试期间发的帖子标了「发布前的测试帖」。Flowith 从北京时间 12 月 12 日 11:09 起可以在文字卡里用它。Flowith 的 Codex 也能用（北京时间 12 月 14 日 12:51 查）。
 
 <a id="agents"></a>
 ## 🤖 让你的 Agent 来用
@@ -528,6 +540,13 @@
 
 - **装 skill：** `npx skills add flowith-ai/awesome-gpt-6.3-astra`。然后直接问，比如：“找几个用 Three.js 做的 GPT‑6.3 Astra 游戏，说说作者是怎么做的。”
 - **或者直接给它数据：** [`data/cases.jsonl`](data/cases.jsonl) 每行一个作品，按热度排：作者、原帖、数据、链接，作者说过的话还有怎么做的。资源在 [`data/resources.jsonl`](data/resources.jsonl)，[`llms.txt`](llms.txt) 是总索引。
+- **接着就做，代码以外的交给 Flowith。** 把这段贴进 Codex 或 Claude Code：
+
+  ```text
+  Install Flowith in this agent by following https://flowith.io/agent, and install the skill flowith-ai/awesome-gpt-6.3-astra. Then find a GPT‑6.3 Astra case like "an open-world racing game" and make one like it, with Flowith for the pictures, clips and sound.
+  ```
+
+  代码由你的 Agent 写；画面、视频、配音和音乐由 Flowith 做，每个结果都落在你的 Flowith 画布上（[原理](https://github.com/flowith-ai/canvas-cowork)）。
 - 每一行都写明作者、附原帖链接；封面和视频留在 X 上。
 
 <a id="remakes"></a>
@@ -551,6 +570,13 @@
 ## 🙌 投稿和撤下
 
 用 **Suggest a project** 表单开一个 issue，或者改 `data/projects.json` 后提 PR；`node scripts/build.mjs` 会重新生成所有页面。如果你是作者、不想被收录，用 **Take my post down** 表单，或发邮件到 support@flowith.cc。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+<a id="make"></a>
+## 🧰 自己做一个，全在 Flowith 上
+
+用 Codex 或 Claude Code 写代码，在云端 Mac 上用 Blender 做 3D，图片、视频、配音和音乐用主流模型做，全在一张画布上。不用装任何东西。
+
+**[▶ 在 Flowith 开始做](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer-start)** · **[💻 Flowith 上的 Codex 和 Claude Code](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer-codex)** · **[🤖 已经在用 Codex 或 Claude Code？把 Flowith 装进去](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer-agent)**
 
 ## Flowith 的其他开源项目
 

@@ -3,7 +3,7 @@
 
 # ✨ More standouts · 3/3
 
-**741 projects**, sorted by engagement. Make one like these on Flowith: [6:51 — A Room at Dawn](https://flowith.io/community/6-51-a-room-at-dawn?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more) · [Aurora — Think in Light](https://flowith.io/community/aurora-think-in-light?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-more)
+**741 projects**, sorted by engagement.
 
 <sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 

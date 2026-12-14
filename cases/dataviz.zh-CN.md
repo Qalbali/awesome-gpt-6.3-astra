@@ -3,7 +3,7 @@
 
 # 📊 数据可视化与动画
 
-**共 8 条**，按互动热度排序。
+**共 8 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) 写代码、Blender 和各类模型都在一张画布上。
 
 <sub>X 数据查于北京时间 12 月 14 日 00:50 至 12 月 14 日 01:01</sub>
 

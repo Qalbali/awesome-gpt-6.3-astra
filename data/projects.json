@@ -6,34 +6,40 @@
     "url": "https://x.com/OpenAI/status/2131466959531442389"
   },
   "flowithCodex": {
-    "has63": false,
-    "latest": "GPT-6.2 Astra",
-    "checkedAt": "2026-12-12T01:57:00Z"
+    "has63": true,
+    "latest": "GPT-6.3 Astra",
+    "checkedAt": "2026-12-14T04:51:10Z"
   },
   "board": {
-    "checkedAt": "2026-12-13T17:04:07Z",
+    "checkedAt": "2026-12-14T04:51:10Z",
     "live": [
+      "tokengremlin-112460",
+      "mnat-258138",
+      "xikhar-960467",
+      "norio-871262",
+      "adrianabelarde-414464",
+      "matteodotsui-561556",
+      "krishnerkar-347304",
       "elizaveta-ai-118479",
-      "studio-yebisu-597259",
-      "dimillian-361417",
-      "tokengremlin-576035",
-      "mnat-750305",
-      "akakuma0219-945746",
-      "tokengremlin-446770",
-      "khazix0918-996911",
-      "arm-assembly-64k-demo",
-      "most-ai-slop-video-6-3",
-      "sci-fi-worlds-thread-6-3"
+      "dimillian-361417"
     ]
   },
   "community": {
+    "23-40-last-train": {
+      "title": {
+        "en": "23:40 — Last Train",
+        "zh": "23:40，最后一班"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:11Z"
+    },
     "6-51-a-room-at-dawn": {
       "title": {
         "en": "6:51 — A Room at Dawn",
         "zh": "6:51 — 黎明的房间"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:08Z"
+      "checkedAt": "2026-12-14T04:51:12Z"
     },
     "a-cat-s-journey": {
       "title": {
@@ -41,15 +47,15 @@
         "zh": "不是我碰的，我已经睡着了"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:08Z"
+      "checkedAt": "2026-12-14T04:51:13Z"
     },
     "app-ui-motion-showcase-exploded-colour-blocks": {
       "title": {
         "en": "App UI Motion Showcase: Exploded Colour Blocks",
         "zh": "App 界面动效演示"
       },
-      "uses": 3,
-      "checkedAt": "2026-12-13T17:04:09Z"
+      "uses": 4,
+      "checkedAt": "2026-12-14T04:51:13Z"
     },
     "astra-darkcenobyte-gpt-6-astra": {
       "title": {
@@ -57,7 +63,7 @@
         "zh": "Astra：由光点苏醒的歌"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:09Z"
+      "checkedAt": "2026-12-14T04:51:14Z"
     },
     "aurora-think-in-light": {
       "title": {
@@ -65,7 +71,7 @@
         "zh": "Aurora：让思考发光"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:10Z"
+      "checkedAt": "2026-12-14T04:51:14Z"
     },
     "bike-ride-pink-rider-in-blue": {
       "title": {
@@ -73,7 +79,7 @@
         "zh": "把晚风踩成粉紫色"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:12Z"
+      "checkedAt": "2026-12-14T04:51:16Z"
     },
     "castle-at-sunset": {
       "title": {
@@ -81,7 +87,15 @@
         "zh": "暮色悬崖城堡"
       },
       "uses": 7,
-      "checkedAt": "2026-12-13T17:04:13Z"
+      "checkedAt": "2026-12-14T04:51:16Z"
+    },
+    "contrast-the-button-you-can-read": {
+      "title": {
+        "en": "CONTRAST — The Button You Can Read",
+        "zh": "CONTRAST：让行动按钮可读"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:17Z"
     },
     "cut-a-moon-into-the-timeline": {
       "title": {
@@ -89,7 +103,7 @@
         "zh": "把月亮剪进时间线"
       },
       "uses": 1,
-      "checkedAt": "2026-12-13T17:04:14Z"
+      "checkedAt": "2026-12-14T04:51:17Z"
     },
     "drum-room-downstairs-at-21-30": {
       "title": {
@@ -97,7 +111,15 @@
         "zh": "B1开场：只听鼓机，不刷手机"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:14Z"
+      "checkedAt": "2026-12-14T04:51:18Z"
+    },
+    "dwell-a-room-of-your-own": {
+      "title": {
+        "en": "Dwell — A Room of Your Own",
+        "zh": "室内服务：在空间里放入一点用心"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:18Z"
     },
     "emergence-from-five-pixels-to-a-world": {
       "title": {
@@ -105,7 +127,7 @@
         "zh": "从五个像素，长到一整个世界"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:15Z"
+      "checkedAt": "2026-12-14T04:51:19Z"
     },
     "epic-journey-documentary-8c7f": {
       "title": {
@@ -113,7 +135,7 @@
         "zh": "史诗感纪录片"
       },
       "uses": 2,
-      "checkedAt": "2026-12-13T17:04:16Z"
+      "checkedAt": "2026-12-14T04:51:20Z"
     },
     "filamentsweep-copper-in-motion": {
       "title": {
@@ -121,7 +143,7 @@
         "zh": "四道力场，把铜丝拧成羽毛"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:16Z"
+      "checkedAt": "2026-12-14T04:51:21Z"
     },
     "four-seasons-in-pomelo-town": {
       "title": {
@@ -129,7 +151,7 @@
         "zh": "柚子城的四季"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:17Z"
+      "checkedAt": "2026-12-14T04:51:21Z"
     },
     "how-a-logo-becomes-a-brand-film": {
       "title": {
@@ -137,7 +159,15 @@
         "zh": "一个标志，长成一部品牌片"
       },
       "uses": 1,
-      "checkedAt": "2026-12-13T17:04:18Z"
+      "checkedAt": "2026-12-14T04:51:22Z"
+    },
+    "isopolis-let-the-city-grow": {
+      "title": {
+        "en": "ISOPOLIS — Let the City Grow",
+        "zh": "ISOPOLIS：让城市生长"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:22Z"
     },
     "jetty-at-dusk-walk-to-the-water": {
       "title": {
@@ -145,7 +175,15 @@
         "zh": "黄昏，沿碎石路走到木栈桥"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:18Z"
+      "checkedAt": "2026-12-14T04:51:24Z"
+    },
+    "lightcyber-team210": {
+      "title": {
+        "en": "Lightcyber — Team210",
+        "zh": "光之赛博：Team210代码音乐电影"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:25Z"
     },
     "lighthouse-turntable": {
       "title": {
@@ -153,7 +191,15 @@
         "zh": "灯塔 360° 转台"
       },
       "uses": 17,
-      "checkedAt": "2026-12-13T17:04:19Z"
+      "checkedAt": "2026-12-14T04:51:25Z"
+    },
+    "linehouse-from-plan-to-courtyard": {
+      "title": {
+        "en": "Linehouse — From Plan to Courtyard",
+        "zh": "这栋房子，从一张平面图站起来"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:26Z"
     },
     "looproom-that-one-bit": {
       "title": {
@@ -161,7 +207,7 @@
         "zh": "就这一小段，再来五遍"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:21Z"
+      "checkedAt": "2026-12-14T04:51:26Z"
     },
     "machu-picchu-through-the-city-gate": {
       "title": {
@@ -169,7 +215,23 @@
         "zh": "马丘比丘：从梯田走进城门"
       },
       "uses": 1,
-      "checkedAt": "2026-12-13T17:04:21Z"
+      "checkedAt": "2026-12-14T04:51:27Z"
+    },
+    "murmuration-two-pianos-one-flock": {
+      "title": {
+        "en": "Murmuration — Two Pianos, One Flock",
+        "zh": "两架钢琴，把鸟群拉成两半"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:27Z"
+    },
+    "neon-drive-midnight-1986": {
+      "title": {
+        "en": "NEON DRIVE — Midnight 1986",
+        "zh": "午夜 1986：开进霓虹日落"
+      },
+      "uses": 0,
+      "checkedAt": "2026-12-14T04:51:28Z"
     },
     "paper-countryside-a-village-unfolds": {
       "title": {
@@ -177,7 +239,7 @@
         "zh": "纸房子立起来了"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:22Z"
+      "checkedAt": "2026-12-14T04:51:28Z"
     },
     "paper-sea-theatre-a-whale-takes-the-stage": {
       "title": {
@@ -185,7 +247,7 @@
         "zh": "把海装进一只纸剧场"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:22Z"
+      "checkedAt": "2026-12-14T04:51:29Z"
     },
     "pelican-test-six-thousand-years-on-a-bicycle": {
       "title": {
@@ -193,7 +255,7 @@
         "zh": "鹈鹕骑车，穿过六千年画框"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:23Z"
+      "checkedAt": "2026-12-14T04:51:30Z"
     },
     "pirate-and-the-parrot": {
       "title": {
@@ -201,7 +263,7 @@
         "zh": "海盗还在看海，鹦鹉已经上肩"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:23Z"
+      "checkedAt": "2026-12-14T04:51:30Z"
     },
     "product-launch-film-your-service-as-a-world": {
       "title": {
@@ -209,7 +271,7 @@
         "zh": "产品发布宣传片：把服务做成一个世界"
       },
       "uses": 1,
-      "checkedAt": "2026-12-13T17:04:24Z"
+      "checkedAt": "2026-12-14T04:51:31Z"
     },
     "the-archeologist-a-light-on-the-wall": {
       "title": {
@@ -217,15 +279,15 @@
         "zh": "古墓里，这束光听你的"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:24Z"
+      "checkedAt": "2026-12-14T04:51:31Z"
     },
     "the-claude-code-codex-and-gemini-launch-film": {
       "title": {
         "en": "The Claude Code, Codex and Gemini launch film",
         "zh": "满血 Claude Code、Codex、Gemini 发布片"
       },
-      "uses": 15,
-      "checkedAt": "2026-12-13T17:04:25Z"
+      "uses": 16,
+      "checkedAt": "2026-12-14T04:51:32Z"
     },
     "the-last-good-pelican": {
       "title": {
@@ -233,7 +295,7 @@
         "zh": "最后一只好鹈鹕"
       },
       "uses": 13,
-      "checkedAt": "2026-12-13T17:04:25Z"
+      "checkedAt": "2026-12-14T04:51:33Z"
     },
     "until-fms-cat": {
       "title": {
@@ -241,7 +303,7 @@
         "zh": "Until：从启动日志走入霓虹IFS空间"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:26Z"
+      "checkedAt": "2026-12-14T04:51:33Z"
     },
     "virgo1302-bercon-dixan": {
       "title": {
@@ -249,7 +311,7 @@
         "zh": "VIRGO1302：穿过双黑洞的引力光环"
       },
       "uses": 2,
-      "checkedAt": "2026-12-13T17:04:27Z"
+      "checkedAt": "2026-12-14T04:51:34Z"
     },
     "window-seat": {
       "title": {
@@ -257,7 +319,7 @@
         "zh": "夜车，靠窗"
       },
       "uses": 0,
-      "checkedAt": "2026-12-13T17:04:27Z"
+      "checkedAt": "2026-12-14T04:51:34Z"
     }
   },
   "categories": [
@@ -488,7 +550,10 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "neon-drive-midnight-1986",
+          "isopolis-let-the-city-grow"
+        ]
       },
       "board": {
         "export": false
@@ -834,7 +899,10 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "23-40-last-train",
+          "window-seat"
+        ]
       },
       "board": {
         "export": false
@@ -1027,7 +1095,10 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "contrast-the-button-you-can-read",
+          "app-ui-motion-showcase-exploded-colour-blocks"
+        ]
       },
       "board": {
         "export": false
@@ -1205,7 +1276,11 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "linehouse-from-plan-to-courtyard",
+          "dwell-a-room-of-your-own",
+          "6-51-a-room-at-dawn"
+        ]
       },
       "board": {
         "export": false
@@ -2074,7 +2149,11 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "machu-picchu-through-the-city-gate",
+          "epic-journey-documentary-8c7f",
+          "castle-at-sunset"
+        ]
       },
       "board": {
         "export": false
@@ -2708,7 +2787,10 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "looproom-that-one-bit",
+          "murmuration-two-pianos-one-flock"
+        ]
       },
       "board": {
         "export": false
@@ -3666,7 +3748,10 @@
       "related": [],
       "flowith": {
         "state": "idea",
-        "alike": []
+        "alike": [
+          "neon-drive-midnight-1986",
+          "lightcyber-team210"
+        ]
       },
       "board": {
         "export": false
@@ -192869,8 +192954,8 @@
         "export": false
       },
       "flags": [
-        "post-unavailable",
-        "stats-unverified"
+        "stats-unverified",
+        "post-unavailable"
       ],
       "caveats": ""
     },
@@ -205590,6 +205675,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-14",
+      "en": "The top and the bottom of the README now say what Flowith adds to works like these: code with Codex (GPT‑6.3 Astra) or Claude Code, Blender on a cloud Mac, and the top models for pictures, video, voice and music, on one canvas. A card links Flowith only while its work is on Flowith’s Trending on X board, to that work’s own page there.",
+      "zh": "README 开头和末尾写明了 Flowith 能给这类作品补上什么：用 Codex（GPT‑6.3 Astra）或 Claude Code 写代码，在云端 Mac 上用 Blender，图片、视频、配音和音乐用主流模型做，全在一张画布上。卡片只在作品正在 Flowith「X 上正火」上时才链过去，指向这件作品在那里自己的页面。"
+    },
     {
       "date": "2026-12-13",
       "en": "Added 1,845 works from a third collected list of 4,277 posts (2,908 in all). Category pages now come 300 works to a page. Held back for review: 264 near-identical sponsored posts from one ad campaign, and 72 whose post shows no work, another model’s work, or a repost of OpenAI’s launch film.",

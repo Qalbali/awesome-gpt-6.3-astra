@@ -73,7 +73,7 @@ for (const u of groups.local || []) {
 }
 
 // flowith.io
-const FLOWITH_PAGES = [/^\/$/, /^\/blank$/, /^\/community$/, /^\/community\/[a-z0-9-]+$/, /^\/community\/x\/[a-z0-9-]+$/, /^\/canvas\/claude-code\/?$/];
+const FLOWITH_PAGES = [/^\/$/, /^\/blank$/, /^\/community$/, /^\/community\/[a-z0-9-]+$/, /^\/community\/x\/[a-z0-9-]+$/, /^\/canvas\/claude-code\/?$/, /^\/agent$/];
 let board;
 const slugs = new Map();
 await pool(groups.flowith || [], 4, 0, async (url) => {

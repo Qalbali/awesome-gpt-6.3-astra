@@ -3,7 +3,7 @@
 
 # 🎮 游戏与交互娱乐 · 2/2
 
-**共 357 条**，按互动热度排序。在 Flowith 做个类似的：[海盗还在看海，鹦鹉已经上肩](https://flowith.io/community/pirate-and-the-parrot?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [暮色悬崖城堡](https://flowith.io/community/castle-at-sunset?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) · [把晚风踩成粉紫色](https://flowith.io/community/bike-ride-pink-rider-in-blue?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games)
+**共 357 条**，按互动热度排序。
 
 <sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 

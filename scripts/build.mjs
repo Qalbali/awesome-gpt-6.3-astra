@@ -57,23 +57,32 @@ const L = {
     unit: (n, w) => `${n} ${w}`,
     title: 'Awesome GPT‑6.3 Astra',
     tagline: (n, r) => `${n} things people made with GPT‑6.3 Astra and posted on X, and ${r} resources to make your own.`,
-    promise: 'Every card shows the post\'s own cover and links the original post, the MP4, and the code or demo when there is one. When Flowith has a matching project, the card links it too.',
+    promise: 'Every card shows the post\'s own cover and links the original post, the MP4, and the code or demo when there is one.',
     makeOne: 'Flowith Community', add: 'Add a project', resources: 'Resources', agents: 'For agents',
     updated: '**Updated as new works appear on X.** ⭐ Star or 👀 Watch the repo to see new ones first.',
+    studioTitle: '🧰 Make your own, all on Flowith',
+    studioLead: (r, names, url) => `1 in ${r} of the works here that name their tools also used a separate AI tool for pictures, clips, voice or music (${names}…), on top of a coding agent and often Blender. [Flowith](${url}) puts all of it on one canvas:`,
+    studioCols: ['💻 Code', '🧊 3D and rendering', '🎬 Pictures, video, voice and music'],
+    studioCells: (codex) => [codex.has63 ? 'Codex with GPT‑6.3 Astra, and Claude Code' : `Codex (${codex.latest}) and Claude Code`, 'A Mac in the cloud for every run, with Blender, a terminal and a browser', 'The top models in one place: GPT Image, Nano Banana, Seedream, Seedance, Kling, Veo'],
+    studioLine: 'What each step makes lands on the same canvas, ready for the next. Nothing to install.',
+    studioShortLine: 'Code with Codex or Claude Code, 3D in Blender on a cloud Mac, and pictures, video, voice and music from the top models, all on one canvas. Nothing to install.',
+    studioLinks: (u) => `**[▶ Start a project on Flowith](${u.start})** · **[💻 Codex and Claude Code on Flowith](${u.cc})** · **[🤖 Using Codex or Claude Code already? Add Flowith to it](${u.agent})**`,
+    studioShort: (url) => `[Make your own on Flowith →](${url}) Code, Blender and every media model on one canvas.`,
     agentsTitle: 'Use it from your agent',
     agentsText: (repo) => [
       'Give Claude Code, Codex or any agent the whole list as data, so it can find ideas and reference cases for what you are making.\n',
       `- **Install the skill:** \`npx skills add ${repo}\`. Then ask, for example: “Find GPT‑6.3 Astra games built with Three.js, and how they were made.”`,
       '- **Or point it at the data:** [`data/cases.jsonl`](data/cases.jsonl) has one work per line, most viewed first: author, original post, numbers, links, and how it was made when the author said. Resources are in [`data/resources.jsonl`](data/resources.jsonl), and [`llms.txt`](llms.txt) indexes everything.',
+      '- **Then make it, with Flowith for everything but the code.** Paste this into Codex or Claude Code:\n\n  ```text\n  Install Flowith in this agent by following https://flowith.io/agent, and install the skill ' + repo + '. Then find a GPT‑6.3 Astra case like "an open-world racing game" and make one like it, with Flowith for the pictures, clips and sound.\n  ```\n\n  Your agent writes the code; Flowith makes the pictures, clips, voice and music, and every result lands on your Flowith canvas ([how it works](https://github.com/flowith-ai/canvas-cowork)).',
       '- Every line names the author and links the original post; covers and videos stay on X.',
     ].join('\n'),
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
     asOf: (a, b) => (a === b ? `at ${a}` : `between ${a} and ${b}`),
     model: (r, f, tx) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${tx?.has63 ? `On Flowith it is a text model since ${L.en.time(tx.since)}. ` : ''}${f.has63 ? `Flowith's Codex runs it too (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}).`}`,
     categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is on its category page below.',
-    catCols: ['Category', 'Projects', 'Make one like these on Flowith'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
-    views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: { own: 'Make the same on Flowith', alike: 'Make one like it on Flowith' },
-    readAt: (asOf) => `Numbers read from X ${asOf}`, pages: 'Pages', back: '← All categories', catIntro: (n, make) => `**${n} projects**, sorted by engagement.${make ? ` Make one like these on Flowith: ${make}` : ''}`,
+    catCols: ['Category', 'Projects'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
+    views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: { board: 'Make one like it on Flowith' },
+    readAt: (asOf) => `Numbers read from X ${asOf}`, pages: 'Pages', back: '← All categories', catIntro: (n) => `**${n} projects**, sorted by engagement.`,
     tools: (l) => l.join(', '), vs: (l) => `vs ${l.join(', ')}`, says: (l) => `author says: ${l.join('; ')}`, how: 'How it was made', prompt: 'prompt',
     week: 'This week', changelog: 'Changelog', startHere: 'Resources: start here', allResources: (n) => `All ${n} resources`,
     resTitle: 'Resources for GPT‑6.3 Astra', resIntro: (n) => `**${n} resources** to make things with GPT‑6.3 Astra: what OpenAI published, style and prompt libraries, open-source code, tools, guides, benchmarks and reading.`,
@@ -107,23 +116,32 @@ const L = {
     unit: (n, w) => (/[万亿]$/.test(n) ? n + w : `${n} ${w}`),
     title: 'Awesome GPT‑6.3 Astra',
     tagline: (n, r) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品，加上 ${r} 份自己动手用得上的资源。`,
-    promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。Flowith 上有对应作品的，也附上链接。',
+    promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。',
     makeOne: 'Flowith 社区', add: '投稿', resources: '资源', agents: '给 Agent 用',
     updated: '**X 上有新作品就持续更新。** 点 ⭐ Star 或 👀 Watch，新案例第一时间看到。',
+    studioTitle: '🧰 自己做一个，全在 Flowith 上',
+    studioLead: (r, names, url) => `这里写明了工具的作品里，每 ${r} 个就有 1 个除了写代码的 Agent（常常还有 Blender），还另开了 AI 工具做画面、视频、配音或配乐（${names}…）。[Flowith](${url}) 把这些都放在同一张画布上：`,
+    studioCols: ['💻 写代码', '🧊 3D 和渲染', '🎬 图片、视频、配音和音乐'],
+    studioCells: (codex) => [codex.has63 ? 'Codex（可用 GPT‑6.3 Astra）和 Claude Code' : `Codex（${codex.latest}）和 Claude Code`, '每次运行一台云端 Mac，带 Blender、终端和浏览器', '主流模型都在一处：GPT Image、Nano Banana、Seedream、Seedance、Kling、Veo'],
+    studioLine: '每一步做出来的东西都落在同一张画布上，下一步接着用。不用装任何东西。',
+    studioShortLine: '用 Codex 或 Claude Code 写代码，在云端 Mac 上用 Blender 做 3D，图片、视频、配音和音乐用主流模型做，全在一张画布上。不用装任何东西。',
+    studioLinks: (u) => `**[▶ 在 Flowith 开始做](${u.start})** · **[💻 Flowith 上的 Codex 和 Claude Code](${u.cc})** · **[🤖 已经在用 Codex 或 Claude Code？把 Flowith 装进去](${u.agent})**`,
+    studioShort: (url) => `[在 Flowith 自己做一个 →](${url}) 写代码、Blender 和各类模型都在一张画布上。`,
     agentsTitle: '让你的 Agent 来用',
     agentsText: (repo) => [
       '把整份清单当数据交给 Claude Code、Codex 或别的 Agent，它就能按你要做的东西找创意和参考案例。\n',
       `- **装 skill：** \`npx skills add ${repo}\`。然后直接问，比如：“找几个用 Three.js 做的 GPT‑6.3 Astra 游戏，说说作者是怎么做的。”`,
       '- **或者直接给它数据：** [`data/cases.jsonl`](data/cases.jsonl) 每行一个作品，按热度排：作者、原帖、数据、链接，作者说过的话还有怎么做的。资源在 [`data/resources.jsonl`](data/resources.jsonl)，[`llms.txt`](llms.txt) 是总索引。',
+      '- **接着就做，代码以外的交给 Flowith。** 把这段贴进 Codex 或 Claude Code：\n\n  ```text\n  Install Flowith in this agent by following https://flowith.io/agent, and install the skill ' + repo + '. Then find a GPT‑6.3 Astra case like "an open-world racing game" and make one like it, with Flowith for the pictures, clips and sound.\n  ```\n\n  代码由你的 Agent 写；画面、视频、配音和音乐由 Flowith 做，每个结果都落在你的 Flowith 画布上（[原理](https://github.com/flowith-ai/canvas-cowork)）。',
       '- 每一行都写明作者、附原帖链接；封面和视频留在 X 上。',
     ].join('\n'),
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
     asOf: (a, b) => (a === b ? `截至${a}` : `查于${a} 至 ${b.replace('北京时间 ', '')}`),
     model: (r, f, tx) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${tx?.has63 ? `Flowith 从${L.zh.time(tx.since)} 起可以在文字卡里用它。` : ''}${f.has63 ? `Flowith 的 Codex 也能用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查）。`}`,
     categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在下面各分类页里。',
-    catCols: ['分类', '条数', '在 Flowith 做个类似的'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
-    views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: { own: '在 Flowith 做同款', alike: '在 Flowith 做个类似的' },
-    readAt: (asOf) => `X 数据${asOf}`, pages: '分页', back: '← 全部分类', catIntro: (n, make) => `**共 ${n} 条**，按互动热度排序。${make ? `在 Flowith 做个类似的：${make}` : ''}`,
+    catCols: ['分类', '条数'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
+    views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: { board: '在 Flowith 做个类似的' },
+    readAt: (asOf) => `X 数据${asOf}`, pages: '分页', back: '← 全部分类', catIntro: (n) => `**共 ${n} 条**，按互动热度排序。`,
     tools: (l) => `用 ${l.join('、')}`, vs: (l) => `对比 ${l.join('、')}`, says: (l) => `作者自述：${l.join('；')}`, how: '怎么做的', prompt: '提示词',
     week: '本周新增', changelog: '更新日志', startHere: '资源：从这里开始', allResources: (n) => `全部 ${n} 份资源`,
     resTitle: 'GPT‑6.3 Astra 资源', resIntro: (n) => `**${n} 份资源**，用 GPT‑6.3 Astra 做东西时用得上：OpenAI 发布的文档、风格和提示词库、开源代码、工具、教程、评测和深度文章。`,
@@ -218,12 +236,27 @@ const pageCount = (c) => Math.max(1, Math.ceil(catList(c).length / PER_PAGE));
 const catLists = new Map();
 const catList = (c) => { if (!catLists.has(c.id)) catLists.set(c.id, byRank.filter((p) => p.category === c.id)); return catLists.get(c.id); };
 const usedCats = () => data.categories.filter((c) => catList(c).length);
-// The community works this category's cards link (most linked first, up to 3), or '' when none do.
-function catMake(c, lang, content) {
-  const n = new Map();
-  for (const p of catList(c)) { const b = flowithLinks(p, data).best; if (b) n.set(b.slug, (n.get(b.slug) || 0) + 1); }
-  return [...n].sort((a, b) => b[1] - a[1]).slice(0, 3)
-    .map(([slug]) => `[${esc(pick(data.community?.[slug]?.title, lang) || slug)}](${flowithUrl(`/community/${slug}`, content)})`).join(' · ');
+
+// What the works here needed besides code, from their own tool lists: the share that also used a separate AI tool
+// for pictures, clips, voice or music, and the most used of those. Computed, so the line stays true as the list grows.
+const MEDIA_AI = /suno|udio|ace music|elevenlabs|nano banana|midjourney|gpt image|seedream|flux|imagen|stable diffusion|comfyui|higgsfield|seedance|kling|veo|sora|runway|hailuo|luma|pika|happywan|google flow/i;
+function mediaShare() {
+  const named = shown.filter((p) => (p.tools || []).length);
+  const media = named.filter((p) => p.tools.some((x) => MEDIA_AI.test(x)));
+  const count = new Map();
+  for (const p of media) for (const x of new Set(p.tools.filter((y) => MEDIA_AI.test(y)).map((y) => y.replace(/\s+[\d.]+$/, '')))) count.set(x, (count.get(x) || 0) + 1);
+  return { r: media.length ? Math.round(named.length / media.length) : 0, names: [...count].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([x]) => x) };
+}
+const studioUrls = (where) => ({ start: flowithUrl('/blank', `${where}-start`), cc: flowithUrl('/canvas/claude-code', `${where}-codex`), agent: flowithUrl('/agent', `${where}-agent`) });
+// The README's top: what Flowith adds to these works, said plainly, with the three ways in (Break Du, 12-14).
+function studio(lang) {
+  const t = L[lang], m = mediaShare();
+  const out = [`### ${t.studioTitle}\n`];
+  if (m.r) out.push(t.studioLead(m.r, m.names.join(lang === 'en' ? ', ' : '、'), flowithUrl('/', 'studio')) + '\n');
+  out.push(`| ${t.studioCols.join(' | ')} |\n|:---|:---|:---|\n| ${t.studioCells(data.flowithCodex).join(' | ')} |\n`);
+  out.push(t.studioLine + '\n');
+  out.push(t.studioLinks(studioUrls('studio')) + '\n');
+  return out.join('\n');
 }
 
 function readme(lang) {
@@ -236,6 +269,7 @@ function readme(lang) {
   out.push(`# ${t.title}\n`);
   out.push(`**${t.tagline(n, resources.length)}**<br>\n${t.promise}\n`);
   out.push(`${t.updated}\n`);
+  out.push(studio(lang));
   out.push(`${t.other(file)} · [📚 ${t.resources}](${resFile(lang)}) · [🤖 ${t.agents}](#agents) · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [${t.changelog}](CHANGELOG.md) · [${t.add}](CONTRIBUTING.md)\n`);
   out.push(`<sub>${t.stamp(n, asOf(lang, shown))}</sub>\n`);
   // One line of categories up top, so the covers start on the first screen; the full table comes after them.
@@ -250,8 +284,8 @@ function readme(lang) {
   out.push(startHere(lang));
 
   out.push(`<a id="categories"></a>\n## ${t.categories}\n`);
-  out.push(`| ${t.catCols.join(' | ')} |\n|---|---:|---|`);
-  for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length} | ${catMake(c, lang, `category-${c.id}`) || '—'} |`);
+  out.push(`| ${t.catCols.join(' | ')} |\n|---|---:|`);
+  for (const c of usedCats()) out.push(`| ${c.icon} [${esc(c[lang])}](${catFile(c, lang)}) | ${catList(c).length.toLocaleString('en-US')} |`);
   out.push('');
   out.push(t.model(data.release, data.flowithCodex, data.flowithText) + '\n');
   out.push(`<a id="agents"></a>\n## 🤖 ${t.agentsTitle}\n`);
@@ -264,6 +298,9 @@ function readme(lang) {
   out.push(t.rulesCode + '\n');
   out.push(`<a id="contribute"></a>\n## 🙌 ${t.contribute}\n`);
   out.push(t.contributeText + '\n');
+  out.push(`<a id="make"></a>\n## ${t.studioTitle}\n`);
+  out.push(t.studioShortLine + '\n');
+  out.push(t.studioLinks(studioUrls('footer')) + '\n');
   out.push(`## ${t.more}\n`);
   out.push(MORE.map((m) => `- [${m.repo}](https://github.com/flowith-ai/${m.repo}): ${m[lang]}`).join('\n') + '\n');
   out.push(`---\n\n${t.footer.replace('FLOWITH', flowithUrl('/', 'footer'))}\n`);
@@ -280,7 +317,7 @@ function categoryPage(c, lang, page = 1) {
   out.push('<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->');
   out.push(`[${t.back}](../${lang === 'en' ? 'README.md' : 'README.zh-CN.md'}#categories) · ${t.other(path.basename(catFile(c, lang, page)))}\n`);
   out.push(`# ${c.icon} ${esc(c[lang])}${page > 1 ? ` · ${page}/${n}` : ''}\n`);
-  out.push(`${t.catIntro(list.length.toLocaleString('en-US'), catMake(c, lang, `category-${c.id}`))}\n`);
+  out.push(`${t.catIntro(list.length.toLocaleString('en-US'))}${page === 1 ? ` ${t.studioShort(flowithUrl('/blank', `category-${c.id}`))}` : ''}\n`);
   const sub = [t.readAt(asOf(lang, list))];
   if (list.some((p) => Date.parse(p.x.posted) < Date.parse(data.release.at))) sub.push(t.preNote(data.release));
   out.push(`<sub>${sub.filter(Boolean).join(' · ')}</sub>\n`);

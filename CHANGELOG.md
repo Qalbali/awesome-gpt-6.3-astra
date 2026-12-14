@@ -3,6 +3,11 @@
 
 # Changelog · 更新日志
 
+## 2026-12-14
+
+- The top and the bottom of the README now say what Flowith adds to works like these: code with Codex (GPT‑6.3 Astra) or Claude Code, Blender on a cloud Mac, and the top models for pictures, video, voice and music, on one canvas. A card links Flowith only while its work is on Flowith’s Trending on X board, to that work’s own page there.<br>
+  README 开头和末尾写明了 Flowith 能给这类作品补上什么：用 Codex（GPT‑6.3 Astra）或 Claude Code 写代码，在云端 Mac 上用 Blender，图片、视频、配音和音乐用主流模型做，全在一张画布上。卡片只在作品正在 Flowith「X 上正火」上时才链过去，指向这件作品在那里自己的页面。
+
 ## 2026-12-13
 
 - Added 1,845 works from a third collected list of 4,277 posts (2,908 in all). Category pages now come 300 works to a page. Held back for review: 264 near-identical sponsored posts from one ad campaign, and 72 whose post shows no work, another model’s work, or a repost of OpenAI’s launch film.<br>
