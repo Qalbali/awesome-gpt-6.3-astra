@@ -5,7 +5,7 @@
 
 **共 382 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-compare) 写代码、Blender 和各类模型都在一张画布上。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 17:10 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <sub>分页: **1** · [2](compare-2.zh-CN.md)</sub>
 
@@ -18,7 +18,7 @@
 <sub>Opus 5.6、GPT-6.3 Astra、Neon 4 拿到同一句“做一只我最喜欢的猫”后的结果对比，作者说用时 61 分钟、花费 4.20 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 61 分钟，花费 $4.20 · 提示词: <i>「make my favorite cat.」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 313 万播放 · 513 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 314 万播放 · 516 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/Lumesssss/status/2130421958408044773">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421005344464899/vid/avc1/1080x1920/nHQphACI25nJy8Kv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -27,7 +27,7 @@
 <sub>两个模型拿到同一张参考图和任务；作者列出 Astra 用 15 分钟、5.38 美元，Opus 5.6 用 21 分钟、7.98 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 15 分钟，花费 $5.38</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 52.6 万播放 · 994 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 52.7 万播放 · 994 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129369655806713966">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129369366990872576/vid/avc1/1080x1504/T0K66Ux7-svzZ6Bw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -36,7 +36,7 @@
 <sub>一段 21 秒的并排对比，作者说 GPT-6.3 Astra 明显领先，但没说明具体任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 53.9 万播放 · 952 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · 54 万播放 · 952 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/HHAJIMINB/status/2129348166936039480">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129304467287748608/vid/avc1/1080x1350/MeN3C6FC-yw4OUDh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -48,7 +48,7 @@
 <sub>两个模型用同一提示词：用 Three.js 做 20 秒红色跑车圣诞夜回家；作者认为 Astra 的画面好得多。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Opus 5.6 · 作者自述：Three.js（提示词里指定） · 提示词: <i>「a red supercar driving home on christmas night. three.js, 20 seconds」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 41.4 万播放 · 945 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 42.1 万播放 · 974 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0chob/status/2130723847787712981">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130687117881647104/vid/avc1/1080x1350/2iYdm8TDYha5R4sC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -66,7 +66,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>两个模型用同一个 Three.js 提示词：16 秒夜间拉力赛，从结冰山路开上冰湖；作者认为 Astra 明显更好。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable 5.2 · 作者自述：两个模型用同一提示词 · 提示词: <i>「night rally on a frozen mountain road, roof lights on, then out onto a frozen lake. three.js. 16 seconds」</i></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 10.6 万播放 · 717 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 11.3 万播放 · 743 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0chob/status/2131729096291889653">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131724018566799360/vid/avc1/1080x1350/WneDCK_uGQGWKTqz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@
 <b><a href="https://x.com/BilalGreyrat/status/2131612662324711576">同提示词对比 Fable 5.2 与 Astra</a></b><br>
 <sub>一段 65 秒的并排对比，两个模型用同一提示词，帖子没说提示词；作者说 OpenAI 回来了。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两边用同一提示词</sub><br>
-<sub><a href="https://x.com/BilalGreyrat">@BilalGreyrat</a> · 4.5 万播放 · 799 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BilalGreyrat">@BilalGreyrat</a> · 4.6 万播放 · 802 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BilalGreyrat/status/2131612662324711576">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492966506074112/vid/avc1/2160x2430/UoC86CxzT3bhOGJt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -84,7 +84,7 @@
 <b><a href="https://x.com/motion_so/status/2131491238235025830">视频剪辑对比：Astra、GPT-6.2、Opus 5.5</a></b><br>
 <sub>一段 78 秒的对比，三个模型做视频剪辑，都在 Motion 环境里运行。</sub><br>
 <sub><b>怎么做的</b>: 用 Motion · 对比 Opus 5.5、GPT-6.2 · 作者自述：在 Motion 里跑的</sub><br>
-<sub><a href="https://x.com/motion_so">@motion_so</a> · 14.7 万播放 · 1,503 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/motion_so">@motion_so</a> · 15 万播放 · 1,531 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/motion_so/status/2131491238235025830">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131491206672842752/vid/avc1/1920x1080/zHKrWPCwzALpwRGx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -92,7 +92,7 @@
 <b><a href="https://x.com/emollick/status/2131471744556802165">早期体验：GPT-6.3 Astra 对 GPT-6.2</a></b><br>
 <sub>一段 38 秒视频，配作者的早期测试感受：Astra 比 GPT-6.2 更好控制，用起来更舒服。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · 9.1 万播放 · 1,006 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · 9.5 万播放 · 1,017 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/emollick/status/2131471744556802165">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -112,7 +112,7 @@
 <b><a href="https://x.com/liu8in/status/2131468278065397812">参考视频对比：Astra 对 Opus 5.5</a></b><br>
 <sub>一段 31 秒并排对比，两个模型复现另一账号的参考视频；作者说 Astra 遥遥领先。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5</sub><br>
-<sub><a href="https://x.com/liu8in">@liu8in</a> · 11.5 万播放 · 1,068 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/liu8in">@liu8in</a> · 11.6 万播放 · 1,073 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/liu8in/status/2131468278065397812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131468061320581120/vid/avc1/1080x1920/ShMWXwRnsqSycwIB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -120,7 +120,7 @@
 <b><a href="https://x.com/kunchenguid/status/2131960149325783486">两小时编程实战：Astra 对 Fable 5.2</a></b><br>
 <sub>一场两小时的连续编程对比，两个模型正面较量，从头到尾在 Cloudflare 上线网站并做一个代理技能。</sub><br>
 <sub><b>怎么做的</b>: 用 Cloudflare · 对比 Claude Fable 5.2 · 作者自述：连续编码 2 小时</sub><br>
-<sub><a href="https://x.com/kunchenguid">@kunchenguid</a> · 4.5 万播放 · 699 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kunchenguid">@kunchenguid</a> · 10.8 万播放 · 1,045 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kunchenguid/status/2131960149325783486">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131943939603382272/vid/avc1/1920x1080/F1wlrv8xqLmYtlfC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -130,7 +130,7 @@
 <b><a href="https://x.com/emollick/status/2131837838727467199">据图纸重建纪念碑：GPT-6 对 GPT-6.3</a></b><br>
 <sub>一段 170 秒对比，GPT-6 与 GPT-6.3 做同一个 Blender 任务，据图纸重建纪念碑，用来比较几个月后的 3D 差距。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 GPT-6 · 作者自述：与 GPT-6 同题：按图纸重建</sub><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · 4.3 万播放 · 530 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · 4.7 万播放 · 569 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/emollick/status/2131837838727467199">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131837265349320705/vid/avc1/1920x1080/ypzXq65Fg-nMXG0z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -139,7 +139,7 @@
 <sub>一段 26 秒对比，作者说 Astra 胜过 Opus 5.6，花费 3.44 美元、耗时 15 分钟，称便宜 3 倍、快 2 倍。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $3.44，用了 15 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7 万播放 · 458 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 7.1 万播放 · 459 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2131348975219519627">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131346770114318336/vid/avc1/1440x1796/xrRLT5vFPuFeVBqU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -147,7 +147,7 @@
 <b><a href="https://x.com/BackplaneWorks/status/2131511128861888772">Astra 与其他顶尖模型的对比</a></b><br>
 <sub>一段 69 秒对比，把 Astra 与包括 Claude Fable 在内的其他领先模型比较，对比页面在 Backplane 里设计。</sub><br>
 <sub><b>怎么做的</b>: 用 Backplane · 对比 Claude Fable · 作者自述：在 Backplane 里设计</sub><br>
-<sub><a href="https://x.com/BackplaneWorks">@BackplaneWorks</a> · 14.9 万播放 · 1,102 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BackplaneWorks">@BackplaneWorks</a> · 15.2 万播放 · 1,106 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BackplaneWorks/status/2131511128861888772">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510699100651520/vid/avc1/1080x1080/ckaBMiGPqX1V1i0f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -157,7 +157,7 @@
 <b><a href="https://x.com/Da7_Tech/status/2131495991136178293">Astra 对 Claude Fable 5.2</a></b><br>
 <sub>一段 65 秒的两个模型并排对比，作者认为 Anthropic 仍然领先所有人。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2</sub><br>
-<sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · 23.9 万播放 · 467 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Da7_Tech">@Da7_Tech</a> · 25.8 万播放 · 472 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Da7_Tech/status/2131495991136178293">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492966506074112/vid/avc1/2160x2430/UoC86CxzT3bhOGJt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -167,7 +167,7 @@
 <sub>两个模型被要求根据一张照片搭出巨石阵，21 秒对比；作者说没有重试，Astra 更胜一筹。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：没有重来 · 提示词: <i>「build Stonehenge from a single photo, the way they did it 4,500 years ago」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 9.9 万播放 · 325 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 10 万播放 · 325 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/0chob/status/2129988062264307994">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129987847427866624/vid/avc1/1080x1350/NnmZYFZIvFzu9CTA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -196,7 +196,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>两个模型根据同一段片段，用体素复刻 xQc 的一段吐槽并对上他的声音，31 秒对比，都通过 aimlapi 运行。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：通过 @aimlapi 跑的</sub><br>
-<sub><a href="https://x.com/thehypedotnews">@thehypedotnews</a> · 7.3 万播放 · 600 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/thehypedotnews">@thehypedotnews</a> · 7.5 万播放 · 608 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/thehypedotnews/status/2131475901363671415">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131475164869103616/vid/avc1/1080x1200/JsAZ8OQHD6AnmK-Z.mp4">▶ 看视频 (MP4)</a> · <a href="https://thehype.news/gpt-6-3-astra/?utm_source=x&amp;utm_medium=social&amp;utm_campaign=thehype&amp;utm_content=post">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -204,7 +204,7 @@
 <b><a href="https://x.com/runtimesi/status/2131592184004755529">Embodied First Exam 七项机器人难题</a></b><br>
 <sub>一段 33 秒的结果，测试 7 项高难度机器人任务，其中 4 项此前无人解出；帖子称该模型解出 4 项，视频和音乐也由模型自己做。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 · 作者自述：视频和音乐由 Astra 自制；测了 7 个具身难题</sub><br>
-<sub><a href="https://x.com/runtimesi">@runtimesi</a> · 3.3 万播放 · 354 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/runtimesi">@runtimesi</a> · 3.5 万播放 · 368 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/runtimesi/status/2131592184004755529">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131589582785556480/vid/avc1/1280x720/-0yOch-y7Qs6_Vuh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -245,7 +245,7 @@
 <sub>一段 30 秒对比，作者同时有两个模型的抢先体验权限；帖子没说任务，作者列出用时 60 分钟、花费 4.20 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 60 分钟，花费 $4.20</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.2 万播放 · 297 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · 6.2 万播放 · 298 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/andreysuperior/status/2129701397130358853">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129697672768438272/vid/avc1/1920x1080/EHfLQxZLuEv_iDem.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -254,7 +254,7 @@
 <sub>一段 42 秒对比；作者说 Astra 用了 52 分钟、2.31 美元，比 Fable 快一倍、便宜一半，任务没说。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：用了 52 分钟，花费 $2.31</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 17.8 万播放 · 449 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 18.7 万播放 · 482 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/NoirConseil/status/2130389986650513766">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130389494679445504/vid/avc1/1080x1920/IIICYdfvtQLX2kXr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -273,7 +273,7 @@
 <sub>一段 50 秒的视频，把该模型与 Claude Fable 5.2 对比；帖子只是感叹，没说任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 8.7 万播放 · 246 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 8.9 万播放 · 249 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2130281675540119733">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130281281145409536/vid/avc1/1080x1304/46tTFU0BWUoGi6UT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@
 <b><a href="https://x.com/Bhavani_00007/status/2131791562455785732">同一火箭发射提示词的四模型对比</a></b><br>
 <sub>一段 25 秒对比，Astra 6.3、Astra 6.2、Opus 5.5 和 4 Neon 用同一火箭发射提示词；作者说 Astra 花 5.10 美元、8 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Neon · 作者自述：四个模型同一火箭发射提示词；Astra 用 5.10 美元、8 分钟</sub><br>
-<sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 3 万播放 · 304 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 3.7 万播放 · 306 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Bhavani_00007/status/2131791562455785732">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131791408352923648/vid/avc1/1200x1600/AzESjnQm_5aVdVVh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -289,7 +289,7 @@
 <b><a href="https://x.com/j4kcdq/status/2131579793409745298">马斯克 3D 建模：6.2 对 6.3</a></b><br>
 <sub>一段 16 秒对比，同一个马斯克 3D 模型分别由 6.2 和 6.3 做成；作者说 6.2 粗糙、头部扁平，6.3 接近真人。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3.2 万播放 · 233 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3.2 万播放 · 234 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131579793409745298">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131513855302127616/vid/avc1/3840x2160/wKG_k_1vhpBZI__L.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -300,7 +300,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>两个模型用同一提示词，把 200 颗小熊软糖融成一只巨熊并让它活起来，21 秒对比；作者说 Astra 的熊会微笑眨眼。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 提示词: <i>「melt 200 gummy bears into one giant bear and bring it to life」</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 50.7 万播放 · 640 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 51.1 万播放 · 651 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2131500967778553909">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131500380403978242/vid/avc1/1080x1350/hL5BWizB1b1TME19.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -318,7 +318,7 @@
 <sub>一段 30 秒对比；作者说 Astra 花 7.44 美元、用 21 分钟，称便宜快一倍，任务没说。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $7.44，用了 21 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.4 万播放 · 216 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3.4 万播放 · 215 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2131054081179357265">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131050256645115904/vid/avc1/1440x1796/0fwlmIa_7MsSR6Ew.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -328,7 +328,7 @@
 <b><a href="https://x.com/vib3coded/status/2131507606032433619">Astra 6.3 对 6.2：16 分钟对 33 分钟</a></b><br>
 <sub>一段 24 秒对比；作者列出 6.3 用 16 分钟、6.55 美元，6.2 用 33 分钟、14.75 美元，任务没说。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：用时 16 分钟,花费 $6.55</sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 4 万播放 · 216 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 4.1 万播放 · 219 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2131507606032433619">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507495352901633/vid/avc1/1440x1620/oHfbYwhrWZWGjmfR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -357,7 +357,7 @@
 <b><a href="https://x.com/j4kcdq/status/2132081812608626897">满血版与现在的 Astra 对比</a></b><br>
 <sub>把早期满血版 GPT-6.3 Astra 和现在版本的结果并排对比，每个都是一轮提示词完成，作者觉得模型被降智了。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：全都是一轮提示词</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 5 万播放 · 178 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 16 万播放 · 345 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2132081812608626897">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132080605794119680/vid/avc1/2160x2700/stVTNo7IvLzDFNHQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -373,7 +373,7 @@
 <a href="https://x.com/j4kcdq/status/2131661044225614059"><img src="https://pbs.twimg.com/amplify_video_thumb/2131658334810091520/img/FUPsS2YkgiXFX6TE.jpg" width="260" alt="一条龙：满血版与灰测版对比"></a><br>
 <b><a href="https://x.com/j4kcdq/status/2131661044225614059">一条龙：满血版与灰测版对比</a></b><br>
 <sub>满血版 GPT-6.3 Astra 做的龙，与灰测阶段的效果对照，作者问哪个更强。</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 2.3 万播放 · 193 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 2.3 万播放 · 195 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131661044225614059">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131658334810091520/vid/avc1/1920x1080/yGo49y2Ozz4orEU4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -383,7 +383,7 @@
 <b><a href="https://x.com/AIMind_Ai/status/2131733074140377093">纯代码水豚：三款模型对比</a></b><br>
 <sub>三款模型用同一照片和提示词纯代码做 3D 水豚，作者认为 Claude Fable 5.2 胜过 Astra 和 Gemini。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、Gemini 4 Carbon · 作者自述：同一照片和提示词，纯代码 3D</sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 6.6 万播放 · 138 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 6.7 万播放 · 142 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2131733074140377093">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131732864081215488/vid/avc1/1080x1920/85-NWg1lnQ5rf2tc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -401,7 +401,7 @@
 <sub>两款模型用同一提示词做同一辆车跑同一段山路；作者给出 Astra 14.55 美元 34 分钟，Opus 10.16 美元 58 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $14.55，用了 34 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.5 万播放 · 144 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5.5 万播放 · 145 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130689591766405136">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130686975866732544/vid/avc1/1440x1796/hjB8Pk10Ono-_O5p.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -411,7 +411,7 @@
 <b><a href="https://x.com/TypingMindApp/status/2131704488675434542">Three.js 竹林：对比 Fable</a></b><br>
 <sub>两款模型都用高思考档位在 Three.js 里做 3D 竹林，作者说 Astra 花了 2.12 美元，Fable 花了 17 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable 5.2 · 作者自述：两边都用高思考档；Astra 花费 $2.12</sub><br>
-<sub><a href="https://x.com/TypingMindApp">@TypingMindApp</a> · 2.4 万播放 · 203 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TypingMindApp">@TypingMindApp</a> · 2.4 万播放 · 206 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TypingMindApp/status/2131704488675434542">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704432442372096/vid/avc1/1080x1350/95v7WPHW2ubeS3Mf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -428,7 +428,7 @@
 <b><a href="https://x.com/spawn/status/2131761734683673040">Spawn 助手换上 Astra 前后对比</a></b><br>
 <sub>Spawn 的助手 savi 换用了 GPT-6.3 Astra，15 秒的视频展示同样的提示词在换模型前后的结果。</sub><br>
 <sub><b>怎么做的</b>: 用 Spawn · 作者自述：前后用同样提示词</sub><br>
-<sub><a href="https://x.com/spawn">@spawn</a> · 1.1 万播放 · 189 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/spawn">@spawn</a> · 1.2 万播放 · 193 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/spawn/status/2131761734683673040">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131761383314268160/vid/avc1/1920x1080/5DgLgqEWkj5IAgoL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -438,7 +438,7 @@
 <b><a href="https://x.com/Super_Nius/status/2131625297623789752">同一提示词下 6.3 与 6.2 的对比</a></b><br>
 <sub>一段 3D 对比，作者说同一提示词、同为 Ultra，6.3 比 6.2 耗时更长，效果不如前代，输出速度也变慢。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：同一提示词，都用 Ultra；比 6.2 Astra 用时更长</sub><br>
-<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 7.2 万播放 · 78 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 7.3 万播放 · 78 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Super_Nius/status/2131625297623789752">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131625223799918592/vid/avc1/1080x1620/AQTTl7O21V4Qn_sG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -447,7 +447,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 51 秒的并排对比，把 GPT-6.3 Astra 同 GPT-6.2 Astra 等模型放在一起，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra</sub><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 8,636 播放 · 221 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 8,911 播放 · 226 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2131671616786763783">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131671073548877825/vid/avc1/2828x1848/-EfuxuP5j5Y-QM4U.mp4">▶ 看视频 (MP4)</a> · <a href="https://drift-house.thebuggeddev.chatgpt.site/">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -456,7 +456,7 @@
 <sub>一次对比，作者说 GPT-6.3 Astra 用了 24 分钟、9.21 美元，Opus 5.5 用了 55 分钟、28.88 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：用时 24 分钟,花费 $9.21</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5.1 万播放 · 161 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5.1 万播放 · 162 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2131452733442170898">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131452102501117952/vid/avc1/1440x1620/8HIZ6mrjwH9pQyjh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -466,7 +466,7 @@
 <b><a href="https://x.com/manxlab/status/2131690517624971515">Three.js 咖啡场景：Astra 对比 Gemini</a></b><br>
 <sub>Gemini 4 Neon 和 GPT-6.3 Astra 各用同一条提示词做出一个 Three.js 咖啡场景，并排展示。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Gemini 4 Neon · 作者自述：全部用 Three.js；两个模型用同一提示词</sub><br>
-<sub><a href="https://x.com/manxlab">@manxlab</a> · 2.3 万播放 · 151 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/manxlab">@manxlab</a> · 2.4 万播放 · 156 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/manxlab/status/2131690517624971515">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131689927779790848/vid/avc1/1080x1350/9H5HcRyxM3HJPHZ2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -475,7 +475,7 @@
 <sub>一段 2 分钟的视频，与 Sonnet 5.6 对比；作者说是 51 分钟工作的成果，效果好于预期。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Sonnet 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 3,568 播放 · 153 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/0xtobiet_">@0xtobiet_</a> · 3,638 播放 · 154 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0xtobiet_/status/2131340989289927019">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131318476291588097/vid/avc1/1920x1080/Ebbsp-CE1Movo-rw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -483,7 +483,7 @@
 <b><a href="https://x.com/RezAIT00/status/2131478128111354271">GPT-6.3 Astra 对比 Opus 5.5</a></b><br>
 <sub>一段 12 秒的并排对比，作者认为 GPT-6.3 Astra 明显胜过 Opus 5.5。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.3 万播放 · 219 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.3 万播放 · 221 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131478128111354271">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131477849756340224/vid/avc1/1920x960/dBUWsGKh2Bl5XEXb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -493,7 +493,7 @@
 <b><a href="https://x.com/iskunzhenbai/status/2131585534657273888">纯代码版《黑神话：悟空》，6.3 对比 6.2</a></b><br>
 <sub>一段 20 秒的对比：一句话用纯代码做出的《黑神话：悟空》场景，6.3 对 6.2，看建模、光影和质感。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 · 作者自述：纯代码，一句提示词</sub><br>
-<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 4 万播放 · 116 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 4.1 万播放 · 119 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/iskunzhenbai/status/2131585534657273888">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131585385428140032/vid/avc1/2160x2160/e8Ahqm8JRnCohc7f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -501,7 +501,7 @@
 <b><a href="https://x.com/SahilPanhotra/status/2131733931049492583">故事书世界：Astra 对比 Gemini 4</a></b><br>
 <sub>Astra（Max，上）和 Gemini 4 Carbon（high，下）用同一条提示词各做一个单 HTML 文件的故事书世界。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Carbon · 作者自述：同一提示词，单个 HTML；Astra 用 Max 档</sub><br>
-<sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · 9,446 播放 · 157 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · 9,645 播放 · 158 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SahilPanhotra/status/2131733931049492583">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131733086165762048/vid/avc1/2160x2160/WLaM35pPz-MEIcm7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -556,7 +556,7 @@
 <b><a href="https://x.com/Kairovth/status/2132004053206892579">熊的微笑与眨眼：Astra 对比 Fable 5.2</a></b><br>
 <sub>两个模型用同一条提示词，作者说 Astra 把熊的微笑和眨眼做对了，对比视频 21 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两边用同一提示词</sub><br>
-<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 2,989 播放 · 119 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 3,537 播放 · 134 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Kairovth/status/2132004053206892579">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132003779675369472/vid/avc1/1024x1280/-TSTw2Z4QIKzeTh3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -584,7 +584,7 @@
 <b><a href="https://x.com/EnvolDev/status/2131517659976261993">四个模型同做 Alpine Gold 提示词</a></b><br>
 <sub>一段 25 秒的四方对比：Fable 5.2、Astra 6.3 与 6.2、Opus 5.5；作者说一次运行花了 15.13 美元和 2 小时 42 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、GPT-6.2 Astra、Claude Opus 5.5 · 作者自述：Alpine Gold 提示词一次出；15.13 美元，2 小时 42 分</sub><br>
-<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 2.7 万播放 · 166 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 2.8 万播放 · 171 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/EnvolDev/status/2131517659976261993">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131516017176412161/vid/avc1/2160x1920/8UMrweDxVDcaU5lW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -593,7 +593,7 @@
 <sub>一段 24 秒的对比，同一个构建跑两次：6.3 Astra 用 16 分钟、6.55 美元，6.2 Astra 用 33 分钟、14.75 美元；测试者另有其人。</sub><br>
 <sub><i>@Trextxxy 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：6.3：16 分钟，6.55 美元；6.2：33 分钟，14.75 美元</sub><br>
-<sub><a href="https://x.com/Trextxxy">@Trextxxy</a> · 2,484 播放 · 130 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Trextxxy">@Trextxxy</a> · 2,577 播放 · 132 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Trextxxy/status/2131712682944352614">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507495352901633/vid/avc1/1440x1620/oHfbYwhrWZWGjmfR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -604,7 +604,7 @@
 <sub>一段 20 秒的果冻物理对比，对手是 Claude Opus 5.5；作者说 Astra 用了 14 分钟、3.57 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：用时 14 分钟,花费 $3.57</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 1.9 万播放 · 126 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2 万播放 · 126 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2131147010770100657">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131146954797088768/vid/avc1/1440x1620/TaB25T5RLN6Jw7qj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -612,7 +612,7 @@
 <b><a href="https://x.com/Stefan_3D_AI/status/2131711904339157296">老虎场景：三模型对比</a></b><br>
 <sub>一段 15 秒的对比，各模型用同一条提示词和同一个老虎设计；作者说 Astra 用了 51 分钟、15.86 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo P2、Nano Banana 3、Higgsfield CLI · 对比 Claude Fable 5.2、Gemini 4 Neon · 作者自述：同提示词同老虎设计；Astra 51 分钟，15.86 美元；老虎模型用 Tripo P2/Nano Banana 3</sub><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 7,712 播放 · 148 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 8,369 播放 · 153 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2131711904339157296">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131711750856966144/vid/avc1/1080x1080/RgPpnAUjlke6G156.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -621,7 +621,7 @@
 <sub>一段 20 秒的对比，对手是 Opus 5.6；作者说 Astra 用了 18 分钟、6.85 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 18 分钟，花费 $6.85</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.6 万播放 · 119 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.7 万播放 · 119 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130612518846681345">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130612099453685760/vid/avc1/1080x1408/MyC1319Bq4zLyfKZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -649,7 +649,7 @@
 <sub>两个模型拿到同一条 Three.js 提示词：20 秒红色跑车圣诞夜回家；作者认为 Astra 的更像电影。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Opus 5.6 · 作者自述：Three.js（提示词里指定） · 提示词: <i>「a red supercar driving home on christmas night, three.js, 20 seconds」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 4,172 播放 · 105 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/smartcoin69">@smartcoin69</a> · 4,265 播放 · 105 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/smartcoin69/status/2131063895494140111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131053614953029632/vid/avc1/1080x1350/x6xh6xOA7KTL1W_9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -668,7 +668,7 @@
 <b><a href="https://x.com/AmirMushich/status/2131503993704816766">机械手建模与动画：6.3 对比 6.2</a></b><br>
 <sub>两个模型在 RTX 4070 笔记本上用 Blender 建模并制作机械手动画；作者说 Astra 用了 21 分 10 秒，成片 5 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Claude Fable、GPT-6.2 · 作者自述：在 RTX 4070 笔记本上用 Blender 建模和做动画；5 秒动画用了 21 分 10 秒；输入 token 约 8M；在本地用 Blender Cycles 渲染；一次跑完，含渲染和检查</sub><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · 4.5 万播放 · 217 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · 4.6 万播放 · 221 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AmirMushich/status/2131503993704816766">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501039333330944/vid/avc1/1920x1080/a48o8FIAJQFg_PkX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -676,7 +676,7 @@
 <b><a href="https://x.com/charliejhills/status/2131775565275570571">Astra 与 Fable 5.2 的成本与耗时</a></b><br>
 <sub>一段 9 秒的一次成型对比；作者说 Astra 花了 2.46 美元、16 分钟，并向评论者提供指南。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：Astra 花 $2.46，16 分钟；同一提示词，各一次</sub><br>
-<sub><a href="https://x.com/charliejhills">@charliejhills</a> · 7,388 播放 · 131 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/charliejhills">@charliejhills</a> · 7,566 播放 · 131 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/charliejhills/status/2131775565275570571">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131774509212663808/vid/avc1/1080x1216/Tq08f6xqhlDsC7hQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -696,7 +696,7 @@
 <sub>同一个挑战、均为 XHigh；作者说 Astra 用了 28 分钟、8.57 美元，MiniMax M4 用了 45 分钟、1.32 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：用了 28 分钟，花费 $8.57；用 XHigh 档</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5,844 播放 · 110 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 5,935 播放 · 110 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2130625902057070867">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130625676256464896/vid/avc1/1280x1592/wZirWN3bI7i2rr_o.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -715,7 +715,7 @@
 <b><a href="https://x.com/AI_Screening/status/2131479410520010844">Astra 对比 Gemini 4 与 Fable</a></b><br>
 <sub>一段 18 秒的对比，比较 GPT-6.3 Astra 与 Gemini 4、Claude Fable；帖子文字不完整。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4、Claude Fable</sub><br>
-<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 10 万播放 · 156 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 10.2 万播放 · 157 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AI_Screening/status/2131479410520010844">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131479335064489984/vid/avc1/2160x3840/JbaKzUw3RFuV14NH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -724,7 +724,7 @@
 <sub>一段 25 秒的抢先体验片段，与 Opus 5.6 并列；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6,356 播放 · 91 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/zuvexxx">@zuvexxx</a> · 6,394 播放 · 91 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/zuvexxx/status/2130339384364876007">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130339271508635648/vid/avc1/1080x1350/4hUj_oa4SZU0wmQf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -733,7 +733,7 @@
 <sub>一段 18 秒的测试，对比 GPT-6.2 Astra；作者说用了 22 分钟、7.84 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：用时 22 分钟,花费 $7.84</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6,402 播放 · 86 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 6,442 播放 · 86 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2130349898570826036">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130349722074255360/vid/avc1/1280x1664/ATmiWVm476FjZ47p.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -752,7 +752,7 @@
 <sub>一段 12 秒的测试，与 Claude Opus 5.6 并列；作者说 Astra 用了 54 分钟、27.54 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：用时 54 分钟,花费 $27.54</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,981 播放 · 91 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 7,012 播放 · 91 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2131097449972539864">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131097378304208896/vid/avc1/1996x670/OIjhpluzq_0RkuAp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -760,7 +760,7 @@
 <b><a href="https://x.com/Stefan_3D_AI/status/2131739597629698129">同一座城堡提示词：九月与现在</a></b><br>
 <sub>一座在 Blender 里程序化搭出的城堡，视频 16 秒；作者说用了 61 分钟、15.33 美元，并与九月用 GPT-6 Astra 跑的同一提示词对照。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 GPT-6 Astra · 作者自述：与 9 月 GPT-6 同一提示词；61 分钟，API 价 15.33 美元；Blender 全程序化，无生成素材</sub><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 5,278 播放 · 115 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 5,497 播放 · 118 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2131739597629698129">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131712939598245888/vid/avc1/1080x1080/kpajaG2fUVYO0ZsU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -771,7 +771,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 16 秒的对比，与 Gemini 4 Neon 比较：根据口播视频的内容和情绪匹配合适的动态图形。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon · 提示词: <i>「根据这段口播视频的表达内容和情绪，帮我匹配合适的 MG 动画」</i></sub><br>
-<sub><a href="https://x.com/369Serena">@369Serena</a> · 1.6 万播放 · 79 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/369Serena">@369Serena</a> · 1.7 万播放 · 78 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/369Serena/status/2131626759481180169">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131625669700313088/vid/avc1/1080x1440/yjY9f-0feak9UIcr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -788,7 +788,7 @@
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">设计场景中胜过 Fable 的测试</a></b><br>
 <sub>一段 38 秒的设计演示；作者说明显胜过 Claude Fable，是久违的让他在设计上兴奋的模型。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable</sub><br>
-<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · 3.7 万播放 · 566 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · 3.7 万播放 · 568 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/issui_ikeda/status/2131529364982641010">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131529285244723200/vid/avc1/1280x720/e384dE_ciLJ6sUCv.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -799,7 +799,7 @@
 <sub>三个模型各做一只猫；作者说 Opus 5.6 用了 83 分钟、13.60 美元，Astra 61 分钟、4.20 美元，Neon 4 44 分钟、2.90 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 61 分钟，花费 $4.20</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.4 万播放 · 111 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2.4 万播放 · 113 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2130680651338637604">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130680619155800064/vid/avc1/1080x1920/RjfToo_H_Fi2eeTk.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -807,7 +807,7 @@
 <b><a href="https://x.com/AI_Screening/status/2131496431597019283">Astra 对比 Opus 5.5 与 Fable</a></b><br>
 <sub>一段 16 秒的对比，比较 GPT-6.3 Astra 与 Opus 5.5、Claude Fable；帖子文字不完整。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5、Claude Fable</sub><br>
-<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 11.6 万播放 · 185 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · 12.5 万播放 · 186 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AI_Screening/status/2131496431597019283">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131496364161064960/vid/avc1/2160x3840/AONBTVzbcFqtc_G9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -816,7 +816,7 @@
 <sub>一段 31 秒的对比，对手是 Opus 5.6；作者说 XHigh 用了 26 分钟、14.33 美元，并问是最强模型还是最好价格。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $14.33，用了 26 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 9,024 播放 · 82 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 9,056 播放 · 82 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130421837179806111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130421691452968961/vid/avc1/1440x1796/lU2tgFbG8-x0Hu-z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -826,7 +826,7 @@
 <b><a href="https://x.com/EnvolDev/status/2131848564389109886">同一部虎鲸短片的四档对比</a></b><br>
 <sub>同一条虎鲸提示词跑四档；作者说 Max 花 9.32 美元、1 小时 8 分，Medium 花 2.77 美元、42 分钟，Max 略好。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：同一虎鲸提示词跑四档；Max：9.32 美元，1 小时 8 分；Medium：2.77 美元，42 分钟</sub><br>
-<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 2.6 万播放 · 83 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 4.4 万播放 · 112 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/EnvolDev/status/2131848564389109886">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131842222056501248/vid/avc1/2160x1920/wQ2LHFmzEaBErPGZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -844,7 +844,7 @@
 <b><a href="https://x.com/0xmurasame/status/2131919148603130051">Grok、Astra 与 Gemini 同题对比</a></b><br>
 <sub>一段 14 秒的同题对比，包括 Grok 4.7、GPT-6.3 Astra 和 Gemini 4 Neon，Claude Fable 5.2 也在列。</sub><br>
 <sub><b>怎么做的</b>: 对比 Grok 4.7、Claude Fable 5.2、Gemini 4 Neon · 作者自述：各模型用同一提示词</sub><br>
-<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 3 万播放 · 63 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 4.9 万播放 · 81 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/0xmurasame/status/2131919148603130051">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131898665807556608/vid/avc1/1080x1080/SKuWZ0JTEYK7a0xb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -854,7 +854,7 @@
 <b><a href="https://x.com/EnvolDev/status/2131503961979212154">Astra 对比 Fable 5.2：成本七分之一</a></b><br>
 <sub>25 秒对比视频，同场有 Claude Fable 和 GPT-6.2；作者说 Astra 追平 Fable 5.2，成本仅七分之一：10.95 美元、约 1 小时。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable、GPT-6.2 · 作者自述：花费 $10.95，用了 1 小时 1 分 39 秒</sub><br>
-<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 3.3 万播放 · 127 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 3.4 万播放 · 128 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/EnvolDev/status/2131503961979212154">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503855028600832/vid/avc1/2880x2880/BXl-o53b2j-ohxpI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -862,7 +862,7 @@
 <b><a href="https://x.com/softpoo/status/2131907495841112341">五个模型用真实笔触作画对比</a></b><br>
 <sub>Astra、Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 在作者自制应用里用可编辑笔触作画；迭代后 Astra 色差 3.20。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、Gemini 4 Neon、DeepSeek、Qwen4 · 作者自述：可编辑笔触，非贴图；迭代修正后色差 3.20；作画应用由作者 vibe coding</sub><br>
-<sub><a href="https://x.com/softpoo">@softpoo</a> · 2.5 万播放 · 64 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/softpoo">@softpoo</a> · 4 万播放 · 131 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/softpoo/status/2131907495841112341">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131905467802914816/vid/avc1/1920x1080/_cUuzsuTul4ldlGg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -870,7 +870,7 @@
 <b><a href="https://x.com/iskunzhenbai/status/2131598830126927983">2D 动画对比：Astra 与 Gemini Neon</a></b><br>
 <sub>无参考、一条提示纯代码做出的 2D 动画，与 Gemini Neon 的版本对比；作者认为 Astra 的特效和质感更接近原作。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话生成；无参考，纯代码直出</sub><br>
-<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 1.4 万播放 · 59 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/iskunzhenbai">@iskunzhenbai</a> · 1.5 万播放 · 59 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/iskunzhenbai/status/2131598830126927983">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131598574979047424/vid/avc1/2160x2160/8IFRWxkFSNlYgrbg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -881,7 +881,7 @@
 <sub>一段 20 秒的对比，对手是 Opus 5.6；作者说 Astra 这一次花了 5.48 美元、用时 17 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $5.48，用了 17 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,170 播放 · 59 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 6,200 播放 · 59 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130975859112890827">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130975799159193600/vid/avc1/1080x1408/NLD3j8kto9ultszR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -890,7 +890,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>同一条 15 秒动态图形提示交给 Gemini 4 Carbon、Claude Opus 5.5 和 Astra，均开最高思考；作者觉得比 6.2 进步，但审美提升有限。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Carbon、Claude Opus 5.5 · 作者自述：三个模型思考强度拉满；空文件夹新对话，不加 skill · 提示词: <i>「制作一段动感十足的 15 秒动态图形（Motion Graphics）视频，展示你作为一名动态设计师有多么出色」</i></sub><br>
-<sub><a href="https://x.com/Zh_Crypto517">@Zh_Crypto517</a> · 5,598 播放 · 62 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Zh_Crypto517">@Zh_Crypto517</a> · 5,675 播放 · 62 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Zh_Crypto517/status/2131642574918328474">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131642037485424640/vid/avc1/1920x1080/4jGVC5c_RfysuBk5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -899,7 +899,7 @@
 <sub>两个模型拿到同一张参考图，要求铸造一座青铜骑士；作者列出 Astra 6.44 美元、18 分钟，Opus 8.22 美元、24 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：按作者给的参考制作；用时 18 分钟,花费 $6.44</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 5,572 播放 · 64 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 5,591 播放 · 64 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130791988652114372">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130791885094494209/vid/avc1/1080x1408/HVYpGVE9Mvg0qtbL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -909,7 +909,7 @@
 <b><a href="https://x.com/IndependentEco/status/2131485588503081238">限时任务：Astra 对比 Fable 5.2</a></b><br>
 <sub>一段 80 秒的对比，Astra 与 Claude Fable 5.2 做同一个限时 30 分钟的任务，作者问观众谁赢了。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：限时 30 分钟完成</sub><br>
-<sub><a href="https://x.com/IndependentEco">@IndependentEco</a> · 8,340 播放 · 89 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/IndependentEco">@IndependentEco</a> · 8,378 播放 · 89 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/IndependentEco/status/2131485588503081238">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484728502910976/vid/avc1/1920x1080/jVQnw7V3CbSvSkn4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -917,7 +917,7 @@
 <b><a href="https://x.com/pr0mptcat/status/2131694473990344740">Astra 与 Opus 5.6 的花费和用时对比</a></b><br>
 <sub>一段 27 秒的对比，作者列出 Astra 花 7.82 美元、14 分钟，Opus 5.6 花 49.63 美元、37 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：6.3：7.82 美元，14 分钟；Opus：49.63 美元，37 分钟</sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3,514 播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3,588 播放 · 58 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2131694473990344740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131679345672380416/vid/avc1/1440x1796/DX59OPrw_UFmPA7Y.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -925,7 +925,7 @@
 <b><a href="https://x.com/halukik_0520/status/2131628132365148615">花店落地页：Astra 对比 Fable 5.2</a></b><br>
 <sub>Astra 与 Claude Fable 5.2 拿到同一条提示，各做一个花店落地页，并排展示，视频 24 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两个模型用同一提示词</sub><br>
-<sub><a href="https://x.com/halukik_0520">@halukik_0520</a> · 1.5 万播放 · 71 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/halukik_0520">@halukik_0520</a> · 1.5 万播放 · 72 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/halukik_0520/status/2131628132365148615">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131628071568707584/pu/vid/avc1/720x822/gDmjK3O3lgvgCg2z.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -944,7 +944,7 @@
 <b><a href="https://x.com/N1njaCodex/status/2131469609093984621">圣诞蛋糕：Astra 对比 Opus 5.6</a></b><br>
 <sub>两个模型被要求做同一个圣诞蛋糕；作者列出 Astra 5.33 美元、16 分钟，Opus 5.6 7.22 美元、22 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $5.33，用了 16 分钟</sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.8 万播放 · 63 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1.8 万播放 · 64 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2131469609093984621">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131469573023027200/vid/avc1/1080x1408/3rTw8TTlcXMq2K_f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -964,7 +964,7 @@
 <sub>作者说 MiniMax M4 在七八轮提示优化后仍不理想，浪顶像塑料膜、音效差，认为两者在 3D 渲染上有差距。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 8,193 播放 · 55 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 8,230 播放 · 55 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/YxzRainy/status/2130328926413345196">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130325459170992128/vid/avc1/1700x1080/iKccSxMMBY4mqmve.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -972,7 +972,7 @@
 <b><a href="https://x.com/devdivygoyal/status/2131476264276140538">Astra 对比 Opus 5.6（路由），约 12 分钟</a></b><br>
 <sub>一段较长的 Astra 与 Opus 5.6（路由模式）对比视频，作者请观众猜哪个赢。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
-<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 3.7 万播放 · 158 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/devdivygoyal">@devdivygoyal</a> · 3.8 万播放 · 164 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/devdivygoyal/status/2131476264276140538">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476168146857984/vid/avc1/1280x720/7Wpl1Z7DPr6_bLNw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -992,7 +992,7 @@
 <sub>作者测试 Tripo 能否提升结果，均为 XHigh：不用 Tripo 18 分钟，用 Tripo 24 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo · 作者自述：不用 Tripo：18 分钟（XHigh）；用 Tripo：24 分钟（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5,418 播放 · 60 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 5,431 播放 · 60 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2130054677752385612">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130054112532131840/vid/avc1/1440x1796/sdbQ4PPjKOPhp8vm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1000,7 +1000,7 @@
 <b><a href="https://x.com/pradeepXkapoor/status/2131883041786409423">常用提示词：Astra 对比 Opus 5.5</a></b><br>
 <sub>作者把一条在 Opus 5.5 上效果很好的常用提示稍作修改重跑，说 Astra 明显更好；片长 45 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：沿用最爱的提示词并微调</sub><br>
-<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · 5,244 播放 · 81 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · 8,250 播放 · 100 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/pradeepXkapoor/status/2131883041786409423">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131854151030362112/vid/avc1/1920x1080/j7o6ViibQdZ9_027.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1009,7 +1009,7 @@
 <sub>作者把 Astra 6.2 做的最后一件作品，一座城市，存档下来，留待之后与下一代模型对比。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 5,514 播放 · 59 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 5,557 播放 · 59 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/YxzRainy/status/2131052828454236551">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131050298877894657/vid/avc1/1920x1080/Ow7zvvU3GZeOfcU8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1021,7 +1021,7 @@
 <sub>两者拿到同一条提示：圣诞夜蒸汽火车穿过雪村，最后停在大圣诞树前；作者指出 Seedance 是视频模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Seedance · 提示词: <i>「a steam train through a snowy village on christmas night, ending on the big tree」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 9,886 播放 · 64 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1 万播放 · 65 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2131109805443920130">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131109650460258304/vid/avc1/1080x1216/0YELGTzF9GVZputV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1029,7 +1029,7 @@
 <b><a href="https://x.com/ben_corde/status/2131519199625568544">花 4.40 美元的长视频，对比 Fable</a></b><br>
 <sub>一段近 19 分钟的视频，作者说花了 4.40 美元，比 Claude Fable 便宜 11 倍；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：花费 4.40 美元，只有 Fable 的十一分之一</sub><br>
-<sub><a href="https://x.com/ben_corde">@ben_corde</a> · 1 万播放 · 152 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ben_corde">@ben_corde</a> · 1 万播放 · 153 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ben_corde/status/2131519199625568544">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131519044599623680/vid/avc1/1920x1080/KMTZRJo5kCZ2LInG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1037,7 +1037,7 @@
 <b><a href="https://x.com/ivanfioravanti/status/2131512567596192180">三个模型的动力沙提示词对比</a></b><br>
 <sub>作者用动力沙提示词测试 Opus 5.5、Claude Fable 和 xhigh 的 Astra，说 Astra 胜出。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5、Claude Fable · 作者自述：用 xhigh 档</sub><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 8,942 播放 · 120 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 9,035 播放 · 120 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ivanfioravanti/status/2131512567596192180">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131512143660851201/vid/avc1/3322x2160/Ex61kps0QAohW-y4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1048,7 +1048,7 @@
 <sub>同一条提示：作者列出 Astra 用 24 分钟、5.67 美元，MiniMax M4 用 42 分钟、1.09 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：XHigh 档，用了 24 分钟，花费 $5.67</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3,478 播放 · 57 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 3,488 播放 · 57 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131142618591777056">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131140460231942144/vid/avc1/1280x1440/l0mQdlpJQTXPjFPv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1057,7 +1057,7 @@
 <sub>两个模型都用 Three.js 做自由式滑雪游戏，有五人杯赛和跳台；Astra High 花了 23.73 美元，作者认为更便宜的 MiniMax M4 做得更好。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 MiniMax M4 · 作者自述：花费 $23.73；用 High 档；用 Three.js 做的</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,408 播放 · 54 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,443 播放 · 54 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2129524252688748721">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129524188079599618/vid/avc1/1080x1412/ZCagk8mdSgf60fCz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1065,7 +1065,7 @@
 <b><a href="https://x.com/ivanfioravanti/status/2131813836776771921">体素世界基准：Astra 对比 Gemini 4 Neon</a></b><br>
 <sub>作者常用的体素基准：每个模型从零写自己的 WebGL 引擎，Astra 通过 Codex 以 Ultra 档位运行。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、WebGL · 对比 Gemini 4 Neon · 作者自述：Ultra 档，经 Codex 运行；各自从零写了 WebGL 引擎</sub><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 5,535 播放 · 59 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 6,021 播放 · 59 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ivanfioravanti/status/2131813836776771921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131791409048887296/vid/avc1/1920x810/czxWqRj6KMWcdGag.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1075,7 +1075,7 @@
 <b><a href="https://x.com/Haleeeemahh/status/2131806180083421318">同一提示词：Astra 对比 Opus 5.5</a></b><br>
 <sub>一段 1 分钟的对比，作者说 Astra 用 15 分钟、2.09 美元，Opus 5.5 用 55 分钟、11.22 美元，并问谁做得更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：两个模型同一提示词；6.3：15 分钟，2.09 美元；Opus：55 分钟，11.22 美元</sub><br>
-<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 3,169 播放 · 62 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Haleeeemahh">@Haleeeemahh</a> · 3,355 播放 · 63 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Haleeeemahh/status/2131806180083421318">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131805258682642432/vid/avc1/1920x2364/6cCHjGZPYu5Ampe3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1083,7 +1083,7 @@
 <b><a href="https://x.com/RJasonHA/status/2131578467674440082">一轮测试：Astra 对比 Claude Sonnet</a></b><br>
 <sub>与 Claude Sonnet 对比一轮的 1 分钟视频，作者说 Astra 终于爬上来了；帖子没给出任务内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Sonnet · 作者自述：单轮对比</sub><br>
-<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 2,543 播放 · 49 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 2,559 播放 · 49 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RJasonHA/status/2131578467674440082">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131578197095718912/vid/avc1/1440x1920/C5MDv5inswq_6Jh8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1092,7 +1092,7 @@
 <sub>一段 20 秒的对比，作者说 Astra 这次用了 15 分钟、花了 5.20 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 15 分钟，花费 $5.20</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7,119 播放 · 50 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 7,159 播放 · 50 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2129765339265175809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129611883317690368/vid/avc1/1080x1080/16wxk9AaxFOHiaqY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1102,7 +1102,7 @@
 <b><a href="https://x.com/DeepStarts/status/2131726997147766919">由一张猫照片建 3D 猫：对比 Opus 5.6</a></b><br>
 <sub>两个模型拿到同一张真猫照片，要求建成 3D；作者说 Opus 的结果和 Astra 相比像个 Roblox 猫。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：同一输入：一张真猫照片</sub><br>
-<sub><a href="https://x.com/DeepStarts">@DeepStarts</a> · 2,426 播放 · 53 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DeepStarts">@DeepStarts</a> · 2,626 播放 · 53 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DeepStarts/status/2131726997147766919">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131726969691938816/vid/avc1/1080x1276/yN1IvaxlMjlV5mp_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1120,7 +1120,7 @@
 <sub>两个模型拿到同一参考图和任务，从一整块冰里雕出城堡；作者说 Astra 5.22 美元、16 分钟，Opus 8.06 美元、22 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：花费 $5.22，用了 16 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3,925 播放 · 38 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3,936 播放 · 38 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130385069491548496">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130384919318736896/vid/avc1/1080x1416/UqERanB91MFk61kg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1130,7 +1130,7 @@
 <b><a href="https://x.com/pr0mptcat/status/2132058194914505163">High 档位下 Astra 对比 Opus 5.6</a></b><br>
 <sub>一段 25 秒的对比，作者列出 Astra 花 3.12 美元、25 分钟，Opus 5.6 花 6.58 美元、40 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：Astra：3.12 美元，25 分钟；Opus：6.58 美元，40 分钟</sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3,376 播放 · 46 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 6,104 播放 · 60 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2132058194914505163">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132052102255874048/vid/avc1/1440x1796/1hpb2WTxH60j7_O1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1138,7 +1138,7 @@
 <b><a href="https://x.com/N1njaCodex/status/2131705805665690106">海盗船：Astra 对比 Opus 5.5</a></b><br>
 <sub>同一提示词，做出两艘完全不同的海盗船；作者说 Astra 用 14 分钟、5.67 美元，Opus 5.5 用 23 分钟、8.95 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：两者用同一提示词；Astra 14分钟、5.67美元</sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 1,989 播放 · 32 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,073 播放 · 33 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2131705805665690106">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131705174464819200/vid/avc1/1440x1620/y3ZSAKRcnc2r_yPC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1158,7 +1158,7 @@
 <sub>一段 21 秒的并排对比，对手是 Opus 5.6，内容是炸甜甜圈；帖子没有更多关于任务的说明。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 8,901 播放 · 58 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 8,923 播放 · 58 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/0chob/status/2129323669235101932">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129322854239916032/vid/avc1/1080x1350/W_LfOGrmvuI9WwmJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1167,7 +1167,7 @@
 <sub>两个模型以 XHigh 路由模式做同一参考图和任务；作者列出 Astra 14 分钟、5.21 美元，Opus 20 分钟、8.24 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 14 分钟，花费 $5.21（XHigh）</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4,422 播放 · 37 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 4,433 播放 · 37 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2129630992201658439">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129630941425369089/vid/avc1/1080x1504/LhpjlmUBFG_R1iyb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1176,7 +1176,7 @@
 <sub>一段 21 秒的并排对比，对手是 Opus 5.6，内容是一座姜饼屋、8 个姜饼人和一台起重机。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,364 播放 · 55 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,386 播放 · 55 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2129535772889956676">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129534046963154944/vid/avc1/1080x1350/R0DfYQiTMBoHqaTZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1187,7 +1187,7 @@
 <sub>一段 21 秒的对比，对手是 Opus 5.6，展示模型捏出的一张脸；帖子没有更多任务说明。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 1.2 万播放 · 53 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 1.2 万播放 · 54 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2130031460044165227">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130031062210289665/vid/avc1/1080x1350/yfBfFfO7lslcffps.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1195,7 +1195,7 @@
 <b><a href="https://x.com/AlicanKiraz0/status/2131721344521842845">单个 HTML 里的自运转工厂，四个模型对比</a></b><br>
 <sub>Fable 5.2、Astra、GLM 5.4 和 Gemini 4 Neon 各在离线 HTML 里做一座自运转工厂；作者说 Astra 用 max 得 92/100。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、Gemini 4 Neon、GLM 5.4 · 作者自述：规划、开发，再迭代两轮；Astra 用 max 档；92 分，$13.83，25 分钟</sub><br>
-<sub><a href="https://x.com/AlicanKiraz0">@AlicanKiraz0</a> · 5,864 播放 · 57 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AlicanKiraz0">@AlicanKiraz0</a> · 6,157 播放 · 58 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AlicanKiraz0/status/2131721344521842845">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131719706251833344/vid/avc1/3862x2146/3RnCNwAjWV8PCZ43.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1203,7 +1203,7 @@
 <b><a href="https://x.com/AYi_AInotes/status/2132071512983384521">水墨诗词动画：Astra 对比 MiniMax M4</a></b><br>
 <sub>两个模型拿到同一条提示，各做 30 秒水墨动画，没指定诗，结果都选了柳宗元的《江雪》；上下分屏对比。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：同一提示词，各做 30 秒水墨动画；没有指定画哪首诗</sub><br>
-<sub><a href="https://x.com/AYi_AInotes">@AYi_AInotes</a> · 9,131 播放 · 44 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AYi_AInotes">@AYi_AInotes</a> · 2.4 万播放 · 98 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AYi_AInotes/status/2132071512983384521">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132070035665625088/vid/avc1/1920x2160/7golJNylw3KXPXya.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1215,7 +1215,7 @@
 <sub>两个模型拿到同一条 20 秒提示：用一张照片做一个有两个雪人的雪景球；作者认为 Astra 的版本好得多。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 提示词: <i>「a snow globe with two snowmen, from one photo. 20 seconds」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8,965 播放 · 57 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 9,105 播放 · 57 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130984564638310755">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130982909477601280/vid/avc1/1080x1350/f5LksOiDIH7k8ShR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1223,7 +1223,7 @@
 <b><a href="https://x.com/aonami73_/status/2131635692749144292">与 Opus 5.5 做同一段画面：桥上的车和钟</a></b><br>
 <sub>作者让两个模型做同一段画面，Astra 甚至在钟下刻了拉丁文；展示 5 秒桥上车辆和 11 秒钟表镜头。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：让两者做同一视频</sub><br>
-<sub><a href="https://x.com/aonami73_">@aonami73_</a> · 8,190 播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aonami73_">@aonami73_</a> · 8,366 播放 · 58 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aonami73_/status/2131635692749144292">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131635631558406144/vid/avc1/1920x1734/B3nwsCNH9xb7aIE8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1232,7 +1232,7 @@
 <sub>两个模型各做一只织八袖圣诞毛衣的蜘蛛动画；Fable 用 57 分钟、12.73 美元，Astra 用 43 分钟，作者觉得 Fable 的腿动得更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：用了 43 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 5,977 播放 · 59 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 6,013 播放 · 59 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2130623130024423434">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130623090728087552/vid/avc1/1200x1200/f-C5ePTrdYnTMLny.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1243,7 +1243,7 @@
 <sub>一段 21 秒的对比：要求建造巴比伦，作者说 Opus 的结果很差，而 Astra 建出了整座空中花园。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4,835 播放 · 57 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 4,854 播放 · 57 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130243180549300578">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130242995530207232/vid/avc1/1080x1350/clFEEkVLY8eoDhr8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1251,7 +1251,7 @@
 <b><a href="https://x.com/petergyang/status/2131811612319428695">GPT-6.3 Astra 对比 Gemini 4 Neon</a></b><br>
 <sub>一段 20 秒的对比片段，两个模型用同一提示、都开 Extra High；附 YouTube 链接。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon · 作者自述：同一提示词，均为 Extra High</sub><br>
-<sub><a href="https://x.com/petergyang">@petergyang</a> · 1.5 万播放 · 32 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/petergyang">@petergyang</a> · 1.6 万播放 · 33 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/petergyang/status/2131811612319428695">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131811573966786560/vid/avc1/1080x1920/MDpRHWZl7mZnM5pf.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://youtu.be/RU_EUl6aZEg?t=312">YouTube</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1271,7 +1271,7 @@
 <sub>一段 25 秒的对比，问该模型是否值得比 Claude 5.6 多花约 4 美元；作者说 Astra 这次花了 16.31 美元。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：花费 $16.31</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,509 播放 · 29 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 5,516 播放 · 29 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2130425115158655402">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130424488390950912/vid/avc1/1920x2160/ltUDhZm6kbc1BBSF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1280,7 +1280,7 @@
 <sub>一段 21 秒的两模型对比，都通过 Blender 运行；帖子没给出任务内容。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Opus 5.6 · 作者自述：用 Blender 跑的</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8,004 播放 · 51 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 8,124 播放 · 51 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2129908523702030669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129908432203386880/vid/avc1/1080x1350/DQe-3TH7u_ft4dN-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1288,7 +1288,7 @@
 <b><a href="https://x.com/aura_uniiiii/status/2132008562142728257">Max 档位 Astra 对比 Opus 5.5</a></b><br>
 <sub>一段 20 秒的对比；作者说 Max 档位的 Astra 用 35 分钟，Opus 5.5 用 146 分钟，便宜五倍以上，效果仍更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：Astra 用 Max 档；35 分钟对 Opus 146 分钟；便宜五倍以上</sub><br>
-<sub><a href="https://x.com/aura_uniiiii">@aura_uniiiii</a> · 1,751 播放 · 35 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/aura_uniiiii">@aura_uniiiii</a> · 1,939 播放 · 35 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/aura_uniiiii/status/2132008562142728257">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132008004560252928/vid/avc1/1920x2288/M_DLNtPRcz7PgKl3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1298,7 +1298,7 @@
 <b><a href="https://x.com/Tech_girl/status/2131656129193160704">同一 3D 场景提示词跑四个模型</a></b><br>
 <sub>同一条 3D 场景提示词交给包括 Claude Fable 5.2 在内的四个模型；作者说 Astra 这次花了 15 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：四个模型同一 3D 场景提示词；Astra 花费 15 美元</sub><br>
-<sub><a href="https://x.com/Tech_girl">@Tech_girl</a> · 6,403 播放 · 45 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Tech_girl">@Tech_girl</a> · 6,578 播放 · 45 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Tech_girl/status/2131656129193160704">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131516017176412161/vid/avc1/2160x1920/8UMrweDxVDcaU5lW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1307,7 +1307,7 @@
 <sub>作者给两个模型同一个照参考图完成的任务；Astra 用 52 分钟、3.70 美元，Opus 用 71 分钟、11.40 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 52 分钟，花费 $3.70</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 7,940 播放 · 50 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 7,951 播放 · 50 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/Lumesssss/status/2130060387878084683">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130059994808700929/vid/avc1/1920x1080/oy0eJ5V0EoCKq1l_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1315,7 +1315,7 @@
 <b><a href="https://x.com/IryhaCodex/status/2131479522776416305">3D 猴子：Astra 对比 Claude Opus 5.6</a></b><br>
 <sub>两个模型以 XHigh 做同一条 3D 猴子提示；作者列出 Astra 13 分钟、3.44 美元，Opus 26 分钟、12.86 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：XHigh 档，用了 13 分钟，花费 $3.44</sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 4,597 播放 · 33 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 4,669 播放 · 33 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131479522776416305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131479136573026304/vid/avc1/1280x1440/2SYUjN4jhVy6ZD40.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1326,7 +1326,7 @@
 <sub>一段 24 秒、发布前与 GPT-6.2 的对比；作者说 Astra 用 max 档位一次完成，耗时 51 分 3 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 · 作者自述：用 max 档，一次跑完；用了 51 分 03 秒</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0X_Vetra">@0X_Vetra</a> · 5,532 播放 · 48 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/0X_Vetra">@0X_Vetra</a> · 5,557 播放 · 48 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/0X_Vetra/status/2130427524874109124">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130427492309610497/vid/avc1/720x882/bLm__9BJy0dJav7i.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1334,7 +1334,7 @@
 <b><a href="https://x.com/pr0mptcat/status/2131793141242233033">新场景：Astra 对比 Fable 5.2</a></b><br>
 <sub>一个 3D 场景，均为 high 档位；作者列出 Fable 5.2 用 8.33 美元、27 分钟，Astra 用 3.58 美元、12 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：$3.58，12 分钟，high 档</sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2,453 播放 · 34 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 3,074 播放 · 34 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2131793141242233033">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131785851285749760/vid/avc1/1440x1796/KXKTmhpx6WCjzRZr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1343,7 +1343,7 @@
 <sub>两个模型用同一条 Three.js 提示，纯代码、无素材；作者说 Astra 这次用了 37 分钟、7.21 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Opus 5.6 · 作者自述：纯 three.js 代码，无素材；用了 37 分钟，花费 $7.21</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3,878 播放 · 50 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 3,889 播放 · 50 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2129573576575758528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129571210727993344/vid/avc1/1200x1200/PzaYYfve4waAYNWX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1354,7 +1354,7 @@
 <sub>一段 25 秒的视频，对比 GPT-6.3 Astra 和 GPT-6.2 的输出，帖子只是感叹，没说做的是什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 5,529 播放 · 28 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 5,530 播放 · 28 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/MichaelLee009/status/2129438056877048079">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129349512040747008/vid/avc1/1440x1796/a6E3tw5fIazQ3jk8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1362,7 +1362,7 @@
 <b><a href="https://x.com/EnvolDev/status/2131806286199095761">四个模型跑同一个太空列车提示词</a></b><br>
 <sub>同一个太空列车提示词交给四个模型对比，作者说 GPT-6.3 Astra 花了 5.07 美元、59 分 4 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Fable 5.2、GPT-6.2 Astra、Opus 5.5 · 作者自述：$5.07，用时 59 分 4 秒；各模型用同一太空列车提示词</sub><br>
-<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 4,609 播放 · 49 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 4,948 播放 · 53 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/EnvolDev/status/2131806286199095761">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131784281328693248/vid/avc1/2160x1920/qiJVLpeV6KkkUtOQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1370,7 +1370,7 @@
 <b><a href="https://x.com/pr0mptcat/status/2132140273903751641">与 Claude Opus 5.5 的对比测试</a></b><br>
 <sub>一段 30 秒的对比视频，对手是 Claude Opus 5.5，作者说 GPT-6.3 Astra 这次花了 2.52 美元、14 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：2.52 美元，14 分钟</sub><br>
-<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 948 播放 · 29 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · 2,686 播放 · 49 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/pr0mptcat/status/2132140273903751641">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132139252573949952/vid/avc1/1440x1796/-C7578uHIeY2K6Ob.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1380,7 +1380,7 @@
 <b><a href="https://x.com/itsPolloAI/status/2131596151233073430">三个模型用 Pollo MCP 剪同一段素材</a></b><br>
 <sub>GPT-6.3 Astra、Gemini Neon 和 Claude Opus 5.5 各用 Pollo MCP 剪同一段素材，对比效果。</sub><br>
 <sub><b>怎么做的</b>: 用 Pollo MCP · 对比 Gemini Neon、Claude Opus 5.5 · 作者自述：都用 Pollo MCP 剪同一素材</sub><br>
-<sub><a href="https://x.com/itsPolloAI">@itsPolloAI</a> · 3,706 播放 · 33 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/itsPolloAI">@itsPolloAI</a> · 3,896 播放 · 34 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/itsPolloAI/status/2131596151233073430">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131586504527155200/vid/avc1/1920x1080/RibgoJ9G3fy35m9m.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1388,7 +1388,7 @@
 <b><a href="https://x.com/RezAIT00/status/2131481465074729418">与 Claude Sonnet 5.6 的对比</a></b><br>
 <sub>一段 50 秒的视频，对比 GPT-6.3 Astra 和 Claude Sonnet 5.6，作者说跑了 30 分钟，帖子没说做的是什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Sonnet 5.6 · 作者自述：用时 30 分钟</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 4,016 播放 · 56 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 4,045 播放 · 56 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131481465074729418">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131480147605794817/vid/avc1/1080x1350/9yqgcFw3ZPxZDlGp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1397,7 +1397,7 @@
 <sub>一段 21 秒的视频，把 GPT-6.3 Astra 的结果和 Opus 5.6 放在一起，帖子只是感叹，没说做了什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 5,976 播放 · 44 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 6,157 播放 · 44 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130764580137619715">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130764400969539584/vid/avc1/1080x1350/-ilyNDhdmIgZAMQy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1407,7 +1407,7 @@
 <b><a href="https://x.com/AnikaCodes/status/2131587788508447078">与 Sonnet 5.6 的近同提示词对比</a></b><br>
 <sub>给 GPT-6.3 Astra 和 Claude Sonnet 5.6 几乎相同的提示词，对比放在 50 秒视频里，帖子没说任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Sonnet 5.6 · 作者自述：两边提示词几乎相同</sub><br>
-<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 2,947 播放 · 47 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 2,961 播放 · 47 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AnikaCodes/status/2131587788508447078">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131587636045459456/vid/avc1/1920x1080/ovdLH6xRyvpyNDy_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1416,7 +1416,7 @@
 <sub>作者在 Codex 里用 MiniMax M4 加 GPT 生图复刻《天气之子》天台放晴场景，承认不及别人用 Astra 做的版本。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 对比 MiniMax M4</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8,442 播放 · 35 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8,453 播放 · 35 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/heRiverYY/status/2129584147786248199">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129572631662002176/vid/avc1/1920x1080/20RzUGOJ0EizluZX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1424,7 +1424,7 @@
 <b><a href="https://x.com/IryhaCodex/status/2131756508102672589">与 GPT-6.2 Astra 对比的 20 秒作品</a></b><br>
 <sub>一段 20 秒的视频，与 GPT-6.2 Astra 的结果对比；作者说这次运行花了 13 分钟、6.81 美元，帖子没说内容是什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：用时 13 分钟，花 6.81 美元</sub><br>
-<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 859 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/IryhaCodex">@IryhaCodex</a> · 922 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/IryhaCodex/status/2131756508102672589">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131754586973024256/vid/avc1/2560x1440/KnX8iJdkN0Bc5m4r.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1434,7 +1434,7 @@
 <b><a href="https://x.com/23AIart/status/2131945053652459937">用 Codex 修正 Grok 视频的并排对比</a></b><br>
 <sub>一段 9 秒的并排对比：左边是 Grok 原视频，右边是修改版，作者在 Codex 里参照另一位创作者的方法做成。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Seedance · 对比 Grok · 作者自述：左 Grok 原片，右修改版；参考 Eris 的方法修改</sub><br>
-<sub><a href="https://x.com/23AIart">@23AIart</a> · 1,144 播放 · 37 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/23AIart">@23AIart</a> · 1,236 播放 · 42 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/23AIart/status/2131945053652459937">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131944893333549056/vid/avc1/1920x1080/c25tmrNRMOiHLxlr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1451,7 +1451,7 @@
 <b><a href="https://x.com/itsnoahd/status/2131541715940962661">NoahBench 上与三个模型的对比</a></b><br>
 <sub>一段 7 秒的 NoahBench 结果，对比 Opus 5.5、Claude Fable 和 GPT-6.2；帖子没说测试内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5、Claude Fable、GPT-6.2</sub><br>
-<sub><a href="https://x.com/itsnoahd">@itsnoahd</a> · 1.6 万播放 · 113 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/itsnoahd">@itsnoahd</a> · 1.7 万播放 · 116 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/itsnoahd/status/2131541715940962661">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131541531194544128/vid/avc1/1360x2388/acoMI43A9bweJ5nC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1461,7 +1461,7 @@
 <b><a href="https://x.com/yohakujpn/status/2132057175883411889">沙地赛车小游戏：Astra 对比 Sonnet 5.6</a></b><br>
 <sub>一段 1 分钟的对比，两个模型各做一款在沙地上赛车的怪游戏；作者说 Astra 用了 14 分钟，Sonnet 5.6 用了 34 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Sonnet 5.6 · 作者自述：Astra 用时 14 分钟</sub><br>
-<sub><a href="https://x.com/yohakujpn">@yohakujpn</a> · 1,132 播放 · 43 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/yohakujpn">@yohakujpn</a> · 1,348 播放 · 47 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/yohakujpn/status/2132057175883411889">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132056781081714688/vid/avc1/1564x1612/_bFAAANSmuyPf8UU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1470,7 +1470,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 3 分 38 秒、用代码做的比特币价格史视频；作者说各模型用同一提示词和最高档，Astra 的 Ultra 最快。</sub><br>
 <sub><b>怎么做的</b>: 对比 Muse、Grok 4.7 Build、Claude Opus 5.5 · 作者自述：全部代码生成再转 MP4；同一提示词，都用最高档；Astra 用 Ultra，最快 · 提示词: <i>「帮我用代码生成一段视频，内容是 BTC 的价格从第一天开始一直到现在的走势，标记上重点环节」</i></sub><br>
-<sub><a href="https://x.com/PhyrexNi">@PhyrexNi</a> · 1.6 万播放 · 23 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/PhyrexNi">@PhyrexNi</a> · 2 万播放 · 27 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/PhyrexNi/status/2132037236413579607">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132035077018357760/vid/avc1/1920x1080/pYRTGyquxRqyYxa2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1478,7 +1478,7 @@
 <b><a href="https://x.com/jony_palino/status/2131494008824246490">四个模型对比，含 Gemini 4 Carbon</a></b><br>
 <sub>一段 17 秒的并排对比：GPT-6.3 Astra Max、GPT-6 Astra、GPT-6.3 Astra 和 Gemini 4 Carbon；帖子没说任务内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6 Astra、Gemini 4 Carbon</sub><br>
-<sub><a href="https://x.com/jony_palino">@jony_palino</a> · 1.5 万播放 · 151 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jony_palino">@jony_palino</a> · 1.5 万播放 · 152 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jony_palino/status/2131494008824246490">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131491917535842305/vid/avc1/2160x2160/u9_DMMhNWfHvXj9L.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1488,7 +1488,7 @@
 <b><a href="https://x.com/Stefan_3D_AI/status/2132110868087480529">Unity 中的三模型对比测试</a></b><br>
 <sub>一段 47 秒的测试：在 Unity 里做 8 个 3D 与游戏开发任务，比较三个模型的画面质量、开发时间和 API 成本。</sub><br>
 <sub><b>怎么做的</b>: 用 Unity · 对比 Claude Fable 5.2、Gemini 4 Neon · 作者自述：3D 与游戏开发共 8 项任务；比较画质、耗时和 API 成本</sub><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 1,902 播放 · 43 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 2,784 播放 · 53 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Stefan_3D_AI/status/2132110868087480529">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132109899438096384/vid/avc1/2560x1440/Snmr-l0JgowT86Ai.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1496,7 +1496,7 @@
 <b><a href="https://x.com/AKirtesh/status/2131759637762654349">同一份汽车广告需求，Astra 对比 Opus 5.5</a></b><br>
 <sub>一段 15 秒的对比：两个模型在 Blender 里拿到同一份汽车广告需求。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Claude Opus 5.5 · 作者自述：两模型在 Blender 拿同一需求</sub><br>
-<sub><a href="https://x.com/AKirtesh">@AKirtesh</a> · 1,068 播放 · 32 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AKirtesh">@AKirtesh</a> · 1,088 播放 · 32 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AKirtesh/status/2131759637762654349">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131759614274469890/vid/avc1/590x676/inIz1TBEIJt52NxV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1504,7 +1504,7 @@
 <b><a href="https://x.com/intheworldofai/status/2131615817028485568">Three.js 前端任务对比 Fable 5.2</a></b><br>
 <sub>一段 16 秒的并排对比，两个模型做同一个前端任务；作者说 Astra 用了 9 分 25 秒、1.64 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable 5.2 · 作者自述：两模型同一提示词；Astra 9分25秒，1.64 美元</sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 2,558 播放 · 48 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 2,717 播放 · 49 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/intheworldofai/status/2131615817028485568">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131613577417052160/vid/avc1/1920x1080/FMXs2bMwg80qi7vf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1515,7 +1515,7 @@
 <sub>一段 18 秒的并排对比，两个模型做同一个鹈鹕提示词；作者认为 Astra 在光影和质感上明显领先。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 3,802 播放 · 33 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 3,826 播放 · 33 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2129581718898454555">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129581617555628033/vid/avc1/1920x2160/uiYQroi0aWJD-Tpp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1523,7 +1523,7 @@
 <b><a href="https://x.com/LDT0545/status/2131484542577856665">GPT-6.3 Astra 对比 GPT-6.2 Astra</a></b><br>
 <sub>一段 15 秒的并排对比，GPT-6.3 Astra 对 GPT-6.2 Astra；帖子没说任务内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 6,360 播放 · 71 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 6,480 播放 · 74 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/LDT0545/status/2131484542577856665">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484194291265536/vid/avc1/1920x1080/ke3k2B7g4X835QBA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1531,7 +1531,7 @@
 <b><a href="https://x.com/JamesMalsawm/status/2131939667079532795">海盗船场景：Astra 对比 Fable 5.2</a></b><br>
 <sub>一段 62 秒的对比，用同一个海盗船提示词；作者说 Astra 用了 35 分钟、12 美元，Fable 用了 114 分钟、10 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两边用同一海盗船提示词；Astra 35分，Fable 114分；Astra $12，Fable $10</sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 2,307 播放 · 33 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 2,706 播放 · 36 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2131939667079532795">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131792292860264448/vid/avc1/1920x1080/YLwMsA-tAMUvc4lS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1541,7 +1541,7 @@
 <b><a href="https://x.com/sergeybunas/status/2131525423385464877">GPT-6.3 Astra 对比 Opus 5.5</a></b><br>
 <sub>一段 8 秒的与 Claude Opus 5.5 的并排对比；帖子没说任务内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.5</sub><br>
-<sub><a href="https://x.com/sergeybunas">@sergeybunas</a> · 5,391 播放 · 79 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sergeybunas">@sergeybunas</a> · 5,428 播放 · 80 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sergeybunas/status/2131525423385464877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524112178900992/vid/avc1/1080x1686/jn3ZrjnKxtYEq-wD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1549,7 +1549,7 @@
 <b><a href="https://x.com/karminski3/status/2131644693137990066">Astra 对比 Fable 5.2 与 Opus 5.5</a></b><br>
 <sub>一段 65 秒的 3D 对比测试，对手是 Claude Fable 5.2 和 Opus 5.5；作者说 Astra 用了 11 分钟、5.90 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、Claude Opus 5.5 · 作者自述：Astra 用时 11 分钟；Astra 花费 5.9 美元</sub><br>
-<sub><a href="https://x.com/karminski3">@karminski3</a> · 7,102 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/karminski3">@karminski3</a> · 7,467 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/karminski3/status/2131644693137990066">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131643033057902592/vid/avc1/2160x3840/dQiIpxr5r2AukhjN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1558,7 +1558,7 @@
 <sub>一段 20 秒的对比，同一提示词逐个搭建 5 个场景；作者说 Opus 5.6 用了 17 分 27 秒，Astra 用了 26 分 10 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6 · 作者自述：用了 26 分 10 秒</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9,153 播放 · 20 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/NoirConseil">@NoirConseil</a> · 9,162 播放 · 20 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/NoirConseil/status/2130765307757330760">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130765185585422336/vid/avc1/1080x1920/ocH8oBLZ27DE8-TU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1569,7 +1569,7 @@
 <sub>一段 21 秒的对比，同一个巫女初音，Astra 雕刻、上色并做出动画，最后鞠躬眨眼；作者说 Opus 5.6 输了。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6,140 播放 · 34 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 6,161 播放 · 34 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2129901818486407602">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129900530793140225/vid/avc1/1080x1350/u1a-d61Xir6RG2Ql.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1577,7 +1577,7 @@
 <b><a href="https://x.com/melvynx/status/2131612032504041724">动态设计视频对比 Opus 5.5</a></b><br>
 <sub>一段 22 秒的动态设计视频；作者说在同样时间和价格下，Astra 比 Opus 5.5 更好更便宜，画面明显更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5</sub><br>
-<sub><a href="https://x.com/melvynx">@melvynx</a> · 3,029 播放 · 39 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/melvynx">@melvynx</a> · 3,218 播放 · 41 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/melvynx/status/2131612032504041724">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131612011926884353/vid/avc1/1920x1080/FN9z_n1yOrNEo_Tt.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1586,7 +1586,7 @@
 <sub>一段 42 秒的对比：两个模型各拿到一张 Krampus 手办照片，在 Blender 里建模并做成动画。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Opus 5.6 · 作者自述：在 Blender 里雕刻</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 5,989 播放 · 33 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/AIMind_Ai">@AIMind_Ai</a> · 6,224 播放 · 35 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/AIMind_Ai/status/2131006910203662646">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131006429137928192/vid/avc1/1080x1282/eZnW-zs5oYkr5jcN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1606,7 +1606,7 @@
 <sub>一段 40 秒的 3D 测试，来自灰度测试；作者说折射、水面和光线比 GPT-6.2 Astra 好很多。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 2,105 播放 · 32 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/Dav338876">@Dav338876</a> · 2,112 播放 · 32 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/Dav338876/status/2129576239551967612">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129534371833188352/vid/avc1/2560x1440/gMX8e9WRNep_ew-U.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1615,7 +1615,7 @@
 <sub>一段 21 秒的对比，两个模型各做同一个石中剑场景；作者说 Astra 更胜一筹。</sub><br>
 <sub><b>怎么做的</b>: 对比 Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 3,970 播放 · 34 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 3,996 播放 · 34 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2130374207041093877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130373591417966592/vid/avc1/1080x1350/Ku367pMqPoPwPGJv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1625,7 +1625,7 @@
 <b><a href="https://x.com/sakatayasha/status/2131690697233436925">同一提示词：Opus 5.5 对比 Astra</a></b><br>
 <sub>一段 47 秒的对比；作者说 Opus 5.5 花了 5.4 美元、1 小时 34 分，Astra 花了 6.5 美元、1 小时 20 分，整体表现不错。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：两边同一提示词；Astra 花 6.5 美元、1 小时 20 分</sub><br>
-<sub><a href="https://x.com/sakatayasha">@sakatayasha</a> · 2,883 播放 · 29 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sakatayasha">@sakatayasha</a> · 3,043 播放 · 29 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sakatayasha/status/2131690697233436925">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131690067848826880/vid/avc1/1440x1440/bOedrZrq6IvBuOVl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1634,7 +1634,7 @@
 <sub>一段 24 秒的并排对比，沙子模拟来自四个模型（两个 Astra 版本、Gemini Neon 和 MiniMax M4），作者让大家猜哪个是哪个。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra、Gemini 4 Neon、MiniMax M4</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/VeknQAQ">@VeknQAQ</a> · 4,277 播放 · 24 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/VeknQAQ">@VeknQAQ</a> · 4,282 播放 · 24 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/VeknQAQ/status/2129841946474770843">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129841866690711552/vid/avc1/1920x1200/DbzqA113Fe5oeK87.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1643,7 +1643,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 20 秒的对比，同一个 Three.js WebGPU 提示词：雨中黄昏、带齿轮的吊桥；作者说 6.3 在 xhigh 档用了 46 分 50 秒、13.73 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、WebGPU · 对比 GPT-6.2 Astra · 作者自述：同一提示词，xhigh；6.3：$13.73，46分50秒 · 提示词: <i>「Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed gears and a counterweight lifting the steel span」</i></sub><br>
-<sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · 2,533 播放 · 36 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · 2,646 播放 · 37 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2131618478054662339">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131616754703212544/vid/avc1/2160x2430/HlKf9rZH3qv0Fsrl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1653,7 +1653,7 @@
 <b><a href="https://x.com/vuaxviet69/status/2131935753634799709">六场景 Blender 故事：Opus 对比 Astra</a></b><br>
 <sub>一段 30 秒的对比，用 Blender 和 MCP 做同一个六场景提示词，xhigh 档、不手改；作者说 Opus 用 3 小时 31 分，Astra 用 1 小时 11 分。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、MCP · 对比 Claude Opus 5.5 · 作者自述：Astra 用时 1h11m；Opus 用时 3h31m；同一提示词，xhigh，不手改</sub><br>
-<sub><a href="https://x.com/vuaxviet69">@vuaxviet69</a> · 625 播放 · 30 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/vuaxviet69">@vuaxviet69</a> · 955 播放 · 34 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/vuaxviet69/status/2131935753634799709">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131935507424980992/vid/avc1/1920x1080/kgM5A7Uk3nKgh8Ck.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1662,7 +1662,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 13 秒的并排对比，三个模型（Astra、Fable 5.2、Gemini 4 Carbon）做同一批提示词，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、Gemini 4 Carbon · 作者自述：三个模型同样提示词</sub><br>
-<sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · 1,988 播放 · 42 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · 2,102 播放 · 43 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kickingkeys/status/2131777521784107124">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131775420966285313/vid/avc1/1200x1200/1lpxCO5ZdEXzr7yv.mp4">▶ 看视频 (MP4)</a> · <a href="https://BrushArena.art">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1670,7 +1670,7 @@
 <b><a href="https://x.com/RezAIT00/status/2131961690325430432">夜晚的中国：Astra 对比 Fable 5.2</a></b><br>
 <sub>一段 12 秒的对比，两个模型拿到同一个指令来做夜晚的中国，Fable 用 xhigh 档。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两边同一指令；Fable 用 xhigh 档</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1,337 播放 · 41 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1,546 播放 · 46 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131961690325430432">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131961205442936832/vid/avc1/1920x960/5Xblq7LXyTe7QbQt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1681,7 +1681,7 @@
 <sub>一段 28 秒的与 Gemini 4 的对比；作者说用 max 档一次生成，帖子还猜测 Sol 即将发布。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 · 作者自述：用 max 档；一次直出</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,550 播放 · 26 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,627 播放 · 26 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2130973288642031721">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130970901500051457/vid/avc1/1280x1568/bzm22seQRzmRMvxF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1689,7 +1689,7 @@
 <b><a href="https://x.com/cfenghub/status/2132001824207176063">MiniMax M4 与 Astra 同提示词对比</a></b><br>
 <sub>一段 40 秒的对比，两个模型做同一组提示词；作者说 Astra 用了 27 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：两模型用同一套提示词；Astra 耗时 27 分钟</sub><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 2,831 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 4,871 播放 · 30 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/cfenghub/status/2132001824207176063">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131984091193188352/vid/avc1/2160x2400/2XtS0qCoi7XZdbaD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1698,7 +1698,7 @@
 <sub>一段 21 秒的对比，两个模型把一块冰雕成驯鹿；作者说 Astra 参照图片做出了真正的雕像。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：根据一张参考图制作</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 6,447 播放 · 31 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 6,508 播放 · 32 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0chob/status/2131139109821317255">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131139071200157696/vid/avc1/1080x1350/dkZQo-j-6p4bDyJW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1708,7 +1708,7 @@
 <b><a href="https://x.com/manxlab/status/2131890984325636137">机械细节：Astra 对比 Fable 5.2</a></b><br>
 <sub>一段 62 秒的对比，两个模型做同一个机械细节提示词，作者问大家更喜欢哪个。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两个模型用同一提示词</sub><br>
-<sub><a href="https://x.com/manxlab">@manxlab</a> · 1,433 播放 · 27 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/manxlab">@manxlab</a> · 1,626 播放 · 36 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/manxlab/status/2131890984325636137">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131890434733469696/vid/avc1/1080x1350/S6dMDEAgR_8HUalb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1716,7 +1716,7 @@
 <b><a href="https://x.com/madvortex_/status/2131638176376881457">在两个创作工具里测试视频剪辑</a></b><br>
 <sub>一段 24 秒的视频剪辑测试，在两个创作工具里用同一个模型、提示词和素材。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：两边同模型同提示词同素材</sub><br>
-<sub><a href="https://x.com/madvortex_">@madvortex_</a> · 2,352 播放 · 38 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/madvortex_">@madvortex_</a> · 2,417 播放 · 39 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/madvortex_/status/2131638176376881457">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131630031139143680/vid/avc1/1920x1080/dVTfkdYyl8nuY2nu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1724,7 +1724,7 @@
 <b><a href="https://x.com/MichaelLee009/status/2131958672716628147">跳水决赛：Astra Ultra 对比 Sonnet 5.6</a></b><br>
 <sub>一段 2 分 44 秒的对比；作者说 Sonnet 5.6 的动作和入水效果比 Ultra 档的 Astra 更流畅，怀疑自己用到了被降级的模型。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Sonnet 5.6 · 作者自述：Astra 用 Ultra 档</sub><br>
-<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 1,697 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/MichaelLee009">@MichaelLee009</a> · 2,863 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/MichaelLee009/status/2131958672716628147">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131958234856493057/vid/avc1/1080x1296/XFTwVME-IIMcinmt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1734,7 +1734,7 @@
 <b><a href="https://x.com/insomnia_vip/status/2132057734325453078">6.3 与 6.2 各做的摩托车游戏预告片</a></b><br>
 <sub>一段 36 秒的对比，同一个摩托车竞速创意的预告片；作者说 6.3 版花了 53.78 美元、3 小时 28 分，有两名车手在山路上比赛。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：花 53.78 美元，3 小时 28 分</sub><br>
-<sub><a href="https://x.com/insomnia_vip">@insomnia_vip</a> · 954 播放 · 29 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/insomnia_vip">@insomnia_vip</a> · 1,331 播放 · 30 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/insomnia_vip/status/2132057734325453078">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132053298223951872/vid/avc1/1440x2560/Q4ASvHIm0TKHqU7G.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1742,7 +1742,7 @@
 <b><a href="https://x.com/sunset_evm/status/2131667155838177715">Astra 与 Gemini 4 Neon 并排对比</a></b><br>
 <sub>一段 30 秒的并排对比，OpenAI 旗舰对谷歌中档的 Gemini 4 Neon；帖子没说任务内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon</sub><br>
-<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · 2,865 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · 2,911 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sunset_evm/status/2131667155838177715">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131667085709258753/vid/avc1/1080x1350/B8w-yMftfWhx5gqu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1750,7 +1750,7 @@
 <b><a href="https://x.com/luckeyfaraday/status/2131509497407426881">1.75 美元从零做成的作品</a></b><br>
 <sub>一段 12 秒的视频，与 GPT-6.2 Astra 和 Claude Fable 5.2 对比；作者说 Astra 用了 10 分钟、1.75 美元，从零做成。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra、Claude Fable 5.2 · 作者自述：从零搭建,10 分钟,$1.75</sub><br>
-<sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · 1,903 播放 · 48 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/luckeyfaraday">@luckeyfaraday</a> · 1,958 播放 · 48 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/luckeyfaraday/status/2131509497407426881">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131509478994456576/vid/avc1/1080x1080/mE-2QLwwq4yWQhBb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1760,7 +1760,7 @@
 <b><a href="https://x.com/BadCatCoder/status/2131762699767808409">体素任务：Astra 对比 MiniMax M4</a></b><br>
 <sub>一段 14 秒的体素主题对比；作者说 MiniMax M4 用了 18 分钟、2.18 美元，Astra 用了 3 分钟、1.63 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 MiniMax M4 · 作者自述：Astra 3 分钟，1.63 美元</sub><br>
-<sub><a href="https://x.com/BadCatCoder">@BadCatCoder</a> · 625 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BadCatCoder">@BadCatCoder</a> · 700 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BadCatCoder/status/2131762699767808409">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131762631581093888/vid/avc1/1280x1440/m9tpKt2ECsCF93XS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1769,7 +1769,7 @@
 <sub>一段 21 秒的视频，Astra 用一张照片让圣诞老人的雪橇漂移、跳崖、飞过小镇；作者说 Opus 5.6 做了一碗汤，没有重来。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：只用一张照片；没有重来</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3,816 播放 · 28 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3,873 播放 · 28 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2131116492116869203">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131116259731263488/vid/avc1/1080x1350/tGzNoKpa8x7YWRsD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1777,7 +1777,7 @@
 <b><a href="https://x.com/marcthecreatorr/status/2131494399662084114">太阳朋克城市：Astra 对比 Fable 5.2</a></b><br>
 <sub>一段 10 秒的对比，同一个太阳朋克城市提示词；作者说 Astra 用了约 13 分钟、1.5 美元，Fable 5.2 用了约 60 分钟、18 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：约 13 分钟,API 花费 $1.5</sub><br>
-<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · 2,001 播放 · 42 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · 2,040 播放 · 42 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/marcthecreatorr/status/2131494399662084114">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131494346390188032/vid/avc1/1242x1512/TpXtCCLMgLidXQKQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1788,7 +1788,7 @@
 <sub>一段 20 秒的对比；作者说成品质量差距肉眼可见，Astra 的生成速度约是 Fable 5.2 的 4 到 5 倍。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：速度约 Fable 5.2 的四五倍</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/guochen622">@guochen622</a> · 4,148 播放 · 15 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/guochen622">@guochen622</a> · 4,152 播放 · 15 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/guochen622/status/2129801072869024161">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129258939892322304/vid/avc1/1686x1956/t_m6I8A2UX4sOhjK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1797,7 +1797,7 @@
 <sub>一段 28 秒的悬浮群山分屏对比；作者说 max 档 Astra 为 360 万面、548 KB，XHigh 档 Neon 为 46.7 万面、652 KB，Astra 整体更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon · 作者自述：使用 max 档；单个文件交付；548KB,360万面,280次绘制</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,102 播放 · 26 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,191 播放 · 26 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2131239871096426873">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131239372733472768/vid/avc1/1280x1568/d4KBTPcbNM0oMgAw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1806,7 +1806,7 @@
 <sub>一段 26 秒的光环星环穹顶分屏对比，两边都是 600 多 KB 的纯代码单文件；作者说 max 档 Astra 把 130 万面塞进 166 次 Draw Call。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon · 作者自述：使用 max 档；纯代码单文件,600 多 KB；130 万面,166 次绘制调用</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 7,238 播放 · 19 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 7,265 播放 · 19 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129849909897531668">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129849517180641280/vid/avc1/1280x1568/biTwzNXgwcYxaB95.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1815,7 +1815,7 @@
 <a href="https://x.com/wono_strategy/status/2131782111006990592"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781892256997376/img/SEiKCoKVzEWxtd6s.jpg" width="260" alt="预测人类点击的模型竞赛"></a><br>
 <b><a href="https://x.com/wono_strategy/status/2131782111006990592">预测人类点击的模型竞赛</a></b><br>
 <sub>一段 27 秒的视频，GPT-6.3 与其他前沿模型比赛预测人类会点击什么；帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/wono_strategy">@wono_strategy</a> · 4,598 播放 · 32 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/wono_strategy">@wono_strategy</a> · 5,888 播放 · 38 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/wono_strategy/status/2131782111006990592">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131781892256997376/vid/avc1/1080x1080/IOohfISW4zMutRM4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1823,7 +1823,7 @@
 <b><a href="https://x.com/hsprafrique/status/2132029003305504974">Three.js 做咖啡：Astra 对比 Neon</a></b><br>
 <sub>一段 33 秒的对比，两个模型用同一个提示词在 Three.js 里做制作咖啡的场景，作者问哪个更好。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Gemini 4 Neon · 作者自述：两边同一提示词</sub><br>
-<sub><a href="https://x.com/hsprafrique">@hsprafrique</a> · 699 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/hsprafrique">@hsprafrique</a> · 846 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/hsprafrique/status/2132029003305504974">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131793777425555456/vid/avc1/1080x1350/GZDSJrJHIaR0tFmQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1831,7 +1831,7 @@
 <b><a href="https://x.com/0hearl/status/2131652984551420382">GPT-6.3 Astra 与 Fable 5.2 同题对比</a></b><br>
 <sub>GPT-6.3 Astra 和 Claude Fable 5.2 用同一个提示词的产出对比，约 62 秒，帖子没说提示词内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两个模型同一提示词</sub><br>
-<sub><a href="https://x.com/0hearl">@0hearl</a> · 3,266 播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0hearl">@0hearl</a> · 3,670 播放 · 36 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0hearl/status/2131652984551420382">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131652536985690112/vid/avc1/1080x1350/uVEVM__m4Vp1iusc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1850,7 +1850,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词各画一只骑自行车的鹈鹕动画 SVG。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 对比 Claude Fable 5.2 · 作者自述：两者都用 Max 档 · 提示词: <i>「generate an animated svg of pelican riding a bicycle realistic an detailed as much as you can」</i></sub><br>
-<sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · 1,679 播放 · 33 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · 1,953 播放 · 41 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/abhinavflac/status/2131933857918394753">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131933323958308864/vid/avc1/1080x1216/albhyLh1yFy8DFqA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1858,7 +1858,7 @@
 <b><a href="https://x.com/Maxq5xs/status/2132109578544599046">三个时期的鹈鹕测试对比</a></b><br>
 <sub>作者用同一个鹈鹕测试提示词，分别在灰测期、刚发布时和现在各跑一次，剪在一起看模型有没有变笨。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：同一提示词，灰测、发布、现在各跑</sub><br>
-<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 1,200 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2,608 播放 · 32 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2132109578544599046">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132109294070030336/vid/avc1/960x1920/A3Jf1A68RC7wbiJa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1869,7 +1869,7 @@
 <sub>同题《昆仑悬空天宫》：Astra（max）141.5 万面、89 次 Draw Call；Gemini 4 Neon（XHigh）49.3 万面、554 次。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon · 作者自述：使用 max 档；141.5万面,89次绘制,584KB；古筝和编钟声由代码实时生成</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 5,996 播放 · 23 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 6,112 播放 · 23 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2130237984490336608">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130236973361049601/vid/avc1/1280x1568/fX2U3ik_7kEXvSp_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1878,7 +1878,7 @@
 <sub>同一提示词下，灰测版 GPT-6.3 Astra 与 Gemini 4 Carbon 分别为《流浪地球》领航员号国际空间站建模，并排对比。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Carbon</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 4,299 播放 · 24 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 4,315 播放 · 24 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/leo114119/status/2129872931543228694">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129872838207447040/vid/avc1/1752x1796/UtAXXIURMPDPIeJp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1886,7 +1886,7 @@
 <b><a href="https://x.com/AdamHoltererer/status/2131484925606178992">前端测试：用与不用 Skills 对比</a></b><br>
 <sub>作者的第二次前端测试：同一前端分别在不用和使用 Skills 的情况下生成，并排对比。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：不用与用 Skills 对比</sub><br>
-<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 4,928 播放 · 43 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 4,984 播放 · 43 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AdamHoltererer/status/2131484925606178992">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484909613027328/vid/avc1/1280x720/lZzOtWY6Zvd-9vry.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1896,7 +1896,7 @@
 <b><a href="https://x.com/shmopixbzn/status/2131473695461814564">Opus 5.6 与 GPT-6.3 Astra 同题对比</a></b><br>
 <sub>Claude Opus 5.6 与 GPT-6.3 Astra 用同一提示词、都开 High 推理强度的结果并排对比，帖子没说提示词内容。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：High 档</sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2,375 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 2,438 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2131473695461814564">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131473523142983680/vid/avc1/1600x1080/X17DdhVhy2dViKOA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1904,7 +1904,7 @@
 <b><a href="https://x.com/EnvolDev/status/2131778210991898798">白鲸短片：三个模型同题对比</a></b><br>
 <sub>三个模型用同一白鲸提示词各做一次短片；作者说 6.3 这次花了 7.45 美元、跑了 51 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、GPT-6.2 Astra · 作者自述：同一提示词，一次生成；Astra：$7.45，51分7秒</sub><br>
-<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 5,839 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · 6,719 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/EnvolDev/status/2131778210991898798">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131778126288207872/vid/avc1/1080x1920/ZCVztRQ7zfFSjvug.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1913,7 +1913,7 @@
 <sub>两个模型拿到同一条提示词：用 Three.js 做水晶球、不用图片。作者展示了 GPT-6.3 Astra 未重试的 20 秒成果。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Opus 5.6 · 作者自述：要求用 three.js,不用图片；没有重来</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3,960 播放 · 22 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 3,989 播放 · 22 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2130744517254840757">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130744319212490752/vid/avc1/1080x1348/-0jQhaiaTjzFBuaT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1923,7 +1923,7 @@
 <b><a href="https://x.com/Xiemaimai610/status/2131507499631325544">GPT-6.3 与 6.2 对比：场景互动</a></b><br>
 <sub>两个版本在没有聊天记录的新上下文里跑同一提示词；作者说 6.3 的场景互动明显更好。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 对比 GPT-6.2 Astra · 作者自述：同一提示词,不受历史信息干扰</sub><br>
-<sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · 1,411 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · 1,452 播放 · 21 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Xiemaimai610/status/2131507499631325544">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507300926119937/vid/avc1/1440x1440/mfbOnGz8EZmTgKCg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1931,7 +1931,7 @@
 <b><a href="https://x.com/athensxbt/status/2131704275696787857">城市上空的圣诞雪橇：Astra 对比 Opus 5.6</a></b><br>
 <sub>两个模型拿到同一条 Three.js 提示词：圣诞夜城市上空的雪橇；作者展示 20 秒的结果。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Opus 5.6 · 作者自述：两个模型用同一提示词；Three.js 场景，时长 20 秒</sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 2,636 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 2,756 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/athensxbt/status/2131704275696787857">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704208151748608/vid/avc1/1080x1350/qKzftLwckqzxMvoX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1941,7 +1941,7 @@
 <sub>一段 21 秒的斗兽场场景，由一张照片和一条提示词搭成，没有重试；帖子拿 Claude Opus 5.6 作对照。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：一条提示词，从一张照片出发；没有重试 · 提示词: <i>「build the Colosseum from a single photo, the way Rome did it in 70 AD」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0chob">@0chob</a> · 2,713 播放 · 29 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/0chob">@0chob</a> · 2,745 播放 · 29 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/0chob/status/2130341414584320481">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130281503359741952/vid/avc1/1080x1350/VCUxZ7XbXhVs-bzd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1951,7 +1951,7 @@
 <b><a href="https://x.com/UFO2002616/status/2131655095410675899">GPT-6.2 与 6.3 画银甲骑士对比</a></b><br>
 <sub>同一提示词，两个版本。作者更喜欢 6.2 的风格，但说 6.3 先画素体再画盔甲，更接近人的画法。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：两版用同一提示词；6.3 先画素体再画盔甲</sub><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 3,515 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 3,545 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/UFO2002616/status/2131655095410675899">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131654736843878400/vid/avc1/1920x1080/92DpbYb_mf_g-9hQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1960,7 +1960,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 45 秒的演示，来自更难的 2D 物理沙盒基准。发帖人说多数代理的方案有 bug，Gemini 4 Neon 完成最快，GPT-6.3 Astra 的效果最好。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：2D 物理沙盒基准测试题</sub><br>
-<sub><a href="https://x.com/zzz_community">@zzz_community</a> · 1,542 播放 · 28 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/zzz_community">@zzz_community</a> · 2,712 播放 · 33 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/zzz_community/status/2132004772001845320">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132004195020804096/vid/avc1/2424x1604/cB9X_ffZc75Vc2By.mp4">▶ 看视频 (MP4)</a> · <a href="https://benchmarks.zzz.link/physics-sandbox-2d/2026-12-13">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1968,7 +1968,7 @@
 <b><a href="https://x.com/BadCatCoder/status/2131486190092067236">果冻橙片：6.3 与 6.2 的耗时和成本对比</a></b><br>
 <sub>两个版本做同一个果冻橙片场景。作者说 6.3 用了 13 分钟、4.75 美元，6.2 用了 29 分钟、10.15 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：耗时13分钟，花费4.75美元</sub><br>
-<sub><a href="https://x.com/BadCatCoder">@BadCatCoder</a> · 544 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BadCatCoder">@BadCatCoder</a> · 581 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BadCatCoder/status/2131486190092067236">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486019706900480/vid/avc1/1280x1620/VHGUiMpd00F9kUcZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1979,7 +1979,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>两个模型在 Minecraft 里按同一提示词建一座巨大的闹鬼吸血鬼教堂。作者说 Astra 花 2.85 美元、12 分钟，Neon 花 2.67 美元、13 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Minecraft · 对比 Gemini 4 Neon · 作者自述：在 Minecraft 里搭建；花费 2.85 美元，用时 12 分钟 · 提示词: <i>「Build a huge haunted vampire cathedral」</i></sub><br>
-<sub><a href="https://x.com/jan_volad">@jan_volad</a> · 6,588 播放 · 79 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jan_volad">@jan_volad</a> · 6,968 播放 · 80 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jan_volad/status/2131540127071564158">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131539849555456000/vid/avc1/1920x1080/lDvqP1PDipe85Oj7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1987,7 +1987,7 @@
 <b><a href="https://x.com/hodlevd/status/2131831032920113660">发布当天用同样提示词比较机器人的帖子</a></b><br>
 <sub>一段 52 秒的视频，以 GPT-6.3 Astra 发布消息的口吻发布；作者说每个机器人拿到同样的 7 条提示词和 100 美元，并提到 Grok 作对比。</sub><br>
 <sub><b>怎么做的</b>: 对比 Grok · 作者自述：两边同 7 条提示、各 100 美元</sub><br>
-<sub><a href="https://x.com/hodlevd">@hodlevd</a> · 506 播放 · 24 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/hodlevd">@hodlevd</a> · 546 播放 · 25 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/hodlevd/status/2131831032920113660">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131830254847066112/vid/avc1/1440x1800/de1UqI9MPYKc0j0n.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1996,7 +1996,7 @@
 <sub>两个模型用同一张参考图和同一套 3D 流程。作者说 Astra 做了牛车、木吊车、柱身凹槽、山花雕像和彩绘，Opus 做成了海边房子。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：同一张参考图、同一套 3D 流程</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2,889 播放 · 25 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 2,909 播放 · 25 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2130285942464520669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130282516850298880/vid/avc1/1080x1350/LpgyTA4rtGXZTUcJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2006,7 +2006,7 @@
 <b><a href="https://x.com/diamai_/status/2132036317722652844">1,473 行代码画一匹马</a></b><br>
 <sub>用代码画的一匹马。作者说 Astra 写了 1,473 行，一次成功，同一任务也交给了 Claude Fable 5.2。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：Astra 写了 1473 行代码；两个模型同一任务；一次就成</sub><br>
-<sub><a href="https://x.com/diamai_">@diamai_</a> · 735 播放 · 28 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/diamai_">@diamai_</a> · 830 播放 · 31 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/diamai_/status/2132036317722652844">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132034620237508609/vid/avc1/1080x1350/sgXv0MQ0cGCXEMkF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2014,7 +2014,7 @@
 <b><a href="https://x.com/Rames_Jusso/status/2131497714755993700">视频生成对比 Opus 5.5 与 Fable 5.2</a></b><br>
 <sub>一段 30 秒的视频，来自 Astra 与 Opus 5.5、Fable 5.2 的视频生成对比。作者说每条视频基本只用一条提示词。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：每个视频基本一条提示词</sub><br>
-<sub><a href="https://x.com/Rames_Jusso">@Rames_Jusso</a> · 7,739 播放 · 44 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Rames_Jusso">@Rames_Jusso</a> · 7,948 播放 · 44 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Rames_Jusso/status/2131497714755993700">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497129398894592/vid/avc1/1920x1080/7SgZmorHVM8cJcY_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2023,7 +2023,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>三个模型拿到同一段原始视频、同样的提示词和运行时长来剪辑；作者分享了各自的演示。</sub><br>
 <sub><b>怎么做的</b>: 用 Motion · 对比 GPT-6.2、Claude Opus 5.5 · 作者自述：同一素材、提示词和运行环境</sub><br>
-<sub><a href="https://x.com/codecloude">@codecloude</a> · 2,073 播放 · 29 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/codecloude">@codecloude</a> · 2,220 播放 · 33 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/codecloude/status/2131716250891845722">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131716059786776576/vid/avc1/1920x1080/xrGulVKBfsjp0qJU.mp4">▶ 看视频 (MP4)</a> · <a href="https://motion.so">演示</a> · <a href="https://t.me/+Te_FX2jm5EfcxwEp">演示</a></sub>
 </td>
 </tr>
@@ -2033,7 +2033,7 @@
 <b><a href="https://x.com/lemomo_ai/status/2131687809484460042">一次生成的视频：Astra 还是 Neon？</a></b><br>
 <sub>一段 60 秒的视频，作者让大家猜是 Astra 还是 Gemini 4 Neon。作者说一次生成、没有迭代，对比里还列了 Claude Opus 5.5。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5、Gemini 4 Neon · 作者自述：一次生成，没有迭代</sub><br>
-<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 2,521 播放 · 18 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 2,626 播放 · 18 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lemomo_ai/status/2131687809484460042">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131687546707189760/vid/avc1/1920x1080/ezGtOZtp-6A1ZfI5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2041,7 +2041,7 @@
 <b><a href="https://x.com/GeekyDamian/status/2131704775536255023">同一提示词换 GPT-6.3 Astra 再跑</a></b><br>
 <sub>把先前的提示词换成 GPT-6.3 Astra 重跑得到的 10 秒结果，帖子没说提示词和内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：沿用之前的提示词</sub><br>
-<sub><a href="https://x.com/GeekyDamian">@GeekyDamian</a> · 460 播放 · 19 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/GeekyDamian">@GeekyDamian</a> · 473 播放 · 19 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/GeekyDamian/status/2131704775536255023">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704755378413568/vid/avc1/1280x720/1XXgqBlZqQ7kn2ec.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2050,7 +2050,7 @@
 <sub>两个模型以同一张参考图作画；作者说 Astra 这次用了 60 分钟、花了 4.20 美元，成片 30 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：用时 60 分钟，花费 4.20 美元</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 1,550 播放 · 17 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 1,563 播放 · 17 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/infernoxbt/status/2131402298869928068">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131402119924072448/vid/avc1/1920x1080/BP7FgXTnzzqRApjh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2060,7 +2060,7 @@
 <b><a href="https://x.com/Aurora0x3f/status/2131704638898577722">海边道口：6.3 与 6.2（high 档）对比</a></b><br>
 <sub>同一条海边道口提示词，两个版本都用 high 档。作者说 6.2 还是常规二次元插画，6.3 加入了日落丁达尔光、反光和纵深。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：同一提示词，都用 high</sub><br>
-<sub><a href="https://x.com/Aurora0x3f">@Aurora0x3f</a> · 896 播放 · 18 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Aurora0x3f">@Aurora0x3f</a> · 909 播放 · 18 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Aurora0x3f/status/2131704638898577722">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131670782220906496/vid/avc1/1920x2304/qAywHC223FnTIScy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2068,7 +2068,7 @@
 <b><a href="https://x.com/Haruk9an/status/2131711018967478553">浮空岛：Astra 对比 Claude Fable 5.2</a></b><br>
 <sub>两个模型拿到同一条浮空岛提示词；作者说 Astra 这次花费只有一半，成片 25 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两边同一浮岛提示词；Astra 花费只有一半</sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 1,344 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 1,780 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Haruk9an/status/2131711018967478553">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131708900709646336/vid/avc1/1920x1080/4R_QnoY-BI-32YI3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2076,7 +2076,7 @@
 <b><a href="https://x.com/shmopixbzn/status/2132134013490114680">夜间街头赛车：Astra 对比 Opus 5.6</a></b><br>
 <sub>两个模型做同一场夜间街头赛车，镜头和漂移线相同。作者说 Astra 用 21 分钟、8.23 美元，Opus 5.6 用 34 分钟、17.11 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：两边镜头和漂移线一致；Astra：21 分钟，8.23 美元</sub><br>
-<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 313 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/shmopixbzn">@shmopixbzn</a> · 648 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/shmopixbzn/status/2132134013490114680">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132129413001003008/vid/avc1/1080x1452/lZ73K3kmEZtBiwAB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2088,7 +2088,7 @@
 <sub>同一提示词：圣诞老人的雪橇，驯鹿换成骑自行车的鹈鹕。作者说 Fable 5.2 用 43 分钟、17.96 美元，Astra 用 26 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：用时 26 分钟 · 提示词: <i>「Santa's sleigh, but the reindeer are pelicans on bicycles」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2,649 播放 · 23 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2,661 播放 · 23 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2130420357626556637">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130419252679069696/vid/avc1/1600x900/iOmxchxOlY6R0Pf3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2104,7 +2104,7 @@
 <b><a href="https://x.com/gamemangaanime/status/2131539601630347516">低多边形模型：与 Fable 5.2 对比</a></b><br>
 <sub>一段 19 秒、用 Astra 做的低多边形模型，作者说比 Claude Fable 5.2 的作品高一个档次。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2</sub><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 3.1 万播放 · 694 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 3.1 万播放 · 699 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gamemangaanime/status/2131539601630347516">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538875311169536/vid/avc1/1080x1350/1q6dVLohSctI8Gnf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2114,7 +2114,7 @@
 <b><a href="https://x.com/Mr_Salio/status/2132116393432588775">猫咪照片转 3D：Astra 对比 Opus 5.5</a></b><br>
 <sub>同一张猫咪照片和提示词交给各个模型做 3D；作者说 Astra 胜过 Opus 5.5 和 Fable 5.2。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5、Claude Fable 5.2 · 作者自述：同一猫照片和提示词</sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 1,562 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 3,373 播放 · 47 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Mr_Salio/status/2132116393432588775">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132116340626333697/vid/avc1/1084x1080/6PnG6bflynMqzM9D.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2122,7 +2122,7 @@
 <b><a href="https://x.com/aapakari/status/2131764762438508813">3D 水面场景：Astra 对比 Gemini 4 Neon</a></b><br>
 <sub>同一条 3D 提示词，不用外部库。作者说 Astra（high）用 6 分 55 秒、1.04 美元，Neon 用 8 分 20 秒、1.10 美元，Astra 的水面反光更亮。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon · 作者自述：一条 3D 提示词，零外部库；high 档：6分55秒，$1.04</sub><br>
-<sub><a href="https://x.com/aapakari">@aapakari</a> · 849 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aapakari">@aapakari</a> · 905 播放 · 26 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aapakari/status/2131764762438508813">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131757865471815680/vid/avc1/1440x810/dWLBXMELpvq72sBY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2130,7 +2130,7 @@
 <b><a href="https://x.com/fawnunwrap/status/2131758475613208923">PS1 风赛车游戏：Astra 对比 Fable 5.2</a></b><br>
 <sub>作者给两个模型同样的提示词和一辆参考车，要求做 PS1 风赛车。按作者的数字，API 价格 Astra 约 7.99 美元，Fable 约 51.25 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两边用同一提示词和参考车；按 API 价约 7.99 美元</sub><br>
-<sub><a href="https://x.com/fawnunwrap">@fawnunwrap</a> · 1,217 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/fawnunwrap">@fawnunwrap</a> · 1,290 播放 · 21 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/fawnunwrap/status/2131758475613208923">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131560486713819136/vid/avc1/1920x1080/376y8_s1jPbvmtST.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2141,7 +2141,7 @@
 <sub>一段 24 秒的纯 Three.js 场景，不用素材，提示词与给 Claude Fable 5.2 的相同。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable 5.2 · 作者自述：纯 Three.js，无素材</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Dain0x">@Dain0x</a> · 1,118 播放 · 23 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/Dain0x">@Dain0x</a> · 1,124 播放 · 23 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/Dain0x/status/2130730848345329984">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130720856204611584/vid/avc1/1920x1080/N1i9VwGk-1nxWA0K.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2149,7 +2149,7 @@
 <b><a href="https://x.com/NicolaManzini/status/2131507989248905659">Three.js 基准场景：High 档前 8 个</a></b><br>
 <sub>一段 24 秒的展示，为 threejseval 基准生成的前 8 个 Three.js 场景，High 档。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：用的 High 档；threejseval 评测场景</sub><br>
-<sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 3,547 播放 · 33 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 3,643 播放 · 33 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/NicolaManzini/status/2131507989248905659">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131507959909769216/pu/vid/avc1/720x720/GzwAXol5ExhCmh8R.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2157,7 +2157,7 @@
 <b><a href="https://x.com/_musecase/status/2131980448288952541">JollyBench 第 13 天：持续模式的 Astra</a></b><br>
 <sub>一段 37 秒的基准测试片段，Astra 在新会话里用持续模式，问额外投入是否真的带来更好的结果。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Persistent 模式，新会话</sub><br>
-<sub><a href="https://x.com/_musecase">@_musecase</a> · 3,166 播放 · 35 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/_musecase">@_musecase</a> · 1.8 万播放 · 332 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/_musecase/status/2131980448288952541">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131980387064643584/vid/avc1/1080x1920/Uu2ifi4iQgqNY_i0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2167,7 +2167,7 @@
 <b><a href="https://x.com/anvisha/status/2131595896202613064">水面与焦外虚化：Vork 对 Blender</a></b><br>
 <sub>一段 30 秒的并排对比，水面带焦外虚化；作者说同一段画面改用 Vork 而不是 Blender 制作。</sub><br>
 <sub><b>怎么做的</b>: 用 Vork、Blender · 作者自述：用 Vork 替代 Blender</sub><br>
-<sub><a href="https://x.com/anvisha">@anvisha</a> · 1,286 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/anvisha">@anvisha</a> · 1,327 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/anvisha/status/2131595896202613064">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131594572081819648/vid/avc1/2520x1080/8Nqg4mTke9oWSd-U.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2176,7 +2176,7 @@
 <sub>一段 48 秒的对比：GPT-6.3 Astra、Claude Opus 5.6 与 Gemini 4 Krypton 做同一提示词，Gemini 4 Neon 被说落后一代。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6、Gemini 4 Krypton</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/guochen622">@guochen622</a> · 1,762 播放 · 10 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/guochen622">@guochen622</a> · 1,766 播放 · 10 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/guochen622/status/2130429212138050031">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130176692933255168/vid/avc1/1920x2160/z-pFIPtjA01i4Umz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2184,7 +2184,7 @@
 <b><a href="https://x.com/AhmedAlaa23/status/2131880766435110952">一年进步：GPT-5.1 对比 6.3 Astra</a></b><br>
 <sub>一段 20 秒的视频，对比 GPT-5.1 和 6.3 Astra 以展示一年的进步，帖子没说是什么任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-5.1</sub><br>
-<sub><a href="https://x.com/AhmedAlaa23">@AhmedAlaa23</a> · 2,174 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AhmedAlaa23">@AhmedAlaa23</a> · 2,534 播放 · 28 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AhmedAlaa23/status/2131880766435110952">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131879987850461184/vid/avc1/1080x1080/lDVtZ1DiX7bTMttt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2194,7 +2194,7 @@
 <b><a href="https://x.com/deepit_patil/status/2131695302885458140">绿幕视频剪辑：Astra 对比 Fable 5.2</a></b><br>
 <sub>同一段绿幕素材交给两个模型剪辑，不生成图像或视频；作者说 Astra 用了约 16 分钟、3.20 美元，Fable 用了 34 分钟、19.11 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：Astra $3.20，15分51秒；Fable $19.11，34分27秒；剪绿幕素材，不用生图生视频</sub><br>
-<sub><a href="https://x.com/deepit_patil">@deepit_patil</a> · 1,354 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/deepit_patil">@deepit_patil</a> · 1,366 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/deepit_patil/status/2131695302885458140">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131694968112877568/vid/avc1/1080x1920/WuDxL8vYAdAp24bY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2202,7 +2202,7 @@
 <b><a href="https://x.com/askKlaus/status/2131791221215396000">欧洲运河小镇：Astra 对比 Opus 5.5</a></b><br>
 <sub>两个模型用同一段提示词各自一次做出欧洲运河小镇；作者说 Astra 用了 39 分钟、6.52 美元，Opus 用了 1 小时 32 分、23.50 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：Astra 39 分钟，6.52 美元；Opus 1h32m，23.5 美元；同一提示词，都是一次生成</sub><br>
-<sub><a href="https://x.com/askKlaus">@askKlaus</a> · 1,345 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/askKlaus">@askKlaus</a> · 1,385 播放 · 22 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/askKlaus/status/2131791221215396000">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131790690380079104/vid/avc1/2160x2880/3aai5CUwTfvgrQ0E.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2211,7 +2211,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>两个模型只拿到一句指令：根据给定图片做一个能在 Three.js 里运行的 3D 模型，作者认为 Astra 明显更强。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Gemini 4 Neon · 作者自述：只给了一句指令 · 提示词: <i>「与えられた画像を元にthree.jsで動作する３Dモデルを作って」</i></sub><br>
-<sub><a href="https://x.com/_maogeng">@_maogeng</a> · 1,608 播放 · 23 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_maogeng">@_maogeng</a> · 1,653 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/_maogeng/status/2131737478881284349">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131735757245308928/vid/avc1/480x856/PptaGfsuj5UUVALa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2221,7 +2221,7 @@
 <b><a href="https://x.com/Haruk9an/status/2131887577078620317">Astra 与 Opus 5.6 的对比</a></b><br>
 <sub>与 Claude Opus 5.6 的对比；作者说 Astra 这次花了 8 美元、27 分钟，帖子没说做的是什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：Astra：8 美元，27 分钟</sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 1,403 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2,208 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Haruk9an/status/2131887577078620317">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883708885929984/vid/avc1/1368x1900/Z9S75exOz1n3KxhC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2229,7 +2229,7 @@
 <b><a href="https://x.com/LucyShen014/status/2132049854348366017">与 GPT-6 Astra 的并排测试</a></b><br>
 <sub>一段与 GPT-6 Astra 对比的 20 秒视频，作者说 6.3 两处都发现了，但没说测的是什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6 Astra</sub><br>
-<sub><a href="https://x.com/LucyShen014">@LucyShen014</a> · 1,174 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/LucyShen014">@LucyShen014</a> · 2,361 播放 · 31 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/LucyShen014/status/2132049854348366017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132049666732855296/vid/avc1/1280x720/PRA3qwH-VBW--s_5.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2237,7 +2237,7 @@
 <b><a href="https://x.com/fawnunwrap/status/2131781126452826284">氛围 breakcore 作曲：Astra 对比 Fable</a></b><br>
 <sub>让两个模型各做 9 秒安静的氛围 breakcore，视频里播放两者的成品。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：都要求做 9 秒氛围 breakcore</sub><br>
-<sub><a href="https://x.com/fawnunwrap">@fawnunwrap</a> · 974 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/fawnunwrap">@fawnunwrap</a> · 1,046 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/fawnunwrap/status/2131781126452826284">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131764385433395200/vid/avc1/1920x1080/ugT8I7OoS8DYwtQ-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2247,7 +2247,7 @@
 <b><a href="https://x.com/0xmurasame/status/2131557044360470819">同一提示词：Astra 与三款模型对比</a></b><br>
 <sub>同一段提示词分别交给 Astra、Gemini 4 Neon、Claude Fable 5.2 和 MiniMax M4；作者说 Astra 花了 4 美元、6 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon、Claude Fable 5.2、MiniMax M4 · 作者自述：花费 4 美元，用时 6 分钟；各模型同一提示词</sub><br>
-<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 8,743 播放 · 38 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xmurasame">@0xmurasame</a> · 9,208 播放 · 38 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xmurasame/status/2131557044360470819">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131533793500463104/vid/avc1/1080x1080/d03dY9o-t-S2iOuI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2255,7 +2255,7 @@
 <b><a href="https://x.com/SidharthVijay_/status/2131586399979917536">GPT-6.3 与 6.2 Astra 速度成本对比</a></b><br>
 <sub>与 GPT-6.2 Astra 的并排对比；作者说 6.3 用了 16 分钟、6.55 美元，6.2 用了 33 分钟、14.75 美元，没说做的是什么。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra · 作者自述：用时 16 分钟，花 $6.55</sub><br>
-<sub><a href="https://x.com/SidharthVijay_">@SidharthVijay_</a> · 623 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SidharthVijay_">@SidharthVijay_</a> · 645 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SidharthVijay_/status/2131586399979917536">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131586356703035392/vid/avc1/720x810/ITTaa2hlElupmoW0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2265,7 +2265,7 @@
 <sub>四个模型同一提示词：雪橇由骑自行车的鹈鹕来拉；作者列出 Astra 26 分 12 秒，Gemini 4 Neon 19 分 53 秒，Fable 5.2 43 分 34 秒。</sub><br>
 <sub><b>怎么做的</b>: 对比 Qwen4-35B、Gemini 4 Neon、Claude Fable 5.2 · 作者自述：用时 26 分 12 秒 · 提示词: <i>「Santa's sleigh, but the reindeer are pelicans on bicycles」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2,067 播放 · 19 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 2,084 播放 · 19 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2131056499271024738">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131056397953511424/vid/avc1/1200x1200/OyxgEOIuxVJWPDCf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2275,7 +2275,7 @@
 <b><a href="https://x.com/GargEtisha/status/2131815144091234547">两个模型剪同一段视频</a></b><br>
 <sub>作者把同一段视频和相同指令分别交给 Opus 5.5 和 Astra，并展示两份剪辑；作者说没碰过视频编辑软件。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：两边同素材同指令；没开剪辑软件，模型自己剪</sub><br>
-<sub><a href="https://x.com/GargEtisha">@GargEtisha</a> · 1,180 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/GargEtisha">@GargEtisha</a> · 1,234 播放 · 22 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/GargEtisha/status/2131815144091234547">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131814218236317696/vid/avc1/1080x1920/Aw1Ei98dG8wRFlEU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2283,7 +2283,7 @@
 <b><a href="https://x.com/noclipepe/status/2132097936095908077">四个模型同一任务的费用对比</a></b><br>
 <sub>一段 2.4 分钟的费用对比：Gemini 4 Neon 1.02 美元，Astra 1.81 美元，Fable 5.2 17.91 美元，Qwen 4 35B 在本地显卡运行。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2、Gemini 4 Neon、Qwen 4 35B · 作者自述：Astra 这局花费 1.81 美元</sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 683 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 4.9 万播放 · 308 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2132097936095908077">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132097124921704449/vid/avc1/1080x1920/-2kTS3QFjSwOhuzH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2291,7 +2291,7 @@
 <b><a href="https://x.com/prayag_sonar/status/2131616594245898445">单条提示词下的模型对比</a></b><br>
 <sub>一段 24 秒片段，作者说一条简单提示词就能看出差距，帖子没写对比的模型。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条简单提示词</sub><br>
-<sub><a href="https://x.com/prayag_sonar">@prayag_sonar</a> · 881 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/prayag_sonar">@prayag_sonar</a> · 898 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/prayag_sonar/status/2131616594245898445">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131597775842447360/vid/avc1/1080x1920/MIdEdlRzdbKlNiA9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2301,7 +2301,7 @@
 <b><a href="https://x.com/noclipepe/status/2131678356207014341">Astra 搭建、Fable 5.2 照抄的场景</a></b><br>
 <sub>一段 36 秒的对比；作者说 Astra 用了 32 分 54 秒和 6.20 美元，Fable 5.2 拿到的是完整描述的同一场景。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：Astra 32分54秒、$6.20；Fable 拿到完整描述的同一场景</sub><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1,375 播放 · 18 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · 1,420 播放 · 18 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/noclipepe/status/2131678356207014341">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131677044807290880/vid/avc1/1200x1200/ddoWLkQJpB2W7Ss8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2309,7 +2309,7 @@
 <b><a href="https://x.com/NavidRad9/status/2131694087585554476">同一提示词：Astra 7 分钟对 Fable 2 小时</a></b><br>
 <sub>一段 15 秒对比；作者说 Fable 用了 2 小时 10 分钟完成的提示词，Astra 只用 7 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：Astra 7 分钟，Fable 2 小时 10 分</sub><br>
-<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 1,208 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 1,227 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/NavidRad9/status/2131694087585554476">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131694026948546560/vid/avc1/960x720/Ra0CLAg4DxeaNz4N.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2317,7 +2317,7 @@
 <b><a href="https://x.com/lateascent/status/2131801647416279482">Astra 与 Fable 5.2 同题对比</a></b><br>
 <sub>同一提示词各试一次、不做修改的对比；作者说 Astra 用 17 分钟、472 行，Fable 用 36 分钟、668 行。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable 5.2 · 作者自述：Astra 用 17 分钟、472 行；Fable 用 36 分钟、668 行；同一提示词，各试一次不修</sub><br>
-<sub><a href="https://x.com/lateascent">@lateascent</a> · 492 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/lateascent">@lateascent</a> · 540 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/lateascent/status/2131801647416279482">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131801373721104384/vid/avc1/1920x1080/n2NtsKMJgvdaqVZp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2327,7 +2327,7 @@
 <b><a href="https://x.com/Super_Nius/status/2131492681906102304">Astra 与 Fable 5.2 的游戏对比</a></b><br>
 <sub>一段 32 秒游戏演示，作者说 Astra 赢过了 Fable 5.2，帖子没给任务细节。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2</sub><br>
-<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 2,479 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 2,494 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Super_Nius/status/2131492681906102304">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131474979745083392/vid/avc1/1552x1620/v0CDlAhpRovMmNlZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2335,7 +2335,7 @@
 <b><a href="https://x.com/Super_Nius/status/2131515573129621746">树脂小岛测试：Astra 对 Opus 与 Neon</a></b><br>
 <sub>树脂小岛提示词在 Astra、Opus 5.5 和 Gemini 4 Neon 上的并排对比；作者说 Astra 花费约为 Opus 5.5 的一半。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5、Gemini 4 Neon · 作者自述：花费约为 Opus 5.5 的一半</sub><br>
-<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 3,321 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 3,349 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Super_Nius/status/2131515573129621746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131515536794329088/vid/avc1/1280x720/gH602Y6o7qNm67xr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2344,7 +2344,7 @@
 <sub>用与 Opus 5.6 相同的匹诺曹参考图和提示词做的 24 秒对比；作者说 Astra 一直改到与参考图一致。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：与 Opus 5.6 同参考同提示词；做到和参考一致才停</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 1,698 播放 · 14 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/masamunecode">@masamunecode</a> · 1,708 播放 · 14 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/masamunecode/status/2129584631917707459">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129584497607704576/vid/avc1/1080x1350/UUFeRlZQPC58VGSA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2355,7 +2355,7 @@
 <sub>Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2,199 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · 2,531 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Haruk9an/status/2131459691553157585">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131458294153633792/vid/avc1/1920x1080/lGrbX4L2gwr9Gjfj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2363,7 +2363,7 @@
 <b><a href="https://x.com/VibeCreAI/status/2131720776139059664">三个像素风高斯泼溅小景对比</a></b><br>
 <sub>一段 48 秒对比：Astra 与 Fable 5.2 拿到相同提示词、各一次机会做三个像素风高斯泼溅小景，都用了 ink-studio。</sub><br>
 <sub><b>怎么做的</b>: 用 ink-studio · 对比 Claude Fable 5.2 · 作者自述：同一提示词，各一次；两边都用 ink-studio</sub><br>
-<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 861 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 935 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/VibeCreAI/status/2131720776139059664">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131720611491643392/pu/vid/avc1/1280x720/7Fbh9SP6Q7rYYApo.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2371,7 +2371,7 @@
 <b><a href="https://x.com/coco_not_01/status/2131609060688462221">Sonnet-next 与 Astra Max 复刻推文</a></b><br>
 <sub>一段 51 秒的并排对比：左边是 Sonnet-next，右边是 Max 设置的 Astra，各自复刻同一条推文。</sub><br>
 <sub><b>怎么做的</b>: 对比 Sonnet-next · 作者自述：Astra 用 Max 档</sub><br>
-<sub><a href="https://x.com/coco_not_01">@coco_not_01</a> · 6,476 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/coco_not_01">@coco_not_01</a> · 8,812 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/coco_not_01/status/2131609060688462221">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131608941272383488/vid/avc1/1920x1080/eGDxWa9E0mxDI2fr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2382,7 +2382,7 @@
 <sub>一段 10 秒片段，拿 Astra 与 Claude Sonnet 5.6 对照；帖子只说大家都说 Astra 第一。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Sonnet 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/benlinbaofu">@benlinbaofu</a> · 1,031 播放 · 9 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/benlinbaofu">@benlinbaofu</a> · 1,033 播放 · 8 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/benlinbaofu/status/2130623743794000321">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130608397062193153/vid/avc1/1088x688/DIfhGKLVM6C2k-CH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2390,7 +2390,7 @@
 <b><a href="https://x.com/Stargridcompass/status/2131509339362042355">鹈鹕骑车：Astra 6.3 对比 6.2</a></b><br>
 <sub>一段 45 秒的鹈鹕骑车短片，与 GPT-6.2 Astra 和 Claude Sonnet 5.6 对照；作者说羽毛细节和街道渲染都有提升。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra、Claude Sonnet 5.6</sub><br>
-<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 2,687 播放 · 19 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 2,721 播放 · 19 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Stargridcompass/status/2131509339362042355">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497605599244288/vid/avc1/1920x1080/_6C3Rv9uT3mTNHHR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2398,7 +2398,7 @@
 <b><a href="https://x.com/melvynx/status/2131580319577034826">比 Opus 5.5 更快更省的 3D 场景</a></b><br>
 <sub>一段 20 秒 3D 场景；作者说比 Opus 5.5 快 4 倍、便宜 6 倍，效果也更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：比 Opus 快4倍、省6倍</sub><br>
-<sub><a href="https://x.com/melvynx">@melvynx</a> · 1,813 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/melvynx">@melvynx</a> · 1,869 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/melvynx/status/2131580319577034826">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131580298559369217/vid/avc1/1920x1080/9DjhD0ZWq5qy1-Pf.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2408,7 +2408,7 @@
 <b><a href="https://x.com/aipulseda1ly/status/2131482124171559172">纽约场景测试：对比 Opus 5.5 与 Astra 6.2</a></b><br>
 <sub>一段 19 秒的纽约场景测试，作者说 Astra 6.3 缩小了与 Claude Opus 5.5 的距离，同时对照了 GPT-6.2 Astra。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5、GPT-6.2 Astra</sub><br>
-<sub><a href="https://x.com/aipulseda1ly">@aipulseda1ly</a> · 2,113 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aipulseda1ly">@aipulseda1ly</a> · 2,160 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aipulseda1ly/status/2131482124171559172">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131481863231266816/vid/avc1/1280x1264/2nEJ-m5CmwaBZopX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2416,7 +2416,7 @@
 <b><a href="https://x.com/Densitylucky/status/2132020808440832345">Astra 6.3 对 Gemini 4 的擂台一战</a></b><br>
 <sub>一段 50 秒的擂台对比，作者说 Astra 在第 04 号擂台守住了位置，对手是 Gemini 4 Carbon 和 Neon。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 对比 Gemini 4 Carbon、Gemini 4 Neon</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 461 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 538 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2132020808440832345">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131933820328738817/vid/avc1/1920x1080/MrEAUt1c-AYl-XH6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2424,7 +2424,7 @@
 <b><a href="https://x.com/meishengsimon/status/2131705625960906950">雨夜便利店测试：Astra 对比 Opus 5.5</a></b><br>
 <sub>用 Jackson77li 提供的提示词做的 12 秒并排对比；作者觉得物理效果接近，但会选 Astra，理由是三渲二风格。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：提示词来自 @Jackson77li</sub><br>
-<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 932 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 956 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/meishengsimon/status/2131705625960906950">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131687238220320768/vid/avc1/1920x720/8VCaik51etsqdTX1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2434,7 +2434,7 @@
 <b><a href="https://x.com/Albright_MXM/status/2131682656920232045">动态设计视频：Astra 对比 Opus 5.5</a></b><br>
 <sub>Astra 与 Claude Opus 5.5 用同一提示词做动态设计视频的 22 秒对比，作者说 Astra 明显更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：两者用同一提示词</sub><br>
-<sub><a href="https://x.com/Albright_MXM">@Albright_MXM</a> · 738 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Albright_MXM">@Albright_MXM</a> · 794 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Albright_MXM/status/2131682656920232045">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131682629703311360/vid/avc1/1280x720/TpoIbbicKn1x8Wmc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2442,7 +2442,7 @@
 <b><a href="https://x.com/leo114119/status/2131533740740342231">纪念碑谷风小游戏：6.3 对比 6.2</a></b><br>
 <sub>GPT-6.3 Astra 和 6.2 Astra 各做一个纪念碑谷风小游戏；作者觉得 6.3 的 3D 建模进步很大，但玩法设计仍一般。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,546 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,559 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131533740740342231">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131518425537359872/vid/avc1/1848x834/4jAg8AEUqdF4vWg7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2450,7 +2450,7 @@
 <b><a href="https://x.com/pamelaaaaa1218/status/2132090627357843939">《地下100层》宣传片模型对比</a></b><br>
 <sub>作者用两个模型给自己的微信小游戏《地下100层》各做一支宣传片，基础文件和提示词相同（提示词由 Claude 写），她觉得 Astra 更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：相同基础文件和提示词；提示词由 Claude 写</sub><br>
-<sub><a href="https://x.com/pamelaaaaa1218">@pamelaaaaa1218</a> · 598 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/pamelaaaaa1218">@pamelaaaaa1218</a> · 963 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/pamelaaaaa1218/status/2132090627357843939">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132088675509116929/vid/avc1/1920x1080/PhguvzgmLOu4zIPh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2460,7 +2460,7 @@
 <b><a href="https://x.com/Schneizellll/status/2131749782670712873">GPT-6.3 xHigh 对比 Neon、Opus</a></b><br>
 <sub>约 22 秒视频，xHigh 档 GPT-6.3 对比 Gemini 4 Neon 和 Claude Opus；帖子没说任务，作者认为 GPT 胜出。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Neon、Claude Opus · 作者自述：xHigh 档</sub><br>
-<sub><a href="https://x.com/Schneizellll">@Schneizellll</a> · 998 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Schneizellll">@Schneizellll</a> · 1,044 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Schneizellll/status/2131749782670712873">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131748246418857985/vid/avc1/1080x1920/IaiefdLPLhvi8qZc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2468,7 +2468,7 @@
 <b><a href="https://x.com/Super_Nius/status/2131498388080456082">雨夜便利店：Astra 对比 Opus 5.5</a></b><br>
 <sub>两个模型各做一个雨夜便利店场景；作者说 Astra 用 12 分 26 秒、约 2 美元，Opus 5.5 用 35 分钟、6 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：用时 12 分 26 秒；Token 花费约 2 美元</sub><br>
-<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 4,741 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Super_Nius">@Super_Nius</a> · 4,768 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Super_Nius/status/2131498388080456082">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131498348255518720/vid/avc1/1920x1080/XSLfTSeLsm5uKPeA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2477,7 +2477,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>四个模型用 Three.js 做的埃菲尔铁塔并排对比：GPT-6.3 Astra、Fable 5.2、Gemini 4 Neon 和 GPT-6 Astra，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Fable 5.2、Gemini 4 Neon、GPT-6 Astra</sub><br>
-<sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 4,118 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/NicolaManzini">@NicolaManzini</a> · 4,242 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/NicolaManzini/status/2131492458253123928">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492433191981056/vid/avc1/720x720/ws8nigDaH3uYI_Za.mp4">▶ 看视频 (MP4)</a> · <a href="https://threejseval.com/models?m=gpt-6.3-astra">演示</a> · <a href="https://threejseval.com/vote">演示</a></sub>
 </td>
 </tr>
@@ -2488,7 +2488,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>同一提示词让 6.2 和 6.3 Astra 用 SVG 画 DeepSeek 胖鱼骑自行车动画，左 6.2 右 6.3，作者调侃 6.2 变笨了。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 对比 GPT-6.2 Astra · 提示词: <i>「生成html，内容是svg绘制 deepseek 大肥鱼骑自行车2D动画，不用进行测试」</i></sub><br>
-<sub><a href="https://x.com/Andrei_9527">@Andrei_9527</a> · 898 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Andrei_9527">@Andrei_9527</a> · 904 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Andrei_9527/status/2131599932671025377">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131598741610405888/vid/avc1/960x580/cm_zd0IkRQ1bg0Pp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2497,7 +2497,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>同一提示词“用小熊软糖搭一座果冻城”交给两个模型：Astra 做出了城市，作者说 Fable 5.2 只给了一张粉彩柱状图。</sub><br>
 <sub><b>怎么做的</b>: 对比 Fable 5.2 · 作者自述：两个模型用同一提示词 · 提示词: <i>「build a whole jelly city out of gummy bears」</i></sub><br>
-<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 905 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/0xRhinoX">@0xRhinoX</a> · 1,046 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/0xRhinoX/status/2131869045238497603">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131868086542254081/vid/avc1/1080x1350/-U3jEQ6RQYplXCW-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2506,7 +2506,7 @@
 <sub>作者第三次抢先体验对比 Claude Opus 5.6 与 GPT-6.3 Astra，22 秒视频，帖子没说测试任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 786 播放 · 11 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/Dredd0x">@Dredd0x</a> · 798 播放 · 11 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/Dredd0x/status/2130324953262391608">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130324808491843584/vid/avc1/1080x1350/baKgowPDItU1QfLC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2516,14 +2516,14 @@
 <b><a href="https://x.com/tecstoic/status/2131597187935309997">两个模型各自想象身体与超能力</a></b><br>
 <sub>GPT-6.3 Astra 与 Claude Opus 5.5 各自想象自己的身体、世界和超能力的 20 秒对比；作者说提示词相同、各一次生成。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：同一提示词，各一次</sub><br>
-<sub><a href="https://x.com/tecstoic">@tecstoic</a> · 639 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tecstoic">@tecstoic</a> · 651 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tecstoic/status/2131597187935309997">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131595984992079872/vid/avc1/1080x1350/3ge2_6po44LJC0Uj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/simworld_ai/status/2131915818296578093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131915452184223744/img/EVbtq5cjEChOUs6_.jpg" width="260" alt="Astra 登上 Code4Scene 榜首"></a><br>
 <b><a href="https://x.com/simworld_ai/status/2131915818296578093">Astra 登上 Code4Scene 榜首</a></b><br>
 <sub>一段短片，宣布 GPT-6.3 Astra 在 Code4Scene 基准上排名第一；帖子没说作品如何制作。</sub><br>
-<sub><a href="https://x.com/simworld_ai">@simworld_ai</a> · 586 播放 · 8 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/simworld_ai">@simworld_ai</a> · 674 播放 · 9 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/simworld_ai/status/2131915818296578093">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131915452184223744/vid/avc1/1920x1080/fjS6BsTqV2xOqwsK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2532,7 +2532,7 @@
 <sub>与 Claude Opus 5.6 做同一任务的 20 秒对比；作者提到 Astra 熟知该遗迹的历史，包括火灾和地震。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：两个模型同一任务</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 635 播放 · 12 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/sorennxbt">@sorennxbt</a> · 660 播放 · 12 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/sorennxbt/status/2131320791727825177">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131320653554823168/vid/avc1/1080x1350/qtHuTYGjYf_zy7yq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2541,7 +2541,7 @@
 <a href="https://x.com/UFO2002616/status/2131677425298002130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131674972905144320/img/pbQGKuz91oW6uY6-.jpg" width="260" alt="憨豆先生名场面复刻：Astra 对比 Opus 5.5"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131677425298002130">憨豆先生名场面复刻：Astra 对比 Opus 5.5</a></b><br>
 <sub>复刻憨豆先生名场面的 3D 作品；作者认为 Astra 建模和运镜更好，但 Opus 5.5 结构更清晰、动作更灵动。</sub><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 1,552 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 1,596 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/UFO2002616/status/2131677425298002130">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131674972905144320/vid/avc1/1080x1440/-oLdg2gyApJi_pz9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2550,7 +2550,7 @@
 <sub>GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗时 15 分钟，花费 5.38 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：用时 15 分钟，花费 5.38 美元</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 2,045 播放 · 10 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/maindrovex">@maindrovex</a> · 2,046 播放 · 10 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/maindrovex/status/2129612401385304323">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129612378492776448/vid/avc1/1080x1504/ubBC_wv5GX6PGS9m.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2558,7 +2558,7 @@
 <b><a href="https://x.com/FerdyFennec/status/2131726006792880226">不同推理档位的螃蟹基准测试</a></b><br>
 <sub>螃蟹基准测试：推理档位从 Low 到 Max 的单独制作，以及同档位两个 AI 的合作；作者好奇 GPT 为何总偏向日式风格。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：推理 Low 到 Max 单独制作；同档两个 AI 协作制作</sub><br>
-<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 489 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 540 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FerdyFennec/status/2131726006792880226">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131637257731985408/vid/avc1/1920x1080/7xemGcJdkEqPsjOn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2568,7 +2568,7 @@
 <b><a href="https://x.com/meishengsimon/status/2131630127637278811">鹈鹕测试：Astra 对比 Opus 5.5</a></b><br>
 <sub>两个模型的鹈鹕测试。作者看到 Astra 换了新的艺术风格，物理和云层差不多，但偏向 Astra；Opus 5.5 在 Antigravity 中运行。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：Opus在Antigravity里跑</sub><br>
-<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 977 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 996 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/meishengsimon/status/2131630127637278811">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131612779668979712/vid/avc1/1920x720/sfN3v6MftEFZv8Qd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2576,7 +2576,7 @@
 <b><a href="https://x.com/ssailaukan/status/2131504641267667391">模型在模拟中插服务器电源线</a></b><br>
 <sub>模型在模拟环境里尝试插上服务器电源线；作者说 Astra 用了 12.5 分钟，对比对象是 GPT-6.2 Astra 和 Claude Fable 5.2。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra、Claude Fable 5.2 · 作者自述：耗时12.5分钟；在模拟环境中完成</sub><br>
-<sub><a href="https://x.com/ssailaukan">@ssailaukan</a> · 1,089 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ssailaukan">@ssailaukan</a> · 1,111 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ssailaukan/status/2131504641267667391">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503736900227072/vid/avc1/1920x1064/qiT-_rc1csQq7HHa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2585,7 +2585,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>同一提示词，生成骑自行车的鹈鹕 SVG，Astra 与 Fable 5.2、Neon 4 和两个 DeepSeek 模型并列对比。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 对比 Fable 5.2、Neon 4、DeepSeek 4.1 flash、DeepSeek V4 pro · 提示词: <i>「Generate an SVG of a pelican riding a bicycle」</i></sub><br>
-<sub><a href="https://x.com/GEneX4everY">@GEneX4everY</a> · 409 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/GEneX4everY">@GEneX4everY</a> · 436 播放 · 10 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/GEneX4everY/status/2132045360923283768">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132028387514531840/vid/avc1/1280x800/YYUkYKSHnDCJytlC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2597,7 +2597,7 @@
 <sub>三个模型拿到同一张照片和一句「sculpt this in 3D」；作者说 Astra 用了 58 分钟，花费 4.60 美元。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6、Neon 4 · 作者自述：用时 58 分钟，花费 4.60 美元；一张照片加简单提示词 · 提示词: <i>「sculpt this in 3D」</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 434 播放 · 10 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 442 播放 · 10 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/athensxbt/status/2130742302758891809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130741865905377280/vid/avc1/1080x1350/fEKnhJ1_L1apdwsi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2605,7 +2605,7 @@
 <b><a href="https://x.com/m1lad_az/status/2131666602038853634">谁更会导演：Astra 对比 Opus 5.5</a></b><br>
 <sub>两个模型拿到相同的任务，并都可使用 Blender 和视频模型；作者说两份脚本都一次跑通，并展示了两个结果。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 对比 Claude Opus 5.5 · 作者自述：同一简报、Blender 和视频模型；两边脚本一次跑通</sub><br>
-<sub><a href="https://x.com/m1lad_az">@m1lad_az</a> · 287 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/m1lad_az">@m1lad_az</a> · 304 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/m1lad_az/status/2131666602038853634">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131666578441666560/vid/avc1/720x1280/KTb75_Dk150H1_UM.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2614,7 +2614,7 @@
 <sub>两个模型按同一任务做了一辆穿越秋日森林的拉力赛车；作者说 Astra 用了 12 分钟，Opus 更久。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：用时 12 分钟</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 1,213 播放 · 14 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/Flinzu">@Flinzu</a> · 1,221 播放 · 14 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/Flinzu/status/2129743630818775150">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129743458055172096/vid/avc1/1440x1796/34735FAiRD5nzqTT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2623,7 +2623,7 @@
 <a href="https://x.com/digmygem_cn/status/2131617541982417079"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610035717300225/img/pKGbUO00kTNq5-Ym.jpg" width="260" alt="Astra 登顶网站制作大乱斗"></a><br>
 <b><a href="https://x.com/digmygem_cn/status/2131617541982417079">Astra 登顶网站制作大乱斗</a></b><br>
 <sub>一段 14 秒短片，称 GPT-6.3 Astra 在模型网站制作大乱斗中排第一；帖子没给更多细节。</sub><br>
-<sub><a href="https://x.com/digmygem_cn">@digmygem_cn</a> · 534 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/digmygem_cn">@digmygem_cn</a> · 547 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/digmygem_cn/status/2131617541982417079">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131610035717300225/vid/avc1/1080x1350/u482eMSyUR6ZKS92.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2631,7 +2631,7 @@
 <b><a href="https://x.com/xujennyc/status/2131568117210104017">同一款水獭肉鸽游戏的三模型对比</a></b><br>
 <sub>同一款水獭 Hades 式肉鸽游戏，Astra、GPT-6.2 Sol 和 Fable 5.2 各一次生成；作者说 Astra 最便宜。</sub><br>
 <sub><b>怎么做的</b>: 用 Devin、Blender、Three.js · 对比 GPT-6.2 Sol、Claude Fable 5.2 · 作者自述：三个模型各一次生成同一游戏；Devin+模板+Blender+3js；三者中最便宜</sub><br>
-<sub><a href="https://x.com/xujennyc">@xujennyc</a> · 3,923 播放 · 47 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xujennyc">@xujennyc</a> · 3,999 播放 · 48 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/xujennyc/status/2131568117210104017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131568085656342528/vid/avc1/1920x1080/PnOVkOf83JTqOPky.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2640,7 +2640,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>两个模型拿到同一条 Three.js 提示词：滑雪者跳出直升机，在雪崩前冲进夜晚的村庄，共 16 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Opus 5.6 · 作者自述：两个模型同一提示词 · 提示词: <i>「a snowboarder drops out of a helicopter and outruns an avalanche into a village at night. three.js, 16 seconds」</i></sub><br>
-<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 340 播放 · 6 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/athensxbt">@athensxbt</a> · 488 播放 · 9 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/athensxbt/status/2132106393951846475">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132106288167333889/vid/avc1/1080x1350/cdGQutQMYhv3CRru.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2651,7 +2651,7 @@
 <sub>同一段外星人下飞船的反转动画，左 Astra、右 Krypton；作者认为 Astra 完成度和细节更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Gemini 4 Krypton · 作者自述：用了别人分享的提示词</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Jessie19_0509">@Jessie19_0509</a> · 688 播放 · 9 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/Jessie19_0509">@Jessie19_0509</a> · 692 播放 · 9 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/Jessie19_0509/status/2130952217616388136">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130948110704934912/vid/avc1/1920x1080/q8ZuU8pdMtor1mR_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2659,7 +2659,7 @@
 <b><a href="https://x.com/eter_inquirer/status/2131924794555990179">看原片复刻《星际穿越》：Astra 对比 Fable 5.2</a></b><br>
 <sub>Astra 和 Fable 5.2 各被要求看原片并复刻《星际穿越》，附 21 秒并列对比。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：同一提示词，参考原片</sub><br>
-<sub><a href="https://x.com/eter_inquirer">@eter_inquirer</a> · 1,000 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/eter_inquirer">@eter_inquirer</a> · 1,131 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/eter_inquirer/status/2131924794555990179">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131924772359749632/vid/avc1/1920x1080/NQfnIm-2623s-9zd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2677,7 +2677,7 @@
 <b><a href="https://x.com/cryptowithORO/status/2131641238269112813">同一提示词：Astra 7 分钟，Fable 2 小时</a></b><br>
 <sub>一段 10 秒对比；作者说同一提示词下 Astra 用 7 分钟，Fable 用 2 小时 10 分钟。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable · 作者自述：Astra 用时 7 分钟；Fable 用时 2h10m；两边同一提示词</sub><br>
-<sub><a href="https://x.com/cryptowithORO">@cryptowithORO</a> · 391 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/cryptowithORO">@cryptowithORO</a> · 400 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cryptowithORO/status/2131641238269112813">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131641198469324800/vid/avc1/1566x1178/bwjR_e3-h5u47GTO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2685,7 +2685,7 @@
 <b><a href="https://x.com/wholemars/status/2132119115330621672">两个模型各做的同一支广告</a></b><br>
 <sub>由 Astra 做的广告；作者说 Astra 和 Fable 5.2 各做了同一支广告，附 53 秒视频。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：两个模型做同一支广告</sub><br>
-<sub><a href="https://x.com/wholemars">@wholemars</a> · 3,200 播放 · 9 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/wholemars">@wholemars</a> · 4,081 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/wholemars/status/2132119115330621672">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132119051229081600/vid/avc1/1920x1080/L8MEKr2ICb0bm0eS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2693,7 +2693,7 @@
 <b><a href="https://x.com/FerdyFennec/status/2132057692382367876">老鼠基准：八种方式做齿轮老鼠</a></b><br>
 <sub>八次制作齿轮老鼠的对比，分 xHigh 与 Max 两档，单独或带 1 到 3 个子智能体；作者觉得三个子智能体效果尤其好。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：两档×0–3子代理共8组</sub><br>
-<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 261 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 291 播放 · 17 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/FerdyFennec/status/2132057692382367876">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131880421885632514/vid/avc1/1920x1080/Uea6lyKGxEL5Ua74.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2703,7 +2703,7 @@
 <b><a href="https://x.com/meishengsimon/status/2131690538395123882">云上城：Astra 对比 Opus 5.5</a></b><br>
 <sub>一座云上城的对比；作者觉得 Astra 的前端表现更好，远看像儿时玩具。提示词在评论区。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5</sub><br>
-<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 749 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/meishengsimon">@meishengsimon</a> · 767 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/meishengsimon/status/2131690538395123882">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131688740355813376/vid/avc1/1920x720/DsK4zVWKvCrjUiBX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2712,7 +2712,7 @@
 <sub>一段 20 秒的海难视频，作者觉得 6.3 Astra 做的远胜自己之前用 6.2 做的版本。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2 Astra</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 1,141 播放 · 7 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 1,142 播放 · 6 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2129476268827804130">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129475982189015040/vid/avc1/1920x1080/-IlwTBpXzL9RO6n_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2721,7 +2721,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>作者只对两个模型说「给我个惊喜」，各自用代码做了一条春节龙；Astra 的龙绕月飞行，Fable 的龙淹没在光里。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：只说了一句：给我个惊喜；全部用代码写成 · 提示词: <i>「给我个惊喜」</i></sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 5,278 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 5,302 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2131532906812334262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131532829729112064/vid/avc1/1080x1350/JeRNXoNIwc-ARLZz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2732,7 +2732,7 @@
 <sub>与 Claude Opus 5.6 用同一提示词做宝箱的对比；作者说 Astra 只花 2 美元，效果反而更好。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：花费 2 美元</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/venmilxbt">@venmilxbt</a> · 2,364 播放 · 8 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/venmilxbt">@venmilxbt</a> · 2,520 播放 · 8 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/venmilxbt/status/2129574470918525401">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129571692884152320/vid/avc1/1080x1216/Vbdo6hFVFzxj7Abg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2740,7 +2740,7 @@
 <b><a href="https://x.com/0xnormal_/status/2131525821223579799">Extra High：Astra 对比 Opus 5.5</a></b><br>
 <sub>两个模型同一提示词的原始输出并列展示，都用 Extra High；作者问大家更喜欢哪个。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：都用 Extra High，同一提示词</sub><br>
-<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1,006 播放 · 24 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1,010 播放 · 24 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xnormal_/status/2131525821223579799">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524728321957888/vid/avc1/1920x1080/AChSRCCVrSjFZwY5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2749,7 +2749,7 @@
 <sub>两个模型做的同一个 Three.js 直升机场景；作者说 Astra 用 60 分钟、4.20 美元，Opus 5.6 用 66 分钟、9.80 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 对比 Claude Opus 5.6 · 作者自述：用时 60 分钟，花费 4.20 美元</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/alphabatcher">@alphabatcher</a> · 1,906 播放 · 9 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/alphabatcher">@alphabatcher</a> · 1,927 播放 · 9 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/alphabatcher/status/2131297944032760256">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131102885236690944/vid/avc1/1920x1080/iOMaSsIuo-ncmnER.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>

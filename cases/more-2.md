@@ -3,51 +3,43 @@
 
 # ✨ More standouts · 2/2
 
-**330 projects**, sorted by engagement.
+**328 projects**, sorted by engagement.
 
-<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
+<sub>Numbers read from X between Dec 14, 08:54 UTC and Dec 14, 09:10 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <sub>Pages: [1](more.md) · **2**</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/offxaii/status/2131523238924816491"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522465348399105/img/0pAmsOG8FF4ehoQN.jpg" width="260" alt="An 18-minute one-shot build"></a><br>
-<b><a href="https://x.com/offxaii/status/2131523238924816491">An 18-minute one-shot build</a></b><br>
-<sub>A 25-second clip that the author says was built in one shot in 18 minutes; the post doesn't say what it shows.</sub><br>
-<sub><b>How it was made</b>: author says: One shot in 18 minutes</sub><br>
-<sub><a href="https://x.com/offxaii">@offxaii</a> · 383 views · 7 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/offxaii/status/2131523238924816491">Post</a> · <a href="https://video.twimg.com/amplify_video/2131522465348399105/vid/avc1/1920x1080/w7xDczGJ3qmX5Yqp.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/kale243222/status/2131559546753515770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559455930396672/img/0RP81IEvhC7cnNEr.jpg" width="260" alt="A pure-code pelican test"></a><br>
 <b><a href="https://x.com/kale243222/status/2131559546753515770">A pure-code pelican test</a></b><br>
 <sub>A 16-second pelican test the author says was made in pure code.</sub><br>
 <sub><b>How it was made</b>: author says: Pure code</sub><br>
-<sub><a href="https://x.com/kale243222">@kale243222</a> · 644 views · 3 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/kale243222">@kale243222</a> · 668 views · 3 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/kale243222/status/2131559546753515770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131559455930396672/vid/avc1/1920x1080/gyyaENH431OeMTgP.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Noda_Tech/status/2131508799643193760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508555555745793/img/0HJYIMVkq7wmYIs5.jpg" width="260" alt="A 10-second test, no description"></a><br>
 <b><a href="https://x.com/Noda_Tech/status/2131508799643193760">A 10-second test, no description</a></b><br>
 <sub>A 10-second clip testing the model on something the post doesn't name.</sub><br>
-<sub><a href="https://x.com/Noda_Tech">@Noda_Tech</a> · 304 views · 4 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Noda_Tech">@Noda_Tech</a> · 430 views · 5 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Noda_Tech/status/2131508799643193760">Post</a> · <a href="https://video.twimg.com/amplify_video/2131508555555745793/vid/avc1/1280x720/nNpnaFC9pb_mJla4.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Tseday/status/2131552195799564395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551140982493184/img/VhPs0PrQjWcLVxBI.jpg" width="260" alt="A 20-second clip, no description"></a><br>
 <b><a href="https://x.com/Tseday/status/2131552195799564395">A 20-second clip, no description</a></b><br>
 <sub>A 20-second video made with GPT-6.3 Astra; the post doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/Tseday">@Tseday</a> · 992 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Tseday">@Tseday</a> · 1K views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Tseday/status/2131552195799564395">Post</a> · <a href="https://video.twimg.com/amplify_video/2131551140982493184/vid/avc1/1920x1080/XPsdhKgRM0oWWYni.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ikura_no_oyaji/status/2131530014520996038"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529993863958529/img/410D5j81maiOP482.jpg" width="260" alt="A Rube Goldberg-style machine"></a><br>
 <b><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">A Rube Goldberg-style machine</a></b><br>
 <sub>A 36-second clip of a Rube Goldberg-style chain machine that the author enjoyed making; the post doesn't say how it was built.</sub><br>
-<sub><a href="https://x.com/ikura_no_oyaji">@ikura_no_oyaji</a> · 491 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ikura_no_oyaji">@ikura_no_oyaji</a> · 492 views · 3 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">Post</a> · <a href="https://video.twimg.com/amplify_video/2131529993863958529/vid/avc1/960x540/s7ta94nmpPWOWniV.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -55,11 +47,9 @@
 <b><a href="https://x.com/Fujin_Metaverse/status/2131557899642310960">A 38-second result that came out in one shot</a></b><br>
 <sub>A 38-second piece that the author says the model produced all at once; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: author says: Everything came out in one shot</sub><br>
-<sub><a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a> · 1.2K views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a> · 1.3K views · 13 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Fujin_Metaverse/status/2131557899642310960">Post</a> · <a href="https://video.twimg.com/amplify_video/2131557855115542528/vid/avc1/1080x1920/upF4SG7EXnM0HN8w.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MottyShanu/status/2131494697273331884"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494654051049472/img/vsiLixLFPPRht7os.jpg" width="260" alt="A 60-second clip someone made on release day"></a><br>
 <b><a href="https://x.com/MottyShanu/status/2131494697273331884">A 60-second clip someone made on release day</a></b><br>
@@ -68,11 +58,13 @@
 <sub><a href="https://x.com/MottyShanu">@MottyShanu</a> · 364 views · 3 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/MottyShanu/status/2131494697273331884">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494654051049472/vid/avc1/1280x538/-iBqfgnu90nkrlyn.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/staley_leo/status/2131522675982082400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522493659914240/img/uQbamPuOjKS9r0mY.jpg" width="260" alt="A 2.5-minute video, no description"></a><br>
 <b><a href="https://x.com/staley_leo/status/2131522675982082400">A 2.5-minute video, no description</a></b><br>
 <sub>A 153-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/staley_leo">@staley_leo</a> · 413 views · 4 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/staley_leo">@staley_leo</a> · 420 views · 4 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/staley_leo/status/2131522675982082400">Post</a> · <a href="https://video.twimg.com/amplify_video/2131522493659914240/vid/avc1/3840x2160/qTrexNjDVr-EAIH0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -81,23 +73,23 @@
 <sub>A 21-second clip of a carousel built by the model; the author says the same reference, prompt and pipeline were used for Opus 5.6.</sub><br>
 <sub><b>How it was made</b>: vs Claude Opus 5.6 · author says: Same reference, prompt and pipeline for both</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 393 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 408 views · 3 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/0xkair0s/status/2131357236517552333">Post</a> · <a href="https://video.twimg.com/amplify_video/2131357204737404929/vid/avc1/1080x1350/8V5e6XcBVU2nmxaP.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chrishardman/status/2131500644678901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500584167780352/img/kbHTj_nMQzTRb3uo.jpg" width="260" alt="A 35-second clip, no description"></a><br>
 <b><a href="https://x.com/chrishardman/status/2131500644678901881">A 35-second clip, no description</a></b><br>
 <sub>A 35-second video the author tried with Astra; the post doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/chrishardman">@chrishardman</a> · 339 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/chrishardman">@chrishardman</a> · 342 views · 3 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/chrishardman/status/2131500644678901881">Post</a> · <a href="https://video.twimg.com/amplify_video/2131500584167780352/vid/avc1/1080x1920/C_vahBb2rpDSwpr5.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512994203066368/img/mfeTImJnI78roH22.jpg" width="260" alt="An 88-second clip, no description"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">An 88-second clip, no description</a></b><br>
 <sub>An 88-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 320 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 322 views · 3 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">Post</a> · <a href="https://video.twimg.com/amplify_video/2131512994203066368/vid/avc1/1978x1080/CbObPN2D5qD-jNk6.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -108,47 +100,47 @@
 <sub><a href="https://x.com/aiislove666">@aiislove666</a> · 1.3K views · 0 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/aiislove666/status/2131488610218315953">Post</a> · <a href="https://video.twimg.com/amplify_video/2131488518681866240/vid/avc1/1600x960/zsCJcCX2Zqla5dMx.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jpn_eagle/status/2131527924138590437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527856434110464/img/lXenhnEOA3t4GfIk.jpg" width="260" alt="An explanation of INMU KING's dance"></a><br>
 <b><a href="https://x.com/jpn_eagle/status/2131527924138590437">An explanation of INMU KING's dance</a></b><br>
 <sub>A 24-second clip in which the model explains the dance of INMU KING; the post gives no more detail.</sub><br>
-<sub><a href="https://x.com/jpn_eagle">@jpn_eagle</a> · 467 views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/jpn_eagle">@jpn_eagle</a> · 472 views · 2 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/jpn_eagle/status/2131527924138590437">Post</a> · <a href="https://video.twimg.com/amplify_video/2131527856434110464/vid/avc1/2346x1320/ttvEkrvNB-IAOqro.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lhahaw/status/2131504509641978163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503757364166656/img/3GGLivqGrLjHKeFm.jpg" width="260" alt="A 20-second piece on Max, 10 minutes"></a><br>
 <b><a href="https://x.com/lhahaw/status/2131504509641978163">A 20-second piece on Max, 10 minutes</a></b><br>
 <sub>A 20-second piece the author says ran on Max without speed-up for 10 min 34 s and used under 20% of the Plus 5-hour quota; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: author says: Max setting, no speed-up, 10 min 34 s; Under 20% of the Plus 5-hour quota</sub><br>
-<sub><a href="https://x.com/lhahaw">@lhahaw</a> · 539 views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/lhahaw">@lhahaw</a> · 546 views · 2 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/lhahaw/status/2131504509641978163">Post</a> · <a href="https://video.twimg.com/amplify_video/2131503757364166656/vid/avc1/2558x1438/TFF1pIh4fIdSoDpn.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504136176992256/img/bQKxkvX0hdu4yYRr.jpg" width="260" alt="A 73-second clip, no description"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">A 73-second clip, no description</a></b><br>
 <sub>A 73-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 373 views · 4 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 374 views · 4 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504136176992256/vid/avc1/1978x1080/oGMxu0xVWS9S0EYs.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hoshimori_dev/status/2130392685190295812"><img src="https://pbs.twimg.com/amplify_video_thumb/2130391315183800320/img/RCGirPiVmFmNxrsK.jpg" width="260" alt="A one-shot clip with a release prediction"></a><br>
 <b><a href="https://x.com/hoshimori_dev/status/2130392685190295812">A one-shot clip with a release prediction</a></b><br>
 <sub>A 10-second one-shot clip; the post is mainly a prediction that Astra launches on Thursday and doesn't describe the clip.</sub><br>
 <sub><b>How it was made</b>: author says: One-shot</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/hoshimori_dev">@hoshimori_dev</a> · 294 views · 2 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/hoshimori_dev">@hoshimori_dev</a> · 296 views · 2 likes · Dec 8</sub><br>
 <sub><a href="https://x.com/hoshimori_dev/status/2130392685190295812">Post</a> · <a href="https://video.twimg.com/amplify_video/2130391315183800320/vid/avc1/1080x1350/NNgY2pp7SLqjhQbD.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JohnKlerAI/status/2131560099370221710"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560058366341120/img/8yi3hfzpJUA1IEDZ.jpg" width="260" alt="A Roblox animation made in 15 minutes"></a><br>
 <b><a href="https://x.com/JohnKlerAI/status/2131560099370221710">A Roblox animation made in 15 minutes</a></b><br>
 <sub>A 4-second animation for Roblox development that the author says took about 15 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Made in about 15 minutes</sub><br>
-<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · 1.2K views · 6 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · 1.3K views · 7 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/JohnKlerAI/status/2131560099370221710">Post</a> · <a href="https://video.twimg.com/amplify_video/2131560058366341120/vid/avc1/1920x1080/_esclNLN4Crk8RvK.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -156,50 +148,50 @@
 <b><a href="https://x.com/OGKAIM/status/2131492772729511946">Extra High running 28 minutes on Plus</a></b><br>
 <sub>A 10-second clip; the author says Extra High reasoning ran 28 minutes on the Plus plan and used about 20% of the 5-hour quota.</sub><br>
 <sub><b>How it was made</b>: author says: Extra High reasoning; Ran 28 minutes on Plus; Used about 20% of the 5-hour quota</sub><br>
-<sub><a href="https://x.com/OGKAIM">@OGKAIM</a> · 305 views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OGKAIM">@OGKAIM</a> · 323 views · 2 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OGKAIM/status/2131492772729511946">Post</a> · <a href="https://video.twimg.com/amplify_video/2131490175687766016/vid/avc1/1920x1080/H1n_iBakClFttao5.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/zhouluobo/status/2131550013394153699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549681452728320/img/c9_gePt2GZFsYjQ0.jpg" width="260" alt="A result from one casual sentence"></a><br>
 <b><a href="https://x.com/zhouluobo/status/2131550013394153699">A result from one casual sentence</a></b><br>
 <sub>A 20-second piece that the author says came from one casual sentence; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: author says: From one casual sentence</sub><br>
-<sub><a href="https://x.com/zhouluobo">@zhouluobo</a> · 1.5K views · 8 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/zhouluobo">@zhouluobo</a> · 1.6K views · 8 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/zhouluobo/status/2131550013394153699">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549681452728320/vid/avc1/2560x1080/ZeSyDvH7CWtvuVTM.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DDGX28/status/2131519452709544121"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517784672661504/img/SyR4n864UKhioGRl.jpg" width="260" alt="A 61-second piece made in 14 minutes"></a><br>
 <b><a href="https://x.com/DDGX28/status/2131519452709544121">A 61-second piece made in 14 minutes</a></b><br>
 <sub>A 61-second piece made at high effort in 14 minutes, the author says; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 14 minutes; High effort thinking</sub><br>
-<sub><a href="https://x.com/DDGX28">@DDGX28</a> · 445 views · 1 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DDGX28">@DDGX28</a> · 506 views · 1 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DDGX28/status/2131519452709544121">Post</a> · <a href="https://video.twimg.com/amplify_video/2131517784672661504/vid/avc1/1920x1080/WDhUc5kFm0uLvURt.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/techikansh/status/2131558259089613284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558085206441984/img/kinOB-zXgS1KIcFj.jpg" width="260" alt="A 48-second clip, no description"></a><br>
 <b><a href="https://x.com/techikansh/status/2131558259089613284">A 48-second clip, no description</a></b><br>
 <sub>A 48-second video made with GPT-6.3 Astra; the author says it has taste but not what it shows.</sub><br>
-<sub><a href="https://x.com/techikansh">@techikansh</a> · 363 views · 5 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/techikansh">@techikansh</a> · 367 views · 5 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/techikansh/status/2131558259089613284">Post</a> · <a href="https://video.twimg.com/amplify_video/2131558085206441984/vid/avc1/874x736/WEfI3cqT0AdgpOGu.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/abhay/status/2131510367121768672"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510076901126144/img/6g84MFwK9xH5FJjz.jpg" width="260" alt="A 90-second piece from two novice prompts"></a><br>
 <b><a href="https://x.com/abhay/status/2131510367121768672">A 90-second piece from two novice prompts</a></b><br>
 <sub>A 90-second piece the author says came from two novice prompts; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: author says: Two novice prompts</sub><br>
-<sub><a href="https://x.com/abhay">@abhay</a> · 546 views · 2 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/abhay">@abhay</a> · 552 views · 2 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/abhay/status/2131510367121768672">Post</a> · <a href="https://video.twimg.com/amplify_video/2131510076901126144/vid/avc1/2160x1080/caPT-REz8yopkyGC.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/geongeorgek/status/2131497029671252006"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496882392506368/img/KKTP3YHBq4a3l6Pe.jpg" width="260" alt="A 20-second clip made in a couple of minutes"></a><br>
 <b><a href="https://x.com/geongeorgek/status/2131497029671252006">A 20-second clip made in a couple of minutes</a></b><br>
 <sub>A 20-second video that the author says took a couple of minutes; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: author says: Done in a couple of minutes</sub><br>
-<sub><a href="https://x.com/geongeorgek">@geongeorgek</a> · 1.8K views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/geongeorgek">@geongeorgek</a> · 1.9K views · 3 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/geongeorgek/status/2131497029671252006">Post</a> · <a href="https://video.twimg.com/amplify_video/2131496882392506368/vid/avc1/1920x1080/c7zIKPFbFtKCe_vU.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -210,39 +202,29 @@
 <sub><a href="https://x.com/wzzzynk">@wzzzynk</a> · 317 views · 1 likes · Dec 5</sub><br>
 <sub><a href="https://x.com/wzzzynk/status/2129269136480203163">Post</a> · <a href="https://video.twimg.com/amplify_video/2129268494009237504/vid/avc1/1280x720/3r6vGFU4oa_IJT1p.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/holytrinity/status/2131564161683595354"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564033211772928/img/R8mxeeScVRTqZixl.jpg" width="260" alt="A braindance of the JFK assassination"></a><br>
 <b><a href="https://x.com/holytrinity/status/2131564161683595354">A braindance of the JFK assassination</a></b><br>
 <sub>A 119-second braindance-style piece on the JFK assassination, with the fatal injury left out; the post says nothing about how it was made.</sub><br>
-<sub><a href="https://x.com/holytrinity">@holytrinity</a> · 1.1K views · 2 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/holytrinity">@holytrinity</a> · 1.3K views · 2 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/holytrinity/status/2131564161683595354">Post</a> · <a href="https://video.twimg.com/amplify_video/2131564033211772928/vid/avc1/1620x1080/-sZqiKSiJwtM2uJO.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AI_Orfevre/status/2131546953221894309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546633922105344/img/CmkkTBsLnhqsl2Xs.jpg" width="260" alt="A 9-second clip from a very short prompt"></a><br>
 <b><a href="https://x.com/AI_Orfevre/status/2131546953221894309">A 9-second clip from a very short prompt</a></b><br>
 <sub>A 9-second clip that the author says came from a prompt of only a few dozen characters and looks like real footage.</sub><br>
 <sub><b>How it was made</b>: author says: Prompt of only a few dozen characters</sub><br>
-<sub><a href="https://x.com/AI_Orfevre">@AI_Orfevre</a> · 50.8K views · 47 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AI_Orfevre">@AI_Orfevre</a> · 50.9K views · 47 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/AI_Orfevre/status/2131546953221894309">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546633922105344/vid/avc1/1280x720/IC02vxuRAQsoAhRK.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="260" alt="A 30-second clip, no description"></a><br>
 <b><a href="https://x.com/JasonMichalas/status/2131546462626738328">A 30-second clip, no description</a></b><br>
 <sub>A 30-second video shared as made by GPT 6.3 Astra, in reply to another account; the post doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/JasonMichalas">@JasonMichalas</a> · 605 views · 0 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/JasonMichalas">@JasonMichalas</a> · 606 views · 0 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/JasonMichalas/status/2131546462626738328">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546395916021760/vid/avc1/1080x1920/O2ZlCsrC3NU9qIXC.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/BlakeUnfiltered/status/2131493343666520260"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493298929811456/img/xWUdpMWhK-2wxreF.jpg" width="260" alt="A 24-second one-shot clip"></a><br>
-<b><a href="https://x.com/BlakeUnfiltered/status/2131493343666520260">A 24-second one-shot clip</a></b><br>
-<sub>A 24-second video the author says came out in one shot; the post doesn't say what it shows.</sub><br>
-<sub><b>How it was made</b>: author says: One shot</sub><br>
-<sub><a href="https://x.com/BlakeUnfiltered">@BlakeUnfiltered</a> · 360 views · 0 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/BlakeUnfiltered/status/2131493343666520260">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493298929811456/vid/avc1/1920x1080/-6VIwKG8x2ZLEp8f.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/soyukke_game/status/2131505854419734874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505725017133056/img/CwpjRjumA-RdIHl4.jpg" width="260" alt="An xhigh run the author thinks is prompt-limited"></a><br>
@@ -252,11 +234,13 @@
 <sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · 1K views · 2 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/soyukke_game/status/2131505854419734874">Post</a> · <a href="https://video.twimg.com/amplify_video/2131505725017133056/vid/avc1/1920x1080/Ad7HI-up7RJ7q2PU.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/apple_ai_club1/status/2131572314479415786"><img src="https://pbs.twimg.com/amplify_video_thumb/2131567223328440320/img/BLcfYolg46sm5NaA.jpg" width="260" alt="A 36-second clip, no description"></a><br>
 <b><a href="https://x.com/apple_ai_club1/status/2131572314479415786">A 36-second clip, no description</a></b><br>
 <sub>A 36-second video the author made with Astra; the post doesn't say what it shows.</sub><br>
-<sub><a href="https://x.com/apple_ai_club1">@apple_ai_club1</a> · 10.4K views · 30 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/apple_ai_club1">@apple_ai_club1</a> · 10.6K views · 30 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/apple_ai_club1/status/2131572314479415786">Post</a> · <a href="https://video.twimg.com/amplify_video/2131567223328440320/vid/avc1/1920x1080/9Gf5s5wzqVF-xVJT.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>

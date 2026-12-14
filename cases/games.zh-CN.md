@@ -3,9 +3,9 @@
 
 # 🎮 游戏与交互娱乐
 
-**共 344 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) 写代码、Blender 和各类模型都在一张画布上。
+**共 343 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) 写代码、Blender 和各类模型都在一张画布上。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 17:10 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <sub>分页: **1** · [2](games-2.zh-CN.md)</sub>
 
@@ -18,7 +18,7 @@
 <sub>在浏览器里砸楼、看楼一块块塌下来的小游戏。作者说是 GPT-6.3 Astra 一次做成的，可以直接玩。</sub><br>
 <sub><i>作者的 X 简介写着投资了 Spawn，这个游戏就放在 Spawn 上。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成（one-shotted）；发布前已经测了一周</sub><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 607 万播放 · 1.7 万赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 727 万播放 · 1.7 万赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mattshumer_/status/2131474253505573013">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">试玩</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/aftershock-destruction-game.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -28,7 +28,7 @@
 <sub>一个叫 LINEA GT 的 3D 赛车游戏：有车库，赛道从雪地、峡谷到夜晚城市，有雨天、驾驶舱视角和进站。</sub><br>
 <sub><i>模型发布 5 分钟后就发了，说明是发布前拿到权限做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词，在「persistence mode」下连续做了 24 小时；8 辆车、8 条赛道、32 场生涯赛事、驾照考试、带轮胎磨损和进站的耐力赛，还有分屏多人</sub><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · 66 万播放 · 6,647 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · 67.2 万播放 · 6,673 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/skirano/status/2131468244158726622">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/linea-gt-racing-game.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -37,7 +37,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>浏览器里的 Three.js 游戏，80 个模型由 Blender 里的 Python 脚本生成；作者说耗时 50 分钟、用掉 Pro 额度 2%，可试玩。</sub><br>
 <sub><b>怎么做的</b>: 用 Python、Blender、Three.js · 作者自述：用了 50 分钟，用掉 Pro 套餐 2% 的额度；用 Python 脚本在 Blender 里做了 80 个模型；用 Three.js 在浏览器里跑</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 183 万播放 · 8,389 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 195 万播放 · 8,548 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131546330287784256">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ 看视频 (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">演示</a></sub>
 </td>
 </tr>
@@ -48,7 +48,7 @@
 <sub>一款写实风格、类似未来版 GTA 的游戏，78 秒视频展示。帖子说它用 GPT-6.3 Astra 在 12 小时内做成。</sub><br>
 <sub><i>@FrenchRapUS 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：12 小时做成</sub><br>
-<sub><a href="https://x.com/FrenchRapUS">@FrenchRapUS</a> · 72.6 万播放 · 5,747 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/FrenchRapUS">@FrenchRapUS</a> · 85.7 万播放 · 6,278 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/FrenchRapUS/status/2131824202516947186">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131823855551262720/vid/avc1/1180x652/UHyO7XaC-meQJ70E.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -58,14 +58,14 @@
 <sub>一个在海底探索的 3D 游戏，作者拿它当自己之前「Fishslop」模型测试的升级版。浏览器里就能玩。</sub><br>
 <sub><i>模型发布 24 分钟后就发了，说明是发布前拿到权限做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：「真的好玩，我已经玩了好几个小时」</sub><br>
-<sub><a href="https://x.com/theo">@theo</a> · 79.8 万播放 · 9,077 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · 81.2 万播放 · 9,157 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/theo/status/2131472985521607127">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ 看视频 (MP4)</a> · <a href="https://games.tslop.org/slopwater/">试玩</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/slopwater-underwater-game.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Grrted/status/2131796912684855561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796835220033536/img/IIVBT1t1j71ffS3L.jpg" width="260" alt="从零做出的写实风格作品"></a><br>
 <b><a href="https://x.com/Grrted/status/2131796912684855561">从零做出的写实风格作品</a></b><br>
 <sub>一段 44 秒的视频，作者说是 GPT-6.3 Astra 从零做出的写实风格作品，帖子没说具体是什么。</sub><br>
-<sub><a href="https://x.com/Grrted">@Grrted</a> · 102 万播放 · 2,881 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Grrted">@Grrted</a> · 107 万播放 · 2,947 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Grrted/status/2131796912684855561">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131796835220033536/vid/avc1/1920x1080/nGl4aWjiFUMRpqPN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@
 <sub><code>📖 做法</code> <code>💬 提示词</code></sub><br>
 <sub>一款海盗船互相开炮的 Three.js 游戏，来自一句话需求。作者说 20 分钟做成，只用代码，没用 Blender。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 作者自述：20 分钟做完；只用Three.js，不用Blender · 提示词: <i>「海賊船で大砲で撃ち合うゲーム作って」</i></sub><br>
-<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 92.7 万播放 · 3,058 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 93.8 万播放 · 3,075 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/akakuma0219/status/2131561938668945746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/akakuma0219-945746.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -85,7 +85,7 @@
 <sub><code>📖 做法</code></sub><br>
 <sub>用 Blender、Three.js 和 WebGPU 做的赛车游戏；作者说只用两句提示、耗时 1 小时 2 分钟、占 Pro 额度 3.6%。</sub><br>
 <sub><b>怎么做的</b>: 用 Python、Blender、Three.js、WebGPU · 作者自述：两条提示词，1 小时 2 分；耗 200 美元 Pro 额度 3.6%；Python 脚本生成 10 个 Blender 工程</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 19.7 万播放 · 2,760 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 168 万播放 · 6,796 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-112460.md">📖 做法</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
@@ -93,7 +93,7 @@
 <b><a href="https://x.com/mindblown_ai/status/2131832153688113499">Three.js 做的公式玩法小游戏</a></b><br>
 <sub>围绕一个公式做的 Three.js 网页游戏；作者说一次生成，直接在浏览器实时运行，没有离线渲染。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender、Unreal Engine · 作者自述：用 Three.js 一次做成；在浏览器里跑，不靠离线渲染</sub><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · 39.8 万播放 · 2,052 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · 56.9 万播放 · 2,360 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/mindblown_ai/status/2131832153688113499">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131831967486197760/vid/avc1/2560x1440/T2kosC2jvmQIf1Bi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -103,7 +103,7 @@
 <b><a href="https://x.com/AieAiillust/status/2131983240953229429">一天从零做出的机器人动作游戏</a></b><br>
 <sub>一段 100 秒视频展示的机器人动作游戏；作者说从零开始一天就做到了这个程度。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：从零一天做到这个程度</sub><br>
-<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · 21 万播放 · 2,123 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · 31 万播放 · 2,847 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AieAiillust/status/2131983240953229429">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131981948067467264/vid/avc1/1920x1080/HB06Myqiop-gR6qm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -111,7 +111,7 @@
 <b><a href="https://x.com/_MaxBlade/status/2131582084250567106">在 Unreal 5.9 beta 里直播做的游戏</a></b><br>
 <sub>一段 59 秒的游戏演示，用 Unreal Engine 5.9 beta 制作；作者说是在直播里现场做的。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine · 作者自述：用虚幻引擎 5.9 beta 做；直播中做的</sub><br>
-<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · 16 万播放 · 2,416 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · 17.2 万播放 · 2,521 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/_MaxBlade/status/2131582084250567106">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131581756159451137/vid/avc1/1920x1080/ZvB90tYF-5pL37SH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -120,7 +120,7 @@
 <sub>一段 41 秒的村庄演示，据说由一段文字一夜之间生成；由他人转发。</sub><br>
 <sub><i>@PabloArroyoIA 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：一段话，睡一觉就做好</sub><br>
-<sub><a href="https://x.com/PabloArroyoIA">@PabloArroyoIA</a> · 26.8 万播放 · 1,639 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/PabloArroyoIA">@PabloArroyoIA</a> · 27.1 万播放 · 1,668 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/PabloArroyoIA/status/2131726887185768891">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497902795026432/vid/avc1/1920x1080/Xs-RFwxPB3dI-9ii.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -130,7 +130,7 @@
 <b><a href="https://x.com/Neoriders_/status/2131746943626096740">小于 15 MB 的单文件 HTML 游戏</a></b><br>
 <sub>单个 HTML 文件的游戏，没有外部素材；作者说耗时 1 小时 11 分钟，体积不到 15 MB。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 1 小时 11 分；单 HTML 不到 15MB，无外部素材</sub><br>
-<sub><a href="https://x.com/Neoriders_">@Neoriders_</a> · 19.3 万播放 · 1,463 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Neoriders_">@Neoriders_</a> · 20 万播放 · 1,504 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Neoriders_/status/2131746943626096740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129854479952687104/vid/avc1/1280x720/HnTeIeZ8W6AX5oDb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -139,7 +139,7 @@
 <sub>一段 43 秒的游戏片段，据称用该模型 50 分钟做成；由他人转发，说法未经证实。</sub><br>
 <sub><i>@bosunatiklama 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：据称 50 分钟做成</sub><br>
-<sub><a href="https://x.com/bosunatiklama">@bosunatiklama</a> · 44.8 万播放 · 1,157 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/bosunatiklama">@bosunatiklama</a> · 50 万播放 · 1,166 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/bosunatiklama/status/2131707919917879528">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -147,7 +147,7 @@
 <b><a href="https://x.com/cagyjan1/status/2131612331314688254">带 Blender 模型的 Three.js 游戏</a></b><br>
 <sub>Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提示加一次追问。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、Python、Three.js · 作者自述：一个提示词加一次追问；Python 驱动 Blender 建模；游戏跑在 Three.js 上</sub><br>
-<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · 8.5 万播放 · 1,608 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · 8.7 万播放 · 1,625 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cagyjan1/status/2131612331314688254">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -158,7 +158,7 @@
 <sub><code>📖 做法</code></sub><br>
 <sub>黑暗奇幻 RPG，有哥特大教堂、积水庭院、巨像和披斗篷的铠甲骑士；用 Three.js 做成，部分素材来自 Blender。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 作者自述：用 Three.js 做的；不到一小时，用了 Pro 套餐 2% 的额度；部分素材在 Blender 里做</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 61.2 万播放 · 5,597 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 70.5 万播放 · 5,634 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-446770.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -166,7 +166,7 @@
 <b><a href="https://x.com/theLazyLuigi/status/2131795643161252294">由《Curse of Strahd》书中地图照片做成的地图</a></b><br>
 <sub>一段 3 分半的视频，根据《Curse of Strahd》书中一张地图的照片做成；作者说用时不到 5 小时。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：起点是一张书中地图照片；不到 5 小时</sub><br>
-<sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · 6.6 万播放 · 1,525 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · 7.6 万播放 · 1,685 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/theLazyLuigi/status/2131795643161252294">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131793361056980993/vid/avc1/1280x720/HSripFV9QQfSTRxd.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -174,7 +174,7 @@
 <b><a href="https://x.com/gtsplayground/status/2131813319468302489">看过别人的作品后做的游戏</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 41 秒的游戏片段，带演示链接；帖子只说受别人作品启发，没有更多细节。</sub><br>
-<sub><a href="https://x.com/gtsplayground">@gtsplayground</a> · 6.5 万播放 · 1,413 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/gtsplayground">@gtsplayground</a> · 9.8 万播放 · 1,646 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/gtsplayground/status/2131813319468302489">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131811516127305728/vid/avc1/3840x2160/PSi6NS7KkOOU1ZEM.mp4">▶ 看视频 (MP4)</a> · <a href="https://arena.gtsfun.com">演示</a></sub>
 </td>
 </tr>
@@ -184,7 +184,7 @@
 <b><a href="https://x.com/Emre1130/status/2131816970924507604">Three.js 做的游戏</a></b><br>
 <sub>一段 78 秒的 Three.js 游戏片段；土耳其语帖子只说大家都在用它和 Three.js 做游戏，没有更多细节。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js</sub><br>
-<sub><a href="https://x.com/Emre1130">@Emre1130</a> · 17.2 万播放 · 1,231 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Emre1130">@Emre1130</a> · 23.5 万播放 · 1,300 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Emre1130/status/2131816970924507604">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131816633303732225/vid/avc1/1206x2622/hZD4MG4L2Dk40xHH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -192,7 +192,7 @@
 <b><a href="https://x.com/simonxxoo/status/2131821471932751977">由梵高场景改成的飞行游戏</a></b><br>
 <sub>一段 40 秒的飞行游戏演示，由作者之前做的梵高场景改成；作者说细节还在调整。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用作者之前的梵高场景改</sub><br>
-<sub><a href="https://x.com/simonxxoo">@simonxxoo</a> · 5.3 万播放 · 1,389 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/simonxxoo">@simonxxoo</a> · 7.1 万播放 · 1,850 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/simonxxoo/status/2131821471932751977">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131819838133907457/vid/avc1/1080x1920/NAWC53s9L0pOvqat.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -200,7 +200,7 @@
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">一句提示词加一次追问，做出海滨小城开放世界游戏</a></b><br>
 <sub>一个海滨小城里的开放世界游戏，有任务、小地图、路人，可以上车开车。跑在 three.js 上。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender (Python)、three.js · 作者自述：一句提示词，加一次追问；35 个 3D 模型都是用 Python 在 Blender 里从零做的</sub><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 20.7 万播放 · 2,324 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 23.2 万播放 · 2,338 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kimmonismus/status/2131522912675156443">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -210,7 +210,7 @@
 <b><a href="https://x.com/mattshumer_/status/2131579748094501333">为游戏 Aftershock 做的游轮地图</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 26 秒的演示，为游戏 Aftershock 新做的大型游轮地图，附演示链接。</sub><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 26.2 万播放 · 805 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 27.6 万播放 · 813 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mattshumer_/status/2131579748094501333">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131579664279719936/vid/avc1/1600x900/_fiyQJJ9yHhPPY-M.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -218,7 +218,7 @@
 <b><a href="https://x.com/Angaisb_/status/2131488533055463558">一次生成的 Minecraft 克隆</a></b><br>
 <sub>一段 13 秒的类 Minecraft 游戏片段；作者说全部是一次生成的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成（one-shot）</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 19.8 万播放 · 1,670 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 20 万播放 · 1,680 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131488533055463558">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -227,7 +227,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 26 秒视频，展示一款第一人称射击游戏和它的预告片，提示词要求超写实 FPS；作者说用了 18 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 18 分钟 · 提示词: <i>「MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4」</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 16.2 万播放 · 1,404 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 16.6 万播放 · 1,414 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131490871396663501">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1920x1080/U5Y5mBKZrEgelhHZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -238,7 +238,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>涩谷风格的 GTA 式游戏，用 Codex 的 Persistent 模式一句提示做成；作者说跑了约 6 小时，在 Blender 里做了约 500 个模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Blender · 作者自述：Codex 里开 Persistent；一条提示词，放置约 6 小时；约500个 Blender 模型 · 提示词: <i>「6時間かけて、できる限り良い物に」</i></sub><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · 11.6 万播放 · 864 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · 15.3 万播放 · 1,166 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -247,7 +247,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>受《哈尔的移动城堡》启发的游戏；作者说一次生成，比 Fable 5.2 更快更省，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · 9.6 万播放 · 892 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · 10.5 万播放 · 928 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BlendiByl/status/2131625330167402954">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/2560x1440/qOTN69keKWOWNRBm.mp4">▶ 看视频 (MP4)</a> · <a href="https://patch.gg/blendi/the-wandering-house">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -255,7 +255,7 @@
 <b><a href="https://x.com/daradoescode/status/2131632836381962518">重做画面的 WebGPU 骑行游戏</a></b><br>
 <sub>一段 30 秒演示，WebGPU 骑行游戏的画面由模型重做；作者说结果让他很意外。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGPU · 作者自述：Astra 重做现有游戏画面</sub><br>
-<sub><a href="https://x.com/daradoescode">@daradoescode</a> · 4.1 万播放 · 985 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/daradoescode">@daradoescode</a> · 4.3 万播放 · 1,011 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/daradoescode/status/2131632836381962518">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131632034044928000/vid/avc1/2560x1440/6PT9gjcutUiWmjcE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -265,14 +265,14 @@
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">一夜做成的类《地平线》赛车游戏</a></b><br>
 <sub>赛车游戏；作者说 Persistent 模式跑了约 7 小时，打包成一个 6.1 MB 的离线 HTML 文件，预告片也由模型制作。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：持续模式通宵跑约 7 小时；打包成 6.1 MB 离线 HTML；预告片由模型自己写脚本拍摄</sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 5.7 万播放 · 907 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 5.9 万播放 · 907 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131618042371354793">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131738884547674588"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738854487216128/img/FpZ9W7-zupEN-KVQ.jpg" width="260" alt="第一人称战争游戏概念"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131738884547674588">第一人称战争游戏概念</a></b><br>
 <sub>一段 15 秒的 AI 生成玩法概念，内容是一款写实第一人称战争游戏。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 7.6 万播放 · 768 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 8.3 万播放 · 780 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131738884547674588">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131738854487216128/vid/avc1/854x480/7gFuMTONSol_92IJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款游戏，作者说用了 20 分钟，所有内容都由模型自己做，没用图片 API，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：20 分钟做完；未用生图 API，全由它自己做</sub><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 5.1 万播放 · 840 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 5.2 万播放 · 846 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/looper_in_time/status/2131687745214914763">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4">▶ 看视频 (MP4)</a> · <a href="https://sepehr071.github.io/sunflower-drive">演示</a></sub>
 </td>
 </tr>
@@ -292,7 +292,7 @@
 <sub><code>📖 做法</code></sub><br>
 <sub>Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小时 11 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 1 小时 11 分钟</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 165 万播放 · 9,695 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 187 万播放 · 1 万赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-576035.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -300,14 +300,14 @@
 <b><a href="https://x.com/alin_zone/status/2131613273611247986">重新渲染得像实拍的游戏</a></b><br>
 <sub>一段 60 秒的游戏视频，用他人分享的写实提示词重渲染：让子代理判断画面真假，反复迭代直到看起来真实。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用别人分享的写实提示词优化</sub><br>
-<sub><a href="https://x.com/alin_zone">@alin_zone</a> · 5.2 万播放 · 748 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/alin_zone">@alin_zone</a> · 5.3 万播放 · 751 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/alin_zone/status/2131613273611247986">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131612695732572161/vid/avc1/3840x2160/12PTvxs89jjMt9Vf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875415970951168/img/JoqSZzqn47tUgq-O.jpg" width="260" alt="一段未说明内容的游戏视频"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">一段未说明内容的游戏视频</a></b><br>
 <sub>一段 38 秒的游戏视频；帖子只有感叹，没说是什么游戏。</sub><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · 5.5 万播放 · 726 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · 7.7 万播放 · 860 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/KrisLachance/status/2131879754135408709">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/3840x2160/e7k7f7-6BwuzIgdv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -319,7 +319,7 @@
 <sub>在浏览器运行的 Three.js 僵尸游戏，80 个模型用代码从零做成；据说用时 50 分钟，附演示，由他人转发。</sub><br>
 <sub><i>@ElsiomX 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：50 分钟做成；80 个 3D 模型从零编码；基于 Three.js，浏览器运行</sub><br>
-<sub><a href="https://x.com/ElsiomX">@ElsiomX</a> · 8.1 万播放 · 698 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ElsiomX">@ElsiomX</a> · 8.2 万播放 · 703 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ElsiomX/status/2131721918780957134">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131720364421988352/vid/avc1/1280x720/kdJDXHH-WileRcfE.mp4?tag=14">▶ 看视频 (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -328,7 +328,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款以 1956 年匈牙利革命为题材的游戏，作者说一次生成，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/bella_artur">@bella_artur</a> · 8.4 万播放 · 501 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/bella_artur">@bella_artur</a> · 13.4 万播放 · 552 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/bella_artur/status/2131719671632306414">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4">▶ 看视频 (MP4)</a> · <a href="https://1956.litbase.hu">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -336,7 +336,7 @@
 <b><a href="https://x.com/jaredpalmer/status/2131972126441959773">用 Devin 一下午做出的暗黑风游戏</a></b><br>
 <sub>一段 3 分钟的暗黑风格游戏演示，作者说是用 Devin 一下午不断提示做出来的。</sub><br>
 <sub><b>怎么做的</b>: 用 Devin · 作者自述：用 Devin 花一个下午反复提示</sub><br>
-<sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · 5.5 万播放 · 492 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · 23.1 万播放 · 965 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jaredpalmer/status/2131972126441959773">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131971816109625344/vid/avc1/2452x1422/f9fZRUvmg03lwb7q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -346,7 +346,7 @@
 <b><a href="https://x.com/creative_wotaku/status/2131582370704920803">30 分钟做成的摩托赛车游戏</a></b><br>
 <sub>一款 37 秒演示的摩托赛车游戏，作者说一次输出、用了 30 分钟，还有些不足。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：30 分钟做完；一次直出</sub><br>
-<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 15 万播放 · 258 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 15 万播放 · 259 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/creative_wotaku/status/2131582370704920803">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131582132724371456/vid/avc1/1536x864/SS73x31K3QQJ-Wv0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -354,7 +354,7 @@
 <b><a href="https://x.com/Jakeronthia_/status/2131779788180242694">25 分钟做成的完整沙漠拉力游戏</a></b><br>
 <sub>一款沙漠拉力游戏，卡车模型来自 Tripo；作者说用时 25 分钟，总花费 15.45 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo · 作者自述：25 分钟做完；卡车模型由 Tripo 生成；总花费 15.45 美元</sub><br>
-<sub><a href="https://x.com/Jakeronthia_">@Jakeronthia_</a> · 2.8 万播放 · 481 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Jakeronthia_">@Jakeronthia_</a> · 3 万播放 · 484 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Jakeronthia_/status/2131779788180242694">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131343742745391104/vid/avc1/2560x1440/Yr_6awOwyWmZtiSB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -363,7 +363,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款可玩的机甲飞行游戏；作者说是 persistent 模式跑 6 小时做成的，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：持续模式运行 6 小时</sub><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · 4.9 万播放 · 435 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · 13.2 万播放 · 992 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/op7418/status/2132077646934888751">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132077094800859136/vid/avc1/1920x1080/2UP3bStn7JCnBPPx.mp4">▶ 看视频 (MP4)</a> · <a href="https://changfeng-guizang.op7418.chatgpt.site">演示</a></sub>
 </td>
 </tr>
@@ -373,7 +373,7 @@
 <b><a href="https://x.com/kodavid/status/2131500124484653397">一次生成的疯狂麦克斯式沙漠车队游戏</a></b><br>
 <sub>一段 30 秒的疯狂麦克斯式荒漠车队玩法演示，作者说一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成（one-shot）</sub><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · 14.7 万播放 · 690 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · 15.2 万播放 · 692 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kodavid/status/2131500124484653397">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/3840x2160/huOHZqyHZeCGb1Yy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -381,7 +381,7 @@
 <b><a href="https://x.com/kouroid/status/2132031088507941244">《Trickal》小游戏合集试作</a></b><br>
 <sub>一段 71 秒的《Trickal》小游戏合集试作，部分内容和素材由模型制作，均为临时版本。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：部分内容和素材由 Astra 制作</sub><br>
-<sub><a href="https://x.com/kouroid">@kouroid</a> · 1.1 万播放 · 367 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kouroid">@kouroid</a> · 1.6 万播放 · 514 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kouroid/status/2132031088507941244">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132027079017549824/vid/avc1/720x720/HGDRmzaxnKERTGWQ.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -389,7 +389,7 @@
 <b><a href="https://x.com/alexcooldev/status/2131840938893087001">在 Codex 里从零做的游戏</a></b><br>
 <sub>一段 4 分多钟的游戏演示；作者说在 Codex 里从零做成，用掉每周额度约 5%。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：只用了每周 Codex 额度的 5%；从零搭建</sub><br>
-<sub><a href="https://x.com/alexcooldev">@alexcooldev</a> · 3 万播放 · 423 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/alexcooldev">@alexcooldev</a> · 3.7 万播放 · 502 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/alexcooldev/status/2131840938893087001">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/3840x1986/NzKjGqT3b1nPvwmF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -399,7 +399,7 @@
 <b><a href="https://x.com/abhagsain/status/2131659049246581024">含真实地图与联机的开放世界赛车</a></b><br>
 <sub>TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联机靠 Cloudflare Durable Objects；作者说用 6 小时。</sub><br>
 <sub><b>怎么做的</b>: 用 TypeScript、Three.js、WebGL、OpenStreetMap、Blender、Cloudflare Durable Objects · 作者自述：6 小时做完；地图数据来自 OpenStreetMap；多人用 Durable Objects</sub><br>
-<sub><a href="https://x.com/abhagsain">@abhagsain</a> · 5.1 万播放 · 337 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/abhagsain">@abhagsain</a> · 5.3 万播放 · 343 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/abhagsain/status/2131659049246581024">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131656486694834176/vid/avc1/3340x2160/jpIZc3Z2Womeup_P.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -407,14 +407,14 @@
 <b><a href="https://x.com/bijanbowen/status/2131670723626152097">单个 C++ 文件的 GTA 式游戏</a></b><br>
 <sub>一段 27 秒演示，一款 GTA 风格游戏写在单个 C++ 文件里，代码已超过 2.5 万行。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：单个 C++ 文件，超 2.5 万行</sub><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 1.3 万播放 · 435 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 1.4 万播放 · 440 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/bijanbowen/status/2131670723626152097">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131670600678596608/vid/avc1/1920x960/3-KlUy6NYWbHICBY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131495034520297508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131299618428260352/img/neqAxd6PoPovRNNR.jpg" width="260" alt="2D 像素风动作 RPG"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131495034520297508">2D 像素风动作 RPG</a></b><br>
 <sub>一段 30 秒演示，一款用该模型做的 2D 像素风动作 RPG。</sub><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · 3.7 万播放 · 646 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · 3.7 万播放 · 649 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Dimillian/status/2131495034520297508">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/2560x1440/0isWR1lTo8dOZEJB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -423,7 +423,7 @@
 <a href="https://x.com/jl19831113/status/2132051285155496239"><img src="https://pbs.twimg.com/amplify_video_thumb/2132051251106091008/img/UU74NNrXJBb1p5av.jpg" width="260" alt="足球电子游戏概念"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132051285155496239">足球电子游戏概念</a></b><br>
 <sub>一段 15 秒的 AI 生成足球电子游戏概念，设想成一位英国游戏开发者的作品。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 9 万播放 · 302 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 37.8 万播放 · 585 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132051285155496239">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132051251106091008/vid/avc1/854x480/cC_gTrFoU301ib38.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -431,7 +431,7 @@
 <b><a href="https://x.com/bijanbowen/status/2131933827689763219">26 分钟做成的 3D 第一人称射击游戏</a></b><br>
 <sub>一段近 5 分钟的 3D 第一人称射击游戏演示；作者说整个游戏由模型 26 分钟做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：26 分钟做完</sub><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 2 万播放 · 374 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 3.9 万播放 · 441 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/bijanbowen/status/2131933827689763219">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131933346804416512/vid/avc1/1920x1080/jjMHLLNPEnEyo5Sj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -439,7 +439,7 @@
 <b><a href="https://x.com/ViktorKav/status/2131534226776285560">174 KB 的单文件 HTML 赛车游戏</a></b><br>
 <sub>一个 174 KB 的单文件 HTML 游戏，没用引擎，引擎声和配乐由代码生成，视频 60 秒，并与 Claude Fable 5.2 对比。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：单个 HTML 文件,不用引擎；文件大小 174 KB；引擎声和配乐都由代码生成</sub><br>
-<sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · 6.6 万播放 · 1,359 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · 6.7 万播放 · 1,363 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ViktorKav/status/2131534226776285560">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131533778568810496/vid/avc1/1920x1080/bX1V3C7PYO2Y_ewA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -448,7 +448,7 @@
 <a href="https://x.com/jl19831113/status/2131717198570016954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717158518611969/img/R6YEr5f3TQeJ8dnO.jpg" width="260" alt="未来风第三人称射击游戏概念"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131717198570016954">未来风第三人称射击游戏概念</a></b><br>
 <sub>一段 15 秒的 AI 生成玩法概念，内容是一款未来风格的第三人称射击游戏。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1.7 万播放 · 282 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1.8 万播放 · 294 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131717198570016954">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131717158518611969/vid/avc1/854x480/rjLFVeucZCyAOs4P.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -456,7 +456,7 @@
 <b><a href="https://x.com/0xTanlang/status/2131690583085527332">18 分钟做成、仅 604 KB 的游戏</a></b><br>
 <sub>一段 32 秒的游戏片段；作者说用了 18 分钟、体积只有 604 KB，帖子没说是什么类型的游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 18 分钟；大小只有 604 KB</sub><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 3.6 万播放 · 241 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 3.6 万播放 · 244 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2131690583085527332">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131690210455154688/vid/avc1/1920x1080/qtM5rD2PXagm7b3K.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -465,7 +465,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款赛车游戏，作者说一次生成、用了 29 分钟，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：29 分钟一次做成</sub><br>
-<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 3.9 万播放 · 278 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 5.8 万播放 · 299 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/PlayAstrocade/status/2131795096723206491">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131795041383510017/vid/avc1/1920x1080/OF6laPfRxIuuVtps.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.astrocade.com/s/KcKHjOFiUR">演示</a></sub>
 </td>
 </tr>
@@ -474,7 +474,7 @@
 <a href="https://x.com/jl19831113/status/2131708515974631521"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708474811936769/img/VOtpZA7ag7KC9IdI.jpg" width="260" alt="日式 RPG 游戏概念"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131708515974631521">日式 RPG 游戏概念</a></b><br>
 <sub>一段 15 秒的 AI 生成日式 RPG 游戏概念。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 2.2 万播放 · 293 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 2.3 万播放 · 299 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131708515974631521">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131708474811936769/vid/avc1/854x480/g2hGBRDmvMO-cSK1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -482,7 +482,7 @@
 <b><a href="https://x.com/emrekocbiyik/status/2132079057747550396">31 秒做出的游戏</a></b><br>
 <sub>一段 11 秒的游戏视频；作者说只花了 31 秒，帖子没说是什么游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：31 秒做完</sub><br>
-<sub><a href="https://x.com/emrekocbiyik">@emrekocbiyik</a> · 3.2 万播放 · 572 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/emrekocbiyik">@emrekocbiyik</a> · 33.4 万播放 · 2,649 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/emrekocbiyik/status/2132079057747550396">原帖</a> · <a href="https://video.twimg.com/amplify_video/2128164231719579649/vid/avc1/1080x1080/R5nbcapokrlXCsIV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -491,7 +491,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 16 秒的网页游戏，源于“做个能在 X 上爆火的游戏”的要求；它把国家变成台球桌，作者说一次就搞定了智利。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「make me a browser game i will go viral on X for」</i></sub><br>
-<sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · 2 万播放 · 259 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · 2.1 万播放 · 264 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/yorkeccak/status/2131731409853370508">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -502,7 +502,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 45 秒的 Blender 游戏场景，作者说场景和角色都由模型自己设计，这是他第一次这样用 Blender，附演示。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：场景和角色由 Astra 自己设计</sub><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · 1.6 万播放 · 279 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · 1.7 万播放 · 297 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ann_nnng/status/2131697001763148184">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131696526909190145/vid/avc1/2734x1512/5sBJc_vBb_-0b68v.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.bubbbly.com/games/konbini.html">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -510,7 +510,7 @@
 <b><a href="https://x.com/membergodflip/status/2131893401150763393">一夜做成、带帧生成的游戏</a></b><br>
 <sub>一段 52 秒游戏视频；作者说一晚在 RTX 5070 上做成，并使用光流帧生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一晚上，在 RTX 5070 上；用光流生成插帧</sub><br>
-<sub><a href="https://x.com/membergodflip">@membergodflip</a> · 3.9 万播放 · 272 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/membergodflip">@membergodflip</a> · 6.8 万播放 · 545 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/membergodflip/status/2131893401150763393">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131892955719856128/vid/avc1/1920x1080/WVuO8KZM1Ei0a8j-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -518,7 +518,7 @@
 <b><a href="https://x.com/PlayAstrocade/status/2131949947163717930">一句提示跑七小时做成的游戏</a></b><br>
 <sub>一段 21 秒的游戏视频；作者说一句提示、7 小时，帖子没说是什么游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：7 小时，一条提示词</sub><br>
-<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 2.7 万播放 · 264 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 4.7 万播放 · 503 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/PlayAstrocade/status/2131949947163717930">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131948668605640704/vid/avc1/1920x1080/uYKb28pi8kTIisoW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -528,7 +528,7 @@
 <b><a href="https://x.com/kimmonismus/status/2131531545668182490">Blender 与 Three.js 做的一次成型游戏</a></b><br>
 <sub>一段 2 分钟的游戏，用 Blender 和 Three.js 做成；作者说一句提示、一次成型。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、Three.js · 作者自述：用 Blender 和 Three.js 做的；一句提示词，一次做成</sub><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 3 万播放 · 526 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 3 万播放 · 528 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kimmonismus/status/2131531545668182490">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -536,7 +536,7 @@
 <b><a href="https://x.com/intheworldofai/status/2131610999903920218">受《艾尔登法环》启发的单文件游戏</a></b><br>
 <sub>受《艾尔登法环》启发的游戏，单个 13 MB HTML 文件，演示近 4 分钟；作者说嫌画面廉价后，模型重做了视觉。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：单个 13MB HTML 文件运行；嫌画面廉价后让它重做</sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 1.4 万播放 · 276 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 1.4 万播放 · 279 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/intheworldofai/status/2131610999903920218">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -544,7 +544,7 @@
 <b><a href="https://x.com/JamesMalsawm/status/2131864167623619006">50 分钟做出的 Three.js 游戏</a></b><br>
 <sub>一款 Three.js 游戏的 55 秒演示，作者说用了 50 分钟，只花掉 200 美元 Pro 套餐额度的 5%。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：50 分钟做完；用了 $200 Pro 额度的 5%</sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 2.1 万播放 · 224 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 2.7 万播放 · 314 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2131864167623619006">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131706539950133248/vid/avc1/1920x1080/-yGnMImlN-dSPR3h.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -553,7 +553,7 @@
 <a href="https://x.com/lorenics_ceo/status/2131632253126205671"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632099627286528/img/TXFTtnVcLcFjyIu8.jpg" width="260" alt="技能五轮大赛机电项目模拟器"></a><br>
 <b><a href="https://x.com/lorenics_ceo/status/2131632253126205671">技能五轮大赛机电项目模拟器</a></b><br>
 <sub>一个模拟体验技能五轮大赛机电一体化项目的模拟器，作者用 GPT-6.3 Astra 做成，邀请大家试玩。</sub><br>
-<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · 1.5 万播放 · 249 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · 1.5 万播放 · 256 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lorenics_ceo/status/2131632253126205671">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -561,7 +561,7 @@
 <b><a href="https://x.com/DistinctLee/status/2131724303699730654">花 14 小时做成的可玩游戏</a></b><br>
 <sub>一款游戏的 99 秒演示，作者说从提示到第一版只用 9 分钟，做到可玩花了 14 小时。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：从提示到首个版本 9 分钟；14 小时做成可玩游戏</sub><br>
-<sub><a href="https://x.com/DistinctLee">@DistinctLee</a> · 1.2 万播放 · 215 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DistinctLee">@DistinctLee</a> · 1.5 万播放 · 221 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DistinctLee/status/2131724303699730654">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -579,21 +579,21 @@
 <b><a href="https://x.com/ChrisGPT/status/2132012562812109037">THIN ICE：对战 49 个机器人</a></b><br>
 <sub>对战最多 49 个机器人的游戏 THIN ICE，作者说 GPT 6.3 在 Codex 里花 7.5 小时做成，还在同一线程渲染了预告片。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：在 Codex 里做了 7.5 小时；预告片在同一对话里渲染</sub><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 1.2 万播放 · 257 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 1.7 万播放 · 337 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ChrisGPT/status/2132012562812109037">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132011484037177344/vid/avc1/1920x1080/5Xp3ivWHhYIQmpUq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131740194055565487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740153932836864/img/-AZiNEo1-u8M60vg.jpg" width="260" alt="一款现代战争游戏"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131740194055565487">一款现代战争游戏</a></b><br>
 <sub>一款用 GPT-6.3 Astra 设计的现代战争游戏的 15 秒画面，作者感叹画面越来越夸张。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1.7 万播放 · 219 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1.8 万播放 · 221 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131740194055565487">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131740153932836864/vid/avc1/854x480/rm17gVYdva7TbU3l.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131737329802834275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737222303072256/img/HaoXQj8gMDEsjSNC.jpg" width="260" alt="类《侠盗猎车手》的开放世界游戏"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131737329802834275">类《侠盗猎车手》的开放世界游戏</a></b><br>
 <sub>一段 15 秒的片段，展示作者让 GPT-6.3 Astra 设计的类《侠盗猎车手》开放世界游戏。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 3.9 万播放 · 175 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 8.4 万播放 · 179 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131737329802834275">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131737222303072256/vid/avc1/854x480/1jhcHBfABjQ1TOCs.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -602,7 +602,7 @@
 <a href="https://x.com/alightinastorm/status/2131667152197583020"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665874260004864/img/nwrWBPPA7MbMoFKk.jpg" width="260" alt="WAKE UP：关于 2027 年创造力的游戏"></a><br>
 <b><a href="https://x.com/alightinastorm/status/2131667152197583020">WAKE UP：关于 2027 年创造力的游戏</a></b><br>
 <sub>作者问模型 2027 年的人类创造力会是什么样，得到一款叫 WAKE UP 的游戏，视频约 3 分钟。</sub><br>
-<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · 1.9 万播放 · 201 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · 2.1 万播放 · 206 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/alightinastorm/status/2131667152197583020">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131665874260004864/vid/avc1/3024x1708/v24ZrEt66tAHVRIL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -611,7 +611,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款以布宜诺斯艾利斯为背景的第一人称射击游戏，附预告片和演示链接；作者说游戏和预告片共用 1 小时 12 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：游戏和预告片一共用了 1 小时 12 分钟</sub><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · 8.3 万播放 · 663 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · 8.4 万播放 · 670 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/maxifirtman/status/2131550554119655506">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4">▶ 看视频 (MP4)</a> · <a href="https://sudestada.firt.chatgpt.site/">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -620,7 +620,7 @@
 <sub>一款游戏的 51 秒演示，据分享者说制作用了 1 小时 11 分钟，整个游戏在一个不到 15 MB 的 HTML 文件里。</sub><br>
 <sub><i>@AImuhendisim 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：1 小时 11 分钟做完；单个 HTML 文件，不到 15 MB</sub><br>
-<sub><a href="https://x.com/AImuhendisim">@AImuhendisim</a> · 2.4 万播放 · 197 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AImuhendisim">@AImuhendisim</a> · 2.5 万播放 · 200 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AImuhendisim/status/2131634837857677740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131634500706738176/vid/avc1/2560x1440/ZZ3Q3OBO55FctC8m.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -630,7 +630,7 @@
 <b><a href="https://x.com/Kairovth/status/2131983737340449140">15 分钟内做成的蜘蛛侠游戏</a></b><br>
 <sub>一段 30 秒的蜘蛛侠风格游戏演示，作者说完全由 GPT-6.3 Astra 在 15 分钟内做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：15 分钟内做完</sub><br>
-<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 2,642 播放 · 141 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 3,331 播放 · 148 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Kairovth/status/2131983737340449140">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131869786107748352/vid/avc1/2560x1440/aMVfWcyEoHB5US4-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -638,7 +638,7 @@
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">给 iPad 做的进击的巨人游戏</a></b><br>
 <sub>一段 25 秒的进击的巨人游戏演示，作者想在 iPad Pro 上玩，说用了不到 1 小时。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了不到一小时</sub><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 4.3 万播放 · 522 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 4.3 万播放 · 528 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/hakmgpt/status/2131517044461838740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131516922114007040/vid/avc1/1782x1080/GKNKeVYe6mfLXAtH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -646,7 +646,7 @@
 <b><a href="https://x.com/dynamicwangs/status/2131907466749448477">耗时 6 小时做成的游戏与预告片</a></b><br>
 <sub>一款游戏的 60 秒预告片；作者说用了 6 小时和 1.63 亿 token，预告片也由模型剪辑。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：6 小时，1.63 亿 tokens；宣传片也是模型剪的</sub><br>
-<sub><a href="https://x.com/dynamicwangs">@dynamicwangs</a> · 1.8 万播放 · 186 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/dynamicwangs">@dynamicwangs</a> · 2.1 万播放 · 237 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/dynamicwangs/status/2131907466749448477">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/3840x2160/oM4tuPCWcYgLGAP4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -656,7 +656,7 @@
 <b><a href="https://x.com/Yan_xbt/status/2131799822046843214">用 Hermes Agent 做的游戏场景</a></b><br>
 <sub>一段 39 秒的游戏场景，用 Hermes Agent、Three.js 等制作；作者说一条提示词出场景，打磨了几个小时，声音来自 ElevenLabs。</sub><br>
 <sub><b>怎么做的</b>: 用 Hermes Agent、Three.js、WebGL、GLSL、Python、Meshy、ElevenLabs · 作者自述：一条提示词出场景；几个小时完成打磨；音效来自 ElevenLabs</sub><br>
-<sub><a href="https://x.com/Yan_xbt">@Yan_xbt</a> · 1.4 万播放 · 187 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Yan_xbt">@Yan_xbt</a> · 1.6 万播放 · 207 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Yan_xbt/status/2131799822046843214">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131796690533265408/vid/avc1/1920x1080/SFWzC_m99VHjzcfd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -664,7 +664,7 @@
 <b><a href="https://x.com/RezAIT00/status/2132096974149104007">设定在一万年的开放世界游戏</a></b><br>
 <sub>一款开放世界游戏，演示 90 秒；作者说 10 个 Astra 智能体由 1 个 Opus 5.5 管理，写了 53,927 行 Three.js，装进 5.1MB 的 HTML。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：Opus 管 10 个 Astra 代理；5.4 万行 Three.js 代码；单个 5.1 MB HTML 文件</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 9,173 播放 · 208 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 1.7 万播放 · 342 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2132096974149104007">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132096778669338624/vid/avc1/1920x1080/Ms9yBl2_wzUkO8xi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -672,7 +672,7 @@
 <b><a href="https://x.com/xingbugengming/status/2131595275332690014">Total Codex：Unreal 中的中世纪战争游戏</a></b><br>
 <sub>作者的游戏 Total Codex 在 Unreal 中的实机画面，融合骑砍与全战玩法；作者说自己没做过游戏，Astra 优化了动作、地图、美术和 UI。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、Codex · 作者自述：Unreal 中实机演示；在原基础上优化动作地图美术</sub><br>
-<sub><a href="https://x.com/xingbugengming">@xingbugengming</a> · 1.6 万播放 · 181 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xingbugengming">@xingbugengming</a> · 1.6 万播放 · 182 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/xingbugengming/status/2131595275332690014">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131593839916032000/vid/avc1/3840x2160/6WWks1QfUttoGcd0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -689,7 +689,7 @@
 <a href="https://x.com/DeryaTR_/status/2131878174145528269"><img src="https://pbs.twimg.com/amplify_video_thumb/2131876882043854848/img/135CU1lMgR_cAT8D.jpg" width="260" alt="车子就是 RPG 角色的可爱赛车游戏"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131878174145528269">车子就是 RPG 角色的可爱赛车游戏</a></b><br>
 <sub>一款可爱的赛车游戏，车子本身就是 RPG 角色，视频长 58 秒。</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 1.3 万播放 · 204 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 1.4 万播放 · 219 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131878174145528269">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131876882043854848/vid/avc1/1920x1080/wiiMxjxWr-xueTBN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -697,7 +697,7 @@
 <b><a href="https://x.com/Ithielix/status/2131737033643032673">一次做成的日式风格游戏</a></b><br>
 <sub>一段 60 秒的日式风格游戏演示，作者说一次做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/Ithielix">@Ithielix</a> · 2,572 播放 · 124 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Ithielix">@Ithielix</a> · 2,705 播放 · 124 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Ithielix/status/2131737033643032673">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131736947819237376/vid/avc1/1280x720/Yy5t0Te4ua4I8TfN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -706,7 +706,7 @@
 <a href="https://x.com/DeryaTR_/status/2131483734633500790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482687487594496/img/FlERxvbpLC_drMkc.jpg" width="260" alt="用 Astra 做的一批游戏"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131483734633500790">用 Astra 做的一批游戏</a></b><br>
 <sub>一段 2 分钟的视频，展示作者用 GPT-6.3 Astra 做的多款游戏，作者觉得很容易上瘾。</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 3.2 万播放 · 250 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 3.3 万播放 · 253 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131483734633500790">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131482687487594496/vid/avc1/1920x1080/E-wHHFAnFkbTjRDH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -714,7 +714,7 @@
 <b><a href="https://x.com/wilhelmsenchris/status/2131694005788590394">多人城市拆楼游戏</a></b><br>
 <sub>一款多人在市中心搞破坏的游戏，作者说 Astra 在 RYFT 上一次做成。</sub><br>
 <sub><b>怎么做的</b>: 用 RYFT · 作者自述：在 RYFT 上一次做成</sub><br>
-<sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · 1 万播放 · 109 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · 1.1 万播放 · 111 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/wilhelmsenchris/status/2131694005788590394">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131693598840356864/vid/avc1/1920x1080/EXl0q3bWdRbcVWGR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -722,7 +722,7 @@
 <b><a href="https://x.com/frewis/status/2131866025616416987">一句话做出的 iPad 游戏</a></b><br>
 <sub>一段 15 秒的 iPad 游戏演示，作者说一条提示词从零做成。</sub><br>
 <sub><b>怎么做的</b>: 用 Unity · 作者自述：一条提示词从零构建；一次做出整个 iPad 游戏</sub><br>
-<sub><a href="https://x.com/frewis">@frewis</a> · 2.5 万播放 · 133 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/frewis">@frewis</a> · 3.1 万播放 · 155 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/frewis/status/2131866025616416987">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131865127389442048/vid/avc1/1920x1080/oGYZeDbMHAzPkNdc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -740,7 +740,7 @@
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515576346349568/img/IAKlEntWjU9iUWNp.jpg" width="260" alt="基于 Ion Strider 的平台游戏"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">基于 Ion Strider 的平台游戏</a></b><br>
 <sub>一款仿照 Ion Strider 的平台游戏，视频 79 秒；原作是作者几十年前玩过的 Amiga 经典。</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2 万播放 · 337 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2 万播放 · 339 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131516075418567002">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -748,7 +748,7 @@
 <b><a href="https://x.com/_kzr/status/2132026125111230725">同一提示词的 Astra 测试，Unity 生成素材</a></b><br>
 <sub>一段 40 秒的 Unity 测试，提示词与之前的模型测试相同；素材由 Unity CLI Generator 生成，提示词在 GitHub 上。</sub><br>
 <sub><b>怎么做的</b>: 用 Unity · 作者自述：与以前测试用同一提示词；素材由 Unity CLI 生成器制作；提示词和资料放在 GitHub</sub><br>
-<sub><a href="https://x.com/_kzr">@_kzr</a> · 1 万播放 · 146 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/_kzr">@_kzr</a> · 1.4 万播放 · 201 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/_kzr/status/2132026125111230725">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132021863375392768/vid/avc1/1920x1080/lktaaxaAEgBWa5pn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -758,7 +758,7 @@
 <b><a href="https://x.com/YFeng2022/status/2131673569138479267">不用外部资源做的游戏</a></b><br>
 <sub>一款游戏的 2 分钟演示，作者说用了 2 小时 40 分钟，没有用外部资源。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 2 小时 40 分；没用外部资源</sub><br>
-<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · 9,517 播放 · 129 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · 9,987 播放 · 132 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/YFeng2022/status/2131673569138479267">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131673251663228928/vid/avc1/2560x1440/rjCFBMQQPo2vpgWT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -767,7 +767,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一款 Three.js 游戏的 32 秒演示，单个 HTML 文件，没有图片和外部模型；作者说一次成型，用了 24 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：一次生成，单个 HTML；无图片和外部 3D 模型；24 分钟完成 · 提示词: <i>「Three.js로 네가 가장 자신 있는 게임 하나 제대로 만들어줘. 단일 html으로. 너의 모든 능력을 전부 사용해서.」</i></sub><br>
-<sub><a href="https://x.com/lucian__03">@lucian__03</a> · 9,330 播放 · 112 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · 1 万播放 · 113 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lucian__03/status/2131674140650426604">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/3912x1918/CU7cQ-AGUEa_aZ5m.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -785,7 +785,7 @@
 <b><a href="https://x.com/MMaxFan/status/2131656233010753642">纯代码的霓虹竞速游戏</a></b><br>
 <sub>一款 30 秒演示的霓虹竞速游戏，作者说一轮完成、纯代码，额度消耗可忽略。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一轮做出；纯代码完成；额度消耗可忽略</sub><br>
-<sub><a href="https://x.com/MMaxFan">@MMaxFan</a> · 1,632 播放 · 68 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/MMaxFan">@MMaxFan</a> · 1,694 播放 · 68 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MMaxFan/status/2131656233010753642">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131656126060285953/vid/avc1/2560x1088/pNZ9HLIMgaaCFpES.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -793,7 +793,7 @@
 <b><a href="https://x.com/shub0414/status/2131727201284571562">Three.js 做的 GTA 风格游戏</a></b><br>
 <sub>一款 Three.js 的 GTA 风格游戏，一条提示词加一次追问；作者说 35 个模型通过 Python 在 Blender 里制作。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender、Python · 作者自述：一条提示加一次追问；35 个模型用 Blender 脚本生成</sub><br>
-<sub><a href="https://x.com/shub0414">@shub0414</a> · 2,994 播放 · 92 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shub0414">@shub0414</a> · 3,066 播放 · 92 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shub0414/status/2131727201284571562">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -801,7 +801,7 @@
 <b><a href="https://x.com/Rubzem/status/2131878649125343465">一天做成的开放世界赛车游戏</a></b><br>
 <sub>一款开放世界赛车游戏，用 Tripo 和 Blender 制作，视频 115 秒；作者说从零开始用了一天。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo、Blender · 作者自述：一天从零做出</sub><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · 3.2 万播放 · 58 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · 4.4 万播放 · 80 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Rubzem/status/2131878649125343465">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131878468254400512/vid/avc1/1920x1080/rcnOqb8kypDlMeT4.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -811,7 +811,7 @@
 <b><a href="https://x.com/ryma_jp/status/2131788700996812953">接近预期画质的 Three.js 网页游戏</a></b><br>
 <sub>一款 Three.js 网页游戏的 39 秒演示；作者说接近脑中画质的速度比以前快得多。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js</sub><br>
-<sub><a href="https://x.com/ryma_jp">@ryma_jp</a> · 1.3 万播放 · 113 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/ryma_jp">@ryma_jp</a> · 1.4 万播放 · 120 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ryma_jp/status/2131788700996812953">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131786614091476992/vid/avc1/1920x1080/hSK8Qu__ejjPMwLs.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -828,7 +828,7 @@
 <sub>一款在浏览器里运行的 3D 游戏，单个不到 15MB 的 HTML 文件、没有外部素材；转发者说开发者用了约 1 小时。</sub><br>
 <sub><i>@heis_jamie 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：约 1 小时做成；单个 HTML，&lt;15MB，无外部素材</sub><br>
-<sub><a href="https://x.com/heis_jamie">@heis_jamie</a> · 4,202 播放 · 90 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/heis_jamie">@heis_jamie</a> · 4,441 播放 · 92 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/heis_jamie/status/2131681691064533373">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131680391484350464/vid/avc1/2560x1440/3BVSm2BveRWALoqi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -837,14 +837,14 @@
 <a href="https://x.com/AdamHoltererer/status/2131485494903021889"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485476045414400/img/BSgo-pDvqvB-oAub.jpg" width="260" alt="一次游戏测试"></a><br>
 <b><a href="https://x.com/AdamHoltererer/status/2131485494903021889">一次游戏测试</a></b><br>
 <sub>一段 41 秒的游戏测试视频，帖子没说是什么游戏。</sub><br>
-<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 6,079 播放 · 169 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 6,125 播放 · 170 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AdamHoltererer/status/2131485494903021889">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131485476045414400/vid/avc1/1280x720/nYCiSVb1LRnEeiGg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisHKAI/status/2131690528005619864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687430105542656/img/5ScNnMjO6mcDjXJC.jpg" width="260" alt="一段审美更好的游戏短片"></a><br>
 <b><a href="https://x.com/ChrisHKAI/status/2131690528005619864">一段审美更好的游戏短片</a></b><br>
 <sub>一段 29 秒的游戏短片，作者说这次审美终于开窍了，帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/ChrisHKAI">@ChrisHKAI</a> · 1.6 万播放 · 64 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChrisHKAI">@ChrisHKAI</a> · 1.8 万播放 · 64 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChrisHKAI/status/2131690528005619864">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131687430105542656/vid/avc1/1920x1080/ZfCmYg35ElS40VGz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -853,7 +853,7 @@
 <sub>一款冬季拉力赛游戏，用 XHigh 档位的 Astra 和 Tripo 制作；作者说用了 33 分钟、18.86 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo · 作者自述：XHigh 档，配合 Tripo，用了 33 分钟，花费 $18.86</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3,151 播放 · 81 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3,263 播放 · 81 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2130774108917150079">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130773935562149888/vid/avc1/2560x1440/mfJjKGbE_T9yx4Cn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -863,14 +863,14 @@
 <b><a href="https://x.com/masahirochaen/status/2132057335657042049">30 分钟用 Astra Ultra 做的 3D 游戏</a></b><br>
 <sub>一款在 Codex 里用 Astra Ultra 做的 3D 游戏，约 30 分钟；作者说整个游戏放在一个 1.3MB 的 HTML 文件里。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Blender · 作者自述：Codex Ultra 档约 30 分钟；装在一个 1.3MB 的 HTML 里；几乎没耗用量额度</sub><br>
-<sub><a href="https://x.com/masahirochaen">@masahirochaen</a> · 1.7 万播放 · 91 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/masahirochaen">@masahirochaen</a> · 2.6 万播放 · 152 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/masahirochaen/status/2132057335657042049">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132057271043784704/vid/avc1/1920x1080/zffLYOyeDJJw5p91.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aiminithoughts/status/2131778489392972223"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777002143125504/img/jYZk0Kd460U923_5.jpg" width="260" alt="GTA 6 风格游戏片段"></a><br>
 <b><a href="https://x.com/Aiminithoughts/status/2131778489392972223">GTA 6 风格游戏片段</a></b><br>
 <sub>一段 15 秒的 GTA 6 风格游戏片段，用 GPT-6.3 Astra 制作。</sub><br>
-<sub><a href="https://x.com/Aiminithoughts">@Aiminithoughts</a> · 1,896 播放 · 72 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Aiminithoughts">@Aiminithoughts</a> · 2,161 播放 · 89 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Aiminithoughts/status/2131778489392972223">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131777002143125504/vid/avc1/672x1280/houxHXbqvVmmqWDw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -879,7 +879,7 @@
 <sub>一款 20 分钟内做成的游戏，视频 27 秒；转发者认为最大受益者是 Three.js，Blender 类软件可能受冲击。</sub><br>
 <sub><i>@zuohai 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 作者自述：不到 20 分钟做成</sub><br>
-<sub><a href="https://x.com/zuohai">@zuohai</a> · 6,714 播放 · 95 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/zuohai">@zuohai</a> · 6,831 播放 · 95 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/zuohai/status/2131635661471965632">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -889,7 +889,7 @@
 <b><a href="https://x.com/TokenGremlin/status/2131561586829476096">用并行子智能体做的三件作品</a></b><br>
 <sub>一段 48 秒的视频，展示三件作品；作者说用并行的多个子智能体，约 3 小时，用掉 Pro 额度的 8%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：约三小时，用了 Pro 套餐 8% 的额度；同时跑了多个子 agent</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 3.3 万播放 · 395 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 3.5 万播放 · 412 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131561586829476096">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131560740100132864/vid/avc1/3840x2160/DJ0iajd82DnNlFbt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -897,7 +897,7 @@
 <b><a href="https://x.com/tjaichamp/status/2131977241634771217">一句话做的游戏，附自录试玩</a></b><br>
 <sub>一款由一条提示词生成的游戏，视频 32 秒；作者说 Astra 自己录制了试玩画面。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词；实机画面由 Astra 自己录</sub><br>
-<sub><a href="https://x.com/tjaichamp">@tjaichamp</a> · 6,531 播放 · 133 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/tjaichamp">@tjaichamp</a> · 8,320 播放 · 159 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/tjaichamp/status/2131977241634771217">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131977082360176640/vid/avc1/1920x1080/Cf3HENVpBzJqBcmD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -905,7 +905,7 @@
 <b><a href="https://x.com/p_rabtsevich/status/2131502810151694730">两三条提示词做出的游戏原型</a></b><br>
 <sub>一段 10 秒的游戏原型，在 Codex 里用内置图像生成器完成；作者是早期测试者，说一周用了 180 亿 token。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：在 Codex 里，几句提示词做的；用了内置的生图</sub><br>
-<sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 1.4 万播放 · 162 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 1.4 万播放 · 161 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/p_rabtsevich/status/2131502810151694730">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497112382603264/vid/avc1/1920x1080/3BlJnqDi0ic43ByV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -915,7 +915,7 @@
 <b><a href="https://x.com/imjustnewatai/status/2131632384143737316">复刻一小时的 GTA 6 驾驶画面</a></b><br>
 <sub>模型看了一小时 GTA 6 驾驶画面后尽力复刻，做成一段 20 秒的驾驶游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：模型看了 1 小时 GTA 6 实况</sub><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 8,537 播放 · 104 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 8,788 播放 · 104 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/imjustnewatai/status/2131632384143737316">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131632230468313088/vid/avc1/1920x1080/qHvoF1N6RL3wDbPb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -932,7 +932,7 @@
 <b><a href="https://x.com/Mr_Salio/status/2131666174672814251">一次成型的 Minecraft 复刻</a></b><br>
 <sub>一款 Minecraft 风格游戏的 31 秒演示，作者说一次成型，试玩视频也由 Astra 制作。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成；试玩视频也是它做的</sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4,263 播放 · 94 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4,419 播放 · 94 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Mr_Salio/status/2131666174672814251">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131666052551430144/vid/avc1/1280x720/GVSEVKB4t9nOm3xb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -942,7 +942,7 @@
 <b><a href="https://x.com/vib3coded/status/2132091411948261602">夕阳下的日式村庄 3D 小游戏</a></b><br>
 <sub>一个日式村庄题材的 3D 休闲游戏，有落日和水面倒影；作者说用了 18 分钟、12.54 美元。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：18 分钟，12.54 美元</sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2,212 播放 · 81 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 4,608 播放 · 142 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2132091411948261602">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132090638032101376/vid/avc1/2560x1440/PfgQwtRtsvS379mV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -950,7 +950,7 @@
 <b><a href="https://x.com/fekdaoui/status/2131727164479361045">单个 HTML 文件里的赛车游戏</a></b><br>
 <sub>一个浏览器赛车游戏，作者说一次生成，整个游戏就是一个 HTML 文件。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成，单个 HTML 文件</sub><br>
-<sub><a href="https://x.com/fekdaoui">@fekdaoui</a> · 5,966 播放 · 83 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/fekdaoui">@fekdaoui</a> · 6,500 播放 · 84 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/fekdaoui/status/2131727164479361045">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -967,14 +967,14 @@
 <b><a href="https://x.com/maymunakli/status/2131890146668691853">十分钟左右做出的伊斯坦布尔 GTA 式游戏</a></b><br>
 <sub>一段 30 秒的伊斯坦布尔开放世界游戏片段，风格类似 GTA；作者说用 High 档位大约 10 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo · 作者自述：High 档，约 10 分钟</sub><br>
-<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 1.2 万播放 · 92 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 1.5 万播放 · 122 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/maymunakli/status/2131890146668691853">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131889727544438785/vid/avc1/1920x1080/BekjGJDQVvCCSqrm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132045662791639098"><img src="https://pbs.twimg.com/amplify_video_thumb/2132045624858247168/img/ad7FvC7z6onpYsXT.jpg" width="260" alt="开放世界赛车游戏"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132045662791639098">开放世界赛车游戏</a></b><br>
 <sub>一段 15 秒的开放世界赛车游戏片段，帖子说这是意大利游戏开发者能用该模型做出的东西。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 5,620 播放 · 105 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 9,924 播放 · 175 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132045662791639098">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132045624858247168/vid/avc1/854x480/vYN6aFhlYNolVaMb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -982,7 +982,7 @@
 <b><a href="https://x.com/intheworldofai/status/2131619101118193714">在浏览器里重做的《时之笛》</a></b><br>
 <sub>作者说模型从零做出《塞尔达传说：时之笛》，用 Three.js 在浏览器中运行，视频 167 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：用 Three.js 在浏览器运行</sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 4,778 播放 · 99 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 5,023 播放 · 100 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/intheworldofai/status/2131619101118193714">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131618660464676864/vid/avc1/1920x1080/RrviEOM0UsS-JJqr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -993,36 +993,28 @@
 <sub><code>💻 代码</code> <code>▶ 在线演示</code></sub><br>
 <sub>把《星际穿越》里的空间站对接场景做成 3D 游戏，作者说没有用外部 API，并附了代码和演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：未使用任何外部 API</sub><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 5,862 播放 · 98 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 8,694 播放 · 138 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/looper_in_time/status/2132028190524621077">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132027709135966208/vid/avc1/1920x1080/iFeQz78MbRGXrM0s.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/sepehr071/interstellar-tars">代码</a> · <a href="https://sepehr071.github.io/interstellar-tars/">演示</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/luccacerf/status/2131918502650921451"><img src="https://pbs.twimg.com/amplify_video_thumb/2131918379619434496/img/jybVf-zAznqx2wRE.jpg" width="260" alt="由多个 AI 工具拼成的游戏世界"></a><br>
-<b><a href="https://x.com/luccacerf/status/2131918502650921451">由多个 AI 工具拼成的游戏世界</a></b><br>
-<sub>一段 60 秒的游戏展示，作者用 Tripo 做 3D 模型，ElevenLabs 做音效和旁白，fal 与 Nano Banana Pro 做世界美术。</sub><br>
-<sub><b>怎么做的</b>: 用 Tripo、ElevenLabs、fal、Nano Banana Pro、MiniMax · 作者自述：3D 用 Tripo H 3.5；音效和旁白用 ElevenLabs；美术用 Nano Banana Pro</sub><br>
-<sub><a href="https://x.com/luccacerf">@luccacerf</a> · 6,331 播放 · 90 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/luccacerf/status/2131918502650921451">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131918379619434496/vid/avc1/1920x1080/D-EOZl2rTQp1FdnF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131833622932156424"><img src="https://pbs.twimg.com/amplify_video_thumb/2131833170471305216/img/KNtwjesyAMWcRVA7.jpg" width="260" alt="自建 CPU 上跑的类 Minecraft 游戏"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131833622932156424">自建 CPU 上跑的类 Minecraft 游戏</a></b><br>
 <sub>在 Turing Complete 里，模型自建 32 位 CPU（726 个元件、1646 根线），再跑一个类 Minecraft 游戏；作者说帧率 18。</sub><br>
 <sub><b>怎么做的</b>: 用 Turing Complete · 作者自述：从零造出运行它的电脑；自制 32 位 CPU</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 2,698 播放 · 88 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 2,851 播放 · 92 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131833622932156424">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131833170471305216/vid/avc1/1200x1200/07oFs_tVnKfHFPQv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/looper_in_time/status/2132014225790750960"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013395599638528/img/Sbciscvl_3yY7uTN.jpg" width="260" alt="向日葵农场开车游戏，多轮提示打磨"></a><br>
 <b><a href="https://x.com/looper_in_time/status/2132014225790750960">向日葵农场开车游戏，多轮提示打磨</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一个 Three.js 的 3D 游戏，开车穿过向日葵农场，只用代码制作；作者说后来又用了很多轮提示改进。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：normal 档，偶尔 high；没用第三方 API，只写代码；后续多轮提示词改进 · 提示词: <i>「create an satisfying game with 3d grapghic and three.js riding a car in a farm with lots of sundflower」</i></sub><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 3,472 播放 · 101 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 4,939 播放 · 138 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/looper_in_time/status/2132014225790750960">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132013395599638528/vid/avc1/1920x1080/JaCd7oUyO86h2-n0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2130261947807588796"><img src="https://pbs.twimg.com/amplify_video_thumb/2130261287430995969/img/Mj6yHSbCNGy3TEQ3.jpg" width="260" alt="带 Tripo 赛车的砾石拉力游戏"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2130261947807588796">带 Tripo 赛车的砾石拉力游戏</a></b><br>
@@ -1030,7 +1022,7 @@
 <sub>用模型做的砾石拉力赛游戏，赛车模型来自 Tripo；作者说用 XHigh 档位花了 32 分钟、17.45 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Tripo · 作者自述：车用 Tripo 做；XHigh 档，配合 Tripo，用了 32 分钟，花费 $17.45</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,901 播放 · 57 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2,962 播放 · 57 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130261947807588796">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130261287430995969/vid/avc1/2560x1440/rej9wXqDy8UoMAfs.mp4">▶ 看视频 (MP4)</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;utm_source=impact&amp;utm_medium=affiliate&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1038,50 +1030,50 @@
 <b><a href="https://x.com/majidmanzarpour/status/2131769885617221781">自己找免费素材的 Three.js 游戏</a></b><br>
 <sub>作者一直要求更写实，模型自己引入 CC0 模型、动画和 Poly Haven 扫描素材，做进 Three.js 游戏演示；帖子提醒游戏开发者留意。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：Astra 自取 CC0 模型、动画与扫描</sub><br>
-<sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 4,339 播放 · 81 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 4,465 播放 · 83 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2131769885617221781">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131769838770982912/vid/avc1/1280x720/JirU67L_PvzjadhN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakimieiqbal/status/2131722525256134906"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131722498580353024/pu/img/nFU_uknryLpKi5BW.jpg" width="260" alt="程序化树木工具 TreeGen Studio"></a><br>
 <b><a href="https://x.com/hakimieiqbal/status/2131722525256134906">程序化树木工具 TreeGen Studio</a></b><br>
 <sub>TreeGen Studio，几何体和贴图均由本地程序化代码生成，不用付费 API 或外部 3D 资源；作者说首个版本约 5.5 小时。</sub><br>
 <sub><i>@hakimieiqbal 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：初版约 5.5 小时做完；几何与贴图本地程序化生成；没用付费 API 和外部 3D 素材</sub><br>
-<sub><a href="https://x.com/hakimieiqbal">@hakimieiqbal</a> · 9,848 播放 · 73 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/hakimieiqbal">@hakimieiqbal</a> · 1.2 万播放 · 77 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/hakimieiqbal/status/2131722525256134906">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131722498580353024/pu/vid/avc1/1344x720/Y_jMRrk4Dq73XZyA.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rpnickson/status/2131504090370970072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504006732328960/img/fujjdc2-jGhZdb86.jpg" width="260" alt="15 分钟做出的游戏"></a><br>
 <b><a href="https://x.com/rpnickson/status/2131504090370970072">15 分钟做出的游戏</a></b><br>
 <sub>一段 39 秒的游戏片段，作者说用了 15 分钟，帖子没描述游戏内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 15 分钟</sub><br>
-<sub><a href="https://x.com/rpnickson">@rpnickson</a> · 5,794 播放 · 87 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/rpnickson">@rpnickson</a> · 5,980 播放 · 87 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/rpnickson/status/2131504090370970072">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/k2sbhai/status/2131781882895618251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131780608481472514/img/0gmNGMn6Lk59zPaH.jpg" width="260" alt="模型做的搞笑小游戏"></a><br>
 <b><a href="https://x.com/k2sbhai/status/2131781882895618251">模型做的搞笑小游戏</a></b><br>
 <sub>一段 80 秒的游戏片段，作者说是周末最值得玩的搞笑游戏，帖子没有更多描述。</sub><br>
-<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 3,448 播放 · 74 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 3,974 播放 · 75 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/k2sbhai/status/2131781882895618251">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131780608481472514/vid/avc1/2940x1724/ONRFxcnEGsZKTSOn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131672927460540677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672880555671552/img/k4SXDiISHgpplKo9.jpg" width="260" alt="中国仙侠风游戏"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131672927460540677">中国仙侠风游戏</a></b><br>
 <sub>一段 15 秒的中国仙侠风游戏片段，作者说由模型设计。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 8,484 播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 8,659 播放 · 60 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131672927460540677">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131672880555671552/vid/avc1/854x480/TRf8CN95MnZDRxrY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BLCNYY/status/2131511491702518091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg" width="260" alt="一小时做出的开放世界猫模拟游戏"></a><br>
 <b><a href="https://x.com/BLCNYY/status/2131511491702518091">一小时做出的开放世界猫模拟游戏</a></b><br>
 <sub>一段 25 秒的开放世界猫咪模拟游戏片段，作者说一次生成、约一小时完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成（one-shot），约一小时</sub><br>
-<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · 1.5 万播放 · 217 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · 1.6 万播放 · 218 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BLCNYY/status/2131511491702518091">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510453503250432/vid/avc1/1920x1080/E09J0dgw-zAX1j9R.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1089,11 +1081,9 @@
 <b><a href="https://x.com/vib3coded/status/2131933685738016863">32 分钟做出的赛车游戏</a></b><br>
 <sub>一段 30 秒的赛车游戏片段，作者说用了 32 分钟、花费 18.22 美元。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：32 分钟，花 $18.22</sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2,040 播放 · 54 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2,408 播放 · 61 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2131933685738016863">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/2560x1440/yTIJqjf4yaNQDDFQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mylifcc/status/2131477237505601930"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476893363040256/img/eqCELEHorzcj2Dlg.jpg" width="260" alt="一句话做出的短 3D 游戏"></a><br>
 <b><a href="https://x.com/mylifcc/status/2131477237505601930">一句话做出的短 3D 游戏</a></b><br>
@@ -1102,11 +1092,13 @@
 <sub><a href="https://x.com/mylifcc">@mylifcc</a> · 1.2 万播放 · 93 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mylifcc/status/2131477237505601930">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476893363040256/vid/avc1/3840x1668/Nwim1FhlwREnjTND.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131742684008108153"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742644917399552/img/Z9SnXwGsTr9QMdrW.jpg" width="260" alt="开放世界变形机甲游戏概念"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131742684008108153">开放世界变形机甲游戏概念</a></b><br>
 <sub>一段 15 秒、由 AI 生成的开放世界变形机甲游戏玩法概念片。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 4,831 播放 · 67 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 5,070 播放 · 70 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131742684008108153">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131742644917399552/vid/avc1/854x480/Z_iLvlmJ3LcshVQQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1114,25 +1106,25 @@
 <b><a href="https://x.com/innopro_/status/2131613621465596310">15 MB 以内的单文件 HTML 游戏</a></b><br>
 <sub>一款游戏，作者说用了 1 小时 11 分钟，是小于 15 MB 的单个 HTML 文件，不使用外部素材。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 1 小时 11 分；单个 HTML，小于 15 MB；无外部素材</sub><br>
-<sub><a href="https://x.com/innopro_">@innopro_</a> · 6,219 播放 · 77 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/innopro_">@innopro_</a> · 6,344 播放 · 79 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/innopro_/status/2131613621465596310">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131613034124578817/vid/avc1/2560x1440/QfwX09c73swW7cbr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kiyoshi_shin/status/2131826236519489812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825088458829824/img/BiIcHSFeTuw8-EaE.jpg" width="260" alt="Godot 实机画面：Astra 对比 Neon"></a><br>
 <b><a href="https://x.com/kiyoshi_shin/status/2131826236519489812">Godot 实机画面：Astra 对比 Neon</a></b><br>
 <sub>作者游戏在 Godot 里的实时画面，前半段由 Astra 提升画质，后半段由 Gemini 4 Neon 提升。</sub><br>
 <sub><b>怎么做的</b>: 用 Godot · 对比 Gemini 4 Neon · 作者自述：Godot 里的实时游戏画面；前半 Astra，后半 Neon</sub><br>
-<sub><a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · 4,524 播放 · 60 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · 4,699 播放 · 61 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kiyoshi_shin/status/2131826236519489812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131825088458829824/vid/avc1/1920x1080/0HNJQuK7RDNoZhgS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/orlandopedro/status/2131711068921643396"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708995039621120/img/QL8N8mUuHnipYNXe.jpg" width="260" alt="受他人作品启发的 ShadeWick 功能"></a><br>
 <b><a href="https://x.com/orlandopedro/status/2131711068921643396">受他人作品启发的 ShadeWick 功能</a></b><br>
 <sub>作者看了别人的作品，想给 ShadeWick 做类似的东西；说用了 4 分钟，视频 64 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 4 分钟</sub><br>
-<sub><a href="https://x.com/orlandopedro">@orlandopedro</a> · 1.6 万播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/orlandopedro">@orlandopedro</a> · 1.8 万播放 · 65 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/orlandopedro/status/2131711068921643396">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131708995039621120/vid/avc1/2068x1080/eteqaOvuXri1tpL5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1140,49 +1132,49 @@
 <b><a href="https://x.com/0xnormal_/status/2131738267196493849">由一句话和一张雨中红车图生成的游戏</a></b><br>
 <sub>一段 26 秒的游戏片段，模型根据一句提示和一张雨中红色汽车的图片做出整个游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词加一张雨中红车图</sub><br>
-<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1,425 播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1,516 播放 · 59 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xnormal_/status/2131738267196493849">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131738131875459072/vid/avc1/1600x900/tBEJCxQoc0y9c0fl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Baraito_/status/2131711061539565859"><img src="https://pbs.twimg.com/amplify_video_thumb/2131208160291786752/img/p1CcsZY_hUvup3jC.jpg" width="260" alt="让 Astra 跑两小时做出的游戏"></a><br>
 <b><a href="https://x.com/Baraito_/status/2131711061539565859">让 Astra 跑两小时做出的游戏</a></b><br>
 <sub>一段近 3 分钟的游戏视频，作者说让模型跑了两个小时得到它，并认为以后做游戏会很容易。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：运行了两小时</sub><br>
-<sub><a href="https://x.com/Baraito_">@Baraito_</a> · 8,860 播放 · 59 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Baraito_">@Baraito_</a> · 8,994 播放 · 60 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Baraito_/status/2131711061539565859">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131208160291786752/vid/avc1/1280x720/4NDp0J5mQ--T1QVb.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/magdiel_rb/status/2131778637204431280"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778276708274176/img/vpOJnRZWpvu5F5xJ.jpg" width="260" alt="Rio Theft Auto：GTA 式游戏"></a><br>
 <b><a href="https://x.com/magdiel_rb/status/2131778637204431280">Rio Theft Auto：GTA 式游戏</a></b><br>
 <sub>一段 76 秒的里约热内卢开放世界游戏展示，有骑摩托和积水，用 Blender 与 Three.js 制作；作者打算改进骑行动画。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、Three.js · 作者自述：Blender+Three.js 制作</sub><br>
-<sub><a href="https://x.com/magdiel_rb">@magdiel_rb</a> · 2 万播放 · 41 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/magdiel_rb">@magdiel_rb</a> · 2.1 万播放 · 41 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/magdiel_rb/status/2131778637204431280">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131778276708274176/vid/avc1/1856x948/oc3ys9CKskH2PApG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/oguzsai/status/2131534827887477135"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="260" alt="一段模型做的游戏玩法视频"></a><br>
 <b><a href="https://x.com/oguzsai/status/2131534827887477135">一段模型做的游戏玩法视频</a></b><br>
 <sub>一段 40 秒的游戏玩法视频，帖子只有话题标签，没描述游戏内容。</sub><br>
-<sub><a href="https://x.com/oguzsai">@oguzsai</a> · 3.5 万播放 · 117 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/oguzsai">@oguzsai</a> · 3.6 万播放 · 117 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/oguzsai/status/2131534827887477135">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131534279599415296/vid/avc1/1920x1080/Qxz5-BrO4li066bU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Aurexlabss/status/2131633490567499865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633475719700480/img/lZYSIEuR1M0o8pDS.jpg" width="260" alt="发布一天后的游戏片段"></a><br>
 <b><a href="https://x.com/Aurexlabss/status/2131633490567499865">发布一天后的游戏片段</a></b><br>
 <sub>一段 38 秒的游戏片段，发在模型发布约 24 小时后；帖子没描述游戏内容。</sub><br>
-<sub><a href="https://x.com/Aurexlabss">@Aurexlabss</a> · 1,241 播放 · 29 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Aurexlabss">@Aurexlabss</a> · 1,303 播放 · 29 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Aurexlabss/status/2131633490567499865">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131633475719700480/vid/avc1/1280x720/O4Zuqi4BH9bf6BBc.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alwayspriyesh/status/2131764510654640587"><img src="https://pbs.twimg.com/amplify_video_thumb/2131748610706722816/img/e9rMo6o45gvVGhsH.jpg" width="260" alt="可玩的 Minecraft End 更新 3D 世界"></a><br>
 <b><a href="https://x.com/alwayspriyesh/status/2131764510654640587">可玩的 Minecraft End 更新 3D 世界</a></b><br>
 <sub>一个可玩的 3D 世界，有浮空岛、4 个生物群系、自制贴图和外星生态；作者说自己没写代码，模型还录了预告片并部署。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：自己一行代码没写；预告、配乐、部署都由它做；用光了额度</sub><br>
-<sub><a href="https://x.com/alwayspriyesh">@alwayspriyesh</a> · 2,479 播放 · 60 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/alwayspriyesh">@alwayspriyesh</a> · 3,751 播放 · 66 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/alwayspriyesh/status/2131764510654640587">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131748610706722816/vid/avc1/1920x1080/gGecKBhpX3fY4M2a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1191,25 +1183,25 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>Codex 配合 fal MCP 和 Blender 建模、绑定并制作角色动画，用于游戏；附演示和 YouTube 链接。发帖的是工具厂商 fal。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、fal、Blender · 作者自述：Codex 接 fal MCP；角色在 Blender 里建模、绑骨、做动画</sub><br>
-<sub><a href="https://x.com/fal">@fal</a> · 2.3 万播放 · 169 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/fal">@fal</a> · 2.5 万播放 · 178 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/fal/status/2131547952401309803">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12">▶ 看视频 (MP4)</a> · <a href="https://astraboy-sky-circuit.vercel.app/">演示</a> · <a href="https://www.youtube.com/watch?v=9Po8TjqUbg8">YouTube</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aiiii498/status/2131676905854353818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676278772363264/img/LfJbUv-I5Ds2rPgq.jpg" width="260" alt="24 字提示做出的纯代码小游戏"></a><br>
 <b><a href="https://x.com/aiiii498/status/2131676905854353818">24 字提示做出的纯代码小游戏</a></b><br>
 <sub>一个用 pixelcore 做的小游戏，完全用代码搭成，不用外部图片素材；作者说用 xhigh，提示只有一句话、24 个字。</sub><br>
 <sub><b>怎么做的</b>: 用 pixelcore · 作者自述：xhigh 档，一句话；纯代码，无外部图片素材；提示词只有 24 字</sub><br>
-<sub><a href="https://x.com/aiiii498">@aiiii498</a> · 4,340 播放 · 57 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aiiii498">@aiiii498</a> · 4,483 播放 · 57 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aiiii498/status/2131676905854353818">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1962x1232/_ec3EezMWOzpbn5A.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ishansharma7390/status/2131762851522236578"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762403654397952/img/u_Arfowj3nzZjnjl.jpg" width="260" alt="20 分钟做出的孟买 GTA 式游戏"></a><br>
 <b><a href="https://x.com/Ishansharma7390/status/2131762851522236578">20 分钟做出的孟买 GTA 式游戏</a></b><br>
 <sub>一段 58 秒的 GTA 式游戏片段，背景是孟买，作者说 20 分钟做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：20 分钟做完</sub><br>
-<sub><a href="https://x.com/Ishansharma7390">@Ishansharma7390</a> · 7,366 播放 · 57 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Ishansharma7390">@Ishansharma7390</a> · 8,264 播放 · 59 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Ishansharma7390/status/2131762851522236578">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131762403654397952/vid/avc1/1920x1080/91vQiw0IcUREDqOQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1218,24 +1210,24 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>作者给 Codex 81 张卡牌图，得到一个可玩的游戏；作者说 Astra 用 High 档位花了 20 分钟、Plus 账号 20% 的额度。附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：把 81 张 U 卡交给 Codex；High 档，用时 20 分钟；消耗 Plus 账号 20% 额度</sub><br>
-<sub><a href="https://x.com/lengs4189">@lengs4189</a> · 7,754 播放 · 43 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lengs4189">@lengs4189</a> · 8,123 播放 · 44 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lengs4189/status/2131647663456358447">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131646703032016896/vid/avc1/1920x1080/-hdBs245E80Cdq0g.mp4">▶ 看视频 (MP4)</a> · <a href="https://card-fi.com/cardverse/">演示</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131731543391437207"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716396354813952/img/CqmVtSsgTLKGOIIP.jpg" width="260" alt="30 分钟做出的肉鸽动作网页游戏"></a><br>
 <b><a href="https://x.com/leo114119/status/2131731543391437207">30 分钟做出的肉鸽动作网页游戏</a></b><br>
 <sub>一款 DNF 式肉鸽动作网页游戏，有四种武器、连击、完美闪避、两阶段 Boss 和全屏大招；作者说 30 分钟直出。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：30 分钟直出</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 8,327 播放 · 39 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 8,379 播放 · 39 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131731543391437207">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2131779460785680877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778790607257600/img/Z3C19XlbBZtv2oFF.jpg" width="260" alt="中式机甲游戏演示"></a><br>
 <b><a href="https://x.com/op7418/status/2131779460785680877">中式机甲游戏演示</a></b><br>
 <sub>一段 45 秒的中式风格机甲游戏演示。</sub><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · 1.4 万播放 · 37 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · 1.6 万播放 · 38 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/op7418/status/2131779460785680877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1243,24 +1235,24 @@
 <b><a href="https://x.com/skinscom/status/2131905375519518906">一条提示十分钟做出的游戏</a></b><br>
 <sub>一段 16 秒的游戏片段，作者说用一条提示、10 分钟做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词，10 分钟做成</sub><br>
-<sub><a href="https://x.com/skinscom">@skinscom</a> · 5,624 播放 · 61 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/skinscom">@skinscom</a> · 7,499 播放 · 77 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/skinscom/status/2131905375519518906">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131905294766657536/vid/avc1/1920x1080/zK5iv6qlpP2Mnor1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/orange_cat_299/status/2131636635809030249"><img src="https://pbs.twimg.com/amplify_video_thumb/2131634724682772480/img/sCzG96opG27IGByx.jpg" width="260" alt="一时兴起做的游戏，实现很快"></a><br>
 <b><a href="https://x.com/orange_cat_299/status/2131636635809030249">一时兴起做的游戏，实现很快</a></b><br>
 <sub>一段 28 秒的游戏片段，作者一时兴起让模型做，对实现速度之快感到惊讶。</sub><br>
-<sub><a href="https://x.com/orange_cat_299">@orange_cat_299</a> · 1,452 播放 · 69 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/orange_cat_299">@orange_cat_299</a> · 1,489 播放 · 69 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/orange_cat_299/status/2131636635809030249">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131634724682772480/vid/avc1/1280x720/g1bIcwuhrwF3AlXu.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SenNeko1320/status/2131650186040803617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650167405502464/img/QFGwCJlG2wcFt6Ug.jpg" width="260" alt="为游戏内使用做的超高档位动画"></a><br>
 <b><a href="https://x.com/SenNeko1320/status/2131650186040803617">为游戏内使用做的超高档位动画</a></b><br>
 <sub>一段 17 秒的动画，用超高档位制作，作者打算把它放进自己的游戏里。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：超高档制作</sub><br>
-<sub><a href="https://x.com/SenNeko1320">@SenNeko1320</a> · 1,447 播放 · 61 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SenNeko1320">@SenNeko1320</a> · 1,476 播放 · 63 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SenNeko1320/status/2131650186040803617">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131650167405502464/vid/avc1/708x1210/bnw6Px025yi8OHRg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1268,25 +1260,25 @@
 <b><a href="https://x.com/nicekate8888/status/2131585526897778900">一口气跑 16 项任务，展示其中 11 项</a></b><br>
 <sub>一段约 27 分钟的视频，展示作者用 xhigh 跑的 16 项任务中的 11 项，包括 Three.js 和 Unity 的作品。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Unity · 作者自述：跑了 16 项，视频展示 11 项；全程 xhigh 档位</sub><br>
-<sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · 6,165 播放 · 48 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · 6,284 播放 · 48 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nicekate8888/status/2131585526897778900">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131583991908306944/vid/avc1/1920x1080/aIxRBJ7X2bMFdxpe.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MacArray/status/2131737379740496167"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736921206571008/img/9rikHFORhxs1ZepX.jpg" width="260" alt="骑车逃离 AI 实验室的 3D 游戏"></a><br>
 <b><a href="https://x.com/MacArray/status/2131737379740496167">骑车逃离 AI 实验室的 3D 游戏</a></b><br>
 <sub>一个 3D 逃亡游戏，玩家骑车逃出 AI 实验室，视频约 1 分钟。</sub><br>
-<sub><a href="https://x.com/MacArray">@MacArray</a> · 838 播放 · 35 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/MacArray">@MacArray</a> · 865 播放 · 36 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MacArray/status/2131737379740496167">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131736921206571008/vid/avc1/1320x2368/kf3K8E7qt9wQtJgH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/vadim_kesha1/status/2131821868264907163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821420124483584/img/cKiFlx_Zr6R4kkUX.jpg" width="260" alt="50 分钟 4 美元做成的 3D 僵尸射击游戏"></a><br>
 <b><a href="https://x.com/vadim_kesha1/status/2131821868264907163">50 分钟 4 美元做成的 3D 僵尸射击游戏</a></b><br>
 <sub>一款 3D 僵尸射击游戏，帖子说有人用 50 分钟、4 美元做成，80 个模型从零生成，没有外部素材；作品是别人做的。</sub><br>
 <sub><i>@vadim_kesha1 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：僵尸射击：50 分钟、4 美元；80 个模型从零做，无外部素材；开放 3D 世界约 1 小时</sub><br>
-<sub><a href="https://x.com/vadim_kesha1">@vadim_kesha1</a> · 1,649 播放 · 60 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/vadim_kesha1">@vadim_kesha1</a> · 1,763 播放 · 61 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/vadim_kesha1/status/2131821868264907163">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131821420124483584/vid/avc1/3022x1586/WoTbxuVqIwOb1PZl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1294,24 +1286,24 @@
 <b><a href="https://x.com/j4kcdq/status/2131729804835885274">三小时从零搭出的 GTA 式游戏</a></b><br>
 <sub>一段 90 秒的游戏展示，作者说模型三小时从零做成，没给提示词，几乎没有人为干预；作者说视频火了就放出链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：三小时从零做出；没给提示词；作者几乎没干预</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3,628 播放 · 37 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3,744 播放 · 37 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131729804835885274">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131728715579346944/vid/avc1/1920x1080/NScpcDIuDR8cFei5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Buildwahab/status/2131773833447375315"><img src="https://pbs.twimg.com/amplify_video_thumb/2131773780880130048/img/y3NgM0lVocR4e2ld.jpg" width="260" alt="一段游戏片段"></a><br>
 <b><a href="https://x.com/Buildwahab/status/2131773833447375315">一段游戏片段</a></b><br>
 <sub>一段 85 秒的游戏片段；帖子只说很多人在用该模型做游戏。</sub><br>
-<sub><a href="https://x.com/Buildwahab">@Buildwahab</a> · 861 播放 · 39 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Buildwahab">@Buildwahab</a> · 998 播放 · 41 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Buildwahab/status/2131773833447375315">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131773780880130048/vid/avc1/1918x1078/dsZMpp2n90HlJTGz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/k2sbhai/status/2131773419624796487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131773044159033344/img/utzn4oxsyI0EgACl.jpg" width="260" alt="Paper Snow：作者觉得不及预期的游戏"></a><br>
 <b><a href="https://x.com/k2sbhai/status/2131773419624796487">Paper Snow：作者觉得不及预期的游戏</a></b><br>
 <sub>一款一次生成、没有下载素材的游戏；作者说用了 1 小时 38 分钟、25 美元，结果不及预期。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成；用时 1 小时 38 分，花 25 美元；无下载素材，全靠代码</sub><br>
-<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 2,189 播放 · 52 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 2,376 播放 · 52 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/k2sbhai/status/2131773419624796487">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131773044159033344/vid/avc1/2940x1724/LWu24fNdYg7-r_xO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1319,24 +1311,24 @@
 <b><a href="https://x.com/AshizawaKamome/status/2131911246832419215">一夜打磨出的开放世界游戏</a></b><br>
 <sub>一款开放世界游戏，作者说模型一夜打磨，可在浏览器里玩，预告片也是模型做的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Astra 通宵打磨；预告片也是 Astra 做的；游戏能在浏览器里玩</sub><br>
-<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 2,632 播放 · 46 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 2,830 播放 · 47 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AshizawaKamome/status/2131911246832419215">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131909916202004480/vid/avc1/1280x720/rpW1jp9yDajAyR4R.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kikanbou_dob/status/2131962519086616699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962373061869568/img/HmZFvdlfgC87YVyE.jpg" width="260" alt="一次做成的 RPG Maker MZ 短篇"></a><br>
 <b><a href="https://x.com/kikanbou_dob/status/2131962519086616699">一次做成的 RPG Maker MZ 短篇</a></b><br>
 <sub>一款 RPG Maker MZ 短篇游戏，一次生成，立绘和角色图交给模型；作者觉得界面很 AI 味，但仍觉得做得出色。</sub><br>
 <sub><b>怎么做的</b>: 用 RPG Maker MZ · 作者自述：立绘和角色图交给 GPT；一次出结果</sub><br>
-<sub><a href="https://x.com/kikanbou_dob">@kikanbou_dob</a> · 4,623 播放 · 51 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kikanbou_dob">@kikanbou_dob</a> · 6,046 播放 · 69 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kikanbou_dob/status/2131962519086616699">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131962373061869568/vid/avc1/1152x648/m4mLVj_n72uH0_Bt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/swqtjn/status/2131669567072039314"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="260" alt="一段游戏片段"></a><br>
 <b><a href="https://x.com/swqtjn/status/2131669567072039314">一段游戏片段</a></b><br>
 <sub>一段 40 秒的游戏片段；帖子只说模型会改变游戏行业，没描述游戏内容。</sub><br>
-<sub><a href="https://x.com/swqtjn">@swqtjn</a> · 5,916 播放 · 52 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/swqtjn">@swqtjn</a> · 5,953 播放 · 53 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/swqtjn/status/2131669567072039314">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131534279599415296/vid/avc1/1920x1080/Qxz5-BrO4li066bU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1345,76 +1337,76 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>作者说模型一夜之间把 OG Snipes 改成两款新游戏，新增 24 张地图和 114 种武器，基于 kaigen3d，附试玩链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一夜完成；新增 24 张地图、114 把武器；基于 kaigen3d 构建</sub><br>
-<sub><a href="https://x.com/0xRishi">@0xRishi</a> · 2,742 播放 · 41 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/0xRishi">@0xRishi</a> · 2,854 播放 · 41 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/0xRishi/status/2131805386512507293">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131803869256593408/vid/avc1/1920x1080/7qZ0gvHko9uMy3nA.mp4">▶ 看视频 (MP4)</a> · <a href="https://opengame.io/@fate/og-warfare">演示</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jigyodebug/status/2131909098488975433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131909046802485248/img/6P0NYUesomiZi42C.jpg" width="260" alt="约一小时做出的游戏"></a><br>
 <b><a href="https://x.com/jigyodebug/status/2131909098488975433">约一小时做出的游戏</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>作者用模型做的一款游戏，说连调整在内约一小时，附试玩链接，但帖子没介绍玩法。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：含调整约 1 小时</sub><br>
-<sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · 2 万播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · 2.8 万播放 · 38 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jigyodebug/status/2131909098488975433">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131909046802485248/vid/avc1/1080x2066/B-YQHRz3X0yoFErV.mp4">▶ 看视频 (MP4)</a> · <a href="https://heisei-game-castle.pages.dev">演示</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Mr_Salio/status/2132091587068866987"><img src="https://pbs.twimg.com/media/HZa1_J4WQAAFThA.jpg" width="260" alt="30 分钟做出的 3D 驾驶游戏"></a><br>
 <b><a href="https://x.com/Mr_Salio/status/2132091587068866987">30 分钟做出的 3D 驾驶游戏</a></b><br>
 <sub>从零做出的 3D 驾驶游戏，作者说只给了模型 30 分钟、没用子代理，打算下次让它跑几个小时。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：30 分钟，不用子代理</sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 1,932 播放 · 49 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 2,597 播放 · 62 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Mr_Salio/status/2132091587068866987">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132091481158557696/vid/avc1/1280x720/6lGnYxmE4TOaEaaB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132033559129096556"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033525725683712/img/rfY3Vy8DyPUT2WqD.jpg" width="260" alt="写实风越战第一人称射击片段"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132033559129096556">写实风越战第一人称射击片段</a></b><br>
 <sub>一段 15 秒的片段，展示一款写实风格的越战第一人称射击游戏，帖子没说做法。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 3,795 播放 · 53 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 7,724 播放 · 101 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132033559129096556">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132033525725683712/vid/avc1/854x480/jXQqGtHeussQn9WK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JuanjoSC/status/2131678778355077358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677325741694976/img/b6uZMH-cOizs6oig.jpg" width="260" alt="一个提示词做出写实 FPS 和预告片"></a><br>
 <b><a href="https://x.com/JuanjoSC/status/2131678778355077358">一个提示词做出写实 FPS 和预告片</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一个提示词要一款超写实 FPS 加预告片，作者说 Codex 跑了 25 分钟，只用掉 200 美元套餐 1% 额度，从手机发起。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：用时 25 分钟；用了 200 美元 Codex 额度的 1%；在手机上发起 · 提示词: <i>「MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4」</i></sub><br>
-<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 9,237 播放 · 42 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 1.2 万播放 · 45 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JuanjoSC/status/2131678778355077358">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131677325741694976/vid/avc1/1920x816/ECZX8GrXzUSoZbMR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131519495709880637"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519199331680256/img/xnn_NGBAUfIEp-2W.jpg" width="260" alt="一款游戏和它的一分钟介绍视频"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131519495709880637">一款游戏和它的一分钟介绍视频</a></b><br>
 <sub>模型做的一款游戏，作者又让它做了一支一分钟的介绍视频，帖子没说是什么游戏。</sub><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 3,029 播放 · 84 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 3,060 播放 · 84 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/hakmgpt/status/2131519495709880637">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131519199331680256/vid/avc1/3840x2160/ibkv-0M1kd0jf20E.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shiqway92/status/2131748273689895308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745012962533376/img/BxSOKX41S2ZGIDHq.jpg" width="260" alt="模型自己做再自己逃的 Roblox 恐怖游戏"></a><br>
 <b><a href="https://x.com/shiqway92/status/2131748273689895308">模型自己做再自己逃的 Roblox 恐怖游戏</a></b><br>
 <sub>一段 18 秒的片段：模型做了一款 Roblox 恐怖游戏，再看它能不能从自己做的游戏里逃出来。</sub><br>
-<sub><a href="https://x.com/shiqway92">@shiqway92</a> · 1,936 播放 · 58 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shiqway92">@shiqway92</a> · 2,282 播放 · 59 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shiqway92/status/2131748273689895308">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131745012962533376/vid/avc1/1440x900/ANxDFAkhs-KVvt6e.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dom_scholz/status/2131521935389712756"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521505913720832/img/Qs84J9WxbwZJzd-7.jpg" width="260" alt="30 分钟做出的 Three.js 网页游戏"></a><br>
 <b><a href="https://x.com/dom_scholz/status/2131521935389712756">30 分钟做出的 Three.js 网页游戏</a></b><br>
 <sub>在浏览器里运行的 Three.js 游戏，作者说花了 30 分钟和 8 美元，还调侃要公平比较就该像其他模型一样再给它 5 小时。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：花费 $8，用了 30 分钟；用 Three.js 在浏览器里实时跑</sub><br>
-<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 7,217 播放 · 66 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 7,308 播放 · 66 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/dom_scholz/status/2131521935389712756">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131521505913720832/vid/avc1/1080x1080/5-Hguzdcv1__EPF2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chongdashu/status/2131715650477584773"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715575797956609/img/88zBeSfwwY8rSOx7.jpg" width="260" alt="把已有游戏扩展成六个章节"></a><br>
 <b><a href="https://x.com/chongdashu/status/2131715650477584773">把已有游戏扩展成六个章节</a></b><br>
 <sub>作者把自己的游戏交给模型，模型扩展出 6 个章节、18 个任务，还加了新角色、场景、音乐和玩法。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给它现有游戏来扩展</sub><br>
-<sub><a href="https://x.com/chongdashu">@chongdashu</a> · 3,558 播放 · 49 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/chongdashu">@chongdashu</a> · 3,733 播放 · 50 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/chongdashu/status/2131715650477584773">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131715575797956609/vid/avc1/1920x1080/1Dnr-m6OvgBmt4Z3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1422,25 +1414,25 @@
 <b><a href="https://x.com/0xTanlang/status/2131767279511805982">3D 丧尸枪战游戏《末班车》重制版</a></b><br>
 <sub>作者用 GPT-6.3 Astra 和 Codex 重做的 3D 丧尸枪战游戏《末班车》，说离线包不到 13 MB。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：离线版不到 13 MB</sub><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 5,474 播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 5,629 播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2131767279511805982">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_nilni/status/2131881125442420767"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881076528443392/img/oPb_vDtssMDmV-lB.jpg" width="260" alt="驾驶巴黎地铁的游戏"></a><br>
 <b><a href="https://x.com/_nilni/status/2131881125442420767">驾驶巴黎地铁的游戏</a></b><br>
 <sub>一款可以驾驶巴黎地铁的游戏，视频长 24 秒。</sub><br>
-<sub><a href="https://x.com/_nilni">@_nilni</a> · 3,202 播放 · 55 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/_nilni">@_nilni</a> · 6,663 播放 · 79 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/_nilni/status/2131881125442420767">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131881076528443392/vid/avc1/1920x1080/G4clgLfsEKCbyLE0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cfenghub/status/2131654082234659267"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587495804706816/img/g3b5ZpwfANYBLIso.jpg" width="260" alt="15 关的 3D 跑酷手游"></a><br>
 <b><a href="https://x.com/cfenghub/status/2131654082234659267">15 关的 3D 跑酷手游</a></b><br>
 <sub>一款用纯代码和 fal 做的浏览器 3D 跑酷游戏，视频 39 秒；作者说有 15 关，第一版 25 分钟，共用 125 分钟。</sub><br>
 <sub><i>@cfenghub 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 fal · 作者自述：25 分钟初版，共 125 分钟；从零做出 15 关；纯代码浏览器 3D</sub><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 3,733 播放 · 45 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 4,021 播放 · 45 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cfenghub/status/2131654082234659267">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131587495804706816/vid/avc1/1920x1080/PWJ4TZPGCaGVagjo.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1449,24 +1441,24 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 30 秒的游戏基础测试，作者说是模型在他睡觉时在 Blender 里做好的，附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：作者睡觉时在 Blender 里做</sub><br>
-<sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · 1 万播放 · 38 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · 1.2 万播放 · 38 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/midori_tatsuta/status/2131616322828288062">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131615030307397632/vid/avc1/1920x1080/Cr024N79FbQSytGP.mp4">▶ 看视频 (MP4)</a> · <a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">演示</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Lummox_eth/status/2131767529282376074"><img src="https://pbs.twimg.com/amplify_video_thumb/2131767482532630528/img/km1Zxvqtjs2zj2s6.jpg" width="260" alt="一段没有说明的游戏演示"></a><br>
 <b><a href="https://x.com/Lummox_eth/status/2131767529282376074">一段没有说明的游戏演示</a></b><br>
 <sub>一段 69 秒的视频，帖子称与游戏开发有关，没说是什么游戏，也没说怎么做的。</sub><br>
-<sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · 1,954 播放 · 46 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · 2,027 播放 · 47 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Lummox_eth/status/2131767529282376074">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2131851593683468638"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849086185648128/img/RSnsYK2vpXkgvB2a.jpg" width="260" alt="Unreal Engine 5 做的合作生存游戏"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2131851593683468638">Unreal Engine 5 做的合作生存游戏</a></b><br>
 <sub>一款可玩的合作生存游戏，视频 6 分多钟；作者说全程在手机上完成，用了 12 小时，代码超过 4 万行。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine 5 · 作者自述：全程用手机操作；12 小时做成；UE5 里 4 万多行代码</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2,023 播放 · 49 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2,336 播放 · 50 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131851593683468638">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131849086185648128/vid/avc1/2560x1440/HghKnZv6OyYtueN0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1475,25 +1467,25 @@
 <sub>一段 84 秒的未来风游戏演示；报道称用 Unreal Engine 5、Blender 和 Tripo 角色在 Persistent 模式下 12 小时做成。</sub><br>
 <sub><i>@Digiato 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine 5、Blender、Tripo · 作者自述：12 小时做成；角色 Tripo，城市 Blender；用了新的 Persistent 模式</sub><br>
-<sub><a href="https://x.com/Digiato">@Digiato</a> · 3,004 播放 · 56 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Digiato">@Digiato</a> · 4,815 播放 · 82 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Digiato/status/2132032210806939773">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132032014731620352/vid/avc1/1280x720/DDCHYv6B7Gi-bUiy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Maxq5xs/status/2129594724462022978"><img src="https://pbs.twimg.com/amplify_video_thumb/2129594598171512832/img/CCB5GeIiavXJC_4C.jpg" width="260" alt="小游戏《越轨》"></a><br>
 <b><a href="https://x.com/Maxq5xs/status/2129594724462022978">小游戏《越轨》</a></b><br>
 <sub>一段 40 秒的小游戏《越轨》演示，帖子说提示词附在下方。</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2,464 播放 · 35 赞 · 12-06</sub><br>
+<sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2,483 播放 · 35 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2129594724462022978">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129594598171512832/vid/avc1/1920x948/80jTtu7ZAjmj4vSu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/riyadinhoo_/status/2131825489463648747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825314565140480/img/3iP6pVJP2s7w04Fx.jpg" width="260" alt="一条关于 12 小时做成游戏的快讯"></a><br>
 <b><a href="https://x.com/riyadinhoo_/status/2131825489463648747">一条关于 12 小时做成游戏的快讯</a></b><br>
 <sub>一条快讯式帖子里的 78 秒视频，称有人 12 小时做出类似 GTA 的游戏；发帖人并非作者。</sub><br>
 <sub><i>@riyadinhoo_ 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/riyadinhoo_">@riyadinhoo_</a> · 5,617 播放 · 47 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/riyadinhoo_">@riyadinhoo_</a> · 6,553 播放 · 54 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/riyadinhoo_/status/2131825489463648747">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131825314565140480/vid/avc1/1180x652/yvif9iaW5SbA2AoD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1501,18 +1493,18 @@
 <b><a href="https://x.com/angelbrodin/status/2131849794754908369">独立游戏 Eternity Mart 及其预告片</a></b><br>
 <sub>一段 60 秒的独立游戏 Eternity Mart 展示；作者说在 persistent 推理模式下从手机通过 ChatGPT 一次生成，预告片也是模型做的。</sub><br>
 <sub><b>怎么做的</b>: 用 ChatGPT · 作者自述：持续推理模式，一次做成；手机上用 ChatGPT Work Cloud 做；预告片也是它做的</sub><br>
-<sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · 1,940 播放 · 55 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · 2,177 播放 · 57 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/angelbrodin/status/2131849794754908369">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131849740958547968/vid/avc1/1280x720/vfnQ8YNmY9rkWb3U.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132043204392591658"><img src="https://pbs.twimg.com/amplify_video_thumb/2132043166119550976/img/kqJASeryiPNPfr3q.jpg" width="260" alt="设想中的法国工作室越战游戏"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132043204392591658">设想中的法国工作室越战游戏</a></b><br>
 <sub>一段 15 秒的越战题材写实风游戏视频；帖子是假设性的说法，没说怎么做的。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 4,870 播放 · 54 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1.1 万播放 · 112 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132043204392591658">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132043166119550976/vid/avc1/854x480/tRp6cQbY8rllbBz8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131521655793209366"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521498208980992/img/6znI-0ZBvsY-cEnk.jpg" width="260" alt="第一人称联机射击游戏"></a><br>
 <b><a href="https://x.com/shenfanlaogou/status/2131521655793209366">第一人称联机射击游戏</a></b><br>
@@ -1525,24 +1517,24 @@
 <b><a href="https://x.com/Jason23818126/status/2131924566218006818">2 小时做成的 3D 海岛钓鱼游戏</a></b><br>
 <sub>一款 3D 海岛钓鱼游戏；作者说 2 小时做成，用了 Codex、Blender、Three.js，Playwright 自动试玩，部署在 Cloudflare Pages。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Blender、Python、Three.js、Playwright、Cloudflare Pages · 作者自述：2 小时从零做出；Playwright 自动试玩查 Bug；免费部署在 Cloudflare</sub><br>
-<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 4,685 播放 · 30 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 8,200 播放 · 32 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Jason23818126/status/2131924566218006818">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131863678379278336/vid/avc1/1920x1080/aYtxK_uDzHcWlkFH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131710380787515518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710347329552384/img/xZWjuUzosEBdTsb1.jpg" width="260" alt="未来开放世界机器人 RPG 概念"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131710380787515518">未来开放世界机器人 RPG 概念</a></b><br>
 <sub>一段 15 秒的未来开放世界机器人 RPG 玩法概念，作者说由模型设计；帖子没说能不能玩。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 3,054 播放 · 38 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 3,143 播放 · 38 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131710380787515518">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131710347329552384/vid/avc1/854x480/0JF46_TQbP0xWFWx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/FEIlXIE/status/2131691148250935336"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690421298581504/img/snVd-HeIPscA6YJ7.jpg" width="260" alt="修仙风格的肉鸽幸存者 demo"></a><br>
 <b><a href="https://x.com/FEIlXIE/status/2131691148250935336">修仙风格的肉鸽幸存者 demo</a></b><br>
 <sub>一段 60 秒的修仙风肉鸽幸存者 demo；作者说一句话、不到 15 分钟生成，怪物动作简单但没问题。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话，不到 15 分钟；耗不到 1% 额度</sub><br>
-<sub><a href="https://x.com/FEIlXIE">@FEIlXIE</a> · 6,595 播放 · 26 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/FEIlXIE">@FEIlXIE</a> · 6,861 播放 · 26 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FEIlXIE/status/2131691148250935336">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131690421298581504/vid/avc1/1920x1080/Jv1xldl2im2Blk7a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1550,25 +1542,25 @@
 <b><a href="https://x.com/nolarth/status/2131652314821722498">50 分钟做出的游戏</a></b><br>
 <sub>一段 24 秒的游戏视频；作者说用了 50 分钟，花掉 Plus 周额度的 8%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：50 分钟做完；用了 Plus 周额度的 8%</sub><br>
-<sub><a href="https://x.com/nolarth">@nolarth</a> · 5,393 播放 · 39 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nolarth">@nolarth</a> · 5,409 播放 · 39 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nolarth/status/2131652314821722498">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131651062100639744/vid/avc1/1920x1080/bfpCQq38aXtgxOyK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cutercircle1/status/2131731444339036499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131731183172247552/img/gtWGrs8zLnAb3DQ1.jpg" width="260" alt="用声音样本生成游戏新台词"></a><br>
 <b><a href="https://x.com/cutercircle1/status/2131731444339036499">用声音样本生成游戏新台词</a></b><br>
 <sub>一段 37 秒的游戏制作第 96 天记录：只给原声样本，模型就能做出新台词的配音。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用原声样本生成新台词</sub><br>
-<sub><a href="https://x.com/cutercircle1">@cutercircle1</a> · 1,111 播放 · 43 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/cutercircle1">@cutercircle1</a> · 1,191 播放 · 46 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cutercircle1/status/2131731444339036499">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131731183172247552/vid/avc1/1080x1350/wOIPM7KHATJrOF3Q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OnwUh12/status/2131655096811622860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131655052985303040/img/y0Yx5pbfR2v9QhU4.jpg" width="260" alt="猫咪叠冰淇淋游戏 Neko Mori Ice"></a><br>
 <b><a href="https://x.com/OnwUh12/status/2131655096811622860">猫咪叠冰淇淋游戏 Neko Mori Ice</a></b><br>
 <sub>一款手机点按小游戏，不断给猫叠冰淇淋；作者说用 High 档一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：high 档，一次做成</sub><br>
-<sub><a href="https://x.com/OnwUh12">@OnwUh12</a> · 3,834 播放 · 35 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OnwUh12">@OnwUh12</a> · 3,893 播放 · 35 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OnwUh12/status/2131655096811622860">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1576,26 +1568,26 @@
 <b><a href="https://x.com/Clad3815/status/2131467821117059308">抢先体验期间的 3 分多钟游戏视频</a></b><br>
 <sub>一段 209 秒的视频，发帖人说拿到了抢先体验；帖子没说是什么游戏。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG</sub><br>
-<sub><a href="https://x.com/Clad3815">@Clad3815</a> · 3,589 播放 · 84 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Clad3815">@Clad3815</a> · 3,641 播放 · 86 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Clad3815/status/2131467821117059308">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467715873275904/vid/avc1/1920x1080/QS_MTysUbEKBKZKx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/krishhgg/status/2131897385949221055"><img src="https://pbs.twimg.com/amplify_video_thumb/2131882232801619969/img/_1M1-1u2xQR0CtQw.jpg" width="260" alt="一个提示词做出的《蜘蛛侠》PS4 风格游戏"></a><br>
 <b><a href="https://x.com/krishhgg/status/2131897385949221055">一个提示词做出的《蜘蛛侠》PS4 风格游戏</a></b><br>
 <sub>一段 42 秒的视频，复刻 Insomniac 的 PS4《蜘蛛侠》；作者说一个提示词生成，玩起来停不下来。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词完成</sub><br>
-<sub><a href="https://x.com/krishhgg">@krishhgg</a> · 3,255 播放 · 40 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/krishhgg">@krishhgg</a> · 6,348 播放 · 72 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/krishhgg/status/2131897385949221055">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131882232801619969/vid/avc1/1920x1080/Uc7ckWkjBEomXGt-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/indigox/status/2131501771940069657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501313129164800/img/56yOSnR2qN10XiQQ.jpg" width="260" alt="沙盒游戏 Aftershock：什么都能砸"></a><br>
 <b><a href="https://x.com/indigox/status/2131501771940069657">沙盒游戏 Aftershock：什么都能砸</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 107 秒的沙盒游戏 Aftershock 展示，由 Matt Shumer 发布在 Spawn 上；作者说一次生成，里面什么都能摧毁。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一键生成</sub><br>
-<sub><a href="https://x.com/indigox">@indigox</a> · 8,125 播放 · 65 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/indigox">@indigox</a> · 8,257 播放 · 65 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/indigox/status/2131501771940069657">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501313129164800/vid/avc1/1302x1730/8l1ixQL0i-PBNE_X.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1603,23 +1595,23 @@
 <b><a href="https://x.com/texhnogatsby/status/2131623957866348943">耗掉半周额度的 Godot 4 游戏</a></b><br>
 <sub>一段 55 秒的 Godot 4 游戏视频；作者说用了 4.09 亿 token 和 20 个子智能体，约占周额度的一半。</sub><br>
 <sub><b>怎么做的</b>: 用 Godot · 作者自述：用 Godot 4 制作；4.09 亿 token，20 个子代理；用掉约一半周额度</sub><br>
-<sub><a href="https://x.com/texhnogatsby">@texhnogatsby</a> · 1,792 播放 · 34 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/texhnogatsby">@texhnogatsby</a> · 1,865 播放 · 34 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/texhnogatsby/status/2131623957866348943">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131622806152507392/vid/avc1/1920x1080/vrbm0urlUoeBNgdy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WholeYe22302/status/2131785923985916139"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784688511713280/img/T3HHO0OvCwHaXULv.jpg" width="260" alt="自己做的类我的世界游戏"></a><br>
 <b><a href="https://x.com/WholeYe22302/status/2131785923985916139">自己做的类我的世界游戏</a></b><br>
 <sub>一段 13 秒的视频，是作者自己做的我的世界版本。</sub><br>
-<sub><a href="https://x.com/WholeYe22302">@WholeYe22302</a> · 737 播放 · 29 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/WholeYe22302">@WholeYe22302</a> · 897 播放 · 29 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/WholeYe22302/status/2131785923985916139">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131784688511713280/vid/avc1/1920x1080/VNW7gqJWTVQHhbQf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132040928324137192"><img src="https://pbs.twimg.com/amplify_video_thumb/2132040891313565696/img/Qd317a9B5izqq4wo.jpg" width="260" alt="设想中日本独立工作室的开放世界 JRPG"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132040928324137192">设想中日本独立工作室的开放世界 JRPG</a></b><br>
 <sub>一段 15 秒的假设性视频，展示一款大型开放世界 JRPG；帖子没说怎么做的。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 2,750 播放 · 46 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 4,392 播放 · 84 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132040928324137192">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132040891313565696/vid/avc1/854x480/IRu95OyHbPFFZ8QN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1627,78 +1619,77 @@
 <b><a href="https://x.com/Ninjasurprise_/status/2131811193526358141">10 小时内做成的梦想宝可梦游戏</a></b><br>
 <sub>一段 14 秒的宝可梦游戏视频；作者说用不到 10 小时做出了自己心目中的版本。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：不到 10 小时做成</sub><br>
-<sub><a href="https://x.com/Ninjasurprise_">@Ninjasurprise_</a> · 4,788 播放 · 37 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Ninjasurprise_">@Ninjasurprise_</a> · 6,042 播放 · 41 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Ninjasurprise_/status/2131811193526358141">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131811146067800064/vid/avc1/2106x1206/MGr4xesWXIYvGT24.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TAbrodi/status/2131879741959315526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879260344172544/img/fC1MHRBrbnRYp6Qc.jpg" width="260" alt="在 Spawn 上 15 分钟复刻的游戏"></a><br>
 <b><a href="https://x.com/TAbrodi/status/2131879741959315526">在 Spawn 上 15 分钟复刻的游戏</a></b><br>
 <sub>一段 31 秒的游戏视频，作者想复刻一款游戏；说在 Spawn 上用了 15 分钟，预告片也由模型做。</sub><br>
 <sub><b>怎么做的</b>: 用 Spawn · 作者自述：花了 15 分钟；基于 Spawn 搭建；预告片也是 Astra 做的</sub><br>
-<sub><a href="https://x.com/TAbrodi">@TAbrodi</a> · 1,461 播放 · 36 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/TAbrodi">@TAbrodi</a> · 1,533 播放 · 37 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/TAbrodi/status/2131879741959315526">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131879260344172544/vid/avc1/1920x1080/7NzrsAV5PnlJUvOB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AleiahLock/status/2131795942235947375"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795754435911680/img/MlymKLIRO2TvYR0f.jpg" width="260" alt="50 分钟做成的浏览器游戏"></a><br>
 <b><a href="https://x.com/AleiahLock/status/2131795942235947375">50 分钟做成的浏览器游戏</a></b><br>
 <sub>一段 43 秒的游戏视频；作者说用了 50 分钟、$200 Pro 额度的 2%，80 个网格由 Blender 脚本生成，浏览器版 9.86 MB。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：50 分钟，用 Pro 额度 2%；80 个网格由 Blender 脚本生成；9.86 MB，浏览器运行</sub><br>
-<sub><a href="https://x.com/AleiahLock">@AleiahLock</a> · 2,650 播放 · 35 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AleiahLock">@AleiahLock</a> · 2,735 播放 · 35 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AleiahLock/status/2131795942235947375">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131795754435911680/vid/avc1/1280x720/hXIhkxTzyuLFj-as.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/CHAPTER0423/status/2131675129444958589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675102056189952/img/PvuM2bfayZJgiiqG.jpg" width="260" alt="6.3 做出并微调的游戏赛道"></a><br>
 <b><a href="https://x.com/CHAPTER0423/status/2131675129444958589">6.3 做出并微调的游戏赛道</a></b><br>
-<sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 55 秒的中级赛道，由模型做出，作者略作修改以贴近原作的气氛；附旧版免费试玩链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：作者在 6.3 做的关卡上小修</sub><br>
-<sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 2,454 播放 · 37 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/CHAPTER0423/status/2131675129444958589">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131675102056189952/vid/avc1/1282x592/R2Kd8WsJ1OpWkkUb.mp4">▶ 看视频 (MP4)</a> · <a href="https://chapter01.itch.io/">演示</a></sub>
+<sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 2,495 播放 · 37 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/CHAPTER0423/status/2131675129444958589">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131675102056189952/vid/avc1/1282x592/R2Kd8WsJ1OpWkkUb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/PenguinWeb3/status/2131724115522531371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723996424986624/img/Oj_rcYxY1prAiGkw.jpg" width="260" alt="一个提示词、23 分钟做成的游戏"></a><br>
 <b><a href="https://x.com/PenguinWeb3/status/2131724115522531371">一个提示词、23 分钟做成的游戏</a></b><br>
 <sub>一段 56 秒的游戏视频；作者说一个提示词、23 分钟，用了 4% 的使用额度。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词；工作 23 分钟；用了 4% 的额度</sub><br>
-<sub><a href="https://x.com/PenguinWeb3">@PenguinWeb3</a> · 1,307 播放 · 36 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/PenguinWeb3">@PenguinWeb3</a> · 1,357 播放 · 37 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/PenguinWeb3/status/2131724115522531371">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/uru9un/status/2132034466457792893"><img src="https://pbs.twimg.com/amplify_video_thumb/2132034399613165568/img/Ug1YM7miCtlt3nEf.jpg" width="260" alt="一句话要求做出的占卜风游戏"></a><br>
 <b><a href="https://x.com/uru9un/status/2132034466457792893">一句话要求做出的占卜风游戏</a></b><br>
 <sub>一段 57 秒的游戏视频；作者说只要求做一款占卜风格的游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只说做个占卜风游戏</sub><br>
-<sub><a href="https://x.com/uru9un">@uru9un</a> · 1,182 播放 · 36 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/uru9un">@uru9un</a> · 1,474 播放 · 39 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/uru9un/status/2132034466457792893">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132034399613165568/vid/avc1/1280x720/ntkQhRpm7FaV5FBF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/kayshen_xu/status/2131942690866745535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131941941302718464/img/AvgRLwFv8AL6ECW0.jpg" width="260" alt="给小朋友做的音乐游戏《怪兽合唱团》"></a><br>
 <b><a href="https://x.com/kayshen_xu/status/2131942690866745535">给小朋友做的音乐游戏《怪兽合唱团》</a></b><br>
 <sub>一段 34 秒的儿童音乐游戏《怪兽合唱团》，一只怪兽打鼓，其他怪兽跟着唱。</sub><br>
-<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 619 播放 · 22 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 1,579 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kayshen_xu/status/2131942690866745535">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131941941302718464/vid/avc1/1920x1080/FOYuI9tjN2lBdsGM.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2131957808308650367"><img src="https://pbs.twimg.com/amplify_video_thumb/2131957399611408384/img/GunaiL-8najxIVG9.jpg" width="260" alt="模型自选设计并开发的游戏"></a><br>
 <b><a href="https://x.com/thebuggeddev/status/2131957808308650367">模型自选设计并开发的游戏</a></b><br>
 <sub>一段 50 秒的游戏视频；作者说游戏设计由模型自己选定，并自行开发。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：玩法由 Astra 自己选</sub><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 2,067 播放 · 41 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 2,492 播放 · 49 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2131957808308650367">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131957399611408384/vid/avc1/1920x1080/0RZXGM7h9_Pcr3nP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Treki33/status/2131786748078543150"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786658764992512/img/VszYvpvzzMtNhMjZ.jpg" width="260" alt="1 小时 11 分钟做成的单文件游戏"></a><br>
 <b><a href="https://x.com/Treki33/status/2131786748078543150">1 小时 11 分钟做成的单文件游戏</a></b><br>
 <sub>一段 51 秒的游戏视频，由他人转发，据称作者用 1 小时 11 分钟做成，是一个小于 15 MB 的 HTML 文件。</sub><br>
 <sub><i>@Treki33 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：1 小时 11 分钟做成；单个 HTML 文件，不到 15MB</sub><br>
-<sub><a href="https://x.com/Treki33">@Treki33</a> · 3,429 播放 · 29 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Treki33">@Treki33</a> · 3,621 播放 · 30 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Treki33/status/2131786748078543150">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131786658764992512/vid/avc1/1920x1080/F_2xFeyD7IOa2l6V.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1706,24 +1697,24 @@
 <b><a href="https://x.com/haribote0073/status/2131869094098186585">用剩余额度随手做的游戏</a></b><br>
 <sub>作者见额度几乎没用，随手让模型做了个游戏，作者说只用了 1% 的额度；帖子没说是什么游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只用了 1% 额度</sub><br>
-<sub><a href="https://x.com/haribote0073">@haribote0073</a> · 3,346 播放 · 34 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/haribote0073">@haribote0073</a> · 4,625 播放 · 42 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/haribote0073/status/2131869094098186585">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131867770623336448/vid/avc1/1280x720/VJPL5CHk2bKlnRhg.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SandbaseAI/status/2131743373237137661"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736180786159616/img/sik0wZU431d9yeDg.jpg" width="260" alt="鹈鹕骑自行车的 3D 游戏"></a><br>
 <b><a href="https://x.com/SandbaseAI/status/2131743373237137661">鹈鹕骑自行车的 3D 游戏</a></b><br>
 <sub>在 SandBase 里做的 3D 游戏，主角是一只骑自行车的鹈鹕；团队说模型自己试玩了游戏，还做了预告片。</sub><br>
 <sub><b>怎么做的</b>: 用 SandBase · 作者自述：Astra 自己测试游戏；预告片也由 Astra 制作</sub><br>
-<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 2,468 播放 · 23 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 2,730 播放 · 36 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SandbaseAI/status/2131743373237137661">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131736180786159616/vid/avc1/1920x1080/yqIvfXbeizKjOWCr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dom_scholz/status/2131536944001602043"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535898068070400/img/oLgX3ey9sZcZVb-M.jpg" width="260" alt="跑测试时顺手做的游戏"></a><br>
 <b><a href="https://x.com/dom_scholz/status/2131536944001602043">跑测试时顺手做的游戏</a></b><br>
 <sub>作者在跑基准测试的空档用模型做的游戏，帖子没说是什么游戏。</sub><br>
-<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 3,710 播放 · 57 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 3,833 播放 · 57 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/dom_scholz/status/2131536944001602043">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131535898068070400/vid/avc1/2560x1312/yOVf0WCAdAe1UXI0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1731,25 +1722,25 @@
 <b><a href="https://x.com/tamami_smile_vt/status/2131813950488797337">为节奏游戏把 Suno 歌曲转成 MIDI</a></b><br>
 <sub>作者让模型听游戏里用的一首 Suno 歌曲并转写成 MIDI，准确度不错，打算据此做出更合拍的谱面。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：从 Suno 歌曲扒写 MIDI</sub><br>
-<sub><a href="https://x.com/tamami_smile_vt">@tamami_smile_vt</a> · 3,878 播放 · 31 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/tamami_smile_vt">@tamami_smile_vt</a> · 5,179 播放 · 34 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/tamami_smile_vt/status/2131813950488797337">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131813020448026624/vid/avc1/1280x720/YmpPqBICav4PjanE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mspd4100/status/2131721720856039714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131720243852800000/img/97-6M_00W6hTE_3u.jpg" width="260" alt="纯代码写成、音乐也由代码合成的作品"></a><br>
 <b><a href="https://x.com/mspd4100/status/2131721720856039714">纯代码写成、音乐也由代码合成的作品</a></b><br>
 <sub>一段 60 秒的画面，全部用代码手写，60 帧运行，音乐和音效也由代码合成；帖子没说具体内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码手搓，60 FPS；配乐和音效全用代码合成</sub><br>
-<sub><a href="https://x.com/mspd4100">@mspd4100</a> · 842 播放 · 18 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mspd4100">@mspd4100</a> · 851 播放 · 18 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mspd4100/status/2131721720856039714">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131720243852800000/vid/avc1/1920x864/8xW-SzBuHSVRYIxV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kayshen_xu/status/2131632030350008814"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630400091078656/img/xyPmj9BO-o93wOLK.jpg" width="260" alt="儿童益智游戏《小小侦探社》"></a><br>
 <b><a href="https://x.com/kayshen_xu/status/2131632030350008814">儿童益智游戏《小小侦探社》</a></b><br>
 <sub>一款儿童益智游戏，玩家要帮小兔找回不见的生日蛋糕，作者用 GPT-6.3 加 JianUI 做成。</sub><br>
 <sub><b>怎么做的</b>: 用 JianUI · 作者自述：GPT-6.3 加 JianUI 制作</sub><br>
-<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 2,835 播放 · 19 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 3,109 播放 · 19 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kayshen_xu/status/2131632030350008814">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131630400091078656/vid/avc1/1920x1080/l-y1GfR63U-KAFMg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1757,24 +1748,24 @@
 <b><a href="https://x.com/PixelLabAI/status/2131493969943220256">用 PixelLab 素材做的惊喜游戏</a></b><br>
 <sub>PixelLab 让模型自由发挥做一款游戏，精灵图、场景、音乐和音效都通过 PixelLab 的 MCP 和 API 生成。</sub><br>
 <sub><b>怎么做的</b>: 用 PixelLab · 作者自述：让它自由发挥做一个游戏；素材、音乐、音效来自 PixelLab</sub><br>
-<sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · 3,136 播放 · 46 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · 3,216 播放 · 46 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/PixelLabAI/status/2131493969943220256">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493462335696896/vid/avc1/960x960/TM7vBhunP1eF4i1i.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MayorXdefi/status/2132070381255278857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070316776071168/img/sopVT52_AMPlfCVh.jpg" width="260" alt="一个提示词做出的游戏"></a><br>
 <b><a href="https://x.com/MayorXdefi/status/2132070381255278857">一个提示词做出的游戏</a></b><br>
 <sub>一段 15 秒的游戏画面，作者说模型只用一个提示词就做出来了，帖子没说是什么游戏。</sub><br>
-<sub><a href="https://x.com/MayorXdefi">@MayorXdefi</a> · 602 播放 · 22 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/MayorXdefi">@MayorXdefi</a> · 737 播放 · 26 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/MayorXdefi/status/2132070381255278857">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132070316776071168/vid/avc1/892x626/0O0rQeW-LykjvNyC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maymunakli/status/2131884361758998887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883402844364800/img/WH4dxKEc2gq-tBKo.jpg" width="260" alt="带水下任务的剧情游戏"></a><br>
 <b><a href="https://x.com/maymunakli/status/2131884361758998887">带水下任务的剧情游戏</a></b><br>
 <sub>一款有剧情的游戏，包含水下任务；作者说用 xHigh 推理强度跑了 44 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：xHigh 档，44 分钟</sub><br>
-<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 3,332 播放 · 36 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 5,731 播放 · 66 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/maymunakli/status/2131884361758998887">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883402844364800/vid/avc1/1920x1080/GMJgzKnSXeyHXiWA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1783,25 +1774,25 @@
 <sub>以 Grok Bot 为主角的整活作品，全部装在一个 558 KB 的 HTML 文件里，没用外部贴图和现成模型。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：单个 HTML,558 KB；无外部贴图、无现成模型</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 4,959 播放 · 19 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 5,020 播放 · 19 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129810570870165693">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129809814251331584/vid/avc1/1440x810/FWB8DoeeC1QpINv6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131611251239538698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131571344890540032/img/wLk6xVZEV4wYsMDr.jpg" width="260" alt="一句话做出网页版《跑跑卡丁车》"></a><br>
 <b><a href="https://x.com/leo114119/status/2131611251239538698">一句话做出网页版《跑跑卡丁车》</a></b><br>
 <sub>一款可以玩的网页版《跑跑卡丁车》，作者说一句话、不到 10 分钟就做好了。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话，不到 10 分钟</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 3,151 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 3,186 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131611251239538698">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131571344890540032/vid/avc1/1280x574/sncODM28VL7xIaYt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131708437272871157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707872535052288/img/tJx1Xd9Z6tpaUZMs.jpg" width="260" alt="不用 Blender 和 GPU 做的 20 MB 游戏"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131708437272871157">不用 Blender 和 GPU 做的 20 MB 游戏</a></b><br>
 <sub>一款约 20 MB 的游戏，作者说模型没用 Blender 也没用 GPU 就做出来了，帖子没介绍玩法。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：未用 Blender 和 GPU；游戏约 20MB</sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1,246 播放 · 32 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1,293 播放 · 32 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131708437272871157">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131707872535052288/vid/avc1/1918x1078/rx35dU-Dnj1p9pY-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1809,50 +1800,50 @@
 <b><a href="https://x.com/sujaldkl/status/2131847681475834051">一句话生成的 3D 船员对战游戏</a></b><br>
 <sub>作者说 GPT-6.3 Astra 用一句提示词花 10 小时做成的游戏，没有外部 3D 素材，船员和敌人由 AI 代理驱动。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词，耗时 10 小时；没用外部 3D 素材；船员和敌人由 AI 代理驱动</sub><br>
-<sub><a href="https://x.com/sujaldkl">@sujaldkl</a> · 923 播放 · 23 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/sujaldkl">@sujaldkl</a> · 1,068 播放 · 25 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/sujaldkl/status/2131847681475834051">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131847253816197120/vid/avc1/1920x1080/uGhyd313dttMC224.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaozhang0218/status/2131946818543972478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744939684106240/img/vmKmUD5A62KVBrSQ.jpg" width="260" alt="纯代码写成的《权力的游戏：巨龙》"></a><br>
 <b><a href="https://x.com/xiaozhang0218/status/2131946818543972478">纯代码写成的《权力的游戏：巨龙》</a></b><br>
 <sub>一段 60 秒的《权力的游戏：巨龙》游戏演示，作者说完全由代码生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码生成</sub><br>
-<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 2,354 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 3,127 播放 · 20 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/xiaozhang0218/status/2131946818543972478">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131744939684106240/vid/avc1/2430x1080/7-NXTrBase8BUFF0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tylerxdev/status/2131815632681550132"><img src="https://pbs.twimg.com/amplify_video_thumb/2131815409313853440/img/S0tCJtmmsGtqKoxO.jpg" width="260" alt="朋友用 GPT-6.3 Astra 随手做的游戏"></a><br>
 <b><a href="https://x.com/tylerxdev/status/2131815632681550132">朋友用 GPT-6.3 Astra 随手做的游戏</a></b><br>
 <sub>分享者的朋友用 GPT-6.3 Astra 做的游戏，片长 36 秒，帖子没有描述游戏内容。</sub><br>
 <sub><i>@tylerxdev 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/tylerxdev">@tylerxdev</a> · 1,126 播放 · 31 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/tylerxdev">@tylerxdev</a> · 1,200 播放 · 31 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/tylerxdev/status/2131815632681550132">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131815409313853440/vid/avc1/1080x1920/cgy7OGFyyrMn2tQl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131539780056084920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519692066197504/img/nYPsc5K0UiMkAvQf.jpg" width="260" alt="3D 鹈鹕骑车小游戏"></a><br>
 <b><a href="https://x.com/leo114119/status/2131539780056084920">3D 鹈鹕骑车小游戏</a></b><br>
 <sub>一段 54 秒的 3D 游戏，鹈鹕骑着自行车，作者夸了效果但没有其他说明。</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 6,105 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 6,154 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131539780056084920">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131519692066197504/vid/avc1/1854x840/-6pLRGHROFqPpmUi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/adsonlee1/status/2131921143435264211"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920784755163136/img/WBxkMwvzmO7qq6Va.jpg" width="260" alt="由几张图做出的游戏演示和宣传片"></a><br>
 <b><a href="https://x.com/adsonlee1/status/2131921143435264211">由几张图做出的游戏演示和宣传片</a></b><br>
 <sub>一款猫咪游戏演示，作者说由几张图在 20 分钟内做成，模型还顺手做了一支 15 秒宣传片。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：从几张图开始；20 分钟出游戏 demo；顺手做了 15 秒宣传片</sub><br>
-<sub><a href="https://x.com/adsonlee1">@adsonlee1</a> · 2,903 播放 · 26 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/adsonlee1">@adsonlee1</a> · 3,400 播放 · 31 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/adsonlee1/status/2131921143435264211">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131920784755163136/vid/avc1/1280x720/be3K-k-A6EtnviE4.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/andrewzakonov/status/2131844134017343867"><img src="https://pbs.twimg.com/amplify_video_thumb/2131843381194010624/img/iJUeLE_wizJR3MsR.jpg" width="260" alt="持续模式下约两小时指导做成的游戏"></a><br>
 <b><a href="https://x.com/andrewzakonov/status/2131844134017343867">持续模式下约两小时指导做成的游戏</a></b><br>
 <sub>一段 48 秒的游戏片段。作者说用了持续模式，花了约 2 小时的创意指导。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 persistent 模式；约 2 小时创意指导</sub><br>
-<sub><a href="https://x.com/andrewzakonov">@andrewzakonov</a> · 7,276 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/andrewzakonov">@andrewzakonov</a> · 7,298 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/andrewzakonov/status/2131844134017343867">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131843381194010624/vid/avc1/1920x1080/ZSwkP0oHdIK4xRPi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1861,51 +1852,51 @@
 <sub><code>▶ 在线演示</code> <code>💬 提示词</code></sub><br>
 <sub>用 Unreal Engine、Blender 和 GPT 图像做的 Warframe 风格游戏。作者说一条提示词用了 4 小时 46 分，自己没有设计经验；附演示链接。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、Blender、GPT Image 2.6 · 作者自述：耗时 4 小时 46 分；一条提示词，给 5 小时；作者零游戏设计经验 · 提示词: <i>「Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.」</i></sub><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · 1,257 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · 3,075 播放 · 45 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Av1dlive/status/2132106300284878972">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132105984630005760/vid/avc1/1280x674/F4PJZBfywfNOeCxQ.mp4">▶ 看视频 (MP4)</a> · <a href="https://vesperborn.vercel.app/">演示</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Shinde_Revati21/status/2131862154013982947"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726692612022273/img/oiBMoR2WZCZhJ7FH.jpg" width="260" alt="用 Three.js 做的怀旧浏览器游戏"></a><br>
 <b><a href="https://x.com/Shinde_Revati21/status/2131862154013982947">用 Three.js 做的怀旧浏览器游戏</a></b><br>
 <sub>一段 24 秒的怀旧游戏演示，用 Three.js 制作，可直接在浏览器里运行；作者另有其人。</sub><br>
 <sub><i>@Shinde_Revati21 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：直接在浏览器运行</sub><br>
-<sub><a href="https://x.com/Shinde_Revati21">@Shinde_Revati21</a> · 737 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Shinde_Revati21">@Shinde_Revati21</a> · 806 播放 · 25 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Shinde_Revati21/status/2131862154013982947">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131726692612022273/vid/avc1/1376x820/aG306lpzKu5zFvFx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/remoteugur/status/2131724668268876085"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724418703327233/img/nK1qiy84aL5MtM4E.jpg" width="260" alt="一句话做出的格斗游戏"></a><br>
 <b><a href="https://x.com/remoteugur/status/2131724668268876085">一句话做出的格斗游戏</a></b><br>
 <sub>一款格斗游戏。作者说一条提示词就够，角色、特效、音乐和声音全是代码，用了 20 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词；角色、特效、音乐音效全用代码；用时 20 分钟</sub><br>
-<sub><a href="https://x.com/remoteugur">@remoteugur</a> · 3,277 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/remoteugur">@remoteugur</a> · 3,342 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/remoteugur/status/2131724668268876085">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131724418703327233/vid/avc1/1920x1080/Pt9gV4xH7gUhUu55.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alexmichael/status/2131478105273336165"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478009999659009/img/oyvijnRWnz-WNTbj.jpg" width="260" alt="浏览器里可玩的 3D 游戏"></a><br>
 <b><a href="https://x.com/alexmichael/status/2131478105273336165">浏览器里可玩的 3D 游戏</a></b><br>
 <sub>一段近三分钟的视频，展示可在浏览器里玩的 3D 游戏，帖子没有描述游戏内容。</sub><br>
-<sub><a href="https://x.com/alexmichael">@alexmichael</a> · 2,176 播放 · 34 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · 2,249 播放 · 34 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/alexmichael/status/2131478105273336165">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478009999659009/vid/avc1/1280x720/gbR1vz5ORFT28u0t.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jessicanono1/status/2131755333089378737"><img src="https://pbs.twimg.com/amplify_video_thumb/2131755266026708992/img/gswmf7T2CU6JnBDk.jpg" width="260" alt="一句话做出的游戏"></a><br>
 <b><a href="https://x.com/jessicanono1/status/2131755333089378737">一句话做出的游戏</a></b><br>
 <sub>一段 26 秒的游戏演示，作者说由一条提示词做成，帖子没有描述游戏内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一个提示词做成</sub><br>
-<sub><a href="https://x.com/jessicanono1">@jessicanono1</a> · 2,006 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jessicanono1">@jessicanono1</a> · 2,232 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jessicanono1/status/2131755333089378737">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131755266026708992/vid/avc1/1008x2244/Z39xEZ3T80TBKT_e.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/NavidRad9/status/2132070686898409637"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070645047709696/img/3qXZrvP4YSq1yRVX.jpg" width="260" alt="类 GTA 的开放世界游戏"></a><br>
 <b><a href="https://x.com/NavidRad9/status/2132070686898409637">类 GTA 的开放世界游戏</a></b><br>
 <sub>一段 15 秒的类 GTA 开放世界游戏演示：有活的城市、豪车、警察追逐和可破坏的环境；作者另有其人。</sub><br>
 <sub><i>@NavidRad9 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 4,208 播放 · 23 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 9,390 播放 · 39 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/NavidRad9/status/2132070686898409637">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132070645047709696/vid/avc1/854x480/COJ0X2q8Aw_KAnGl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1913,26 +1904,26 @@
 <b><a href="https://x.com/eIycamara/status/2131906565795954800">东京凌晨 2:17 的浏览器作品</a></b><br>
 <sub>一段 30 秒的浏览器作品，设定是东京凌晨 2:17、所有人消失，用到 Nano Banana 3。作者说做了 12 小时。</sub><br>
 <sub><b>怎么做的</b>: 用 Nano Banana 3 · 作者自述：搭配 Nano Banana 3；12 小时做完，浏览器运行</sub><br>
-<sub><a href="https://x.com/eIycamara">@eIycamara</a> · 605 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/eIycamara">@eIycamara</a> · 744 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/eIycamara/status/2131906565795954800">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131905384944156673/vid/avc1/3840x2160/4orK9ia8j13g3879.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xTanlang/status/2131751172973400122"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736362701508608/img/euw9LtNhrxZtw-9M.jpg" width="260" alt="车模用 Blender 重做过的赛车游戏"></a><br>
 <b><a href="https://x.com/0xTanlang/status/2131751172973400122">车模用 Blender 重做过的赛车游戏</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款赛车游戏。作者嫌第一版车太假，让模型又用 Blender 重做了车模；附有演示链接。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：第二版用 Blender 重做车模</sub><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 1,958 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 1,991 播放 · 21 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2131751172973400122">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4">▶ 看视频 (MP4)</a> · <a href="https://sunbreak-gt.vercel.app/">演示</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DanPMorgan/status/2131817894698717379"><img src="https://pbs.twimg.com/amplify_video_thumb/2131817237417779200/img/MrWRcA65FPnEJiNe.jpg" width="260" alt="《壮志凌云：独行侠》开场的可玩游戏"></a><br>
 <b><a href="https://x.com/DanPMorgan/status/2131817894698717379">《壮志凌云：独行侠》开场的可玩游戏</a></b><br>
 <sub>一段电影化剪辑，展示一款复刻《壮志凌云：独行侠》开场的可玩游戏。作者说用了 3 小时。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：3 小时做完；可玩游戏的过场版本</sub><br>
-<sub><a href="https://x.com/DanPMorgan">@DanPMorgan</a> · 2,948 播放 · 26 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/DanPMorgan">@DanPMorgan</a> · 3,291 播放 · 28 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/DanPMorgan/status/2131817894698717379">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131817237417779200/vid/avc1/2048x858/h4z3MB3uBiyyY7Xl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1940,47 +1931,47 @@
 <b><a href="https://x.com/defimeron/status/2131770569913672047">一句话要来的小游戏</a></b><br>
 <sub>一段 38 秒的小游戏演示，作者说是在 GPT-6.3 Astra 发布次日简单要求一个小游戏得来的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只要求做个小游戏</sub><br>
-<sub><a href="https://x.com/defimeron">@defimeron</a> · 2,316 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/defimeron">@defimeron</a> · 2,600 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/defimeron/status/2131770569913672047">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131770514238541824/vid/avc1/1280x720/ga9szfdkRa6kdZK5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mylifcc/status/2131479165413245259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478485860560896/img/KkCsdqTPHae_UB3I.jpg" width="260" alt="27 个街区的山城魔方"></a><br>
 <b><a href="https://x.com/mylifcc/status/2131479165413245259">27 个街区的山城魔方</a></b><br>
 <sub>一段 43 秒的山城主题魔方，有 27 个独立街区，九个层面都能拧动。</sub><br>
-<sub><a href="https://x.com/mylifcc">@mylifcc</a> · 2,618 播放 · 31 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mylifcc">@mylifcc</a> · 2,649 播放 · 31 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mylifcc/status/2131479165413245259">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/amirhossein693/status/2132096841617412399"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092952201613312/img/tX-OJ39AJGOvsH86.jpg" width="260" alt="波斯语和英语的 3D 互动《小王子》"></a><br>
 <b><a href="https://x.com/amirhossein693/status/2132096841617412399">波斯语和英语的 3D 互动《小王子》</a></b><br>
 <sub>一段 35 秒的 3D 互动《小王子》，有波斯语和英语两种语言，可以转动星球、按季节旅行。</sub><br>
-<sub><a href="https://x.com/amirhossein693">@amirhossein693</a> · 1,893 播放 · 30 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/amirhossein693">@amirhossein693</a> · 4,794 播放 · 82 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/amirhossein693/status/2132096841617412399">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132092952201613312/vid/avc1/1280x720/J25J0KKQMBhMztDk.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/HarshithLucky3/status/2131746469296398595"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746163120652288/img/Z6t4CLMnKg67WEiN.jpg" width="260" alt="赛博朋克风的类 GTA 演示"></a><br>
 <b><a href="https://x.com/HarshithLucky3/status/2131746469296398595">赛博朋克风的类 GTA 演示</a></b><br>
 <sub>一段 2 分 12 秒的赛博朋克类 GTA 游戏演示；发帖人说 Gemini 4 Neon 给它打了 9/10。</sub><br>
-<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 1,057 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 1,084 播放 · 29 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2131746469296398595">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131746163120652288/vid/avc1/1920x1080/F8F___da8Nr_oQ0H.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/GameFiLabs/status/2131565432868082055"><img src="https://pbs.twimg.com/amplify_video_thumb/2131565391856259072/img/T8ZBo7y2xRk0QB8o.jpg" width="260" alt="呼吁游戏开发者的游戏片段"></a><br>
 <b><a href="https://x.com/GameFiLabs/status/2131565432868082055">呼吁游戏开发者的游戏片段</a></b><br>
 <sub>一段 9 秒的游戏片段，帖子呼吁游戏开发者试用，没有更多说明。</sub><br>
-<sub><a href="https://x.com/GameFiLabs">@GameFiLabs</a> · 7,796 播放 · 54 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/GameFiLabs">@GameFiLabs</a> · 1.3 万播放 · 53 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/GameFiLabs/status/2131565432868082055">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131565391856259072/vid/avc1/960x540/GJwFDrLZDW-jEHeS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Abdullah_Ops1/status/2131773338506907707"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771963664154624/img/Ulbkks7zRpzu-ewx.jpg" width="260" alt="MEHWAR：画出来就能玩"></a><br>
 <b><a href="https://x.com/Abdullah_Ops1/status/2131773338506907707">MEHWAR：画出来就能玩</a></b><br>
 <sub>一个名为 MEHWAR（Draw to Play）的互动体验，由 Astra 和 Nano Banana 3 结合做成，片长 45 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Nano Banana 3、Codex · 作者自述：结合 Nano Banana 3</sub><br>
-<sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · 1,490 播放 · 23 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · 1,589 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Abdullah_Ops1/status/2131773338506907707">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131771963664154624/vid/avc1/1920x1080/7-4LaSpDt4Kgq-u3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1988,50 +1979,50 @@
 <b><a href="https://x.com/takeborn299/status/2131591179812950154">可拍照的海边小镇沙盒</a></b><br>
 <sub>一个沙盒模拟器的粗略雏形，可在虚构的海边小镇里探索、拍照。作者说过程中写了 18 页设计文档，用掉每周 Pro 额度的约 5%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：顺带写了 18 页设计文档；用掉 Pro 周额度约 5%；在作者本地 Mac 上做的粗稿</sub><br>
-<sub><a href="https://x.com/takeborn299">@takeborn299</a> · 904 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/takeborn299">@takeborn299</a> · 936 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/takeborn299/status/2131591179812950154">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131588765131132928/vid/avc1/1920x1080/-QxqjXa79rIAR_fd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/agoeldi/status/2131809366533865654"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808002546008064/img/SNKUSzWpLizNNU0s.jpg" width="260" alt="以作者家乡为背景的类 GTA 游戏与预告片"></a><br>
 <b><a href="https://x.com/agoeldi/status/2131809366533865654">以作者家乡为背景的类 GTA 游戏与预告片</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款以作者家乡为背景的类 GTA 游戏，附有一句话提示词生成的 32 秒预告片和演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：预告片只用一句话提示；游戏是当天早些时候做的</sub><br>
-<sub><a href="https://x.com/agoeldi">@agoeldi</a> · 1,387 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/agoeldi">@agoeldi</a> · 1,524 播放 · 20 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/agoeldi/status/2131809366533865654">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131808002546008064/vid/avc1/1080x1920/PazSjux9dhSP6R7N.mp4">▶ 看视频 (MP4)</a> · <a href="https://agoeldi.com/alpenrush">演示</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yungcontent/status/2131826670474866872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825044242448385/img/VMbi94DQybgS7Val.jpg" width="260" alt="关于韩国城一夜的 10 段游戏小品"></a><br>
 <b><a href="https://x.com/yungcontent/status/2131826670474866872">关于韩国城一夜的 10 段游戏小品</a></b><br>
 <sub>一款制作中的游戏：主角烂醉游荡，总看见并不在场的家人。共 10 段小品，基于 Three.js 在浏览器里实时运行。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：10 段场景，浏览器实时运行</sub><br>
-<sub><a href="https://x.com/yungcontent">@yungcontent</a> · 855 播放 · 28 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/yungcontent">@yungcontent</a> · 1,043 播放 · 32 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/yungcontent/status/2131826670474866872">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131825044242448385/vid/avc1/1920x1080/RA7km2JQii0fDTkr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Arina_tishina/status/2131497304947634617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497209581748225/img/GGn7MGcBJtP2pEk_.jpg" width="260" alt="一段 9 秒的游戏片段"></a><br>
 <b><a href="https://x.com/Arina_tishina/status/2131497304947634617">一段 9 秒的游戏片段</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 9 秒游戏片段，帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/Arina_tishina">@Arina_tishina</a> · 1,068 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Arina_tishina">@Arina_tishina</a> · 1,074 播放 · 28 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Arina_tishina/status/2131497304947634617">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497209581748225/vid/avc1/960x720/P-vHvDCVOfnip7VO.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/imsanyi/status/2131812948712829337"><img src="https://pbs.twimg.com/amplify_video_thumb/2131810417827631104/img/bUfhSDKvemc-pAiN.jpg" width="260" alt="受电影《赛车总动员》启发的赛车游戏"></a><br>
 <b><a href="https://x.com/imsanyi/status/2131812948712829337">受电影《赛车总动员》启发的赛车游戏</a></b><br>
 <sub>一款受电影《赛车总动员》启发的赛车游戏，作者说一次生成，片长 68 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/imsanyi">@imsanyi</a> · 968 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/imsanyi">@imsanyi</a> · 1,055 播放 · 26 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/imsanyi/status/2131812948712829337">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131810417827631104/vid/avc1/3838x2158/FQxzaLpmnDIQxmYR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TopviewAIhq/status/2132030009892364610"><img src="https://pbs.twimg.com/amplify_video_thumb/2131984797451063297/img/pg_JVymmFXR7lszM.jpg" width="260" alt="强调体量感的 Boss 战"></a><br>
 <b><a href="https://x.com/TopviewAIhq/status/2132030009892364610">强调体量感的 Boss 战</a></b><br>
 <sub>一段近两分钟的 Boss 战，帖子夸其体量感，没有更多制作说明。</sub><br>
-<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 1,522 播放 · 23 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 2,142 播放 · 27 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/TopviewAIhq/status/2132030009892364610">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131984797451063297/vid/avc1/1920x1080/bnhHFBV6Rvcz2Mm9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2039,24 +2030,24 @@
 <b><a href="https://x.com/CommunismHaruh1/status/2131740688136155509">用 Codex 完善的小型游戏演示</a></b><br>
 <sub>一段近 3 分钟的小游戏演示，展示 Astra 搭配 Codex 处理复杂创意任务。作者说经过审查、调试和画面打磨的迭代。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：反复审查、调试和视觉精修</sub><br>
-<sub><a href="https://x.com/CommunismHaruh1">@CommunismHaruh1</a> · 793 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/CommunismHaruh1">@CommunismHaruh1</a> · 838 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/CommunismHaruh1/status/2131740688136155509">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/2558x1478/VMbAE57464OMpFUx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131520819851592024"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516273293238272/img/QxU7DlNQpSQvpgXP.jpg" width="260" alt="一句话 32 分钟做出的游戏"></a><br>
 <b><a href="https://x.com/lanshu/status/2131520819851592024">一句话 32 分钟做出的游戏</a></b><br>
 <sub>作者说一句话提示、32 分钟做出的游戏，附在线试玩地址；还说 Codex 现在更流畅了。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：一句话提示，32 分钟做出</sub><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · 6,978 播放 · 44 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · 7,067 播放 · 44 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lanshu/status/2131520819851592024">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/apurishimono/status/2132045379659264412"><img src="https://pbs.twimg.com/amplify_video_thumb/2132044663926542336/img/PuGaf62YSe482hUD.jpg" width="260" alt="把儿时构想变成现实的游戏"></a><br>
 <b><a href="https://x.com/apurishimono/status/2132045379659264412">把儿时构想变成现实的游戏</a></b><br>
 <sub>一段 22 秒的游戏片段，作者说用 GPT-6.3 Astra 把儿时的构想变成了现实。</sub><br>
-<sub><a href="https://x.com/apurishimono">@apurishimono</a> · 611 播放 · 28 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/apurishimono">@apurishimono</a> · 655 播放 · 29 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/apurishimono/status/2132045379659264412">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132044663926542336/vid/avc1/1920x1080/WXscIq0Ct_fYSTMc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2064,25 +2055,25 @@
 <b><a href="https://x.com/kunal_twts/status/2131582599814599029">飞行途中做的 18 段视频和游戏</a></b><br>
 <sub>18 段视频和几款游戏的 24 秒样片，在飞行途中用 Droid 电脑上的 GPT-6.3 Astra 做成。作者说是原样输出，没有修改。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：飞行途中在 droid 电脑上做；原样，作者未修改</sub><br>
-<sub><a href="https://x.com/kunal_twts">@kunal_twts</a> · 1,046 播放 · 23 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kunal_twts">@kunal_twts</a> · 1,063 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kunal_twts/status/2131582599814599029">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131581665327882240/vid/avc1/1920x816/ppw2uJRY7_yFyK25.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Letstalkparsiq/status/2131960331509633496"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959950121529344/img/8eVhVuxr6hZ4QGx3.jpg" width="260" alt="用 UE 5.9 和 fal 跑 8 小时做的游戏"></a><br>
 <b><a href="https://x.com/Letstalkparsiq/status/2131960331509633496">用 UE 5.9 和 fal 跑 8 小时做的游戏</a></b><br>
 <sub>一段 97 秒的游戏演示。作者说用了 Unreal Engine 5.9 和 fal，参考图来自 Nano Banana，推理开到 Max，跑了 8 小时。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、fal、Nano Banana · 作者自述：用了 UE 5.9 和 FAL；最高推理+Nano Banana 参考图；跑了 8 小时</sub><br>
-<sub><a href="https://x.com/Letstalkparsiq">@Letstalkparsiq</a> · 2,158 播放 · 27 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Letstalkparsiq">@Letstalkparsiq</a> · 6,908 播放 · 72 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Letstalkparsiq/status/2131960331509633496">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131959950121529344/vid/avc1/3840x2160/XysFA_gD14pFwNsg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Kasiwa_p/status/2131809732839325717"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809600370565120/img/u4uvQKb_O3sZK_cI.jpg" width="260" alt="一次生成的卡丁车风赛车体验版"></a><br>
 <b><a href="https://x.com/Kasiwa_p/status/2131809732839325717">一次生成的卡丁车风赛车体验版</a></b><br>
 <sub>一款卡丁车风格的赛车游戏体验版，一次生成。作者说用了 20 分钟，片长 71 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：20 分钟一次出</sub><br>
-<sub><a href="https://x.com/Kasiwa_p">@Kasiwa_p</a> · 1,345 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Kasiwa_p">@Kasiwa_p</a> · 1,474 播放 · 21 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Kasiwa_p/status/2131809732839325717">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131809600370565120/vid/avc1/886x1408/BBW5H7OjkUFXV2lb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2090,25 +2081,25 @@
 <b><a href="https://x.com/HolyMolly_AI/status/2131813199985192998">耗时两小时的 Three.js 作品</a></b><br>
 <sub>一段 30 秒的 Three.js 作品，作者说用了 2 小时，帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：花了 2 小时</sub><br>
-<sub><a href="https://x.com/HolyMolly_AI">@HolyMolly_AI</a> · 759 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/HolyMolly_AI">@HolyMolly_AI</a> · 837 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/HolyMolly_AI/status/2131813199985192998">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131809268928245760/vid/avc1/1920x1080/dvKyrHhy74HfqBop.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/usecrayon/status/2131821598143566268"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821405448949760/img/qBFWVn6g1EHhc52t.jpg" width="260" alt="送信、潜水、飞向轨道的海岛游戏"></a><br>
 <b><a href="https://x.com/usecrayon/status/2131821598143566268">送信、潜水、飞向轨道的海岛游戏</a></b><br>
 <sub>一款在岛屿间送信、潜水探寻沉船秘密、飞向轨道的游戏，用 Astra 和 Crayon Pro 制作，片长 30 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Crayon Pro</sub><br>
-<sub><a href="https://x.com/usecrayon">@usecrayon</a> · 1,173 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/usecrayon">@usecrayon</a> · 1,282 播放 · 21 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/usecrayon/status/2131821598143566268">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131821405448949760/vid/avc1/3840x1632/7g7OPJ0kc_zRX54P.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/qingzhoucloud/status/2131947228595958181"><img src="https://pbs.twimg.com/amplify_video_thumb/2131940831800262656/img/n_37RcHocCb4Rgtg.jpg" width="260" alt="可玩的第一人称屋顶跑酷场景"></a><br>
 <b><a href="https://x.com/qingzhoucloud/status/2131947228595958181">可玩的第一人称屋顶跑酷场景</a></b><br>
 <sub>一个可玩的第一人称屋顶跑酷 3D 场景。作者说 xhigh 推理跑了 21 分钟，用掉 Plus 5 小时额度的 28%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：推理 xhigh；用时 21 分钟；用了 Plus 5 小时额度 28%</sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 992 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 1,290 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/qingzhoucloud/status/2131947228595958181">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131940831800262656/vid/avc1/1724x1296/5UWFwg9DQB3iTg_B.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2116,11 +2107,9 @@
 <b><a href="https://x.com/keitowebai/status/2131611101205024779">Astra 自己做、玩并解说的 MOBA</a></b><br>
 <sub>一段近两分钟的视频，作者说 Astra 做了一款 MOBA，录屏并自己试玩，之后加上解说。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：做 MOBA、边录边玩，后配解说</sub><br>
-<sub><a href="https://x.com/keitowebai">@keitowebai</a> · 3,886 播放 · 19 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/keitowebai">@keitowebai</a> · 3,960 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/keitowebai/status/2131611101205024779">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131610365444399104/vid/avc1/1920x1080/vHpMkgLB8YG7n3KC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rcyxie11/status/2132092122237108227"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092013164314624/img/aSXFywwfUehRW2zN.jpg" width="260" alt="有虎鲸和鲨鱼的浏览器潜艇游戏"></a><br>
 <b><a href="https://x.com/rcyxie11/status/2132092122237108227">有虎鲸和鲨鱼的浏览器潜艇游戏</a></b><br>
@@ -2128,14 +2117,16 @@
 <sub>一款在浏览器里运行的潜艇游戏，作者要求加更多海洋生物后，多了虎鲸、大白鲨和驾驶舱。</sub><br>
 <sub><i>@rcyxie11 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：全部在浏览器中完成 · 提示词: <i>「Can you add more marine life? I want to see some orcas and some great white sharks.」</i></sub><br>
-<sub><a href="https://x.com/rcyxie11">@rcyxie11</a> · 469 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/rcyxie11">@rcyxie11</a> · 544 播放 · 21 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/rcyxie11/status/2132092122237108227">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132092013164314624/vid/avc1/1280x720/FioMHty-PPdj5X3w.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/NFT_Chen/status/2131507446346907884"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476299008917504/img/ZID5nz93ZxEU2w9w.jpg" width="260" alt="一段没有说明的游戏演示"></a><br>
 <b><a href="https://x.com/NFT_Chen/status/2131507446346907884">一段没有说明的游戏演示</a></b><br>
 <sub>一段 89 秒的视频，面向游戏爱好者，帖子没说做了什么游戏、怎么做的。</sub><br>
-<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 8,629 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 8,791 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/NFT_Chen/status/2131507446346907884">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476299008917504/vid/avc1/3840x2160/LpeiRkoONa7Y3p7D.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2143,49 +2134,49 @@
 <b><a href="https://x.com/anstapnever/status/2132123402274238706">一夜做出的 Unreal 游戏</a></b><br>
 <sub>一段游戏实机演示，作者说这款游戏是一晚上从一句提示词做出来的，用了 Unreal、Codex 和 Blender。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、Codex、Blender · 作者自述：一个提示词，一晚做成；Unreal、Codex、Blender</sub><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 924 播放 · 30 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 2.6 万播放 · 210 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2132123402274238706">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132122641402155008/vid/avc1/1920x1080/XWzjT4IKz4_iADhc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/prasad_pilla/status/2131765295484424657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765123585114112/img/LCJwqsh7aW6NmfWL.jpg" width="260" alt="模型自己部署到 Vercel 的赛车游戏"></a><br>
 <b><a href="https://x.com/prasad_pilla/status/2131765295484424657">模型自己部署到 Vercel 的赛车游戏</a></b><br>
 <sub>通过多轮修改要求做成的赛车游戏，作者说模型还自己推到 GitHub 并部署到 Vercel。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：多轮提需求迭代；推到 GitHub，部署 Vercel</sub><br>
-<sub><a href="https://x.com/prasad_pilla">@prasad_pilla</a> · 682 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/prasad_pilla">@prasad_pilla</a> · 741 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/prasad_pilla/status/2131765295484424657">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131765123585114112/vid/avc1/2908x1738/LAgfSQcAO-MvBML9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CHAPTER0423/status/2132106346938188280"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106232756596737/img/g8AmdVq2dcLRd8f8.jpg" width="260" alt="复刻《Daytona USA》高级赛道"></a><br>
 <b><a href="https://x.com/CHAPTER0423/status/2132106346938188280">复刻《Daytona USA》高级赛道</a></b><br>
 <sub>正在复刻《Daytona USA》高级赛道的进度；作者说立体交叉和高架下方很难做，打算把精力放在简单的地方。</sub><br>
-<sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 1,311 播放 · 25 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 3,736 播放 · 65 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/CHAPTER0423/status/2132106346938188280">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132106232756596737/vid/avc1/800x480/573qwn0W67LnBnys.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Word_Legends_/status/2132100530235376053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099116301987840/img/_vGRDcQFtfiIxUpw.jpg" width="260" alt="异世界风英检准一级单词测验"></a><br>
 <b><a href="https://x.com/Word_Legends_/status/2132100530235376053">异世界风英检准一级单词测验</a></b><br>
 <sub>异世界风格的英语单词测验游戏，题目是英检准一级词汇。</sub><br>
-<sub><a href="https://x.com/Word_Legends_">@Word_Legends_</a> · 534 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Word_Legends_">@Word_Legends_</a> · 678 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Word_Legends_/status/2132100530235376053">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132099116301987840/vid/avc1/1080x1920/9JhcdTpDyY661Oxr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/beingsalluu/status/2131766191593287892"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763176253587457/img/S9T1Y5YUyadeBW7g.jpg" width="260" alt="可拉伸、挤压、抛掷的小熊软糖"></a><br>
 <b><a href="https://x.com/beingsalluu/status/2131766191593287892">可拉伸、挤压、抛掷的小熊软糖</a></b><br>
 <sub>可以拉长、压扁、扔来扔去的小熊软糖；作者说 Astra 在 Max 档一次做成，用了 1 小时 12 分、共 17 美元。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Max 档，一次做成；耗时 1 小时 12 分；共花 17 美元</sub><br>
-<sub><a href="https://x.com/beingsalluu">@beingsalluu</a> · 499 播放 · 23 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/beingsalluu">@beingsalluu</a> · 549 播放 · 24 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/beingsalluu/status/2131766191593287892">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131763176253587457/vid/avc1/1386x838/hFZEGBmASbLgFV-5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Densitylucky/status/2131480808267653599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480433632415745/img/1a_ebEkwx71brM7Y.jpg" width="260" alt="《风之旅人》风格的沙漠滑行游戏"></a><br>
 <b><a href="https://x.com/Densitylucky/status/2131480808267653599">《风之旅人》风格的沙漠滑行游戏</a></b><br>
 <sub>一款有《风之旅人》味道的 3D 沙漠滑行体验，1080p、60 帧，风声和穿门音效同步；作者说是一次生成的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次直出；一次生成 1080p 60 帧；风声和穿门音效同步配齐</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,998 播放 · 24 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 2,022 播放 · 24 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131480808267653599">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131480433632415745/vid/avc1/1920x1080/mo_JKrtM1EMtw2BY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2194,25 +2185,25 @@
 <sub>把 Claw'd 做成可以戳的半透明 3D 果冻手办，单个 HTML 文件只有 650 KB，没用外部贴图和现成模型。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：单个 HTML 仅 650 KB；零外部贴图、零现成模型</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 3,271 播放 · 10 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 3,284 播放 · 10 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129925618439458935">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129925315489157120/vid/avc1/1440x810/kZKzp1Wo75Ex4hCz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/R_alilili/status/2131698906891526265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698370523881473/img/bnRrEOYttweyIi_v.jpg" width="260" alt="自己剪宣传视频的小游戏"></a><br>
 <b><a href="https://x.com/R_alilili/status/2131698906891526265">自己剪宣传视频的小游戏</a></b><br>
 <sub>一款小游戏，视频由模型用实机画面自己剪成；作者说除了沿用原项目的部分文案，其余全由 Astra 完成，总共约 3.55 亿 token。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：实机画面由它自己剪辑；特意不调用其他资源；共耗约 3.55 亿 token</sub><br>
-<sub><a href="https://x.com/R_alilili">@R_alilili</a> · 1,684 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/R_alilili">@R_alilili</a> · 1,763 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/R_alilili/status/2131698906891526265">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131698370523881473/vid/avc1/1920x1080/s2hc7QR45eycJmy9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/julianwhatif/status/2131749934319739329"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749853323460608/img/a1WS5SvltJJq4uGj.jpg" width="260" alt="把勃鲁盖尔名画变成可玩的 3D 游戏"></a><br>
 <b><a href="https://x.com/julianwhatif/status/2131749934319739329">把勃鲁盖尔名画变成可玩的 3D 游戏</a></b><br>
 <sub>以勃鲁盖尔 1562 年的一幅画为素材，模型做出的可玩 3D 游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：以勃鲁盖尔 1562 年画作为蓝本</sub><br>
-<sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · 639 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · 669 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/julianwhatif/status/2131749934319739329">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131749853323460608/vid/avc1/1080x1350/Ihd8FzdV8EKQbcwz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2220,75 +2211,75 @@
 <b><a href="https://x.com/FiniYang/status/2131626907305431518">带合成音效的单文件离线 HTML 游戏</a></b><br>
 <sub>一个 602 KB 的单文件离线 HTML 游戏；作者说一句提示词一次完成，音效用 Web Audio 写成。</sub><br>
 <sub><b>怎么做的</b>: 用 Web Audio API · 作者自述：一条提示词，一次生成；单个 602 KB 离线 HTML；音效用WebAudio编写</sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1,185 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1,217 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2131626907305431518">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131626117010456576/vid/avc1/1440x810/xHzwx3wesJleSzuv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/joyce24beats/status/2132019358495076491"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018722718285824/img/z0vZpO5WmnX_l6Gi.jpg" width="260" alt="会打印小票的小猫刷推模拟游戏"></a><br>
 <b><a href="https://x.com/joyce24beats/status/2132019358495076491">会打印小票的小猫刷推模拟游戏</a></b><br>
 <sub>纯好玩的模拟刷推小游戏，素材是 Grok 整理出的作者收藏和点赞；刷完后小猫会打印一张消费小票。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Grok 先整理收藏和点赞</sub><br>
-<sub><a href="https://x.com/joyce24beats">@joyce24beats</a> · 1,205 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/joyce24beats">@joyce24beats</a> · 1,465 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/joyce24beats/status/2132019358495076491">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132018722718285824/vid/avc1/720x1280/VxtfylrzNSZbfu4N.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SandbaseAI/status/2131917519015559446"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787929383301120/img/5RISHW35mJrPKFt6.jpg" width="260" alt="用代码做的游戏，宣布 SandBase 上线新模型"></a><br>
 <b><a href="https://x.com/SandbaseAI/status/2131917519015559446">用代码做的游戏，宣布 SandBase 上线新模型</a></b><br>
 <sub>一段 25 秒的游戏演示，作者说完全用代码做成，并称 GPT-6.3 Astra 已在 SandBase 上线。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：全部用代码做</sub><br>
-<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 570 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 1.1 万播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/SandbaseAI/status/2131917519015559446">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131787929383301120/vid/avc1/1920x1080/c42XfrQJOzZPjqjX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132031257794273681"><img src="https://pbs.twimg.com/amplify_video_thumb/2132031215809273856/img/KJEJEiyY9xmObm99.jpg" width="260" alt="军事题材 FPS 概念片段"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132031257794273681">军事题材 FPS 概念片段</a></b><br>
 <sub>一段 15 秒片段，设想成美国独立工作室的下一代军事 FPS，用 GPT-6.3 Astra 做成。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1,500 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 2,838 播放 · 27 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132031257794273681">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132031215809273856/vid/avc1/854x480/8K-AV8S9_T07GXZN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nerfpajke/status/2131524096257085853"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523928140976130/img/8k0mTI6mbO9jHDxP.jpg" width="260" alt="给浏览器 PvP MMORPG 做的首领怪"></a><br>
 <b><a href="https://x.com/nerfpajke/status/2131524096257085853">给浏览器 PvP MMORPG 做的首领怪</a></b><br>
 <sub>为浏览器 PvP MMORPG《Foray》做的首领怪，游戏里战利品存入后才归自己；作者说 Astra 几小时内从零做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：几小时从零做出这个 Boss</sub><br>
-<sub><a href="https://x.com/nerfpajke">@nerfpajke</a> · 1,762 播放 · 36 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nerfpajke">@nerfpajke</a> · 1,780 播放 · 36 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nerfpajke/status/2131524096257085853">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131523928140976130/vid/avc1/1920x1080/F3KhpOP6YzJxrnvC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CaNaAI_999/status/2131701511034179674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691980359151616/img/mWigJ1g4Ys8D3xRG.jpg" width="260" alt="基于作者自制 MV 的音游"></a><br>
 <b><a href="https://x.com/CaNaAI_999/status/2131701511034179674">基于作者自制 MV 的音游</a></b><br>
 <sub>基于作者自制音乐视频做的节奏游戏，作者说这是第 1 版，仍在测试。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：基于作者自制 MV；第 1 版，仍在测试</sub><br>
-<sub><a href="https://x.com/CaNaAI_999">@CaNaAI_999</a> · 497 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/CaNaAI_999">@CaNaAI_999</a> · 519 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/CaNaAI_999/status/2131701511034179674">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131691980359151616/vid/avc1/1446x1086/VJLS5WWxO_C-4424.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chrisjdimarco/status/2131885375790760227"><img src="https://pbs.twimg.com/amplify_video_thumb/2131885180142997504/img/5ukDiPpLE-h_ciFz.jpg" width="260" alt="游戏 Highrise Dynasty 的片段"></a><br>
 <b><a href="https://x.com/chrisjdimarco/status/2131885375790760227">游戏 Highrise Dynasty 的片段</a></b><br>
 <sub>游戏 Highrise Dynasty 的 17 秒片段，作者说 Astra 正在帮它更进一步。</sub><br>
-<sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · 668 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · 714 播放 · 22 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/chrisjdimarco/status/2131885375790760227">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131885180142997504/vid/avc1/3004x1966/xasxWbKykTuFKi3u.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131861129982869504/img/cfAMKURh2xmfan6o.jpg" width="260" alt="受《Spyro》启发的儿童龙游戏"></a><br>
 <b><a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700">受《Spyro》启发的儿童龙游戏</a></b><br>
 <sub>Astra 在 Spawn 上做的受《Spyro》启发的龙游戏，34 秒；作者做它是为了让孩子玩到没有广告和内购的游戏。</sub><br>
 <sub><b>怎么做的</b>: 用 Spawn</sub><br>
-<sub><a href="https://x.com/AlphaWolfPRMR">@AlphaWolfPRMR</a> · 530 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AlphaWolfPRMR">@AlphaWolfPRMR</a> · 582 播放 · 22 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131861129982869504/vid/avc1/1600x900/myEUNckxXyJZ9W6a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/VibeCreAI/status/2131875000630051148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131874833046663168/img/kYuonmMgXzhm5_7q.jpg" width="260" alt="耗时 18 小时做成的 3D 游戏"></a><br>
 <b><a href="https://x.com/VibeCreAI/status/2131875000630051148">耗时 18 小时做成的 3D 游戏</a></b><br>
 <sub>一个游戏的 44 秒演示；作者说用了 18 小时和多条提示词，可用 Astrocade MCP、Meshy、Blender 和 Mixamo。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Astrocade MCP、Meshy、Blender、Mixamo · 作者自述：用时 18 小时；不止一条提示词；接入 Astrocade MCP 等工具</sub><br>
-<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 905 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 1,593 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/VibeCreAI/status/2131875000630051148">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131874833046663168/vid/avc1/1920x1080/IMGLnd5WNf8jvfEo.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2296,24 +2287,24 @@
 <b><a href="https://x.com/leo114119/status/2131633900615250043">浏览器 3D 太空探索游戏《远星航行》</a></b><br>
 <sub>名为《远星航行》的 3D 太空探索游戏，纯在浏览器里运行，演示 72 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯网页运行</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,345 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,368 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131633900615250043">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131576905694679040/vid/avc1/1884x838/u_obqMeGHgFRh0oJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0x0SojalSec/status/2131861747451752713"><img src="https://pbs.twimg.com/amplify_video_thumb/2131858398266433536/img/69QHg3_x9_7V87na.jpg" width="260" alt="不到 15 MB 的 3D 自行车游戏"></a><br>
 <b><a href="https://x.com/0x0SojalSec/status/2131861747451752713">不到 15 MB 的 3D 自行车游戏</a></b><br>
 <sub>在浏览器里生成的 3D 自行车游戏，作者说不到 15 MB。</sub><br>
-<sub><a href="https://x.com/0x0SojalSec">@0x0SojalSec</a> · 1,857 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/0x0SojalSec">@0x0SojalSec</a> · 2,011 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/0x0SojalSec/status/2131861747451752713">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131858398266433536/vid/avc1/2834x1466/FuCB8G-C1ittaNW2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CaveProjektGrow/status/2131789734192066664"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789644635217920/img/tPdiwQELSfI41gV8.jpg" width="260" alt="用 Unreal、Blender 和 Codex 做的游戏"></a><br>
 <b><a href="https://x.com/CaveProjektGrow/status/2131789734192066664">用 Unreal、Blender 和 Codex 做的游戏</a></b><br>
 <sub>一款游戏的 76 秒演示，作者看到大家都在做就试了一下；说几小时后能跑起来，随后用完了额度。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、Blender、Codex · 作者自述：几小时后游戏能玩；用到了额度上限</sub><br>
-<sub><a href="https://x.com/CaveProjektGrow">@CaveProjektGrow</a> · 769 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/CaveProjektGrow">@CaveProjektGrow</a> · 1,162 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/CaveProjektGrow/status/2131789734192066664">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131789644635217920/vid/avc1/1920x1080/t2PiL0f2A6qg6YjH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2321,25 +2312,25 @@
 <b><a href="https://x.com/xiaozhang0218/status/2131790122949689660">鹈鹕游戏画面进化史：从 16 个方块到光追</a></b><br>
 <sub>一段 20 秒的纯代码作品，展示鹈鹕游戏画面从 16 个方块进化到光线追踪，最后显卡撑不住。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码制作</sub><br>
-<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 558 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 563 播放 · 11 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/xiaozhang0218/status/2131790122949689660">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131788008592732160/vid/avc1/1920x1080/Cqq4ct0CUzxLHqZn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EvoLinkAi/status/2131749176673206679"><img src="https://pbs.twimg.com/amplify_video_thumb/2131748389314347008/img/AUgE2CrUO_DaSzaK.jpg" width="260" alt="浏览器里的 GTA 式开放世界驾驶"></a><br>
 <b><a href="https://x.com/EvoLinkAi/status/2131749176673206679">浏览器里的 GTA 式开放世界驾驶</a></b><br>
 <sub>用 Three.js 做的 GTA 风格开放世界驾驶游戏，可在浏览器里运行，演示 30 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js</sub><br>
-<sub><a href="https://x.com/EvoLinkAi">@EvoLinkAi</a> · 483 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/EvoLinkAi">@EvoLinkAi</a> · 534 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/EvoLinkAi/status/2131749176673206679">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131748389314347008/vid/avc1/1280x720/qeDovQoFnX07x--9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/blackgirlbytes/status/2131533677779918988"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533274698690560/img/5nWEqc38GsXcM_91.jpg" width="260" alt="现场开发的语音版 Diner Dash"></a><br>
 <b><a href="https://x.com/blackgirlbytes/status/2131533677779918988">现场开发的语音版 Diner Dash</a></b><br>
 <sub>用 Pipecat、Astra 和 Deepgram 在直播里现场开发的语音操控版 Diner Dash 的开头。</sub><br>
 <sub><b>怎么做的</b>: 用 Pipecat、Deepgram · 作者自述：直播中现场搭建</sub><br>
-<sub><a href="https://x.com/blackgirlbytes">@blackgirlbytes</a> · 1,542 播放 · 54 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/blackgirlbytes">@blackgirlbytes</a> · 1,582 播放 · 56 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/blackgirlbytes/status/2131533677779918988">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131533274698690560/vid/avc1/3442x2160/ZaL0eV-B-3mp_iOH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2347,26 +2338,26 @@
 <b><a href="https://x.com/_FORAB/status/2131572464107106414">可破坏场景并会被水淹的游戏</a></b><br>
 <sub>一款游戏：打破水坝后整张地图被淹，玩家还能与水互动；由他人用 Astra 做成，此处为转发。</sub><br>
 <sub><i>@_FORAB 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/_FORAB">@_FORAB</a> · 3.7 万播放 · 105 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_FORAB">@_FORAB</a> · 3.8 万播放 · 109 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/_FORAB/status/2131572464107106414">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131571782893379584/vid/avc1/2220x1080/RSGc1uirncA3FfxI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Densitylucky/status/2131584830324236379"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545065629896704/img/zE2-VgNsKJyFa9rs.jpg" width="260" alt="《龙息与圣剑》：95 KB 的 WebGPU 世界"></a><br>
 <b><a href="https://x.com/Densitylucky/status/2131584830324236379">《龙息与圣剑》：95 KB 的 WebGPU 世界</a></b><br>
 <sub>一个可自由飞行的魔法世界；作者说一次直出，得到 95 KB 的单个 HTML 文件，含三条 WebGPU 管线、8 万粒子和立体声音效。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGPU · 作者自述：一次直出；单个 95 KB HTML，零依赖；三条 WebGPU 管线，8 万粒子</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 945 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 953 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131584830324236379">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131545065629896704/vid/avc1/480x270/W0oVurSd4OlusP-W.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2131909211382763812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908233799573504/img/vJJGJ_1OEG-M5Rrb.jpg" width="260" alt="原生 C++ 的雨夜赛博朋克街道漫步"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2131909211382763812">原生 C++ 的雨夜赛博朋克街道漫步</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一个原生 C++ 程序，不是 HTML，可在雨夜赛博朋克街道里漫步；作者说用 Codex Cloud 的 Astra Max 做成，没有游戏引擎或外部 3D 素材。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、C++ · 作者自述：Codex Cloud + Astra Max；未用游戏引擎和外部 3D 素材；C++ 原生软件，非 HTML · 提示词: <i>「C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！」</i></sub><br>
-<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 2,663 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 5,257 播放 · 20 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131909211382763812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131908233799573504/vid/avc1/1572x874/idtkVxwQ03uCE3sr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2374,26 +2365,26 @@
 <b><a href="https://x.com/PixVerse/status/2132113591256105061">小猫像麻糬一样拉伸的治愈小游戏</a></b><br>
 <sub>一个 10 秒演示的治愈小游戏：拎起小猫它就像麻糬一样拉伸；作者说用了 Three.js 和 PixVerse 设计的小猫素材。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、PixVerse · 作者自述：Three.js 加 PixVerse；小猫素材用 PixVerse 设计</sub><br>
-<sub><a href="https://x.com/PixVerse">@PixVerse</a> · 898 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/PixVerse">@PixVerse</a> · 1,379 播放 · 29 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/PixVerse/status/2132113591256105061">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132113570146205696/vid/avc1/1920x1080/8pxTWRdw7pcHd-BD.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131637676595884119"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597845627301888/img/wgGeZpIokIDhZrfy.jpg" width="260" alt="一句提示词生成的赛车游戏"></a><br>
 <b><a href="https://x.com/leo114119/status/2131637676595884119">一句提示词生成的赛车游戏</a></b><br>
 <sub>一款在网页里运行的赛车游戏，作者说由一条提示词生成，演示 64 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词生成；在网页里运行</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,292 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,314 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131637676595884119">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131597845627301888/vid/avc1/1866x846/BrQcdjh5LTmGnZq8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0XCyborgX0/status/2131765366934114499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765235581169664/img/Sz7captzv_OO7wDz.jpg" width="260" alt="含 80 个代码模型的 3D 僵尸游戏"></a><br>
 <b><a href="https://x.com/0XCyborgX0/status/2131765366934114499">含 80 个代码模型的 3D 僵尸游戏</a></b><br>
 <sub>基于 Three.js 的浏览器 3D 僵尸游戏，由他人转发；作者说用时 50 分钟，80 个模型全部从零用代码写成，音频实时生成。</sub><br>
 <sub><i>@0XCyborgX0 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：50 分钟做成；80 个 3D 模型从零编码；基于 Three.js，浏览器运行</sub><br>
-<sub><a href="https://x.com/0XCyborgX0">@0XCyborgX0</a> · 251 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0XCyborgX0">@0XCyborgX0</a> · 276 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0XCyborgX0/status/2131765366934114499">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131765235581169664/vid/avc1/1280x720/a-6_PWTT5frfScfw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2402,23 +2393,23 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 9 秒演示；作者说一次完成，无外部素材，也没改动，提示词只要求展示能力，没说做什么。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成，无外部素材，无修改；提示词没说要做什么 · 提示词: <i>「You're the most capable model in the world, Build something that shows off just how capable and creative you are」</i></sub><br>
-<sub><a href="https://x.com/aGim_asf">@aGim_asf</a> · 1,166 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aGim_asf">@aGim_asf</a> · 1,221 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aGim_asf/status/2131704449731018900">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704417938190336/vid/avc1/1206x660/ao_FwBeXk5SfQnrm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/morganlinton/status/2131883193251078330"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883005899845632/img/NlIJOMpZIz4LAO8C.jpg" width="260" alt="Battlestone 的游戏玩法预告片"></a><br>
 <b><a href="https://x.com/morganlinton/status/2131883193251078330">Battlestone 的游戏玩法预告片</a></b><br>
 <sub>作者让 Astra 为游戏 Battlestone 做的 28 秒玩法预告片。</sub><br>
-<sub><a href="https://x.com/morganlinton">@morganlinton</a> · 1,548 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/morganlinton">@morganlinton</a> · 1,631 播放 · 11 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/morganlinton/status/2131883193251078330">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883005899845632/vid/avc1/1920x1080/shjxlmXeCKQKj3MQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131670810956042733"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670758766321664/img/NajaNCSudQ7fqDp8.jpg" width="260" alt="Astra 生成的游戏"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131670810956042733">Astra 生成的游戏</a></b><br>
 <sub>作者说由 Astra 生成的游戏，15 秒片段，帖子没说更多。</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1,452 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1,523 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131670810956042733">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131670758766321664/vid/avc1/854x480/eWYrOVynDbulWZ7l.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2427,25 +2418,25 @@
 <sub>转发的一段 27 秒游戏片段，原作者说 Astra 用 50 分钟做成，只用了 200 美元 Pro 套餐额度的 2%。</sub><br>
 <sub><i>@themianoo 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：50 分钟做出；只用了 $200 Pro 额度 2%</sub><br>
-<sub><a href="https://x.com/themianoo">@themianoo</a> · 1,279 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/themianoo">@themianoo</a> · 1,294 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/themianoo/status/2131631886506041562">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131617072518250496/vid/avc1/1280x720/2qbaBUN6PkSnPaSM.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AshizawaKamome/status/2131720512078516315"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719032646823936/img/-E3-VPYpSJaMnn1F.jpg" width="260" alt="无缝衔接并自动生成的开阔场地"></a><br>
 <b><a href="https://x.com/AshizawaKamome/status/2131720512078516315">无缝衔接并自动生成的开阔场地</a></b><br>
 <sub>一段 102 秒的场地演示；作者说无缝衔接很快就做好了，原本很小的草原变成了自动生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：无缝衔接场地很快完成；草原变成了自动生成</sub><br>
-<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 1,174 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 1,198 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AshizawaKamome/status/2131720512078516315">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131719032646823936/vid/avc1/1280x720/Fq6fjUXo7DN7EwlN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/haiz_ai/status/2132124044703273370"><img src="https://pbs.twimg.com/amplify_video_thumb/2132121647658545152/img/uOiDe3Nflv7aNsKc.jpg" width="260" alt="用吸尘器吸光秋叶原的游戏演示"></a><br>
 <b><a href="https://x.com/haiz_ai/status/2132124044703273370">用吸尘器吸光秋叶原的游戏演示</a></b><br>
 <sub>用 Three.js 和 WebGL 做的浏览器游戏演示，玩法是用吸尘器吸光秋叶原的街道。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、WebGL · 作者自述：Three.js/WebGL，浏览器运行</sub><br>
-<sub><a href="https://x.com/haiz_ai">@haiz_ai</a> · 620 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/haiz_ai">@haiz_ai</a> · 1,758 播放 · 56 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/haiz_ai/status/2132124044703273370">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132121647658545152/vid/avc1/1280x720/44Uvtd2JiqzAUW9p.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2453,49 +2444,49 @@
 <b><a href="https://x.com/nehulbuilds/status/2132010912743845956">单个 HTML 文件里的奇幻战斗游戏</a></b><br>
 <sub>用 Three.js 做的奇幻战斗游戏，有三种敌人、不同的攻击方式、实时水面着色器和自制音效，全在一个 HTML 文件里。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：全部在一个 HTML 文件里</sub><br>
-<sub><a href="https://x.com/nehulbuilds">@nehulbuilds</a> · 446 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/nehulbuilds">@nehulbuilds</a> · 519 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/nehulbuilds/status/2132010912743845956">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132010858457059328/vid/avc1/1280x720/lwsV-dqBXPBuG0Uu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ainthropos/status/2131726505063444778"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726189895024640/img/CY8S_sKD8EdmDbkB.jpg" width="260" alt="被 Astra 大改的现有游戏"></a><br>
 <b><a href="https://x.com/Ainthropos/status/2131726505063444778">被 Astra 大改的现有游戏</a></b><br>
 <sub>作者让 Astra 大改自己的游戏后的 80 秒演示。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：模型改版了作者已有游戏</sub><br>
-<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 1,315 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 1,390 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Ainthropos/status/2131726505063444778">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131726189895024640/vid/avc1/2560x1072/dljuopkcZk6CMDU-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/marimoja29/status/2131764978650919133"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763776525594624/img/p-g_C4vjTDUU-mhv.jpg" width="260" alt="改装滑板车送荞麦面的游戏"></a><br>
 <b><a href="https://x.com/marimoja29/status/2131764978650919133">改装滑板车送荞麦面的游戏</a></b><br>
 <sub>一款 35 秒演示的游戏，玩法是骑改装小型摩托送荞麦面，Astra 发布后立刻做出。</sub><br>
-<sub><a href="https://x.com/marimoja29">@marimoja29</a> · 265 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/marimoja29">@marimoja29</a> · 284 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/marimoja29/status/2131764978650919133">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131763776525594624/vid/avc1/1450x720/XbYI0RoXLPVjf1hD.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Pumpnasterr/status/2131818094087508012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131817215246655490/img/ZkOHBBp1ljasywyd.jpg" width="260" alt="赌徒法师式战斗系统"></a><br>
 <b><a href="https://x.com/Pumpnasterr/status/2131818094087508012">赌徒法师式战斗系统</a></b><br>
 <sub>一段 45 秒游戏演示，法师的战斗系统围绕赌博设计。</sub><br>
-<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 704 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 725 播放 · 17 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Pumpnasterr/status/2131818094087508012">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131817215246655490/vid/avc1/1920x1080/6vpkNTFO9z9uz5Ge.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KevinBlumson/status/2131786354765750420"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786278223917056/img/OQJWon71lQzvEBay.jpg" width="260" alt="在 Spawn 上用基础提示词做的游戏"></a><br>
 <b><a href="https://x.com/KevinBlumson/status/2131786354765750420">在 Spawn 上用基础提示词做的游戏</a></b><br>
 <sub>在 Spawn 上用 Astra 做的游戏，33 秒；作者说只用了基础提示词。</sub><br>
 <sub><b>怎么做的</b>: 用 Spawn · 作者自述：只用了基础提示</sub><br>
-<sub><a href="https://x.com/KevinBlumson">@KevinBlumson</a> · 656 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/KevinBlumson">@KevinBlumson</a> · 676 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/KevinBlumson/status/2131786354765750420">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131786278223917056/vid/avc1/2340x1080/-yYM3fyczDvJeAIU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ahmedfahim21_/status/2131739596396400821"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712215229300736/img/k0udKoLcbCgle7do.jpg" width="260" alt="为 opengameio 游戏创作活动做的浏览器游戏"></a><br>
 <b><a href="https://x.com/ahmedfahim21_/status/2131739596396400821">为 opengameio 游戏创作活动做的浏览器游戏</a></b><br>
 <sub>作者用 Astra 为 opengameio 游戏创作活动做的浏览器游戏，演示 40 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：为 opengameio 游戏 jam 制作</sub><br>
-<sub><a href="https://x.com/ahmedfahim21_">@ahmedfahim21_</a> · 619 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ahmedfahim21_">@ahmedfahim21_</a> · 661 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ahmedfahim21_/status/2131739596396400821">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131712215229300736/vid/avc1/1920x1080/-BzNxzTlNI_XI6UI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2503,25 +2494,25 @@
 <b><a href="https://x.com/flxrnc/status/2132108823578231186">一条提示词做出的游戏</a></b><br>
 <sub>一段 60 秒的游戏录像，作者说只用了一条提示词，帖子没说玩法。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一个提示词做成</sub><br>
-<sub><a href="https://x.com/flxrnc">@flxrnc</a> · 531 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/flxrnc">@flxrnc</a> · 737 播放 · 20 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/flxrnc/status/2132108823578231186">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132107310717599744/vid/avc1/1920x1080/SReK0Oq1rEVgNi5w.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cagkankantarci/status/2131737344625549677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737219215810560/img/3kYYv2-GuYEFWW5U.jpg" width="260" alt="一句话做出的伊斯坦布尔小巴司机游戏"></a><br>
 <b><a href="https://x.com/cagkankantarci/status/2131737344625549677">一句话做出的伊斯坦布尔小巴司机游戏</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>开伊斯坦布尔小巴、放乘客下车、找零钱的游戏；作者说一句话、16 分钟就能玩，大桥、渡轮和芝麻圈小车都是模型自己加的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话提示；16 分钟后就能玩；桥、渡轮、面包车是它自己加的 · 提示词: <i>「Dolmuş şoförüyüm, 'müsait bir yerde' diyen yolcuyu indiriyorum, para üstü veriyorum.」</i></sub><br>
-<sub><a href="https://x.com/cagkankantarci">@cagkankantarci</a> · 2,502 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/cagkankantarci">@cagkankantarci</a> · 2,522 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cagkankantarci/status/2131737344625549677">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131737219215810560/vid/avc1/1280x720/SPtoPpIui4_PPJlu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lastergd2/status/2132075846064066672"><img src="https://pbs.twimg.com/amplify_video_thumb/2132075794906468352/img/A8-TCj3KyejrUaXE.jpg" width="260" alt="模型生成的 Geometry Dash 关卡"></a><br>
 <b><a href="https://x.com/lastergd2/status/2132075846064066672">模型生成的 Geometry Dash 关卡</a></b><br>
 <sub>作者让 GPT-6.3 Astra 生成的一关 Geometry Dash 关卡，80 秒视频。</sub><br>
-<sub><a href="https://x.com/lastergd2">@lastergd2</a> · 369 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/lastergd2">@lastergd2</a> · 479 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/lastergd2/status/2132075846064066672">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132075794906468352/vid/avc1/1280x720/73FAIihBf1BkxYeF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2529,25 +2520,25 @@
 <b><a href="https://x.com/TawohAwa/status/2131726071565365317">在 Codex 里做的可玩小游戏</a></b><br>
 <sub>作者在 Codex 里用 GPT-6.3 Astra 做的游戏，附试玩链接，帖子没说玩法。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：在 Codex 里原生制作</sub><br>
-<sub><a href="https://x.com/TawohAwa">@TawohAwa</a> · 4,386 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TawohAwa">@TawohAwa</a> · 5,017 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TawohAwa/status/2131726071565365317">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131725718903980032/vid/avc1/1920x1080/vLz5FE3lhNBo6oF1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/primenic_eth/status/2131792558191755478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131792511836270592/img/rfnAU8rTFCjMWDMs.jpg" width="260" alt="模型劝出来的黑客松小游戏"></a><br>
 <b><a href="https://x.com/primenic_eth/status/2131792558191755478">模型劝出来的黑客松小游戏</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>作者本想做加密货币游戏，被模型建议改了方向；作者说在黑客松截止前三天重做了一遍。附有演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：玩法由 GPT-6.3 提议；黑客松截止前 3 天重做</sub><br>
-<sub><a href="https://x.com/primenic_eth">@primenic_eth</a> · 1,221 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/primenic_eth">@primenic_eth</a> · 1,261 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/primenic_eth/status/2131792558191755478">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131792511836270592/vid/avc1/1920x1080/4iG8en6wHf5auNx_.mp4">▶ 看视频 (MP4)</a> · <a href="https://superteam.fun/earn/hackathon/long-tail">演示</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/old_pgmrs_will/status/2131797790263320692"><img src="https://pbs.twimg.com/amplify_video_thumb/2131794133551616000/img/XwHyT2SgotD_hrqf.jpg" width="260" alt="一款 3D 射击游戏"></a><br>
 <b><a href="https://x.com/old_pgmrs_will/status/2131797790263320692">一款 3D 射击游戏</a></b><br>
 <sub>作者让模型做了一款 3D 射击游戏，觉得完成度相当高；演示视频约两分半。</sub><br>
-<sub><a href="https://x.com/old_pgmrs_will">@old_pgmrs_will</a> · 715 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/old_pgmrs_will">@old_pgmrs_will</a> · 749 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/old_pgmrs_will/status/2131797790263320692">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131794133551616000/vid/avc1/1280x756/MTsy8kqrDYshBCfA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2555,25 +2546,25 @@
 <b><a href="https://x.com/mattfogel/status/2131881013378994466">由 Strava 截图生成的跑步游戏</a></b><br>
 <sub>作者把一次布鲁克林大桥公园跑步的 Strava 截图交给模型，用持久模式生成了可互动的 3D 跑步游戏。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 Astra 持续模式；从一张 Strava 截图开始</sub><br>
-<sub><a href="https://x.com/mattfogel">@mattfogel</a> · 696 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/mattfogel">@mattfogel</a> · 797 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/mattfogel/status/2131881013378994466">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131880701553209344/vid/avc1/1920x1080/Qu8qv-I_mody7uQ7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/qwjcool/status/2132064470042058997"><img src="https://pbs.twimg.com/amplify_video_thumb/2132062757264539648/img/ztzUQnh8L7SEYnQu.jpg" width="260" alt="《Token Skate》新增沙漠赛道"></a><br>
 <b><a href="https://x.com/qwjcool/status/2132064470042058997">《Token Skate》新增沙漠赛道</a></b><br>
 <sub>滑板游戏《Token Skate》新增沙漠赛道《鸣沙飞渡》，赛道设计和建模由模型完成，配乐有西域风味，并新增体力系统。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：赛道设计图和建模都由模型做</sub><br>
-<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 428 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 496 播放 · 11 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/qwjcool/status/2132064470042058997">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132062757264539648/vid/avc1/1600x900/0G48tjilhzlw23gd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/creative_wotaku/status/2131620677014913392"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620262571556864/img/p2oZGkV3P3T1G1bC.jpg" width="260" alt="出过的牌会成为下一个悬赏对象的卡牌游戏"></a><br>
 <b><a href="https://x.com/creative_wotaku/status/2131620677014913392">出过的牌会成为下一个悬赏对象的卡牌游戏</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一款简单的卡牌游戏，你打出的牌会成为下一个悬赏目标；作者还让 Astra 做了音乐视频。附有演示链接。</sub><br>
-<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 355 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 359 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/creative_wotaku/status/2131620677014913392">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131620262571556864/vid/avc1/1920x1080/v1XcwD_U88nk8AYu.mp4">▶ 看视频 (MP4)</a> · <a href="https://next-bounty.crewota.com/">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2582,25 +2573,25 @@
 <sub>一款游戏做了 Three.js、Unity 和 Unreal Engine 三个版本，附 80 秒演示；作品由他人制作，分享者推荐。</sub><br>
 <sub><i>@jev_chat 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Unity、Unreal Engine · 作者自述：三版：Three.js、Unity、虚幻</sub><br>
-<sub><a href="https://x.com/jev_chat">@jev_chat</a> · 2,613 播放 · 7 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jev_chat">@jev_chat</a> · 6,920 播放 · 21 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jev_chat/status/2132075446833713487">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132074915088179200/vid/avc1/1914x908/7_ETGPlIX3Byu3w7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610159562833920/img/jmq-WehceGHhm2k4.jpg" width="260" alt="一次生成的破坏类游戏"></a><br>
 <b><a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570">一次生成的破坏类游戏</a></b><br>
 <sub>作者说 Astra 一次生成了这款破坏类游戏；演示约 54 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成</sub><br>
-<sub><a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a> · 2,805 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a> · 2,950 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131610159562833920/vid/avc1/3022x1586/czPMxkYJBADJv-AR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Cralliy/status/2132053766144737550"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053676592177152/img/4hNQE0RseRtGv6m_.jpg" width="260" alt="单个 HTML 文件、无外部素材的游戏"></a><br>
 <b><a href="https://x.com/Cralliy/status/2132053766144737550">单个 HTML 文件、无外部素材的游戏</a></b><br>
 <sub>作者说用 1 小时 11 分钟做成的游戏，是小于 15 MB 的单个 HTML 文件，没有外部素材。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 1 小时 11 分钟；单个 HTML 文件，不到 15 MB；无外部素材</sub><br>
-<sub><a href="https://x.com/Cralliy">@Cralliy</a> · 269 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Cralliy">@Cralliy</a> · 373 播放 · 11 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Cralliy/status/2132053766144737550">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132053676592177152/vid/avc1/2560x1440/3ycC_XI4TUPmJt-f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2608,8 +2599,18 @@
 <b><a href="https://x.com/leo114119/status/2131720734309277794">《墨界飞驰》：2D/3D 实时切换的赛车游戏</a></b><br>
 <sub>赛车游戏《墨界飞驰》，可在 2D 和 3D 之间实时切换；作者说 Astra 一次生成，并称赞其审美和色彩控制。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 998 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,013 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131720734309277794">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562435266150400/img/r_NWh0X0g5lL17nb.jpg" width="260" alt="Iron Harbor City：砸城市的破坏游戏"></a><br>
+<b><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">Iron Harbor City：砸城市的破坏游戏</a></b><br>
+<sub><code>▶ 在线演示</code></sub><br>
+<sub>一个绿色巨人砸裂马路、扔出租车、让楼房坍塌的游戏；作者说破坏物理用纯 Rust 写成，没用引擎或 PhysX。作品由他人制作。</sub><br>
+<sub><i>@BeyondTheBoxCN 转发分享的，作品是别人做的。</i></sub><br>
+<sub><b>怎么做的</b>: 用 Rust · 作者自述：AI 用纯 Rust 手写破坏物理；未用游戏引擎和 PhysX</sub><br>
+<sub><a href="https://x.com/BeyondTheBoxCN">@BeyondTheBoxCN</a> · 1,092 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131562435266150400/vid/avc1/1280x720/YV9W7KdTvROuFK34.mp4">▶ 看视频 (MP4)</a> · <a href="https://iron-harbor-city.notf0208.chatgpt.site/">演示</a></sub>
 </td>
 </tr>
 </table>

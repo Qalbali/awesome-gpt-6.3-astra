@@ -9,25 +9,25 @@
 
 | Work | What you get | By | Views | Category |
 |---|---|---|---:|---|
-| [A 30-second X, Grok, SpaceX, Tesla film, plus five skills](https://x.com/Eason__08/status/2131766685069934666) | 💻 Code | [@Eason__08](https://x.com/Eason__08) | 867 | 🎬 Audio, video &amp; multimodal |
-| [A song composed, mixed and mastered in code](https://x.com/maxescu/status/2131840036022665419) | — | [@maxescu](https://x.com/maxescu) | 60.5K | 🎬 Audio, video &amp; multimodal |
-| [A 58-cut music video previsualized in Python](https://x.com/Opi/status/2131805509443580335) | — | [@Opi](https://x.com/Opi) | 194K | 🎬 Audio, video &amp; multimodal |
-| [A Claude launch video cloned in HyperFrames](https://x.com/Miguel07Code/status/2131476115395063990) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 21.8K | 🎬 Audio, video &amp; multimodal |
-| [A launch edit cut with Codex and OpenCV](https://x.com/reach_vb/status/2131819093120471546) | — | [@reach_vb](https://x.com/reach_vb) | 18.8K | 🤖 Agents &amp; automation |
-| [An astronaut parkour film made in Blender](https://x.com/NFT_Chen/status/2131643965258469510) | — | [@NFT_Chen](https://x.com/NFT_Chen) | 6.9K | 🎬 Audio, video &amp; multimodal |
-| [A hand rig built from a reference video](https://x.com/thegreatest_sv/status/2132093428347404408) | — | [@thegreatest_sv](https://x.com/thegreatest_sv) | 5.1K | 🧊 3D &amp; physics |
+| [A 30-second X, Grok, SpaceX, Tesla film, plus five skills](https://x.com/Eason__08/status/2131766685069934666) | 💻 Code | [@Eason__08](https://x.com/Eason__08) | 968 | 🎬 Audio, video &amp; multimodal |
+| [A song composed, mixed and mastered in code](https://x.com/maxescu/status/2131840036022665419) | — | [@maxescu](https://x.com/maxescu) | 90.4K | 🎬 Audio, video &amp; multimodal |
+| [A 58-cut music video previsualized in Python](https://x.com/Opi/status/2131805509443580335) | — | [@Opi](https://x.com/Opi) | 198K | 🎬 Audio, video &amp; multimodal |
+| [A Claude launch video cloned in HyperFrames](https://x.com/Miguel07Code/status/2131476115395063990) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 22.3K | 🎬 Audio, video &amp; multimodal |
+| [A launch edit cut with Codex and OpenCV](https://x.com/reach_vb/status/2131819093120471546) | — | [@reach_vb](https://x.com/reach_vb) | 20.3K | 🤖 Agents &amp; automation |
+| [An astronaut parkour film made in Blender](https://x.com/NFT_Chen/status/2131643965258469510) | — | [@NFT_Chen](https://x.com/NFT_Chen) | 7K | 🎬 Audio, video &amp; multimodal |
+| [A hand rig built from a reference video](https://x.com/thegreatest_sv/status/2132093428347404408) | — | [@thegreatest_sv](https://x.com/thegreatest_sv) | 20.7K | 🧊 3D &amp; physics |
 | [A 350,000-point particle clip with synthesized sound](https://x.com/qaHEqxyzUF99214/status/2131769495404548176) | — | [@qaHEqxyzUF99214](https://x.com/qaHEqxyzUF99214) | 1.6K | 🎨 Creative visuals, SVG &amp; shaders |
-| [A 60-second Cycles film on bronze, hooves and sky-blue ware](https://x.com/nanyuan0412/status/2131615450048200830) | — | [@nanyuan0412](https://x.com/nanyuan0412) | 4.6K | 🎬 Audio, video &amp; multimodal |
-| [An 8-bit style video from a reference clip](https://x.com/kuri_matsu1/status/2132109001873870912) | — | [@kuri_matsu1](https://x.com/kuri_matsu1) | 939 | 🎬 Audio, video &amp; multimodal |
-| [An oil-painting film set to Mozart's Symphony No. 25](https://x.com/tiabitcoin/status/2131504187267792937) | — | [@tiabitcoin](https://x.com/tiabitcoin) | 9.5K | 🎬 Audio, video &amp; multimodal |
-| [An explainer-style video made with Remotion](https://x.com/GhentoMusic/status/2132085607950397635) | — | [@GhentoMusic](https://x.com/GhentoMusic) | 172 | 🎬 Audio, video &amp; multimodal |
-| [A 2-minute animation built with HyperFrames](https://x.com/Miguel07Code/status/2131968111557689786) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 1.1K | 🎬 Audio, video &amp; multimodal |
-| [Turkish March synthesized from sine waves](https://x.com/momotomo1/status/2131631903690117350) | — | [@momotomo1](https://x.com/momotomo1) | 1.3K | 🎬 Audio, video &amp; multimodal |
-| [A video edited in 15 minutes with HyperFrames](https://x.com/betomoedano/status/2131484795138126112) | — | [@betomoedano](https://x.com/betomoedano) | 3.4K | 🎬 Audio, video &amp; multimodal |
-| [A product video with a custom Metal 3D engine](https://x.com/billtheinvestor/status/2131634115350851783) | — | [@billtheinvestor](https://x.com/billtheinvestor) | 2.8K | 🎬 Audio, video &amp; multimodal |
-| [A promo video for Upwind from one prompt](https://x.com/slmhina/status/2131787648004182305) | — | [@slmhina](https://x.com/slmhina) | 885 | 🎬 Audio, video &amp; multimodal |
-| [A 23-minute video written as code, no editor](https://x.com/taiki_smec/status/2131881783566258332) | — | [@taiki_smec](https://x.com/taiki_smec) | 836 | 🎬 Audio, video &amp; multimodal |
-| [A city of 32,560 buildings inside an eye](https://x.com/Suzacque/status/2131566151088181615) | — | [@Suzacque](https://x.com/Suzacque) | 2.9K | 🎬 Audio, video &amp; multimodal |
+| [A 60-second Cycles film on bronze, hooves and sky-blue ware](https://x.com/nanyuan0412/status/2131615450048200830) | — | [@nanyuan0412](https://x.com/nanyuan0412) | 4.8K | 🎬 Audio, video &amp; multimodal |
+| [An 8-bit style video from a reference clip](https://x.com/kuri_matsu1/status/2132109001873870912) | — | [@kuri_matsu1](https://x.com/kuri_matsu1) | 4.1K | 🎬 Audio, video &amp; multimodal |
+| [An oil-painting film set to Mozart's Symphony No. 25](https://x.com/tiabitcoin/status/2131504187267792937) | — | [@tiabitcoin](https://x.com/tiabitcoin) | 9.9K | 🎬 Audio, video &amp; multimodal |
+| [An explainer-style video made with Remotion](https://x.com/GhentoMusic/status/2132085607950397635) | — | [@GhentoMusic](https://x.com/GhentoMusic) | 262 | 🎬 Audio, video &amp; multimodal |
+| [A 2-minute animation built with HyperFrames](https://x.com/Miguel07Code/status/2131968111557689786) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 1.4K | 🎬 Audio, video &amp; multimodal |
+| [Turkish March synthesized from sine waves](https://x.com/momotomo1/status/2131631903690117350) | — | [@momotomo1](https://x.com/momotomo1) | 1.4K | 🎬 Audio, video &amp; multimodal |
+| [A video edited in 15 minutes with HyperFrames](https://x.com/betomoedano/status/2131484795138126112) | — | [@betomoedano](https://x.com/betomoedano) | 3.5K | 🎬 Audio, video &amp; multimodal |
+| [A product video with a custom Metal 3D engine](https://x.com/billtheinvestor/status/2131634115350851783) | — | [@billtheinvestor](https://x.com/billtheinvestor) | 2.9K | 🎬 Audio, video &amp; multimodal |
+| [A promo video for Upwind from one prompt](https://x.com/slmhina/status/2131787648004182305) | — | [@slmhina](https://x.com/slmhina) | 934 | 🎬 Audio, video &amp; multimodal |
+| [A 23-minute video written as code, no editor](https://x.com/taiki_smec/status/2131881783566258332) | — | [@taiki_smec](https://x.com/taiki_smec) | 900 | 🎬 Audio, video &amp; multimodal |
+| [A city of 32,560 buildings inside an eye](https://x.com/Suzacque/status/2131566151088181615) | — | [@Suzacque](https://x.com/Suzacque) | 3K | 🎬 Audio, video &amp; multimodal |
 | [Reading a video directly in Codex CLI](https://x.com/sora_biz/status/2131536773964840986) | — | [@sora_biz](https://x.com/sora_biz) | 2.5K | 🎬 Audio, video &amp; multimodal |
-| [An operation guide from ChatGPT screenshots](https://x.com/tsyn18/status/2131505879640052158) | — | [@tsyn18](https://x.com/tsyn18) | 627 | 🎬 Audio, video &amp; multimodal |
-| [A one-shot video with HyperFrames](https://x.com/tsyn18/status/2131504297292771449) | — | [@tsyn18](https://x.com/tsyn18) | 674 | 🎬 Audio, video &amp; multimodal |
+| [An operation guide from ChatGPT screenshots](https://x.com/tsyn18/status/2131505879640052158) | — | [@tsyn18](https://x.com/tsyn18) | 668 | 🎬 Audio, video &amp; multimodal |
+| [A one-shot video with HyperFrames](https://x.com/tsyn18/status/2131504297292771449) | — | [@tsyn18](https://x.com/tsyn18) | 724 | 🎬 Audio, video &amp; multimodal |

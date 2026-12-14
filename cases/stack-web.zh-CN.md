@@ -9,25 +9,25 @@
 
 | 作品 | 附了什么 | 作者 | 播放 | 分类 |
 |---|---|---|---:|---|
-| [在 3D 里重建 GTA 6 的杰森·杜瓦尔](https://x.com/rewind02/status/2132097248649531664) | 💬 提示词 | [@rewind02](https://x.com/rewind02) | 5,177 | 🧊 3D 与物理仿真 |
-| [一次跑通的 SVG 与 3D 代码测试](https://x.com/airekeblz/status/2131719325484773400) | ▶ 在线演示 | [@airekeblz](https://x.com/airekeblz) | 1 万 | 🎨 创意视觉与 SVG/Shader |
-| [骑车鹈鹕动画 SVG 双模型对比](https://x.com/abhinavflac/status/2131933857918394753) | 💬 提示词 | [@abhinavflac](https://x.com/abhinavflac) | 1,679 | ⚖️ 模型对比实测 |
-| [在 Codex 云端用 C++ 生成的 3D 头像](https://x.com/hajimetwi3/status/2132131703481360391) | 💬 提示词 | [@hajimetwi3](https://x.com/hajimetwi3) | 3,133 | 🎨 创意视觉与 SVG/Shader |
-| [SVG 胖鱼骑车动画：6.2 对比 6.3](https://x.com/Andrei_9527/status/2131599932671025377) | 💬 提示词 | [@Andrei_9527](https://x.com/Andrei_9527) | 898 | ⚖️ 模型对比实测 |
-| [六个模型的骑车鹈鹕 SVG 对比](https://x.com/GEneX4everY/status/2132045360923283768) | 💬 提示词 | [@GEneX4everY](https://x.com/GEneX4everY) | 409 | ⚖️ 模型对比实测 |
-| [动起来的骑车鹈鹕测试](https://x.com/lixf888/status/2131727568734953614) | 💬 提示词 | [@lixf888](https://x.com/lixf888) | 500 | 🎨 创意视觉与 SVG/Shader |
-| [C++ 光线追踪渲染器生成的图像](https://x.com/petergostev/status/2131720868820656458) | — | [@petergostev](https://x.com/petergostev) | 26.1 万 | 🎨 创意视觉与 SVG/Shader |
-| [用 Codex 官方插件做的 SVG 与 3D 设计](https://x.com/Kiratchi0328/status/2131903887515038140) | — | [@Kiratchi0328](https://x.com/Kiratchi0328) | 9.9 万 | 🎨 创意视觉与 SVG/Shader |
-| [由一张图在 Blender 里做出的绑定模型](https://x.com/bei351009016/status/2131739507854586004) | — | [@bei351009016](https://x.com/bei351009016) | 5.1 万 | 🧊 3D 与物理仿真 |
-| [用 Codex 3D 插件做的 VRM 角色文件](https://x.com/hajimetwi3/status/2131531270819844483) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 17.3 万 | 🧊 3D 与物理仿真 |
-| [React Bits Pro 组件展示视频](https://x.com/davidhaz/status/2131707256853111061) | — | [@davidhaz](https://x.com/davidhaz) | 9,604 | 🎬 音视频与多模态 |
+| [在 3D 里重建 GTA 6 的杰森·杜瓦尔](https://x.com/rewind02/status/2132097248649531664) | 💬 提示词 | [@rewind02](https://x.com/rewind02) | 1.2 万 | 🧊 3D 与物理仿真 |
+| [一次跑通的 SVG 与 3D 代码测试](https://x.com/airekeblz/status/2131719325484773400) | ▶ 在线演示 | [@airekeblz](https://x.com/airekeblz) | 1.1 万 | 🎨 创意视觉与 SVG/Shader |
+| [骑车鹈鹕动画 SVG 双模型对比](https://x.com/abhinavflac/status/2131933857918394753) | 💬 提示词 | [@abhinavflac](https://x.com/abhinavflac) | 1,953 | ⚖️ 模型对比实测 |
+| [在 Codex 云端用 C++ 生成的 3D 头像](https://x.com/hajimetwi3/status/2132131703481360391) | 💬 提示词 | [@hajimetwi3](https://x.com/hajimetwi3) | 5.7 万 | 🎨 创意视觉与 SVG/Shader |
+| [SVG 胖鱼骑车动画：6.2 对比 6.3](https://x.com/Andrei_9527/status/2131599932671025377) | 💬 提示词 | [@Andrei_9527](https://x.com/Andrei_9527) | 904 | ⚖️ 模型对比实测 |
+| [六个模型的骑车鹈鹕 SVG 对比](https://x.com/GEneX4everY/status/2132045360923283768) | 💬 提示词 | [@GEneX4everY](https://x.com/GEneX4everY) | 436 | ⚖️ 模型对比实测 |
+| [动起来的骑车鹈鹕测试](https://x.com/lixf888/status/2131727568734953614) | 💬 提示词 | [@lixf888](https://x.com/lixf888) | 580 | 🎨 创意视觉与 SVG/Shader |
+| [C++ 光线追踪渲染器生成的图像](https://x.com/petergostev/status/2131720868820656458) | — | [@petergostev](https://x.com/petergostev) | 28.7 万 | 🎨 创意视觉与 SVG/Shader |
+| [用 Codex 官方插件做的 SVG 与 3D 设计](https://x.com/Kiratchi0328/status/2131903887515038140) | — | [@Kiratchi0328](https://x.com/Kiratchi0328) | 16.2 万 | 🎨 创意视觉与 SVG/Shader |
+| [由一张图在 Blender 里做出的绑定模型](https://x.com/bei351009016/status/2131739507854586004) | — | [@bei351009016](https://x.com/bei351009016) | 5.3 万 | 🧊 3D 与物理仿真 |
+| [用 Codex 3D 插件做的 VRM 角色文件](https://x.com/hajimetwi3/status/2131531270819844483) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 18.5 万 | 🧊 3D 与物理仿真 |
+| [React Bits Pro 组件展示视频](https://x.com/davidhaz/status/2131707256853111061) | — | [@davidhaz](https://x.com/davidhaz) | 9,866 | 🎬 音视频与多模态 |
 | [用纯 SVG 重绘的二次元插画](https://x.com/leo114119/status/2131652776677589242) | — | [@leo114119](https://x.com/leo114119) | 1.7 万 | 🎨 创意视觉与 SVG/Shader |
-| [给 VRM 做的可爱舞蹈动画](https://x.com/hajimetwi3/status/2131760961291981154) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 2.9 万 | 🧊 3D 与物理仿真 |
-| [SVG 矢量动画科普视频](https://x.com/op7418/status/2131667425284505865) | — | [@op7418](https://x.com/op7418) | 1.7 万 | 🧪 教育与科学模拟 |
-| [用 SVG 插件和 Blender 生成的 3D 头像](https://x.com/hajimetwi3/status/2131995460676308997) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 5,621 | 🧊 3D 与物理仿真 |
-| [抢先体验期间的 3 分多钟游戏视频](https://x.com/Clad3815/status/2131467821117059308) | — | [@Clad3815](https://x.com/Clad3815) | 3,589 | 🎮 游戏与交互娱乐 |
-| [GPT-6.3 与 6.2 对比：场景互动](https://x.com/Xiemaimai610/status/2131507499631325544) | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | 1,411 | ⚖️ 模型对比实测 |
-| [《候鸟迁移》：纯 SVG 的 HTML 动画](https://x.com/leo114119/status/2131645228897423493) | — | [@leo114119](https://x.com/leo114119) | 1,196 | 🎨 创意视觉与 SVG/Shader |
-| [纯 SVG 画的骑车鹈鹕](https://x.com/RainG999/status/2129230692219564295) | — | [@RainG999](https://x.com/RainG999) | 2,131 | 🎨 创意视觉与 SVG/Shader |
-| [直接写成 SVG 的骑车鹈鹕](https://x.com/Densitylucky/status/2131476112069079207) | — | [@Densitylucky](https://x.com/Densitylucky) | 1,944 | 🎨 创意视觉与 SVG/Shader |
-| [SVG 孔雀测试：6.3 对比 6.2（Max 档）](https://x.com/R2Cdev_/status/2131525965302190102) | — | [@R2Cdev_](https://x.com/R2Cdev_) | 1,199 | ⚖️ 模型对比实测 |
+| [给 VRM 做的可爱舞蹈动画](https://x.com/hajimetwi3/status/2131760961291981154) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 3 万 | 🧊 3D 与物理仿真 |
+| [SVG 矢量动画科普视频](https://x.com/op7418/status/2131667425284505865) | — | [@op7418](https://x.com/op7418) | 1.8 万 | 🧪 教育与科学模拟 |
+| [用 SVG 插件和 Blender 生成的 3D 头像](https://x.com/hajimetwi3/status/2131995460676308997) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 8,234 | 🧊 3D 与物理仿真 |
+| [抢先体验期间的 3 分多钟游戏视频](https://x.com/Clad3815/status/2131467821117059308) | — | [@Clad3815](https://x.com/Clad3815) | 3,641 | 🎮 游戏与交互娱乐 |
+| [GPT-6.3 与 6.2 对比：场景互动](https://x.com/Xiemaimai610/status/2131507499631325544) | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | 1,452 | ⚖️ 模型对比实测 |
+| [《候鸟迁移》：纯 SVG 的 HTML 动画](https://x.com/leo114119/status/2131645228897423493) | — | [@leo114119](https://x.com/leo114119) | 1,214 | 🎨 创意视觉与 SVG/Shader |
+| [纯 SVG 画的骑车鹈鹕](https://x.com/RainG999/status/2129230692219564295) | — | [@RainG999](https://x.com/RainG999) | 2,132 | 🎨 创意视觉与 SVG/Shader |
+| [直接写成 SVG 的骑车鹈鹕](https://x.com/Densitylucky/status/2131476112069079207) | — | [@Densitylucky](https://x.com/Densitylucky) | 1,975 | 🎨 创意视觉与 SVG/Shader |
+| [SVG 孔雀测试：6.3 对比 6.2（Max 档）](https://x.com/R2Cdev_/status/2131525965302190102) | — | [@R2Cdev_](https://x.com/R2Cdev_) | 1,207 | ⚖️ 模型对比实测 |

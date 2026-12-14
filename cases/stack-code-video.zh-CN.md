@@ -9,25 +9,25 @@
 
 | 作品 | 附了什么 | 作者 | 播放 | 分类 |
 |---|---|---|---:|---|
-| [X、Grok、SpaceX、特斯拉短片与五个技能](https://x.com/Eason__08/status/2131766685069934666) | 💻 代码 | [@Eason__08](https://x.com/Eason__08) | 867 | 🎬 音视频与多模态 |
-| [全程用代码作曲混音母带的歌曲](https://x.com/maxescu/status/2131840036022665419) | — | [@maxescu](https://x.com/maxescu) | 6 万 | 🎬 音视频与多模态 |
-| [用 Python 预演的 58 镜头音乐视频](https://x.com/Opi/status/2131805509443580335) | — | [@Opi](https://x.com/Opi) | 19.4 万 | 🎬 音视频与多模态 |
+| [X、Grok、SpaceX、特斯拉短片与五个技能](https://x.com/Eason__08/status/2131766685069934666) | 💻 代码 | [@Eason__08](https://x.com/Eason__08) | 968 | 🎬 音视频与多模态 |
+| [全程用代码作曲混音母带的歌曲](https://x.com/maxescu/status/2131840036022665419) | — | [@maxescu](https://x.com/maxescu) | 9 万 | 🎬 音视频与多模态 |
+| [用 Python 预演的 58 镜头音乐视频](https://x.com/Opi/status/2131805509443580335) | — | [@Opi](https://x.com/Opi) | 19.8 万 | 🎬 音视频与多模态 |
 | [用 HyperFrames 复刻发布视频](https://x.com/Miguel07Code/status/2131476115395063990) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 2.2 万 | 🎬 音视频与多模态 |
-| [用 Codex 和 OpenCV 剪出的发布视频](https://x.com/reach_vb/status/2131819093120471546) | — | [@reach_vb](https://x.com/reach_vb) | 1.9 万 | 🤖 Agent 与自动化工作流 |
-| [在 Blender 里做的宇航员跑酷短片](https://x.com/NFT_Chen/status/2131643965258469510) | — | [@NFT_Chen](https://x.com/NFT_Chen) | 6,907 | 🎬 音视频与多模态 |
-| [根据参考视频做的手部骨骼动画](https://x.com/thegreatest_sv/status/2132093428347404408) | — | [@thegreatest_sv](https://x.com/thegreatest_sv) | 5,082 | 🧊 3D 与物理仿真 |
-| [35 万点粒子与合成音效的短片](https://x.com/qaHEqxyzUF99214/status/2131769495404548176) | — | [@qaHEqxyzUF99214](https://x.com/qaHEqxyzUF99214) | 1,560 | 🎨 创意视觉与 SVG/Shader |
-| [用 Cycles 渲染的 60 秒青瓷主题短片](https://x.com/nanyuan0412/status/2131615450048200830) | — | [@nanyuan0412](https://x.com/nanyuan0412) | 4,555 | 🎬 音视频与多模态 |
-| [照着参考视频做的 8bit 风短片](https://x.com/kuri_matsu1/status/2132109001873870912) | — | [@kuri_matsu1](https://x.com/kuri_matsu1) | 939 | 🎬 音视频与多模态 |
-| [配莫扎特第 25 号交响曲的油画短片](https://x.com/tiabitcoin/status/2131504187267792937) | — | [@tiabitcoin](https://x.com/tiabitcoin) | 9,491 | 🎬 音视频与多模态 |
-| [用 Remotion 做的解说风格视频](https://x.com/GhentoMusic/status/2132085607950397635) | — | [@GhentoMusic](https://x.com/GhentoMusic) | 172 | 🎬 音视频与多模态 |
-| [用 HyperFrames 做的 2 分钟动画](https://x.com/Miguel07Code/status/2131968111557689786) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 1,146 | 🎬 音视频与多模态 |
-| [用正弦波合成的《土耳其进行曲》](https://x.com/momotomo1/status/2131631903690117350) | — | [@momotomo1](https://x.com/momotomo1) | 1,329 | 🎬 音视频与多模态 |
-| [用 HyperFrames 15 分钟剪出的视频](https://x.com/betomoedano/status/2131484795138126112) | — | [@betomoedano](https://x.com/betomoedano) | 3,448 | 🎬 音视频与多模态 |
-| [自建 Metal 3D 引擎的产品视频](https://x.com/billtheinvestor/status/2131634115350851783) | — | [@billtheinvestor](https://x.com/billtheinvestor) | 2,818 | 🎬 音视频与多模态 |
-| [一条提示词做成的 Upwind 宣传片](https://x.com/slmhina/status/2131787648004182305) | — | [@slmhina](https://x.com/slmhina) | 885 | 🎬 音视频与多模态 |
-| [不用剪辑软件、由代码生成的 23 分钟视频](https://x.com/taiki_smec/status/2131881783566258332) | — | [@taiki_smec](https://x.com/taiki_smec) | 836 | 🎬 音视频与多模态 |
-| [瞳孔里的 32,560 栋楼之城](https://x.com/Suzacque/status/2131566151088181615) | — | [@Suzacque](https://x.com/Suzacque) | 2,885 | 🎬 音视频与多模态 |
-| [在 Codex CLI 里直接读视频](https://x.com/sora_biz/status/2131536773964840986) | — | [@sora_biz](https://x.com/sora_biz) | 2,455 | 🎬 音视频与多模态 |
-| [由 ChatGPT 截图做成的操作说明](https://x.com/tsyn18/status/2131505879640052158) | — | [@tsyn18](https://x.com/tsyn18) | 627 | 🎬 音视频与多模态 |
-| [用 HyperFrames 一次生成的视频](https://x.com/tsyn18/status/2131504297292771449) | — | [@tsyn18](https://x.com/tsyn18) | 674 | 🎬 音视频与多模态 |
+| [用 Codex 和 OpenCV 剪出的发布视频](https://x.com/reach_vb/status/2131819093120471546) | — | [@reach_vb](https://x.com/reach_vb) | 2 万 | 🤖 Agent 与自动化工作流 |
+| [在 Blender 里做的宇航员跑酷短片](https://x.com/NFT_Chen/status/2131643965258469510) | — | [@NFT_Chen](https://x.com/NFT_Chen) | 7,020 | 🎬 音视频与多模态 |
+| [根据参考视频做的手部骨骼动画](https://x.com/thegreatest_sv/status/2132093428347404408) | — | [@thegreatest_sv](https://x.com/thegreatest_sv) | 2.1 万 | 🧊 3D 与物理仿真 |
+| [35 万点粒子与合成音效的短片](https://x.com/qaHEqxyzUF99214/status/2131769495404548176) | — | [@qaHEqxyzUF99214](https://x.com/qaHEqxyzUF99214) | 1,648 | 🎨 创意视觉与 SVG/Shader |
+| [用 Cycles 渲染的 60 秒青瓷主题短片](https://x.com/nanyuan0412/status/2131615450048200830) | — | [@nanyuan0412](https://x.com/nanyuan0412) | 4,772 | 🎬 音视频与多模态 |
+| [照着参考视频做的 8bit 风短片](https://x.com/kuri_matsu1/status/2132109001873870912) | — | [@kuri_matsu1](https://x.com/kuri_matsu1) | 4,135 | 🎬 音视频与多模态 |
+| [配莫扎特第 25 号交响曲的油画短片](https://x.com/tiabitcoin/status/2131504187267792937) | — | [@tiabitcoin](https://x.com/tiabitcoin) | 9,920 | 🎬 音视频与多模态 |
+| [用 Remotion 做的解说风格视频](https://x.com/GhentoMusic/status/2132085607950397635) | — | [@GhentoMusic](https://x.com/GhentoMusic) | 262 | 🎬 音视频与多模态 |
+| [用 HyperFrames 做的 2 分钟动画](https://x.com/Miguel07Code/status/2131968111557689786) | — | [@Miguel07Code](https://x.com/Miguel07Code) | 1,394 | 🎬 音视频与多模态 |
+| [用正弦波合成的《土耳其进行曲》](https://x.com/momotomo1/status/2131631903690117350) | — | [@momotomo1](https://x.com/momotomo1) | 1,437 | 🎬 音视频与多模态 |
+| [用 HyperFrames 15 分钟剪出的视频](https://x.com/betomoedano/status/2131484795138126112) | — | [@betomoedano](https://x.com/betomoedano) | 3,498 | 🎬 音视频与多模态 |
+| [自建 Metal 3D 引擎的产品视频](https://x.com/billtheinvestor/status/2131634115350851783) | — | [@billtheinvestor](https://x.com/billtheinvestor) | 2,889 | 🎬 音视频与多模态 |
+| [一条提示词做成的 Upwind 宣传片](https://x.com/slmhina/status/2131787648004182305) | — | [@slmhina](https://x.com/slmhina) | 934 | 🎬 音视频与多模态 |
+| [不用剪辑软件、由代码生成的 23 分钟视频](https://x.com/taiki_smec/status/2131881783566258332) | — | [@taiki_smec](https://x.com/taiki_smec) | 900 | 🎬 音视频与多模态 |
+| [瞳孔里的 32,560 栋楼之城](https://x.com/Suzacque/status/2131566151088181615) | — | [@Suzacque](https://x.com/Suzacque) | 2,958 | 🎬 音视频与多模态 |
+| [在 Codex CLI 里直接读视频](https://x.com/sora_biz/status/2131536773964840986) | — | [@sora_biz](https://x.com/sora_biz) | 2,515 | 🎬 音视频与多模态 |
+| [由 ChatGPT 截图做成的操作说明](https://x.com/tsyn18/status/2131505879640052158) | — | [@tsyn18](https://x.com/tsyn18) | 668 | 🎬 音视频与多模态 |
+| [用 HyperFrames 一次生成的视频](https://x.com/tsyn18/status/2131504297292771449) | — | [@tsyn18](https://x.com/tsyn18) | 724 | 🎬 音视频与多模态 |

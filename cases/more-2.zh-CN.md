@@ -3,51 +3,43 @@
 
 # ✨ 其他惊艳案例 · 2/2
 
-**共 330 条**，按互动热度排序。
+**共 328 条**，按互动热度排序。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 17:10 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <sub>分页: [1](more.zh-CN.md) · **2**</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/offxaii/status/2131523238924816491"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522465348399105/img/0pAmsOG8FF4ehoQN.jpg" width="260" alt="18 分钟一次生成的作品"></a><br>
-<b><a href="https://x.com/offxaii/status/2131523238924816491">18 分钟一次生成的作品</a></b><br>
-<sub>一段 25 秒的视频，作者说一次生成、用了 18 分钟；帖子没说内容。</sub><br>
-<sub><b>怎么做的</b>: 作者自述：一次生成，用时 18 分钟</sub><br>
-<sub><a href="https://x.com/offxaii">@offxaii</a> · 383 播放 · 7 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/offxaii/status/2131523238924816491">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131522465348399105/vid/avc1/1920x1080/w7xDczGJ3qmX5Yqp.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/kale243222/status/2131559546753515770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559455930396672/img/0RP81IEvhC7cnNEr.jpg" width="260" alt="纯代码的鹈鹕测试"></a><br>
 <b><a href="https://x.com/kale243222/status/2131559546753515770">纯代码的鹈鹕测试</a></b><br>
 <sub>一段 16 秒的鹈鹕测试，作者说是纯代码生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码实现</sub><br>
-<sub><a href="https://x.com/kale243222">@kale243222</a> · 644 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kale243222">@kale243222</a> · 668 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kale243222/status/2131559546753515770">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131559455930396672/vid/avc1/1920x1080/gyyaENH431OeMTgP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Noda_Tech/status/2131508799643193760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508555555745793/img/0HJYIMVkq7wmYIs5.jpg" width="260" alt="一段没有说明的 10 秒测试"></a><br>
 <b><a href="https://x.com/Noda_Tech/status/2131508799643193760">一段没有说明的 10 秒测试</a></b><br>
 <sub>一段 10 秒的测试视频，帖子没说测试的是什么。</sub><br>
-<sub><a href="https://x.com/Noda_Tech">@Noda_Tech</a> · 304 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Noda_Tech">@Noda_Tech</a> · 430 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Noda_Tech/status/2131508799643193760">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131508555555745793/vid/avc1/1280x720/nNpnaFC9pb_mJla4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Tseday/status/2131552195799564395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551140982493184/img/VhPs0PrQjWcLVxBI.jpg" width="260" alt="一段没有说明的 20 秒视频"></a><br>
 <b><a href="https://x.com/Tseday/status/2131552195799564395">一段没有说明的 20 秒视频</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 20 秒视频，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/Tseday">@Tseday</a> · 992 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Tseday">@Tseday</a> · 1,012 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Tseday/status/2131552195799564395">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551140982493184/vid/avc1/1920x1080/XPsdhKgRM0oWWYni.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ikura_no_oyaji/status/2131530014520996038"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529993863958529/img/410D5j81maiOP482.jpg" width="260" alt="皮塔哥拉装置式的连锁机关"></a><br>
 <b><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">皮塔哥拉装置式的连锁机关</a></b><br>
 <sub>一段 36 秒的视频，展示一套皮塔哥拉装置式的连锁机关，作者做得很开心；帖子没说制作方式。</sub><br>
-<sub><a href="https://x.com/ikura_no_oyaji">@ikura_no_oyaji</a> · 491 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ikura_no_oyaji">@ikura_no_oyaji</a> · 492 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ikura_no_oyaji/status/2131530014520996038">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131529993863958529/vid/avc1/960x540/s7ta94nmpPWOWniV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -55,11 +47,9 @@
 <b><a href="https://x.com/Fujin_Metaverse/status/2131557899642310960">一次全部生成的 38 秒作品</a></b><br>
 <sub>一段 38 秒的作品，作者说模型一次全部生成；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次全部出来</sub><br>
-<sub><a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a> · 1,243 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Fujin_Metaverse">@Fujin_Metaverse</a> · 1,273 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Fujin_Metaverse/status/2131557899642310960">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131557855115542528/vid/avc1/1080x1920/upF4SG7EXnM0HN8w.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MottyShanu/status/2131494697273331884"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494654051049472/img/vsiLixLFPPRht7os.jpg" width="260" alt="发布当天有人做的 60 秒片段"></a><br>
 <b><a href="https://x.com/MottyShanu/status/2131494697273331884">发布当天有人做的 60 秒片段</a></b><br>
@@ -68,11 +58,13 @@
 <sub><a href="https://x.com/MottyShanu">@MottyShanu</a> · 364 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MottyShanu/status/2131494697273331884">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131494654051049472/vid/avc1/1280x538/-iBqfgnu90nkrlyn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/staley_leo/status/2131522675982082400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522493659914240/img/uQbamPuOjKS9r0mY.jpg" width="260" alt="一段没有说明的 2.5 分钟视频"></a><br>
 <b><a href="https://x.com/staley_leo/status/2131522675982082400">一段没有说明的 2.5 分钟视频</a></b><br>
 <sub>一段 153 秒的视频，帖子只是感叹，没说内容。</sub><br>
-<sub><a href="https://x.com/staley_leo">@staley_leo</a> · 413 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/staley_leo">@staley_leo</a> · 420 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/staley_leo/status/2131522675982082400">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131522493659914240/vid/avc1/3840x2160/qTrexNjDVr-EAIH0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -81,23 +73,23 @@
 <sub>一段 21 秒的视频，展示模型做的旋转木马；作者说 Opus 5.6 用了同样的参考、提示词和流程。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Opus 5.6 · 作者自述：同参考图、提示词和流程</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 393 播放 · 3 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/0xkair0s">@0xkair0s</a> · 408 播放 · 3 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/0xkair0s/status/2131357236517552333">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131357204737404929/vid/avc1/1080x1350/8V5e6XcBVU2nmxaP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chrishardman/status/2131500644678901881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500584167780352/img/kbHTj_nMQzTRb3uo.jpg" width="260" alt="一段没有说明的 35 秒视频"></a><br>
 <b><a href="https://x.com/chrishardman/status/2131500644678901881">一段没有说明的 35 秒视频</a></b><br>
 <sub>一段 35 秒的视频，作者用 Astra 试做；帖子没说内容。</sub><br>
-<sub><a href="https://x.com/chrishardman">@chrishardman</a> · 339 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/chrishardman">@chrishardman</a> · 342 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/chrishardman/status/2131500644678901881">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131500584167780352/vid/avc1/1080x1920/C_vahBb2rpDSwpr5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512994203066368/img/mfeTImJnI78roH22.jpg" width="260" alt="一段没有说明的 88 秒视频"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">一段没有说明的 88 秒视频</a></b><br>
 <sub>一段 88 秒的视频，帖子只是感叹，没说内容。</sub><br>
-<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 320 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 322 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131513207470879099">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131512994203066368/vid/avc1/1978x1080/CbObPN2D5qD-jNk6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -105,50 +97,50 @@
 <b><a href="https://x.com/aiislove666/status/2131488610218315953">只用 5% 额度的鹈鹕</a></b><br>
 <sub>一段 6 秒的鹈鹕视频；作者说只用了 Plus 套餐五小时额度的 5%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了 Plus 5 小时额度 5%</sub><br>
-<sub><a href="https://x.com/aiislove666">@aiislove666</a> · 1,330 播放 · 0 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aiislove666">@aiislove666</a> · 1,331 播放 · 0 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aiislove666/status/2131488610218315953">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131488518681866240/vid/avc1/1600x960/zsCJcCX2Zqla5dMx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jpn_eagle/status/2131527924138590437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527856434110464/img/lXenhnEOA3t4GfIk.jpg" width="260" alt="INMU KING 舞蹈解说"></a><br>
 <b><a href="https://x.com/jpn_eagle/status/2131527924138590437">INMU KING 舞蹈解说</a></b><br>
 <sub>一段 24 秒的视频，模型讲解 INMU KING 的舞蹈；帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/jpn_eagle">@jpn_eagle</a> · 467 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jpn_eagle">@jpn_eagle</a> · 472 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jpn_eagle/status/2131527924138590437">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131527856434110464/vid/avc1/2346x1320/ttvEkrvNB-IAOqro.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lhahaw/status/2131504509641978163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503757364166656/img/3GGLivqGrLjHKeFm.jpg" width="260" alt="Max 档位 10 分钟的 20 秒作品"></a><br>
 <b><a href="https://x.com/lhahaw/status/2131504509641978163">Max 档位 10 分钟的 20 秒作品</a></b><br>
 <sub>一段 20 秒的作品，作者说 Max 档位不加速跑了 10 分 34 秒，用了 Plus 五小时额度的不到 20%；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Max 档未加速，10 分 34 秒；用了 Plus 5 小时额度不到 20%</sub><br>
-<sub><a href="https://x.com/lhahaw">@lhahaw</a> · 539 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lhahaw">@lhahaw</a> · 546 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lhahaw/status/2131504509641978163">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503757364166656/vid/avc1/2558x1438/TFF1pIh4fIdSoDpn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504136176992256/img/bQKxkvX0hdu4yYRr.jpg" width="260" alt="一段没有说明的 73 秒视频"></a><br>
 <b><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">一段没有说明的 73 秒视频</a></b><br>
 <sub>一段 73 秒的视频，帖子只是感叹，没说内容。</sub><br>
-<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 373 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 374 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504136176992256/vid/avc1/1978x1080/oGMxu0xVWS9S0EYs.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hoshimori_dev/status/2130392685190295812"><img src="https://pbs.twimg.com/amplify_video_thumb/2130391315183800320/img/RCGirPiVmFmNxrsK.jpg" width="260" alt="一次生成的片段和发布预测"></a><br>
 <b><a href="https://x.com/hoshimori_dev/status/2130392685190295812">一次生成的片段和发布预测</a></b><br>
 <sub>一段 10 秒的一次生成片段；帖子主要在预测 Astra 周四发布，没描述片段内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/hoshimori_dev">@hoshimori_dev</a> · 294 播放 · 2 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/hoshimori_dev">@hoshimori_dev</a> · 296 播放 · 2 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/hoshimori_dev/status/2130392685190295812">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130391315183800320/vid/avc1/1080x1350/NNgY2pp7SLqjhQbD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JohnKlerAI/status/2131560099370221710"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560058366341120/img/8yi3hfzpJUA1IEDZ.jpg" width="260" alt="15 分钟做成的 Roblox 动画"></a><br>
 <b><a href="https://x.com/JohnKlerAI/status/2131560099370221710">15 分钟做成的 Roblox 动画</a></b><br>
 <sub>一段 4 秒的 Roblox 开发用动画，作者说用了约 15 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：约15分钟做完</sub><br>
-<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · 1,225 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · 1,332 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JohnKlerAI/status/2131560099370221710">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131560058366341120/vid/avc1/1920x1080/_esclNLN4Crk8RvK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -156,50 +148,50 @@
 <b><a href="https://x.com/OGKAIM/status/2131492772729511946">Plus 上 Extra High 跑 28 分钟</a></b><br>
 <sub>一段 10 秒的视频；作者说 Extra High 推理在 Plus 套餐上跑了 28 分钟，约用掉五小时额度的 20%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：思考强度 Extra High；Plus 上跑了 28 分钟；用了 5 小时额度约 20%</sub><br>
-<sub><a href="https://x.com/OGKAIM">@OGKAIM</a> · 305 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OGKAIM">@OGKAIM</a> · 323 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OGKAIM/status/2131492772729511946">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490175687766016/vid/avc1/1920x1080/H1n_iBakClFttao5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/zhouluobo/status/2131550013394153699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549681452728320/img/c9_gePt2GZFsYjQ0.jpg" width="260" alt="一句随口的话得到的结果"></a><br>
 <b><a href="https://x.com/zhouluobo/status/2131550013394153699">一句随口的话得到的结果</a></b><br>
 <sub>一段 20 秒的作品，作者说来自一句随口的话；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：随手一句话</sub><br>
-<sub><a href="https://x.com/zhouluobo">@zhouluobo</a> · 1,504 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/zhouluobo">@zhouluobo</a> · 1,641 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/zhouluobo/status/2131550013394153699">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131549681452728320/vid/avc1/2560x1080/ZeSyDvH7CWtvuVTM.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DDGX28/status/2131519452709544121"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517784672661504/img/SyR4n864UKhioGRl.jpg" width="260" alt="14 分钟做成的 61 秒作品"></a><br>
 <b><a href="https://x.com/DDGX28/status/2131519452709544121">14 分钟做成的 61 秒作品</a></b><br>
 <sub>一段 61 秒的作品，作者说用高强度思考做了 14 分钟；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：14 分钟做完；高思考档</sub><br>
-<sub><a href="https://x.com/DDGX28">@DDGX28</a> · 445 播放 · 1 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DDGX28">@DDGX28</a> · 506 播放 · 1 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DDGX28/status/2131519452709544121">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131517784672661504/vid/avc1/1920x1080/WDhUc5kFm0uLvURt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/techikansh/status/2131558259089613284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558085206441984/img/kinOB-zXgS1KIcFj.jpg" width="260" alt="一段没有说明的 48 秒视频"></a><br>
 <b><a href="https://x.com/techikansh/status/2131558259089613284">一段没有说明的 48 秒视频</a></b><br>
 <sub>一段 48 秒的视频，作者说模型有品味，但没说内容。</sub><br>
-<sub><a href="https://x.com/techikansh">@techikansh</a> · 363 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/techikansh">@techikansh</a> · 367 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/techikansh/status/2131558259089613284">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131558085206441984/vid/avc1/874x736/WEfI3cqT0AdgpOGu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/abhay/status/2131510367121768672"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510076901126144/img/6g84MFwK9xH5FJjz.jpg" width="260" alt="两个新手提示词做的 90 秒作品"></a><br>
 <b><a href="https://x.com/abhay/status/2131510367121768672">两个新手提示词做的 90 秒作品</a></b><br>
 <sub>一段 90 秒的作品，作者说来自两个新手提示词；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：两句新手提示词</sub><br>
-<sub><a href="https://x.com/abhay">@abhay</a> · 546 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/abhay">@abhay</a> · 552 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/abhay/status/2131510367121768672">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510076901126144/vid/avc1/2160x1080/caPT-REz8yopkyGC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/geongeorgek/status/2131497029671252006"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496882392506368/img/KKTP3YHBq4a3l6Pe.jpg" width="260" alt="几分钟做成的 20 秒片段"></a><br>
 <b><a href="https://x.com/geongeorgek/status/2131497029671252006">几分钟做成的 20 秒片段</a></b><br>
 <sub>一段 20 秒的视频，作者说只用了几分钟；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：几分钟做完</sub><br>
-<sub><a href="https://x.com/geongeorgek">@geongeorgek</a> · 1,823 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/geongeorgek">@geongeorgek</a> · 1,876 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/geongeorgek/status/2131497029671252006">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131496882392506368/vid/avc1/1920x1080/c7zIKPFbFtKCe_vU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -210,15 +202,15 @@
 <sub><a href="https://x.com/wzzzynk">@wzzzynk</a> · 317 播放 · 1 赞 · 12-06</sub><br>
 <sub><a href="https://x.com/wzzzynk/status/2129269136480203163">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129268494009237504/vid/avc1/1280x720/3r6vGFU4oa_IJT1p.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/holytrinity/status/2131564161683595354"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564033211772928/img/R8mxeeScVRTqZixl.jpg" width="260" alt="肯尼迪遇刺的脑舞重现"></a><br>
 <b><a href="https://x.com/holytrinity/status/2131564161683595354">肯尼迪遇刺的脑舞重现</a></b><br>
 <sub>一段 119 秒的作品，以脑舞形式重现肯尼迪遇刺，略去致命伤；帖子没说制作方式。</sub><br>
-<sub><a href="https://x.com/holytrinity">@holytrinity</a> · 1,111 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/holytrinity">@holytrinity</a> · 1,282 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/holytrinity/status/2131564161683595354">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131564033211772928/vid/avc1/1620x1080/-sZqiKSiJwtM2uJO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AI_Orfevre/status/2131546953221894309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546633922105344/img/CmkkTBsLnhqsl2Xs.jpg" width="260" alt="极短提示词生成的 9 秒片段"></a><br>
 <b><a href="https://x.com/AI_Orfevre/status/2131546953221894309">极短提示词生成的 9 秒片段</a></b><br>
@@ -231,32 +223,24 @@
 <a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="260" alt="一段没有说明的 30 秒视频"></a><br>
 <b><a href="https://x.com/JasonMichalas/status/2131546462626738328">一段没有说明的 30 秒视频</a></b><br>
 <sub>一段 30 秒的视频，回复他人时分享，称是 GPT 6.3 Astra 做的；帖子没说内容。</sub><br>
-<sub><a href="https://x.com/JasonMichalas">@JasonMichalas</a> · 605 播放 · 0 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JasonMichalas">@JasonMichalas</a> · 606 播放 · 0 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JasonMichalas/status/2131546462626738328">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131546395916021760/vid/avc1/1080x1920/O2ZlCsrC3NU9qIXC.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/BlakeUnfiltered/status/2131493343666520260"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493298929811456/img/xWUdpMWhK-2wxreF.jpg" width="260" alt="一次生成的 24 秒片段"></a><br>
-<b><a href="https://x.com/BlakeUnfiltered/status/2131493343666520260">一次生成的 24 秒片段</a></b><br>
-<sub>一段 24 秒的视频，作者说一次生成；帖子没说内容。</sub><br>
-<sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/BlakeUnfiltered">@BlakeUnfiltered</a> · 360 播放 · 0 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/BlakeUnfiltered/status/2131493343666520260">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493298929811456/vid/avc1/1920x1080/-6VIwKG8x2ZLEp8f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/soyukke_game/status/2131505854419734874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505725017133056/img/CwpjRjumA-RdIHl4.jpg" width="260" alt="作者觉得被提示词限制的 xhigh 作品"></a><br>
 <b><a href="https://x.com/soyukke_game/status/2131505854419734874">作者觉得被提示词限制的 xhigh 作品</a></b><br>
 <sub>一段 24 秒的作品，用 xhigh 档位；作者觉得被提示词限制，本可以更有表现力。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用 xhigh 档</sub><br>
-<sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · 1,008 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · 1,025 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/soyukke_game/status/2131505854419734874">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131505725017133056/vid/avc1/1920x1080/Ad7HI-up7RJ7q2PU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/apple_ai_club1/status/2131572314479415786"><img src="https://pbs.twimg.com/amplify_video_thumb/2131567223328440320/img/BLcfYolg46sm5NaA.jpg" width="260" alt="一段没有说明的 36 秒视频"></a><br>
 <b><a href="https://x.com/apple_ai_club1/status/2131572314479415786">一段没有说明的 36 秒视频</a></b><br>
 <sub>一段 36 秒的视频，作者用 Astra 做的；帖子没说内容。</sub><br>
-<sub><a href="https://x.com/apple_ai_club1">@apple_ai_club1</a> · 1 万播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/apple_ai_club1">@apple_ai_club1</a> · 1.1 万播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/apple_ai_club1/status/2131572314479415786">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131567223328440320/vid/avc1/1920x1080/9Gf5s5wzqVF-xVJT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>

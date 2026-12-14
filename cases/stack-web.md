@@ -9,25 +9,25 @@
 
 | Work | What you get | By | Views | Category |
 |---|---|---|---:|---|
-| [GTA 6's Jason Duval rebuilt in 3D](https://x.com/rewind02/status/2132097248649531664) | 💬 Prompt | [@rewind02](https://x.com/rewind02) | 5.2K | 🧊 3D &amp; physics |
-| [SVG and 3D code tests that ran first time](https://x.com/airekeblz/status/2131719325484773400) | ▶ Live demo | [@airekeblz](https://x.com/airekeblz) | 10.1K | 🎨 Creative visuals, SVG &amp; shaders |
-| [Animated pelican SVG: GPT-6.3 Astra vs Fable 5.2](https://x.com/abhinavflac/status/2131933857918394753) | 💬 Prompt | [@abhinavflac](https://x.com/abhinavflac) | 1.7K | ⚖️ Model comparisons |
-| [A 3D avatar written in C++ in Codex cloud](https://x.com/hajimetwi3/status/2132131703481360391) | 💬 Prompt | [@hajimetwi3](https://x.com/hajimetwi3) | 3.1K | 🎨 Creative visuals, SVG &amp; shaders |
-| [SVG fish riding a bicycle: 6.2 vs 6.3 Astra](https://x.com/Andrei_9527/status/2131599932671025377) | 💬 Prompt | [@Andrei_9527](https://x.com/Andrei_9527) | 898 | ⚖️ Model comparisons |
-| [Pelican on a bicycle SVG across six models](https://x.com/GEneX4everY/status/2132045360923283768) | 💬 Prompt | [@GEneX4everY](https://x.com/GEneX4everY) | 409 | ⚖️ Model comparisons |
-| [The pelican-on-a-bicycle test, animated](https://x.com/lixf888/status/2131727568734953614) | 💬 Prompt | [@lixf888](https://x.com/lixf888) | 500 | 🎨 Creative visuals, SVG &amp; shaders |
-| [Ray-traced renders from a C++ renderer with BVH](https://x.com/petergostev/status/2131720868820656458) | — | [@petergostev](https://x.com/petergostev) | 261K | 🎨 Creative visuals, SVG &amp; shaders |
-| [SVG and 3D design with Codex's official plugin](https://x.com/Kiratchi0328/status/2131903887515038140) | — | [@Kiratchi0328](https://x.com/Kiratchi0328) | 98.6K | 🎨 Creative visuals, SVG &amp; shaders |
-| [A rigged Blender model made from one image](https://x.com/bei351009016/status/2131739507854586004) | — | [@bei351009016](https://x.com/bei351009016) | 51.3K | 🧊 3D &amp; physics |
-| [A VRM character file made with the Codex 3D plugin](https://x.com/hajimetwi3/status/2131531270819844483) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 173K | 🧊 3D &amp; physics |
-| [A showcase video built with React Bits Pro](https://x.com/davidhaz/status/2131707256853111061) | — | [@davidhaz](https://x.com/davidhaz) | 9.6K | 🎬 Audio, video &amp; multimodal |
-| [An anime illustration redrawn in pure SVG](https://x.com/leo114119/status/2131652776677589242) | — | [@leo114119](https://x.com/leo114119) | 16.6K | 🎨 Creative visuals, SVG &amp; shaders |
-| [A cute dance animation file for a VRM](https://x.com/hajimetwi3/status/2131760961291981154) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 29.1K | 🧊 3D &amp; physics |
-| [A science explainer animated in SVG](https://x.com/op7418/status/2131667425284505865) | — | [@op7418](https://x.com/op7418) | 17K | 🧪 Education &amp; science simulations |
-| [A 3D avatar from SVG, 3D plugin and Blender](https://x.com/hajimetwi3/status/2131995460676308997) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 5.6K | 🧊 3D &amp; physics |
+| [GTA 6's Jason Duval rebuilt in 3D](https://x.com/rewind02/status/2132097248649531664) | 💬 Prompt | [@rewind02](https://x.com/rewind02) | 12.2K | 🧊 3D &amp; physics |
+| [SVG and 3D code tests that ran first time](https://x.com/airekeblz/status/2131719325484773400) | ▶ Live demo | [@airekeblz](https://x.com/airekeblz) | 11K | 🎨 Creative visuals, SVG &amp; shaders |
+| [Animated pelican SVG: GPT-6.3 Astra vs Fable 5.2](https://x.com/abhinavflac/status/2131933857918394753) | 💬 Prompt | [@abhinavflac](https://x.com/abhinavflac) | 2K | ⚖️ Model comparisons |
+| [A 3D avatar written in C++ in Codex cloud](https://x.com/hajimetwi3/status/2132131703481360391) | 💬 Prompt | [@hajimetwi3](https://x.com/hajimetwi3) | 57.4K | 🎨 Creative visuals, SVG &amp; shaders |
+| [SVG fish riding a bicycle: 6.2 vs 6.3 Astra](https://x.com/Andrei_9527/status/2131599932671025377) | 💬 Prompt | [@Andrei_9527](https://x.com/Andrei_9527) | 904 | ⚖️ Model comparisons |
+| [Pelican on a bicycle SVG across six models](https://x.com/GEneX4everY/status/2132045360923283768) | 💬 Prompt | [@GEneX4everY](https://x.com/GEneX4everY) | 436 | ⚖️ Model comparisons |
+| [The pelican-on-a-bicycle test, animated](https://x.com/lixf888/status/2131727568734953614) | 💬 Prompt | [@lixf888](https://x.com/lixf888) | 580 | 🎨 Creative visuals, SVG &amp; shaders |
+| [Ray-traced renders from a C++ renderer with BVH](https://x.com/petergostev/status/2131720868820656458) | — | [@petergostev](https://x.com/petergostev) | 287K | 🎨 Creative visuals, SVG &amp; shaders |
+| [SVG and 3D design with Codex's official plugin](https://x.com/Kiratchi0328/status/2131903887515038140) | — | [@Kiratchi0328](https://x.com/Kiratchi0328) | 162K | 🎨 Creative visuals, SVG &amp; shaders |
+| [A rigged Blender model made from one image](https://x.com/bei351009016/status/2131739507854586004) | — | [@bei351009016](https://x.com/bei351009016) | 53K | 🧊 3D &amp; physics |
+| [A VRM character file made with the Codex 3D plugin](https://x.com/hajimetwi3/status/2131531270819844483) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 185K | 🧊 3D &amp; physics |
+| [A showcase video built with React Bits Pro](https://x.com/davidhaz/status/2131707256853111061) | — | [@davidhaz](https://x.com/davidhaz) | 9.9K | 🎬 Audio, video &amp; multimodal |
+| [An anime illustration redrawn in pure SVG](https://x.com/leo114119/status/2131652776677589242) | — | [@leo114119](https://x.com/leo114119) | 17K | 🎨 Creative visuals, SVG &amp; shaders |
+| [A cute dance animation file for a VRM](https://x.com/hajimetwi3/status/2131760961291981154) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 30.2K | 🧊 3D &amp; physics |
+| [A science explainer animated in SVG](https://x.com/op7418/status/2131667425284505865) | — | [@op7418](https://x.com/op7418) | 17.7K | 🧪 Education &amp; science simulations |
+| [A 3D avatar from SVG, 3D plugin and Blender](https://x.com/hajimetwi3/status/2131995460676308997) | — | [@hajimetwi3](https://x.com/hajimetwi3) | 8.2K | 🧊 3D &amp; physics |
 | [A 3.5-minute game clip from early access](https://x.com/Clad3815/status/2131467821117059308) | — | [@Clad3815](https://x.com/Clad3815) | 3.6K | 🎮 Games &amp; interactive |
-| [GPT-6.3 Astra vs 6.2: scene interaction](https://x.com/Xiemaimai610/status/2131507499631325544) | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | 1.4K | ⚖️ Model comparisons |
+| [GPT-6.3 Astra vs 6.2: scene interaction](https://x.com/Xiemaimai610/status/2131507499631325544) | — | [@Xiemaimai610](https://x.com/Xiemaimai610) | 1.5K | ⚖️ Model comparisons |
 | [Migratory birds: an HTML animation in pure SVG](https://x.com/leo114119/status/2131645228897423493) | — | [@leo114119](https://x.com/leo114119) | 1.2K | 🎨 Creative visuals, SVG &amp; shaders |
 | [A pelican on a bicycle in pure SVG](https://x.com/RainG999/status/2129230692219564295) | — | [@RainG999](https://x.com/RainG999) | 2.1K | 🎨 Creative visuals, SVG &amp; shaders |
-| [A pelican riding a bicycle, written as SVG](https://x.com/Densitylucky/status/2131476112069079207) | — | [@Densitylucky](https://x.com/Densitylucky) | 1.9K | 🎨 Creative visuals, SVG &amp; shaders |
+| [A pelican riding a bicycle, written as SVG](https://x.com/Densitylucky/status/2131476112069079207) | — | [@Densitylucky](https://x.com/Densitylucky) | 2K | 🎨 Creative visuals, SVG &amp; shaders |
 | [SVG peacock test, 6.3 vs 6.2 Astra on Max](https://x.com/R2Cdev_/status/2131525965302190102) | — | [@R2Cdev_](https://x.com/R2Cdev_) | 1.2K | ⚖️ Model comparisons |

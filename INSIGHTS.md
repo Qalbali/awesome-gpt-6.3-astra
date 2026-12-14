@@ -3,42 +3,42 @@
 
 # 📊 What the works tell us
 
-What 2,906 works and their authors' own words say about making things with GPT‑6.3 Astra. Every number is computed from the list each time it is built.
+What 2,896 works and their authors' own words say about making things with GPT‑6.3 Astra. Every number is computed from the list each time it is built.
 
-<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC</sub>
+<sub>Numbers read from X between Dec 14, 08:54 UTC and Dec 14, 09:10 UTC</sub>
 
 ## At a glance
 
-- **2,906 works** by **1,768 authors**, posted between Dec 5, 14:43 UTC and Dec 13, 15:49 UTC; 273 of them are early-access posts from before the release.
-- The top 1% of works drew **54%** of all views, the top 10% drew **88%**. The median work has 2.9K views.
-- **366 works (13%)** come with something to start from: the author's code (25), a live demo (108), the prompt (224) or our recipe (25). Another 1,847 have the author's notes on how; 693 are the post alone.
+- **2,896 works** by **1,761 authors**, posted between Dec 5, 14:43 UTC and Dec 13, 15:49 UTC; 273 of them are early-access posts from before the release.
+- The top 1% of works drew **55%** of all views, the top 10% drew **89%**. The median work has 3.5K views.
+- **364 works (13%)** come with something to start from: the author's code (25), a live demo (106), the prompt (224) or our recipe (25). Another 1,841 have the author's notes on how; 691 are the post alone.
 
 ## How the authors say they made it
 
-On 2,067 works the author says something about how it was made. These are their own words; nobody here re-ran them.
+On 2,059 works the author says something about how it was made. These are their own words; nobody here re-ran them.
 
-- **One prompt or one try:** 351 works.
-- **A build time:** 598 works, median **25 minutes**: under 30 minutes 328 · 30 minutes to 2 hours 184 · 2 to 12 hours 62 · 12 hours or more 24.
+- **One prompt or one try:** 350 works.
+- **A build time:** 597 works, median **25 minutes**: under 30 minutes 328 · 30 minutes to 2 hours 184 · 2 to 12 hours 61 · 12 hours or more 24.
 - **The effort setting they used:** max 36 · xhigh 28 · high 28 · medium 6 · low 2.
 - **Code only, no generated pictures or video:** 144 works.
-- **AI media tools besides the code:** 1 in 5 of the works that name their tools (Suno, Nano Banana, Seedance, Higgsfield, ElevenLabs…).
+- **AI media tools besides the code:** 1 in 5 of the works that name their tools (Suno, Nano Banana, Seedance, Higgsfield, Midjourney…).
 
 ## What people made
 
 | Category | Works | Share | Median views | With something to start from |
 |---|---:|---:|---:|---:|
-| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 910 | 31% | 2.5K | 142 |
-| ⚖️ [Model comparisons](cases/compare.md) | 382 | 13% | 3.1K | 50 |
-| 🧊 [3D &amp; physics](cases/3d.md) | 560 | 19% | 3.2K | 63 |
-| 🎮 [Games &amp; interactive](cases/games.md) | 344 | 12% | 3.3K | 49 |
-| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 84 | 3% | 3.1K | 20 |
-| 🤖 [Agents &amp; automation](cases/agents.md) | 98 | 3% | 4K | 7 |
-| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 114 | 4% | 2K | 12 |
-| 🚀 [Official launch &amp; benchmark demos](cases/official.md) | 11 | <1% | 230K | 1 |
-| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 18 | 1% | 5.2K | 2 |
-| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 11 | <1% | 1.9K | 0 |
-| 🧪 [Education &amp; science simulations](cases/education.md) | 44 | 2% | 7.1K | 4 |
-| ✨ [More standouts](cases/more.md) | 330 | 11% | 2K | 16 |
+| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 907 | 31% | 3.1K | 142 |
+| ⚖️ [Model comparisons](cases/compare.md) | 382 | 13% | 3.5K | 50 |
+| 🧊 [3D &amp; physics](cases/3d.md) | 557 | 19% | 3.9K | 62 |
+| 🎮 [Games &amp; interactive](cases/games.md) | 343 | 12% | 4K | 48 |
+| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 84 | 3% | 3.4K | 20 |
+| 🤖 [Agents &amp; automation](cases/agents.md) | 98 | 3% | 5.1K | 7 |
+| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 114 | 4% | 2.2K | 12 |
+| 🚀 [Official launch &amp; benchmark demos](cases/official.md) | 11 | <1% | 243K | 1 |
+| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 18 | 1% | 7.1K | 2 |
+| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 10 | <1% | 2.8K | 0 |
+| 🧪 [Education &amp; science simulations](cases/education.md) | 44 | 2% | 7.8K | 4 |
+| ✨ [More standouts](cases/more.md) | 328 | 11% | 2.1K | 16 |
 
 ## What they made it with
 
@@ -46,16 +46,16 @@ From the tools each post names. A work can be in more than one stack.
 
 | Stack | Works | Median views | With something to start from |
 |---|---:|---:|---:|
-| 🟠 [Blender](cases/stack-blender.md) | 300 | 3.9K | 32 |
-| 🎨 [With AI image, video, 3D or music models](cases/stack-media-ai.md) | 210 | 2.5K | 31 |
-| 🧊 [Three.js](cases/stack-threejs.md) | 191 | 3.1K | 35 |
-| 💻 [Made in Codex](cases/stack-codex.md) | 120 | 3.8K | 25 |
-| ⚙️ [C++, Rust and other native code](cases/stack-native.md) | 65 | 3.1K | 9 |
-| 🎛️ [WebGL, WebGPU and shaders](cases/stack-gpu.md) | 59 | 2.5K | 13 |
-| 🐍 [Python](cases/stack-python.md) | 55 | 4.7K | 11 |
-| 🕹️ [Game engines (Unreal, Unity, Godot)](cases/stack-engines.md) | 37 | 2.2K | 3 |
-| 🎞️ [Video made in code (FFmpeg, Remotion, Manim)](cases/stack-code-video.md) | 22 | 2.6K | 1 |
-| 🌐 [HTML, SVG and p5.js](cases/stack-web.md) | 22 | 4.4K | 7 |
+| 🟠 [Blender](cases/stack-blender.md) | 300 | 5.7K | 32 |
+| 🎨 [With AI image, video, 3D or music models](cases/stack-media-ai.md) | 209 | 3.4K | 31 |
+| 🧊 [Three.js](cases/stack-threejs.md) | 191 | 3.6K | 35 |
+| 💻 [Made in Codex](cases/stack-codex.md) | 120 | 5.3K | 25 |
+| ⚙️ [C++, Rust and other native code](cases/stack-native.md) | 65 | 5K | 9 |
+| 🎛️ [WebGL, WebGPU and shaders](cases/stack-gpu.md) | 59 | 2.9K | 13 |
+| 🐍 [Python](cases/stack-python.md) | 55 | 7K | 11 |
+| 🕹️ [Game engines (Unreal, Unity, Godot)](cases/stack-engines.md) | 37 | 4.8K | 3 |
+| 🎞️ [Video made in code (FFmpeg, Remotion, Manim)](cases/stack-code-video.md) | 22 | 2.9K | 1 |
+| 🌐 [HTML, SVG and p5.js](cases/stack-web.md) | 22 | 9.1K | 7 |
 
 ## How to read these numbers
 

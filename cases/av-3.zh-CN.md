@@ -3,46 +3,28 @@
 
 # 🎬 音视频与多模态 · 3/4
 
-**共 910 条**，按互动热度排序。
+**共 907 条**，按互动热度排序。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 17:10 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <sub>分页: [1](av.zh-CN.md) · [2](av-2.zh-CN.md) · **3** · [4](av-4.zh-CN.md)</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/hmst_yyyy/status/2131794287616819460"><img src="https://pbs.twimg.com/amplify_video_thumb/2131793675906846720/img/HXdxFGItHPmRcVGC.jpg" width="260" alt="极高设置下的视觉系音乐视频样片"></a><br>
-<b><a href="https://x.com/hmst_yyyy/status/2131794287616819460">极高设置下的视觉系音乐视频样片</a></b><br>
-<sub>一段近 2 分钟的音乐视频样片；作者说图用 GPT Image 2，音乐用 Suno v5，视频由极高设置的 Astra 完成。</sub><br>
-<sub><b>怎么做的</b>: 用 GPT Image 2、Suno · 作者自述：画由 GPT Image 2 生成；音源用 Suno v5；视频由 Astra 超高档做</sub><br>
-<sub><a href="https://x.com/hmst_yyyy">@hmst_yyyy</a> · 922 播放 · 17 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/hmst_yyyy/status/2131794287616819460">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131793675906846720/vid/avc1/1920x1080/jOBOnJfU1ibN_8d1.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Wisearich/status/2131649212156948485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647867131686913/img/aCJlT4jYNfFA5WJF.jpg" width="260" alt="一次提示完成的剪辑测试"></a><br>
-<b><a href="https://x.com/Wisearich/status/2131649212156948485">一次提示完成的剪辑测试</a></b><br>
-<sub>一段 80 秒的剪辑，作者说来自一次随手的单条提示词，帖子还问大家用它做过什么。</sub><br>
-<sub><b>怎么做的</b>: 作者自述：一次提示生成</sub><br>
-<sub><a href="https://x.com/Wisearich">@Wisearich</a> · 1,404 播放 · 20 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Wisearich/status/2131649212156948485">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131647867131686913/vid/avc1/1080x1920/NdmRV3tNhgIFRlmO.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/Catbeat5656/status/2131945636895535445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945603601158144/img/nRzsVpBO9L1cH3BQ.jpg" width="260" alt="以附图角色为主角的音乐视频"></a><br>
 <b><a href="https://x.com/Catbeat5656/status/2131945636895535445">以附图角色为主角的音乐视频</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 34 秒的音乐视频，提示词要求 Astra 用附件里的角色展示自己的能力。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「添付のキャラを使ってあなたの力を見せつける最高のMVを作成して」</i></sub><br>
-<sub><a href="https://x.com/Catbeat5656">@Catbeat5656</a> · 858 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Catbeat5656">@Catbeat5656</a> · 996 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Catbeat5656/status/2131945636895535445">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131945603601158144/vid/avc1/1280x720/h1ilp2X1uG1BokvQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sound4movement/status/2131478929831866493"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478703473606657/img/P_4MJ2SHn6TeAwCe.jpg" width="260" alt="一人合唱团、钢琴与 Astra"></a><br>
 <b><a href="https://x.com/sound4movement/status/2131478929831866493">一人合唱团、钢琴与 Astra</a></b><br>
 <sub>一段 2 分钟的作品，结合了作者自己声音组成的合唱、钢琴演奏和 GPT-6.3 Astra。</sub><br>
-<sub><a href="https://x.com/sound4movement">@sound4movement</a> · 1,594 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sound4movement">@sound4movement</a> · 1,610 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sound4movement/status/2131478929831866493">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478703473606657/vid/avc1/1920x1080/beohyCE3X2mQ2aYd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -50,24 +32,24 @@
 <b><a href="https://x.com/RainG999/status/2131612101974343975">Blender 做的 15 秒 4K 回归短片</a></b><br>
 <sub>一段 15 秒短片：对手穿机甲抢王座，Astra 却穿人字拖喝珍珠奶茶；作者说全部来自 Astra 写的 Blender 工程。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：Astra 自写 Blender 工程</sub><br>
-<sub><a href="https://x.com/RainG999">@RainG999</a> · 761 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RainG999">@RainG999</a> · 773 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RainG999/status/2131612101974343975">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131601968519143424/vid/avc1/3840x2160/igID3kNytSpbzi6-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2131497616693219336"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495594178879489/img/kcrrKkq_3i_b4Nl0.jpg" width="260" alt="不用视频生成 AI 做的视频"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2131497616693219336">不用视频生成 AI 做的视频</a></b><br>
 <sub>一段 48 秒视频，没有用任何视频生成 AI；作者试做了几支，说水平明显高出一截。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：不用视频生成 AI 做的视频</sub><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · 2,150 播放 · 26 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · 2,188 播放 · 26 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nakazakifam/status/2131497616693219336">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131495594178879489/vid/avc1/1920x1080/zBr54IudB3WL3gcF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BLCNYY/status/2131753292300722486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753204463333376/img/Qd-pqoouOyU8fnCz.jpg" width="260" alt="Olivia Rodrigo《brutal》音乐视频"></a><br>
 <b><a href="https://x.com/BLCNYY/status/2131753292300722486">Olivia Rodrigo《brutal》音乐视频</a></b><br>
 <sub>Astra 为 Olivia Rodrigo 的歌曲 brutal 做的 15 秒音乐视频。</sub><br>
-<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · 719 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · 736 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BLCNYY/status/2131753292300722486">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131753204463333376/vid/avc1/1920x1080/H0Qa3OnpizOgdhbn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -75,24 +57,24 @@
 <b><a href="https://x.com/routeking_/status/2131802046366126221">不设限制的一分钟东京视频</a></b><br>
 <sub>一段一分钟视频；作者说没有给任何限制，只要求以东京为背景。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没给其他限制；只要求以东京为背景</sub><br>
-<sub><a href="https://x.com/routeking_">@routeking_</a> · 1,224 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/routeking_">@routeking_</a> · 1,341 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/routeking_/status/2131802046366126221">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131801347184058368/vid/avc1/3840x1632/Xui0yFC4xWtwEnm4.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akramcodez/status/2131599278074446214"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598342945927168/img/kRCoGdfWi0fOHqBb.jpg" width="260" alt="用 Astra 做的 40 秒视频"></a><br>
 <b><a href="https://x.com/akramcodez/status/2131599278074446214">用 Astra 做的 40 秒视频</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 40 秒视频，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/akramcodez">@akramcodez</a> · 660 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/akramcodez">@akramcodez</a> · 662 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/akramcodez/status/2131599278074446214">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131598342945927168/vid/avc1/3840x2160/6HG5rtbvDouFIQnS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Miguel07Code/status/2131968111557689786"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967506386739200/img/wzeLLa5BJhVzk0yd.jpg" width="260" alt="用 HyperFrames 做的 2 分钟动画"></a><br>
 <b><a href="https://x.com/Miguel07Code/status/2131968111557689786">用 HyperFrames 做的 2 分钟动画</a></b><br>
 <sub>用 HyperFrames 和 Astra 做的 2 分钟动画视频，作者认为是自己见过质量最好的之一。</sub><br>
 <sub><b>怎么做的</b>: 用 HyperFrames · 作者自述：用 HyperFrames 做 2 分钟动画</sub><br>
-<sub><a href="https://x.com/Miguel07Code">@Miguel07Code</a> · 1,146 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Miguel07Code">@Miguel07Code</a> · 1,394 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Miguel07Code/status/2131968111557689786">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131967506386739200/vid/avc1/3840x2160/D1dgX2m41FTqSq1R.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -100,24 +82,24 @@
 <b><a href="https://x.com/TqMiracle18260/status/2131746243890282919">由 AI 排行榜需求变成的登基宣传片</a></b><br>
 <sub>一段 25 秒视频；作者只要求做 AI 排行榜，Astra 却给自己做了登基宣传片，把 6.2 排第 8，自己排第 1。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：本来只要做 AI 排行榜</sub><br>
-<sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · 583 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · 591 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TqMiracle18260/status/2131746243890282919">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131744615946735616/vid/avc1/1920x1080/Mv4oSgpx_vB2_jon.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/korodesign/status/2131964815094710431"><img src="https://pbs.twimg.com/amplify_video_thumb/2131964640586510336/img/KNTiMXQWoj94LmCT.jpg" width="260" alt="感谢 2000 位关注者的视频"></a><br>
 <b><a href="https://x.com/korodesign/status/2131964815094710431">感谢 2000 位关注者的视频</a></b><br>
 <sub>作者达到 2000 位关注者后，用 Astra 做的 15 秒答谢视频，是他的惯例。</sub><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · 557 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · 670 播放 · 17 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/korodesign/status/2131964815094710431">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131964640586510336/vid/avc1/1920x1080/NSNVQl5_ZPlLZ1au.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kamepee_7/status/2131955474874642785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131949081132228608/img/JZ07_k3b6CGEFiF_.jpg" width="260" alt="带安魂曲配乐的太空歌剧舰队炮战"></a><br>
 <b><a href="https://x.com/kamepee_7/status/2131955474874642785">带安魂曲配乐的太空歌剧舰队炮战</a></b><br>
 <sub>一段 2 分钟的太空歌剧舰队炮战；作者说画面由 Astra 做、音乐用 Suno，被击中的舰船会消失，队列越到后面越乱，共做了 17 版。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：画面 Astra，音乐 Suno；改到第 17 版</sub><br>
-<sub><a href="https://x.com/kamepee_7">@kamepee_7</a> · 538 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kamepee_7">@kamepee_7</a> · 565 播放 · 21 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kamepee_7/status/2131955474874642785">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131949081132228608/vid/avc1/1920x1080/-A98pG2hUI0bHA9e.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -126,25 +108,25 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 16 秒的荒诞视频《Airplane Mode》，作者嫌普通 AI Slop 提示词不够劲，改要更极端的版本。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「AI Slop Video, Wild Edition」</i></sub><br>
-<sub><a href="https://x.com/xsuchanti">@xsuchanti</a> · 516 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xsuchanti">@xsuchanti</a> · 528 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/xsuchanti/status/2131745707061317995">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131745370267156480/vid/avc1/720x1280/KCg-xNz7W2j_8Tly.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/THE0129/status/2131956798748061763"><img src="https://pbs.twimg.com/amplify_video_thumb/2131956697199710208/img/zSdljbG0YrLXObER.jpg" width="260" alt="儿童动画音乐视频"></a><br>
 <b><a href="https://x.com/THE0129/status/2131956798748061763">儿童动画音乐视频</a></b><br>
 <sub>一支约 3 分钟的儿童动画音乐视频；作者说歌词由 GPT 写，歌曲用 Suno，动画由 Astra 做。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：GPT 写词，Suno 作曲</sub><br>
-<sub><a href="https://x.com/THE0129">@THE0129</a> · 1,022 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/THE0129">@THE0129</a> · 1,195 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/THE0129/status/2131956798748061763">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131956697199710208/vid/avc1/1920x1080/wLsiYstnMGuADjX1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ivanainai/status/2131799538050699629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131798471657091072/img/GcejeyMZQJ8Es8R8.jpg" width="260" alt="一句提示词做的圣诞视频"></a><br>
 <b><a href="https://x.com/ivanainai/status/2131799538050699629">一句提示词做的圣诞视频</a></b><br>
 <sub>一段 50 秒、带声音的圣诞主题视频，作者说来自一条提示词。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一个提示词做成</sub><br>
-<sub><a href="https://x.com/ivanainai">@ivanainai</a> · 1,025 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/ivanainai">@ivanainai</a> · 1,961 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ivanainai/status/2131799538050699629">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131798471657091072/vid/avc1/1920x1080/CHjRn8MIHrFbvu_-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -152,24 +134,24 @@
 <b><a href="https://x.com/sogami__chan/status/2131891954040594641">《九龍夜泳》：无人机穿越废墟</a></b><br>
 <sub>一段 45 秒的无人机视角，穿行在类似九龙城寨的废墟里；作者说画面来自自写的 C++ 渲染器，音乐用 Python 合成，由 Astra 完成。</sub><br>
 <sub><b>怎么做的</b>: 用 C++、Python、Suno · 作者自述：画面来自自写 C++ 3D 渲染器；用 Python 合成音乐；音乐没用 Suno，交给 Astra</sub><br>
-<sub><a href="https://x.com/sogami__chan">@sogami__chan</a> · 584 播放 · 21 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/sogami__chan">@sogami__chan</a> · 698 播放 · 26 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/sogami__chan/status/2131891954040594641">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131891909786583040/vid/avc1/1280x720/1PkoWqZRRX32f9TK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xueyu1125/status/2131999013683773890"><img src="https://pbs.twimg.com/amplify_video_thumb/2131998602444853248/img/Y9RtOvdRKWDo3M94.jpg" width="260" alt="12 月 20 日 Grok Bot MeetUp 宣传片"></a><br>
 <b><a href="https://x.com/xueyu1125/status/2131999013683773890">12 月 20 日 Grok Bot MeetUp 宣传片</a></b><br>
 <sub>为 12 月 20 日宁波千人 Grok Bot MeetUp 做的 36 秒宣传片，用 Astra 制作。</sub><br>
-<sub><a href="https://x.com/xueyu1125">@xueyu1125</a> · 1,088 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/xueyu1125">@xueyu1125</a> · 1,387 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/xueyu1125/status/2131999013683773890">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131998602444853248/vid/avc1/1920x1080/oUPPz_KpFiZMZZeq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mary_nekyia/status/2131868846718120063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868408748662784/img/ITQnP6IYdAZrDHVl.jpg" width="260" alt="Astra 写成 WAV 再经 Suno 处理的曲子"></a><br>
 <b><a href="https://x.com/mary_nekyia/status/2131868846718120063">Astra 写成 WAV 再经 Suno 处理的曲子</a></b><br>
 <sub>一段约 2.6 分钟的作品；作者说音乐由 Astra 做成 WAV，再经 Suno 处理，没有 AI 图像，一切都是代码。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：Astra 先做出 WAV 音乐；再过一遍 Suno；无生成图像，全是代码</sub><br>
-<sub><a href="https://x.com/mary_nekyia">@mary_nekyia</a> · 531 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/mary_nekyia">@mary_nekyia</a> · 599 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/mary_nekyia/status/2131868846718120063">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131868408748662784/vid/avc1/1920x1080/0PzXWKdDMzONu3Bc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -180,98 +162,98 @@
 <sub><a href="https://x.com/mergemate_ai">@mergemate_ai</a> · 14.2 万播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mergemate_ai/status/2131530640851964396">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131530580244209664/pu/vid/avc1/1280x720/NfoBNXsVD1j2hLKg.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bei351009016/status/2132078228256751638"><img src="https://pbs.twimg.com/amplify_video_thumb/2132077510951088128/img/y_-ZXcN-REUUFpUv.jpg" width="260" alt="加入视频模型的 MV 尝试"></a><br>
 <b><a href="https://x.com/bei351009016/status/2132078228256751638">加入视频模型的 MV 尝试</a></b><br>
 <sub>一支 25 秒音乐视频；作者觉得只用 GPT、图像和 Suno 的第一版差点意思，于是加入了 Google Flow 的视频模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno、Google Flow · 作者自述：初版用 GPT 6.3、图像和 Suno；加入了谷歌 Flow 的视频模型</sub><br>
-<sub><a href="https://x.com/bei351009016">@bei351009016</a> · 986 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/bei351009016">@bei351009016</a> · 1,415 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/bei351009016/status/2132078228256751638">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132077510951088128/vid/avc1/1920x1080/Hme5tlEMBZ0yn8Cc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/is_r05/status/2131931023441322185"><img src="https://pbs.twimg.com/amplify_video_thumb/2131930656678805504/img/L81OBjCtdPip7DBy.jpg" width="260" alt="C++ 背景与本地 MiniMax H3 合成的视频"></a><br>
 <b><a href="https://x.com/is_r05/status/2131931023441322185">C++ 背景与本地 MiniMax H3 合成的视频</a></b><br>
 <sub>一段 116 秒视频；作者说 C++ 背景与本地运行的 MiniMax H3 动画合成，音乐来自 ACE Music V1 Flash。</sub><br>
 <sub><b>怎么做的</b>: 用 MiniMax H3、C++、ACE Music · 作者自述：C++ 背景与动画合成；视频用本地 MiniMax H3；音乐用 ACE Music</sub><br>
-<sub><a href="https://x.com/is_r05">@is_r05</a> · 936 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/is_r05">@is_r05</a> · 1,063 播放 · 21 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/is_r05/status/2131931023441322185">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131930656678805504/vid/avc1/1920x1080/0yOlIn11t94kCMxo.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Jackalism997/status/2131758877133910440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131758244863561728/img/phUOeTZF9m25jQf6.jpg" width="260" alt="Astra 复刻的视频"></a><br>
 <b><a href="https://x.com/Jackalism997/status/2131758877133910440">Astra 复刻的视频</a></b><br>
 <sub>一段 18 秒视频，展示 Astra 复刻视频的能力，帖子没说原片来源。</sub><br>
-<sub><a href="https://x.com/Jackalism997">@Jackalism997</a> · 381 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Jackalism997">@Jackalism997</a> · 418 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Jackalism997/status/2131758877133910440">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131758244863561728/vid/avc1/810x720/SXyK-qq2lTUKyamz.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/FiniYang/status/2131997338805936492"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980215392112640/img/8naQEs30e4jUp2OK.jpg" width="260" alt="一句话生成的一镜到底电影感自我介绍"></a><br>
 <b><a href="https://x.com/FiniYang/status/2131997338805936492">一句话生成的一镜到底电影感自我介绍</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 48 秒的一镜到底自我介绍视频，用的是另一位创作者分享的提示词；作者说一句话就够。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了米老师分享的提示词 · 提示词: <i>「突破一切可能的界限，用一镜到底的连续镜头，创作一段电影般的自我介绍」</i></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1,380 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1,700 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2131997338805936492">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131980215392112640/vid/avc1/3840x1620/9TQXXnCtsrTwVM3T.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131689970046038031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131680901386096640/img/3XU6PcbeBysrzdHv.jpg" width="260" alt="完成的五分钟短片"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131689970046038031">完成的五分钟短片</a></b><br>
 <sub>一部五分钟的成片，此前的短片受到关注后放出完整版，帖子没说做法。</sub><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · 2,326 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · 2,512 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leonyann777/status/2131689970046038031">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131680901386096640/vid/avc1/3840x1920/7wQhvgiz2xBiYJIz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/kuroselili/status/2131956681487835491"><img src="https://pbs.twimg.com/amplify_video_thumb/2131956004086845440/img/Q-9rF6O2M54knxV6.jpg" width="260" alt="用 Astra 做的音乐作品"></a><br>
 <b><a href="https://x.com/kuroselili/status/2131956681487835491">用 Astra 做的音乐作品</a></b><br>
 <sub>一段三分多钟的视频，含 AI 音乐和插图，用 Astra 制作，帖子没说更多。</sub><br>
-<sub><a href="https://x.com/kuroselili">@kuroselili</a> · 287 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kuroselili">@kuroselili</a> · 339 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kuroselili/status/2131956681487835491">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131956004086845440/vid/avc1/1080x1920/GPDBulm4ViBRKC4n.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KOTOHAlink/status/2131880571144155365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875952850612224/img/lcV1drRhgqZPq5Hk.jpg" width="260" alt="由歌曲和一张图做成的视频，用时 14 分钟"></a><br>
 <b><a href="https://x.com/KOTOHAlink/status/2131880571144155365">由歌曲和一张图做成的视频，用时 14 分钟</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 39 秒视频；作者说用时 14 分钟，没有外部视频 AI，素材是自己的歌、一张图和英文歌词。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：14 分钟，没用外部视频 AI；给了自作曲、一张图和英文歌词 · 提示词: <i>「目が白ければみんなNEMOでいい」</i></sub><br>
-<sub><a href="https://x.com/KOTOHAlink">@KOTOHAlink</a> · 752 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/KOTOHAlink">@KOTOHAlink</a> · 777 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/KOTOHAlink/status/2131880571144155365">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131875952850612224/vid/avc1/1280x720/qw1maR1L3l7O0wSD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ZryMiller/status/2131553235622375444"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552203215441920/img/a_ZdcnDukr-mLoiR.jpg" width="260" alt="发明一件乐器并为它写歌"></a><br>
 <b><a href="https://x.com/ZryMiller/status/2131553235622375444">发明一件乐器并为它写歌</a></b><br>
 <sub>一段 30 秒作品：Astra 发明了一件乐器并为它写了歌；作者说用了 3 小时 18 分钟，花费 32.75 美元。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 3 小时 18 分；花费 32.75 美元</sub><br>
-<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · 3,573 播放 · 75 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ZryMiller">@ZryMiller</a> · 3,716 播放 · 76 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ZryMiller/status/2131553235622375444">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131552203215441920/vid/avc1/1080x1350/mq94ny83d-1pNNQS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/kayana_hana/status/2131728708256030747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726697015975936/img/b1v7dQkAaeX71vuJ.jpg" width="260" alt="又一支用 Astra 做的音乐视频"></a><br>
 <b><a href="https://x.com/kayana_hana/status/2131728708256030747">又一支用 Astra 做的音乐视频</a></b><br>
 <sub>Astra 做的又一支音乐视频，约 5 分 18 秒。</sub><br>
-<sub><a href="https://x.com/kayana_hana">@kayana_hana</a> · 605 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kayana_hana">@kayana_hana</a> · 679 播放 · 21 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kayana_hana/status/2131728708256030747">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131726697015975936/vid/avc1/720x1080/mAm8RDtYhVp_RYSU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/karatademada/status/2132075941530652886"><img src="https://pbs.twimg.com/amplify_video_thumb/2132075887390535680/img/6c8pwI0eEnmj5ZXb.jpg" width="260" alt="Astra 的图像剪辑与 Grok Imagine 动画结合"></a><br>
 <b><a href="https://x.com/karatademada/status/2132075941530652886">Astra 的图像剪辑与 Grok Imagine 动画结合</a></b><br>
 <sub>一段 27 秒视频；作者说 Astra 做了各场景图像并剪辑四段片子，图像由 Grok Imagine 做成动画。</sub><br>
 <sub><b>怎么做的</b>: 用 Grok Imagine · 作者自述：Astra 生成各场景图片；Astra 剪辑了四段 Grok 视频；作者用 Grok Imagine 做动画</sub><br>
-<sub><a href="https://x.com/karatademada">@karatademada</a> · 611 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/karatademada">@karatademada</a> · 859 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/karatademada/status/2132075941530652886">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132075887390535680/vid/avc1/1080x1920/4C4d7f9YFMPZMUPn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miiimiiioo/status/2132105192095330370"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103807924609024/img/xVGusAMRnH6aYOiw.jpg" width="260" alt="给之前 Suno 歌曲做的视频"></a><br>
 <b><a href="https://x.com/miiimiiioo/status/2132105192095330370">给之前 Suno 歌曲做的视频</a></b><br>
 <sub>Astra 为作者之前用 Suno 做的歌曲配的约 3.7 分钟视频。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：歌曲是之前用 Suno 做的</sub><br>
-<sub><a href="https://x.com/miiimiiioo">@miiimiiioo</a> · 621 播放 · 18 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/miiimiiioo">@miiimiiioo</a> · 1,070 播放 · 32 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/miiimiiioo/status/2132105192095330370">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132103807924609024/vid/avc1/1920x1080/O2efIZOsxO8qUCnG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -279,24 +261,24 @@
 <b><a href="https://x.com/rcyxie11/status/2132072781932310560">由 Astra 从头剪到尾的视频</a></b><br>
 <sub>一段 53 秒视频，作者说从头到尾都由 Astra 剪辑。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Astra 剪辑了整段视频</sub><br>
-<sub><a href="https://x.com/rcyxie11">@rcyxie11</a> · 586 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/rcyxie11">@rcyxie11</a> · 651 播放 · 18 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/rcyxie11/status/2132072781932310560">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132072371062521856/vid/avc1/1280x720/khfRrBj2RRYIbKMg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bogeForAI/status/2132022721399718089"><img src="https://pbs.twimg.com/amplify_video_thumb/2132002179989061633/img/QVdH0Rxx6ylrCXyU.jpg" width="260" alt="用手写 C++ 与 OpenGL 渲染的 4K 鹈鹕骑车短片"></a><br>
 <b><a href="https://x.com/bogeForAI/status/2132022721399718089">用手写 C++ 与 OpenGL 渲染的 4K 鹈鹕骑车短片</a></b><br>
 <sub>一段 40 秒的 4K 60 帧鹈鹕骑车短片；作者说用 Codex 花了 12 小时，渲染器是手写 C++ 和 OpenGL，没用视频模型，提示词也由 AI 写。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、C++、OpenGL · 作者自述：折腾了 12 小时；没用视频模型，C++/OpenGL 渲染；提示词也是 AI 写的</sub><br>
-<sub><a href="https://x.com/bogeForAI">@bogeForAI</a> · 560 播放 · 8 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/bogeForAI">@bogeForAI</a> · 730 播放 · 8 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/bogeForAI/status/2132022721399718089">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132002179989061633/vid/avc1/3840x2160/2BpU__rAjAJhPwOj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131525857152012681"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525720367374336/img/sJAdfOXdP49d-mPh.jpg" width="260" alt="用生成的波形骗过 Astra 的音频输入"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131525857152012681">用生成的波形骗过 Astra 的音频输入</a></b><br>
 <sub>一段 26 秒测试：作者把生成的波形交给 Astra 的原生音频输入，说能在不改变音高的情况下让它听成另一个音。</sub><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · 6,034 播放 · 55 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · 6,476 播放 · 55 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/_mnat_/status/2131525857152012681">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131525720367374336/vid/avc1/1920x1080/YLfzXmbqQCXG5ZcY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -304,25 +286,25 @@
 <b><a href="https://x.com/LanzhiAI/status/2132110849439313973">重做《流浪地球》名场面的 30 秒科幻片</a></b><br>
 <sub>一支 30 秒科幻片；作者要求素材全由它自己生成，早期版本画面抖，卡车镜头用 Dreamina 免费额度生成，并加了中文广播和字幕。</sub><br>
 <sub><b>怎么做的</b>: 用 Dreamina · 作者自述：重卡镜头用 Dreamina 免费额度；前几版画面抖、像 PPT；配了普通话广播和字幕</sub><br>
-<sub><a href="https://x.com/LanzhiAI">@LanzhiAI</a> · 4,187 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/LanzhiAI">@LanzhiAI</a> · 7,932 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/LanzhiAI/status/2132110849439313973">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132109469374935040/vid/avc1/1280x720/-ZFSLwCka4tXjB8t.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ShotaAsanoSnow1/status/2131513011953377414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512379272044544/img/PZOs4SSu0nfHWUdk.jpg" width="260" alt="过山车视频重建为带同步声音的 3D 视频"></a><br>
 <b><a href="https://x.com/ShotaAsanoSnow1/status/2131513011953377414">过山车视频重建为带同步声音的 3D 视频</a></b><br>
 <sub>据称由 OpenAI 员工做的 30 秒演示：输入一段过山车视频，重建成声音同步的 3D 视频。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：输入一段坐过山车的视频</sub><br>
-<sub><a href="https://x.com/ShotaAsanoSnow1">@ShotaAsanoSnow1</a> · 2,353 播放 · 26 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ShotaAsanoSnow1">@ShotaAsanoSnow1</a> · 2,386 播放 · 26 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ShotaAsanoSnow1/status/2131513011953377414">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131512379272044544/vid/avc1/1920x1080/D_F9qCA80VBUh4dP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nana_ai_diary/status/2131597352305914172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131595104133804032/img/KPpLzaJ9zRuOYkt3.jpg" width="260" alt="《月亮咬钩了》：由 Astra 自行策划制作"></a><br>
 <b><a href="https://x.com/nana_ai_diary/status/2131597352305914172">《月亮咬钩了》：由 Astra 自行策划制作</a></b><br>
 <sub>一个 76 秒的故事，有点像《楚门的世界》：一位老人在湖边钓鱼；作者说 Astra 自己策划制作，全程没有提示词。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Astra 自己想方案，零提示词</sub><br>
-<sub><a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · 869 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nana_ai_diary">@nana_ai_diary</a> · 889 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nana_ai_diary/status/2131597352305914172">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131595104133804032/vid/avc1/1280x720/x4fAFwyOf0oG0jnm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -331,24 +313,24 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>为 ProsperTicker 做的 30 秒发布视频，作者说 Astra 用了 20 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：20 分钟做完 · 提示词: <i>「Create a launch video for @ProsperTicker . Make no mistakes.」</i></sub><br>
-<sub><a href="https://x.com/isharik99">@isharik99</a> · 307 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/isharik99">@isharik99</a> · 329 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/isharik99/status/2131675489698021407">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131675078060597248/vid/avc1/1920x1080/Mr-RT0JP6i8ZRrld.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Stargridcompass/status/2131621411441516740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620301293191168/img/7TG4dc4hJaMhKp3t.jpg" width="260" alt="Claude 的发展史：从对话框到火星"></a><br>
 <b><a href="https://x.com/Stargridcompass/status/2131621411441516740">Claude 的发展史：从对话框到火星</a></b><br>
 <sub>Astra 做的一分钟 Claude 发展史视频，主题是从对话框到火星；作者说动效和配乐比以往 GPT 版本进步很多。</sub><br>
-<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 722 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 729 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Stargridcompass/status/2131621411441516740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131620301293191168/vid/avc1/1920x1080/TlwDAYsuMVfaMQt3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/songzisong0103/status/2132076782119764185"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076248176439296/img/0TbqL0x5D2xMl6YK.jpg" width="260" alt="全流程由 AI 完成的中国城市卡点大片"></a><br>
 <b><a href="https://x.com/songzisong0103/status/2132076782119764185">全流程由 AI 完成的中国城市卡点大片</a></b><br>
 <sub>一支 30 秒的城市卡点大片；作者说全流程由 AI 完成，用 GPT 静帧加代码，涟漪、水和蒸汽用代码写成，没用视频模型。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：无视频模型，静态图+代码；全流程由 AI 完成；涟漪水流热气都是代码写的</sub><br>
-<sub><a href="https://x.com/songzisong0103">@songzisong0103</a> · 1,303 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/songzisong0103">@songzisong0103</a> · 2,973 播放 · 25 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/songzisong0103/status/2132076782119764185">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132076248176439296/vid/avc1/1920x1080/P1UTRsaOoW5RcwG5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -356,24 +338,24 @@
 <b><a href="https://x.com/shotatykr/status/2131647442898800727">用 AI 画的素材在 Three.js 里搭的雨景与仙鹤</a></b><br>
 <sub>一段 8 秒场景：AI 画的素材放进 Three.js 的 3D 空间；作者说行人、雨滴、反光、鹤、镜头和声音都由代码控制，没用视频生成 AI。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：AI 生图素材用 Three.js 排布；动作、镜头、音效全由代码控制；没用视频生成 AI</sub><br>
-<sub><a href="https://x.com/shotatykr">@shotatykr</a> · 2,224 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shotatykr">@shotatykr</a> · 2,497 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shotatykr/status/2131647442898800727">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131647415950397440/vid/avc1/1280x536/_ILMDDSVOvWUyxRW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hqmank/status/2131993802176876843"><img src="https://pbs.twimg.com/amplify_video_thumb/2131993405848965120/img/3UtGXsEQ54RGF7Gc.jpg" width="260" alt="Astra 解读五人 YC 圆桌视频"></a><br>
 <b><a href="https://x.com/hqmank/status/2131993802176876843">Astra 解读五人 YC 圆桌视频</a></b><br>
 <sub>对 Astra 音视频理解的 16 秒测试，输入是一段五人的 YC 圆桌视频。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：输入是五人 YC 圆桌片段</sub><br>
-<sub><a href="https://x.com/hqmank">@hqmank</a> · 1,713 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/hqmank">@hqmank</a> · 3,732 播放 · 57 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/hqmank/status/2131993802176876843">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131993405848965120/vid/avc1/3772x2160/wpGc7Fio2LlebG7w.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/qingzhoucloud/status/2131756817499963786"><img src="https://pbs.twimg.com/amplify_video_thumb/2131756176723542017/img/BraSDN95Ag2k62BN.jpg" width="260" alt="Astra 为自己做的 20 秒宣传片"></a><br>
 <b><a href="https://x.com/qingzhoucloud/status/2131756817499963786">Astra 为自己做的 20 秒宣传片</a></b><br>
 <sub>作者让 Astra 为自己做的 20 秒宣传片，作者说没太看懂。</sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 595 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 603 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/qingzhoucloud/status/2131756817499963786">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131756176723542017/vid/avc1/1920x1080/CAcyPSLXBQzDqyUe.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -382,9 +364,11 @@
 <sub>一段 135 秒视频，作者说用 Astra 灰测版本做成；帖子主要是在说发布延期的消息。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用灰测版制作</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/6EUkAiKYATSeVfA">@6EUkAiKYATSeVfA</a> · 600 播放 · 10 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/6EUkAiKYATSeVfA">@6EUkAiKYATSeVfA</a> · 602 播放 · 10 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/6EUkAiKYATSeVfA/status/2131221773173801111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131220799633969152/vid/avc1/1920x1080/WZe-9zl2NTst-OPk.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Super7268/status/2131656554479026342"><img src="https://pbs.twimg.com/media/HZUqVPqa4AASLcx.jpg" width="260" alt="在 Hermes 规划的纯代码金属主题视频"></a><br>
 <b><a href="https://x.com/Super7268/status/2131656554479026342">在 Hermes 规划的纯代码金属主题视频</a></b><br>
@@ -394,13 +378,11 @@
 <sub><a href="https://x.com/Super7268">@Super7268</a> · 84 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Super7268/status/2131656554479026342">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131656365278134272/vid/avc1/1920x1080/dtP863wCTqaBReYs.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/GptRainy/status/2132047812359750015"><img src="https://pbs.twimg.com/amplify_video_thumb/2132047683431120896/img/UFTHJTTRE0UeZFMY.jpg" width="260" alt="一首 Hi-tech Psytrance 曲子"></a><br>
 <b><a href="https://x.com/GptRainy/status/2132047812359750015">一首 Hi-tech Psytrance 曲子</a></b><br>
 <sub>一首五分多钟的 Hi-tech Psytrance 曲子，用 Astra 制作。</sub><br>
-<sub><a href="https://x.com/GptRainy">@GptRainy</a> · 1,122 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/GptRainy">@GptRainy</a> · 1,625 播放 · 27 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/GptRainy/status/2132047812359750015">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132047683431120896/vid/avc1/512x512/LZ3Ghsnf7N17IG1j.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -408,26 +390,26 @@
 <b><a href="https://x.com/saqibregi/status/2131626959134445637">白沙瓦 Supabase Builder Day 活动剪辑</a></b><br>
 <sub>白沙瓦 Supabase Builder Day 与 Codex 社区活动的 25 秒视频；作者说 Astra 用 6 分钟剪成，分析素材并加了字幕和音乐。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：6 分钟剪完；分析素材，加字幕和配乐</sub><br>
-<sub><a href="https://x.com/saqibregi">@saqibregi</a> · 546 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/saqibregi">@saqibregi</a> · 554 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/saqibregi/status/2131626959134445637">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131626915119403008/vid/avc1/720x1280/RemCQiBvsGODuGIh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tokufxug/status/2131560877480632771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560855485677568/img/SDot0LL-GPE-Ryh-.jpg" width="260" alt="Astra 对照网球视频的声音与动作"></a><br>
 <b><a href="https://x.com/tokufxug/status/2131560877480632771">Astra 对照网球视频的声音与动作</a></b><br>
 <sub>他人转发的 28 秒总结，介绍 Astra 理解视频与声音：把击球声与动作对应，估算球的 3D 轨迹，并生成新的机位。</sub><br>
 <sub><i>@tokufxug 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Codex</sub><br>
-<sub><a href="https://x.com/tokufxug">@tokufxug</a> · 9,883 播放 · 148 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tokufxug">@tokufxug</a> · 1 万播放 · 149 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tokufxug/status/2131560877480632771">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131560855485677568/vid/avc1/1280x720/cuxzsC09u3Ojhihf.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/masukarasulove/status/2132068262943105447"><img src="https://pbs.twimg.com/amplify_video_thumb/2131915524770787328/img/9TY6wjepzcPMbTVA.jpg" width="260" alt="全程由 Astra 剪辑的歌词视频"></a><br>
 <b><a href="https://x.com/masukarasulove/status/2132068262943105447">全程由 Astra 剪辑的歌词视频</a></b><br>
 <sub>作者给自己的歌做的近 3 分钟歌词视频；作者说没手动剪辑，用文字指令修改，用掉了 5 小时额度的大部分。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没有人工剪辑；用文字指示修改；用掉大部分 5 小时额度</sub><br>
-<sub><a href="https://x.com/masukarasulove">@masukarasulove</a> · 535 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/masukarasulove">@masukarasulove</a> · 646 播放 · 20 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/masukarasulove/status/2132068262943105447">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131915524770787328/vid/avc1/1280x720/i5iBX02Y8QDSVoMH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -435,51 +417,51 @@
 <b><a href="https://x.com/xiaozhang0218/status/2131689118208086453">从声音推算网球的 3D 轨迹</a></b><br>
 <sub>一段 31 秒演示：Astra 把对打视频里的击球、落地和鞋底摩擦声分开，据此算出球的 3D 轨迹，并多生成两个机位。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：输入一段网球对打视频；从声音算出球的三维轨迹；原比赛视频本身是 AI 生成</sub><br>
-<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 504 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 526 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/xiaozhang0218/status/2131689118208086453">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131688907691704320/vid/avc1/1920x1080/yrxWbDBBuD5WdDnq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/i_nyan_do_it/status/2131598977263165874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597704119881728/img/P1HXJsArfiU8Khwa.jpg" width="260" alt="让 Astra 听写 Suno 的乐句"></a><br>
 <b><a href="https://x.com/i_nyan_do_it/status/2131598977263165874">让 Astra 听写 Suno 的乐句</a></b><br>
 <sub>一段 23 秒测试：Astra 听写 Suno 生成的乐句；作者说这是他见过最好的听力。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：原旋律由 Suno 生成</sub><br>
-<sub><a href="https://x.com/i_nyan_do_it">@i_nyan_do_it</a> · 958 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/i_nyan_do_it">@i_nyan_do_it</a> · 1,014 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/i_nyan_do_it/status/2131598977263165874">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131597704119881728/vid/avc1/1920x1080/7TUH9D7whx8vsb4F.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/keimaru25design/status/2131972889297748014"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972197325615104/img/7ritBH7Icg4OcLZN.jpg" width="260" alt="配乐和旁白由 Astra 做的视频"></a><br>
 <b><a href="https://x.com/keimaru25design/status/2131972889297748014">配乐和旁白由 Astra 做的视频</a></b><br>
 <sub>一段 134 秒视频；作者说背景音乐和旁白由 Astra 做，声音来自 ElevenLabs，用掉 5 小时额度的 60%。</sub><br>
 <sub><b>怎么做的</b>: 用 ElevenLabs · 作者自述：BGM 和旁白由 Astra 做；语音用 ElevenLabs；5 小时额度只用掉 60%</sub><br>
-<sub><a href="https://x.com/keimaru25design">@keimaru25design</a> · 442 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/keimaru25design">@keimaru25design</a> · 837 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/keimaru25design/status/2131972889297748014">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131972197325615104/vid/avc1/1920x1080/b27Xu0Lt6F76eHh7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/326EV/status/2132103220365557785"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103079210479616/img/7nvw676clVxPXz-v.jpg" width="260" alt="PS2 画质的 RACCO 视频"></a><br>
 <b><a href="https://x.com/326EV/status/2132103220365557785">PS2 画质的 RACCO 视频</a></b><br>
 <sub>用 Astra 做的 30 秒 RACCO 视频，做成了 PS2 游戏的画质。</sub><br>
-<sub><a href="https://x.com/326EV">@326EV</a> · 450 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/326EV">@326EV</a> · 872 播放 · 17 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/326EV/status/2132103220365557785">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132103079210479616/vid/avc1/1920x1080/y2RWgs2_GzwwWJKI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TopviewAIhq/status/2131983515210379643"><img src="https://pbs.twimg.com/amplify_video_thumb/2131983230438113280/img/EECBG-0-B8qswjzl.jpg" width="260" alt="逼真到想拉遮阳板的驾驶片段"></a><br>
 <b><a href="https://x.com/TopviewAIhq/status/2131983515210379643">逼真到想拉遮阳板的驾驶片段</a></b><br>
 <sub>一段 40 秒的驾驶片段，提示词来自他人；发帖者说逼真到几乎想去拉遮阳板。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了别人分享的提示词</sub><br>
-<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 959 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 1,237 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/TopviewAIhq/status/2131983515210379643">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131983230438113280/vid/avc1/3840x2160/BrMeU3TIBt25OLQI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OnwUh12/status/2131605386969092308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605328378925056/img/YThogLBP9hhRMgtU.jpg" width="260" alt="《恋之铃》快速音乐视频"></a><br>
 <b><a href="https://x.com/OnwUh12/status/2131605386969092308">《恋之铃》快速音乐视频</a></b><br>
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支 40 秒音乐视频，作者说全权交给 Astra，人声用的是 VOICEVOX 的音源 Namine Ritsu。</sub><br>
 <sub><b>怎么做的</b>: 用 VOICEVOX · 作者自述：人声用 VOICEVOX 波音リツ · 提示词: <i>「これで　MV　作ってみてよ　すべて任せるよ」</i></sub><br>
-<sub><a href="https://x.com/OnwUh12">@OnwUh12</a> · 2,357 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OnwUh12">@OnwUh12</a> · 2,388 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OnwUh12/status/2131605386969092308">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131605328378925056/vid/avc1/1920x1080/wqbE7_0hXqkSpVtO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -487,40 +469,33 @@
 <b><a href="https://x.com/monogoibaa/status/2131603931549802589">想跑外卖却沉迷 GPT-6.3 的短剧</a></b><br>
 <sub>一段 71 秒短剧，演绎作者想跑外卖却沉迷 GPT-6.3 的心情，剧本、图像、声音、配乐和剪辑全交给 Astra；作者说结果出奇地无聊。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：剧本图声音配乐剪辑全交出去</sub><br>
-<sub><a href="https://x.com/monogoibaa">@monogoibaa</a> · 1,295 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/monogoibaa">@monogoibaa</a> · 1,338 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/monogoibaa/status/2131603931549802589">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131603390233038848/vid/avc1/720x1280/IWwK2x21-rh-udNV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/portgasdluci/status/2132008360392405247"><img src="https://pbs.twimg.com/amplify_video_thumb/2132007631799857152/img/1QXy0j9S0M_ssdZV.jpg" width="260" alt="纯文字提示词、无参考素材的视频"></a><br>
 <b><a href="https://x.com/portgasdluci/status/2132008360392405247">纯文字提示词、无参考素材的视频</a></b><br>
 <sub>一段 35 秒视频，作者说来自一条文字提示词，没有图像或视频参考。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句文字提示，无参考图或视频</sub><br>
-<sub><a href="https://x.com/portgasdluci">@portgasdluci</a> · 881 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/portgasdluci">@portgasdluci</a> · 1,243 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/portgasdluci/status/2132008360392405247">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132007631799857152/vid/avc1/1920x1080/rS5QVHvu-YyZdE03.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ikasumi_works/status/2131913706485461050"><img src="https://pbs.twimg.com/amplify_video_thumb/2131912939129196544/img/-Wh0q2TTI_GL3Va5.jpg" width="260" alt="由到访地点照片做的阈限空间视频"></a><br>
 <b><a href="https://x.com/ikasumi_works/status/2131913706485461050">由到访地点照片做的阈限空间视频</a></b><br>
 <sub>由作者近期到访地点的照片做成的一分钟阈限空间视频；作者说指令少时会被图片牵着走。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用作者最近去过地方的照片</sub><br>
-<sub><a href="https://x.com/ikasumi_works">@ikasumi_works</a> · 755 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/ikasumi_works">@ikasumi_works</a> · 783 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ikasumi_works/status/2131913706485461050">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131912939129196544/vid/avc1/1920x1080/b8gFByzFivMay7SA.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AI_S_love_/status/2131677939171541444"><img src="https://pbs.twimg.com/amplify_video_thumb/2131668789754535936/img/7-u_FyXk50wnflHB.jpg" width="260" alt="《深海实验室计划》视频"></a><br>
-<b><a href="https://x.com/AI_S_love_/status/2131677939171541444">《深海实验室计划》视频</a></b><br>
-<sub>用 Astra 做的近 5 分钟视频，内容是作者的原创角色企划《深海实验室计划》。</sub><br>
-<sub><a href="https://x.com/AI_S_love_">@AI_S_love_</a> · 667 播放 · 16 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/AI_S_love_/status/2131677939171541444">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131668789754535936/vid/avc1/1280x720/qX9lXVtWNMvp0UDm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/browncatro1/status/2131786999631950136"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786889946693632/img/Zv9PHM51txFzN7CJ.jpg" width="260" alt="分离混合音频，再做 Suno V6 翻唱"></a><br>
 <b><a href="https://x.com/browncatro1/status/2131786999631950136">分离混合音频，再做 Suno V6 翻唱</a></b><br>
 <sub>一段 23 秒片段；作者说 Astra 生成的配乐和音效叠得太厚，于是先由 Astra 分离，再用 Suno V6 翻唱重做。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：Astra 分离了混音；用 Suno V6 翻唱重做</sub><br>
-<sub><a href="https://x.com/browncatro1">@browncatro1</a> · 626 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/browncatro1">@browncatro1</a> · 763 播放 · 10 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/browncatro1/status/2131786999631950136">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131786889946693632/vid/avc1/1920x1080/6WgitocvpAfHg8-f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -530,21 +505,21 @@
 <b><a href="https://x.com/tetumemo/status/2131571333721207009">把冲浪赛片段变成讲解视频</a></b><br>
 <sub>由 2016 年五十岚卡诺亚击败凯利·斯莱特的比赛片段做成的 90 秒讲解视频，有箭头和旁白；作者说 Astra 自己加了字幕、剪辑、淡入淡出和音乐。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给它比赛视频，它做成解说片；字幕剪辑配乐全由它完成</sub><br>
-<sub><a href="https://x.com/tetumemo">@tetumemo</a> · 5,486 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tetumemo">@tetumemo</a> · 5,611 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tetumemo/status/2131571333721207009">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131569762614628352/vid/avc1/1280x720/nq8ygd2OJv9y5D1V.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/vedantReddy18/status/2131635838068879555"><img src="https://pbs.twimg.com/amplify_video_thumb/2131635144842936320/img/t6YfVWqmWvrcePe2.jpg" width="260" alt="用 Astra 做的 22 秒视频"></a><br>
 <b><a href="https://x.com/vedantReddy18/status/2131635838068879555">用 Astra 做的 22 秒视频</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 22 秒视频，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/vedantReddy18">@vedantReddy18</a> · 593 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/vedantReddy18">@vedantReddy18</a> · 646 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/vedantReddy18/status/2131635838068879555">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131635144842936320/vid/avc1/900x1600/QvLXKs8s6iN3raRP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/EliusHQ/status/2131493996921000041"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487721663164416/img/psuBLu0h9BiiKuvY.jpg" width="260" alt="Astra 做的一分钟动画视频"></a><br>
 <b><a href="https://x.com/EliusHQ/status/2131493996921000041">Astra 做的一分钟动画视频</a></b><br>
 <sub>一段 1 分钟视频，用 Astra 做成；作者曾卖掉动画 YouTube 频道，称这说明自己没选错，帖子没描述内容。</sub><br>
-<sub><a href="https://x.com/EliusHQ">@EliusHQ</a> · 2,330 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/EliusHQ">@EliusHQ</a> · 2,459 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/EliusHQ/status/2131493996921000041">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487721663164416/vid/avc1/3840x2160/rn_i2DDCIGhDM4IM.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -553,14 +528,14 @@
 <a href="https://x.com/Harshit_io777/status/2131839959476904136"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749416910376960/img/w0sdsOT2kmW1jUET.jpg" width="260" alt="Astra 制作并剪辑的视频"></a><br>
 <b><a href="https://x.com/Harshit_io777/status/2131839959476904136">Astra 制作并剪辑的视频</a></b><br>
 <sub>一段一分钟视频，作者说 Astra 既生成又剪辑，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/Harshit_io777">@Harshit_io777</a> · 1,099 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Harshit_io777">@Harshit_io777</a> · 1,153 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Harshit_io777/status/2131839959476904136">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131749416910376960/vid/avc1/576x720/ppFYdavq9p9F6QH8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Februar_dd/status/2131786064285307291"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785761746042880/img/XBTsg9j6lk4Jv7OZ.jpg" width="260" alt="等等力优季的动画片头风短片"></a><br>
 <b><a href="https://x.com/Februar_dd/status/2131786064285307291">等等力优季的动画片头风短片</a></b><br>
 <sub>作者“一日一优季”系列的一期，用 GPT-6.3 Astra 生成的 40 秒动画片头风短片。</sub><br>
-<sub><a href="https://x.com/Februar_dd">@Februar_dd</a> · 993 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Februar_dd">@Februar_dd</a> · 1,101 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Februar_dd/status/2131786064285307291">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131785761746042880/vid/avc1/1280x720/WyRnPHBZYychK38J.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -568,7 +543,7 @@
 <b><a href="https://x.com/juliadream6z/status/2131704699527324010">萨夫拉索夫 1871 年《冬景》动起来</a></b><br>
 <sub>把阿列克谢·萨夫拉索夫 1871 年的画作《冬景》做成一段 10 秒动画。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：源自萨夫拉索夫 1871 年画作</sub><br>
-<sub><a href="https://x.com/juliadream6z">@juliadream6z</a> · 467 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/juliadream6z">@juliadream6z</a> · 475 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/juliadream6z/status/2131704699527324010">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704679017152512/vid/avc1/720x960/H0Kdz0-88w7wdcei.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -579,7 +554,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>12 分钟竖屏 3D 彩色版《清明上河图》，作者说只用了一句话：要 12 分钟、9:16、3D 彩色。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只说了一句话 · 提示词: <i>「给我来一个清明上河图 12分钟，9:16  3D彩色版」</i></sub><br>
-<sub><a href="https://x.com/Ataikak">@Ataikak</a> · 957 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Ataikak">@Ataikak</a> · 969 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Ataikak/status/2131726327757901863">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131725830678315008/vid/avc1/1080x1920/qCUbNS36uIBfcHjZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -587,14 +562,14 @@
 <b><a href="https://x.com/chingswy/status/2131946928095305983">并行做出两个版本的 10 秒短片</a></b><br>
 <sub>一段 10 秒视频，作者说模型并行做了两个版本，帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：并行做了两个版本</sub><br>
-<sub><a href="https://x.com/chingswy">@chingswy</a> · 965 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/chingswy">@chingswy</a> · 1,019 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/chingswy/status/2131946928095305983">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131946801729040384/vid/avc1/1920x804/1tKIT4SpwAqtlKaq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AISuperDomain/status/2131762858048495696"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762512865763329/img/02xVRtF1hSfXnN7O.jpg" width="260" alt="《三体》智子工程质子展开视频"></a><br>
 <b><a href="https://x.com/AISuperDomain/status/2131762858048495696">《三体》智子工程质子展开视频</a></b><br>
 <sub>一段 42 秒视频，再现刘慈欣《三体》原著里智子工程中质子在高维展开的场景。</sub><br>
-<sub><a href="https://x.com/AISuperDomain">@AISuperDomain</a> · 3,447 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AISuperDomain">@AISuperDomain</a> · 3,569 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AISuperDomain/status/2131762858048495696">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131762512865763329/vid/avc1/1920x1080/ISOO_HN6q3ESyXu2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -604,7 +579,7 @@
 <b><a href="https://x.com/GeekCatX/status/2131618448681890176">名画穿越视频的 3D 复刻版</a></b><br>
 <sub>复刻 Opus 5.5 做过的“名画穿越”视频并改成 3D 版；作者说 15 分钟搞定，一次出片，三个视频只用了 2% 额度。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：15 分钟完成；三个视频用了 2% 额度；都是一次直出</sub><br>
-<sub><a href="https://x.com/GeekCatX">@GeekCatX</a> · 4,005 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/GeekCatX">@GeekCatX</a> · 4,406 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/GeekCatX/status/2131618448681890176">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131617996103917568/vid/avc1/1920x1080/9r9p8UlDnKDVHR21.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -612,14 +587,14 @@
 <b><a href="https://x.com/yuzukisan_voice/status/2131782868523495650">一首歌加一张插画做成的 MV</a></b><br>
 <sub>一支约 4 分半的 MV：作者提供歌曲、一张插画和简短提示词，歌词是作者自己写的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给了音源、一张插画和简单提示；作词是作者本人</sub><br>
-<sub><a href="https://x.com/yuzukisan_voice">@yuzukisan_voice</a> · 447 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/yuzukisan_voice">@yuzukisan_voice</a> · 493 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/yuzukisan_voice/status/2131782868523495650">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131774980421799936/vid/avc1/1280x720/N0uXMHRVfEliNzvm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131713325339918686"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712061109673984/img/hJSpD0VW0l4teVSm.jpg" width="260" alt="模型直出的汽车宣传片"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131713325339918686">模型直出的汽车宣传片</a></b><br>
 <sub>一支 60 秒的汽车宣传片，作者说由 GPT-6.3 Astra 直出，并认为车企以后可以不找广告代理。</sub><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · 1,431 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · 1,538 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leonyann777/status/2131713325339918686">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131712061109673984/vid/avc1/1080x1920/Ywf39IEfPoEHY9lg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -629,7 +604,7 @@
 <b><a href="https://x.com/hii_roto/status/2131600754641399809">在 ChatGPT 里画出来的简单动画</a></b><br>
 <sub>让 6.3 Astra 做动画的第一次实验：没用视频生成，似乎是在 ChatGPT 里画的，作者说像小学生涂鸦硬动起来。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：似在 ChatGPT 内画，未用视频生成</sub><br>
-<sub><a href="https://x.com/hii_roto">@hii_roto</a> · 908 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/hii_roto">@hii_roto</a> · 929 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/hii_roto/status/2131600754641399809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131600571455193088/vid/avc1/1920x1080/i3eTbqcZC2zyfQWr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -637,7 +612,7 @@
 <b><a href="https://x.com/momotomo1/status/2131631903690117350">用正弦波合成的《土耳其进行曲》</a></b><br>
 <sub>在不许联网搜索、不用音乐/图像/视频 AI 的限制下，用 Python 和 C++ 以正弦波合成钢琴音色做出的《土耳其进行曲》视频。</sub><br>
 <sub><b>怎么做的</b>: 用 Python、C++、NumPy、SciPy、Pillow、FFmpeg · 作者自述：禁止联网搜索；钢琴音色用正弦波合成；不用音乐图像视频 AI</sub><br>
-<sub><a href="https://x.com/momotomo1">@momotomo1</a> · 1,329 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/momotomo1">@momotomo1</a> · 1,437 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/momotomo1/status/2131631903690117350">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131631872405032960/vid/avc1/960x540/LioCJduiXa4RSR7n.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -645,7 +620,7 @@
 <b><a href="https://x.com/atakoylanai/status/2132014974205603932">模型协助剪辑的短片</a></b><br>
 <sub>18 秒短片：角色由 Midjourney V9 生成、HappyWan 做动画，再把素材交给 GPT-6.3 Astra 协助剪辑。</sub><br>
 <sub><b>怎么做的</b>: 用 Midjourney、HappyWan · 作者自述：角色用 Midjourney V9 生成；用 HappyWan 让它动起来；Astra 协助剪辑素材</sub><br>
-<sub><a href="https://x.com/atakoylanai">@atakoylanai</a> · 834 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/atakoylanai">@atakoylanai</a> · 3,207 播放 · 63 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/atakoylanai/status/2132014974205603932">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132004286259216384/vid/avc1/2160x1080/b230yMs2V5CLDmt5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -654,7 +629,7 @@
 <a href="https://x.com/aliromman/status/2131879518440677650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872643741622273/img/YXKOyp2V8q9HEwEy.jpg" width="260" alt="为 Carti 的《2024》做的视频"></a><br>
 <b><a href="https://x.com/aliromman/status/2131879518440677650">为 Carti 的《2024》做的视频</a></b><br>
 <sub>作者为 Playboi Carti 的歌曲《2024》做的一段 70 秒视频，帖子没说画面内容。</sub><br>
-<sub><a href="https://x.com/aliromman">@aliromman</a> · 1,277 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/aliromman">@aliromman</a> · 1,469 播放 · 22 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/aliromman/status/2131879518440677650">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131872643741622273/vid/avc1/1080x1350/NCRf2ysIVrlBNJ9N.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -663,7 +638,7 @@
 <sub>把一段有人打字的摄像头录像交给 GPT-6.3，据帖子说它在 11 分钟内凭声音和手指动作推出了打的内容。</sub><br>
 <sub><i>@thesillydarku 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：凭声音和手指动作 11 分钟猜出</sub><br>
-<sub><a href="https://x.com/thesillydarku">@thesillydarku</a> · 777 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/thesillydarku">@thesillydarku</a> · 812 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/thesillydarku/status/2131892328176775262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131891874482851840/vid/avc1/720x1280/TYYVxnQtkiPwPt43.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -671,7 +646,7 @@
 <b><a href="https://x.com/_596_/status/2131703660954738974">由作者 AI 漫画改编的一分钟动画</a></b><br>
 <sub>把作者自己的 AI 漫画做成约 1 分钟带声音的动画；先规划动画蓝图再生成视频，好的部分保留，只改其余部分。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用自己漫画做约 1 分钟动画；先做动画设计图再生成；保留好的部分只改问题</sub><br>
-<sub><a href="https://x.com/_596_">@_596_</a> · 3,779 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_596_">@_596_</a> · 3,907 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/_596_/status/2131703660954738974">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131703605422088193/vid/avc1/1080x1350/T9KSFTacpllQPo8E.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -682,7 +657,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>只发了“你好”，模型做了 42 秒 3D 宣传片：戴红围巾的小机器人阿斯特拉坐纸船漂在月光海上，台词、中文配音和钢琴曲都是它自己写的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只发了两个字“你好”；台词、中文配音、钢琴曲自制 · 提示词: <i>「你好」</i></sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 736 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 748 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131599931677020439">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131558663294984192/vid/avc1/1920x1080/X6Z4r73EU8V7o9fF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -690,7 +665,7 @@
 <b><a href="https://x.com/shinshin86/status/2131659867072921737">一张圣诞装立绘做成虚拟形象</a></b><br>
 <sub>在 Codex 里约 15 分钟，把一张圣诞装立绘做成 Mesh Avatar Studio 形象，另补 30 张差分图做 14 种表情。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Mesh Avatar Studio · 作者自述：一张立绘，Codex 约 15 分钟；30 张差分用 Codex 生图补</sub><br>
-<sub><a href="https://x.com/shinshin86">@shinshin86</a> · 1,228 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shinshin86">@shinshin86</a> · 1,260 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shinshin86/status/2131659867072921737">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131658972386226176/vid/avc1/1080x1080/gb9-ueBkSWopS3ru.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -698,7 +673,7 @@
 <b><a href="https://x.com/lepadphone/status/2131549915017032057">Three.js 光线追踪短片，音乐也由代码生成</a></b><br>
 <sub>一支两分钟的 WebGL 作品，用 Three.js 加自写光线追踪；作者说音乐也是代码生成的。帖子没描述具体画面。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、WebGL · 作者自述：Three.js 加自写光线追踪；音乐也是代码生成的</sub><br>
-<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 1,605 播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 1,623 播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lepadphone/status/2131549915017032057">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131548133650010112/vid/avc1/3840x2160/2g-Bt_uJFgdNOkH-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -707,7 +682,7 @@
 <a href="https://x.com/gadi_neelesh/status/2132063674676437281"><img src="https://pbs.twimg.com/amplify_video_thumb/2132063453783465984/img/a0Y97KWCSRdNCgd-.jpg" width="260" alt="一分钟的钢铁侠动画"></a><br>
 <b><a href="https://x.com/gadi_neelesh/status/2132063674676437281">一分钟的钢铁侠动画</a></b><br>
 <sub>作者要的钢铁侠动画，时长 60 秒；作者惊讶角色居然长出了翅膀。</sub><br>
-<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 685 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 844 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/gadi_neelesh/status/2132063674676437281">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132063453783465984/vid/avc1/1920x1080/I1qfGjGrZOHjjj7T.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -716,7 +691,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>奇幻科技风写实视频；作者说一句简单提示词跑了 38 分钟，并允许调用 Astra Ultra 子智能体。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词，38 分钟；允许调用 Ultra 子 agent · 提示词: <i>「用你最大的能力，做一个奇幻科技色彩写实风格的视频出来」</i></sub><br>
-<sub><a href="https://x.com/nowXono">@nowXono</a> · 1,647 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nowXono">@nowXono</a> · 1,711 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nowXono/status/2131698324621422612">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131687764383207424/vid/avc1/1920x816/58IpdQCD2Hi-BIpz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -724,7 +699,7 @@
 <b><a href="https://x.com/aigeboku/status/2131554277118370124">一段 6 秒的创作者推荐短片</a></b><br>
 <sub>一段 6.6 秒的视频；作者向创作者推荐这个模型，帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex</sub><br>
-<sub><a href="https://x.com/aigeboku">@aigeboku</a> · 1.1 万播放 · 170 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aigeboku">@aigeboku</a> · 1.2 万播放 · 172 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aigeboku/status/2131554277118370124">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553849811091456/vid/avc1/1920x1080/Tu56LD4Ovsjl3cqR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -734,7 +709,7 @@
 <b><a href="https://x.com/jurilog/status/2131665053720125547">讲解 6.3 与 6.2 差别的 3D 建模视频</a></b><br>
 <sub>模型做 3D 建模并讲解与 6.2 差别的 28 秒视频；作者说 BGM 由 Python 合成，ElevenLabs 只用于旁白。</sub><br>
 <sub><b>怎么做的</b>: 用 Python、ElevenLabs · 作者自述：配乐用 Python 合成；ElevenLabs 只用于旁白；没用现成音乐或音源</sub><br>
-<sub><a href="https://x.com/jurilog">@jurilog</a> · 5,090 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jurilog">@jurilog</a> · 5,236 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jurilog/status/2131665053720125547">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131664116293173248/vid/avc1/1920x1080/LaaFE8kOwZToWKfT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -742,7 +717,7 @@
 <b><a href="https://x.com/rakshans2/status/2132053398879154588">完全用代码做成的动画短片</a></b><br>
 <sub>一支 53 秒的动画短片；作者说约 1 万行 WebGPU 代码全由 Astra 编写，没用视频模型、3D 模型或素材，音乐也由代码生成。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGPU · 作者自述：约 1 万行 WebGPU，全由 Astra 写；无视频模型、3D 模型和素材；音乐也由代码生成</sub><br>
-<sub><a href="https://x.com/rakshans2">@rakshans2</a> · 485 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/rakshans2">@rakshans2</a> · 622 播放 · 11 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/rakshans2/status/2132053398879154588">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132051647866224640/vid/avc1/1920x1080/2kD8gPLH-xGRMHJl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -750,7 +725,7 @@
 <b><a href="https://x.com/themacrosift/status/2131799198479823070">用代码让 Midjourney 图像动起来</a></b><br>
 <sub>一段 10 秒的短片；作者说图像来自 Midjourney V9，由 Astra 通过代码做成动画。</sub><br>
 <sub><b>怎么做的</b>: 用 Midjourney · 作者自述：Midjourney 出图，代码驱动</sub><br>
-<sub><a href="https://x.com/themacrosift">@themacrosift</a> · 465 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/themacrosift">@themacrosift</a> · 536 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/themacrosift/status/2131799198479823070">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131799182176653313/vid/avc1/720x1280/FBwjnmCMpbhbBDOz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -760,7 +735,7 @@
 <b><a href="https://x.com/lawery_rolin/status/2131599756598354376">完全由代码生成的 45 秒视频</a></b><br>
 <sub>一段 45 秒视频，作者说完全由代码生成，并认为代码视频与生成视频的界线正在变模糊。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：45 秒全部用代码生成</sub><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · 942 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · 956 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lawery_rolin/status/2131599756598354376">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131598290781196288/vid/avc1/1920x1080/1wgMDJ6o2S8_UzPj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -768,7 +743,7 @@
 <b><a href="https://x.com/zhang_baoqing/status/2131938505681240219">羊年宣传片</a></b><br>
 <sub>一支 12 秒的羊年宣传片；作者说几乎没写提示词，只给了个简单想法，其余由模型发挥。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没什么提示词，只给了想法</sub><br>
-<sub><a href="https://x.com/zhang_baoqing">@zhang_baoqing</a> · 444 播放 · 7 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/zhang_baoqing">@zhang_baoqing</a> · 488 播放 · 7 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/zhang_baoqing/status/2131938505681240219">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131938475444436992/vid/avc1/1080x1440/68jnH1dayN3bmQJq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -776,7 +751,7 @@
 <b><a href="https://x.com/kshvbgde/status/2131711826954240065">一次生成的游戏预告片</a></b><br>
 <sub>一支 39 秒的游戏预告片，作者说 Astra 一次就做成了。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/kshvbgde">@kshvbgde</a> · 1,454 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kshvbgde">@kshvbgde</a> · 1,574 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kshvbgde/status/2131711826954240065">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131708361725161472/vid/avc1/2560x1072/fSWuJwSplqh4P762.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -786,7 +761,7 @@
 <b><a href="https://x.com/flippnflops/status/2131681208308469944">根据举重视频给出的动作改进渲染图</a></b><br>
 <sub>作者用一条提示词把自己的举重视频交给模型，模型返回了说明如何改进动作的渲染图。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词加举重视频</sub><br>
-<sub><a href="https://x.com/flippnflops">@flippnflops</a> · 2,446 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/flippnflops">@flippnflops</a> · 2,529 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/flippnflops/status/2131681208308469944">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131681154126278656/vid/avc1/720x1280/ibYELq3vGf_klGIV.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -794,14 +769,14 @@
 <b><a href="https://x.com/rascal8023/status/2132105744497733908">给 Suno 歌曲做的音乐视频</a></b><br>
 <sub>为作者之前用 Suno 生成的歌曲做的 3 分半音乐视频，是作者系列作品的第三支。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：歌曲之前用 Suno 生成</sub><br>
-<sub><a href="https://x.com/rascal8023">@rascal8023</a> · 443 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/rascal8023">@rascal8023</a> · 688 播放 · 29 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/rascal8023/status/2132105744497733908">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132104532784205825/vid/avc1/1920x1080/camkho9b2Bbf4j60.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Duolinto/status/2131617542074740972"><img src="https://pbs.twimg.com/amplify_video_thumb/2131593371429085184/img/fKcluwwecAqPBb0n.jpg" width="260" alt="卡通游戏宣传片"></a><br>
 <b><a href="https://x.com/Duolinto/status/2131617542074740972">卡通游戏宣传片</a></b><br>
 <sub>一支 10 秒的卡通风游戏宣传片，帖子没有其他细节。</sub><br>
-<sub><a href="https://x.com/Duolinto">@Duolinto</a> · 399 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Duolinto">@Duolinto</a> · 400 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Duolinto/status/2131617542074740972">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131593371429085184/vid/avc1/3840x2160/2Vy2tEPke9IBperm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -810,7 +785,7 @@
 <a href="https://x.com/trendyvers/status/2132080776938401961"><img src="https://pbs.twimg.com/media/HZasKXaasAA8RPc.jpg" width="260" alt="《复仇者联盟：毁灭日》粉丝剪辑"></a><br>
 <b><a href="https://x.com/trendyvers/status/2132080776938401961">《复仇者联盟：毁灭日》粉丝剪辑</a></b><br>
 <sub>为「毁灭日周」做的 17 秒粉丝剪辑，标签为 Avengers Doomsday。</sub><br>
-<sub><a href="https://x.com/trendyvers">@trendyvers</a> · 419 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/trendyvers">@trendyvers</a> · 532 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/trendyvers/status/2132080776938401961">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132080676023439360/vid/avc1/1728x1080/J7YN5sjU9w2rHdvS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -818,7 +793,7 @@
 <b><a href="https://x.com/RainG999/status/2131554335557607767">纯代码做成的 2 分 12 秒短片《护火者》</a></b><br>
 <sub>3D 动画短片《护火者》，时长 2 分 12 秒；作者说纯代码完成，建议戴耳机观看。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码生成</sub><br>
-<sub><a href="https://x.com/RainG999">@RainG999</a> · 3,554 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RainG999">@RainG999</a> · 3,671 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RainG999/status/2131554335557607767">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551947132145664/vid/avc1/3840x1608/B4RLp3QVfRoySTag.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -826,7 +801,7 @@
 <b><a href="https://x.com/Pratyusshmd/status/2132092436931563626">用 Astra 写代码做的产品演示视频</a></b><br>
 <sub>一支 20 秒的产品演示视频，作者说是用代码做的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：视频用代码制作</sub><br>
-<sub><a href="https://x.com/Pratyusshmd">@Pratyusshmd</a> · 344 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Pratyusshmd">@Pratyusshmd</a> · 438 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Pratyusshmd/status/2132092436931563626">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132090752721403904/vid/avc1/1440x1080/v0samB_eVnJqm6xK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -835,14 +810,14 @@
 <a href="https://x.com/happycapyai/status/2131629154051530763"><img src="https://pbs.twimg.com/amplify_video_thumb/2131628266998185984/img/ttIqIw3SE19mrsfF.jpg" width="260" alt="Astra 在 Happycapy 上线"></a><br>
 <b><a href="https://x.com/happycapyai/status/2131629154051530763">Astra 在 Happycapy 上线</a></b><br>
 <sub>Happycapy 账号发的 54 秒宣传片，宣布 GPT-6.3 Astra 已在其平台上线。</sub><br>
-<sub><a href="https://x.com/happycapyai">@happycapyai</a> · 294 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/happycapyai">@happycapyai</a> · 311 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/happycapyai/status/2131629154051530763">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131628266998185984/vid/avc1/1920x1080/VxraRxyYT3NtDlvC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/kylewmi/status/2132001221582151852"><img src="https://pbs.twimg.com/media/HZZjnpkaMAADy0p.jpg" width="260" alt="用 Yuko Araki 的形象测试 Astra"></a><br>
 <b><a href="https://x.com/kylewmi/status/2132001221582151852">用 Yuko Araki 的形象测试 Astra</a></b><br>
 <sub>作者借 Yuko Araki 的形象测试 Astra 的能力边界，视频 38 秒；帖子没说具体做了什么。</sub><br>
-<sub><a href="https://x.com/kylewmi">@kylewmi</a> · 5,616 播放 · 5 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kylewmi">@kylewmi</a> · 1 万播放 · 8 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kylewmi/status/2132001221582151852">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132001006498295808/vid/avc1/1920x2160/zwU4m7sHyqp7aIVA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -850,7 +825,7 @@
 <b><a href="https://x.com/AI_S_love_/status/2132047586291044628">给头像圈做的音乐视频及做法</a></b><br>
 <sub>在 ChatGPT 里做的两分钟音乐视频，做法写在第二张图里；作者推荐给头像圈的人，也说换成别的可爱曲子或许也行。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：在 ChatGPT 里完成</sub><br>
-<sub><a href="https://x.com/AI_S_love_">@AI_S_love_</a> · 789 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AI_S_love_">@AI_S_love_</a> · 1,011 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AI_S_love_/status/2132047586291044628">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132047414970433536/vid/avc1/720x960/rO7mXuDmS1dHygkU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -860,7 +835,7 @@
 <b><a href="https://x.com/peyangu485/status/2131614918994710717">由歌词、音源和图片做成的视频</a></b><br>
 <sub>作者给 Astra 歌词、音源和一张图，模型自己做出各个部件，一次生成这支约 3 分钟的作品。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给了歌词、音源和图片；Astra 自做素材，一次成型</sub><br>
-<sub><a href="https://x.com/peyangu485">@peyangu485</a> · 756 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/peyangu485">@peyangu485</a> · 763 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/peyangu485/status/2131614918994710717">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131614437064970240/vid/avc1/1920x1080/LPYy0PBS2lhVd9fc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -868,7 +843,7 @@
 <b><a href="https://x.com/gadi_neelesh/status/2131732813611479178">在代码中从种子长到 12,934 片叶子的动画</a></b><br>
 <sub>一分钟动画，从一颗小种子长出 12,934 片叶子；作者说纯代码制作，音乐也是代码生成，没用图像生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码，连配乐也是；没用图像生成</sub><br>
-<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 755 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 767 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gadi_neelesh/status/2131732813611479178">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131692282399395840/vid/avc1/1920x1080/p90awI4jrKWjSatI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -876,7 +851,7 @@
 <b><a href="https://x.com/xilo2991/status/2131654615603306857">一句话直出、没用视频模型的动画</a></b><br>
 <sub>一段 10 秒动画，作者说一句话直出，完全没用视频生成模型，并称赞很流畅。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话直出，没用视频模型</sub><br>
-<sub><a href="https://x.com/xilo2991">@xilo2991</a> · 3,284 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xilo2991">@xilo2991</a> · 3,837 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/xilo2991/status/2131654615603306857">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131654132851478530/vid/avc1/1920x1080/Edj5gT6y72VnRSzK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -887,7 +862,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 12 秒的奢华手表组装动画，提示词只有一句：Animate a luxury watch being assembled。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只用很短的提示词 · 提示词: <i>「Animate a luxury watch being assembled」</i></sub><br>
-<sub><a href="https://x.com/Adefola_">@Adefola_</a> · 1,248 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Adefola_">@Adefola_</a> · 1,254 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Adefola_/status/2131676620469760353">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676480761417728/vid/avc1/1920x1080/LL5RYv5FZ-xR9RRW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -895,7 +870,7 @@
 <b><a href="https://x.com/jev_chat/status/2131624944245301251">代码写成的科幻短片《正午末班车》</a></b><br>
 <sub>一部 30 秒无台词的科幻短片；作者说用了 25 分钟，三维渲染、机械、粒子、配乐和音效全由代码完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：25 分钟做出；三维渲染特效全是代码；配乐音效也代码合成</sub><br>
-<sub><a href="https://x.com/jev_chat">@jev_chat</a> · 2,247 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jev_chat">@jev_chat</a> · 2,277 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jev_chat/status/2131624944245301251">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -903,7 +878,7 @@
 <b><a href="https://x.com/nayuengin/status/2131562429217923341">解释某功能有什么好处的视频</a></b><br>
 <sub>作者请 Astra 做的两分钟说明视频，讲某件事能做到会有什么好处；帖子没说具体是什么事。</sub><br>
 <sub><b>怎么做的</b>: 用 Nano Banana</sub><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · 5,372 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · 5,516 播放 · 28 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nayuengin/status/2131562429217923341">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551751019110400/vid/avc1/1080x1920/nUR_lHQbXl1XsAuH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -913,14 +888,14 @@
 <b><a href="https://x.com/ghumare64/status/2131684659637497970">在 Blender 里做的 4K 预告片</a></b><br>
 <sub>一支一分钟的 4K 预告片，用 Blender 制作；作者说由 Astra 搭建。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：用 Blender 做 4K 预告片</sub><br>
-<sub><a href="https://x.com/ghumare64">@ghumare64</a> · 3,734 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ghumare64">@ghumare64</a> · 3,887 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ghumare64/status/2131684659637497970">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131684573742235648/vid/avc1/3840x2160/xe76TmaYHX-GhZXl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/aiguildstudio/status/2131750773679866221"><img src="https://pbs.twimg.com/media/HZV_-nQbsAAiV-w.jpg" width="260" alt="讲一只狗和一个人一生的音乐视频"></a><br>
 <b><a href="https://x.com/aiguildstudio/status/2131750773679866221">讲一只狗和一个人一生的音乐视频</a></b><br>
 <sub>一支近六分钟的音乐视频，讲述一只狗和一个人的一生。</sub><br>
-<sub><a href="https://x.com/aiguildstudio">@aiguildstudio</a> · 157 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aiguildstudio">@aiguildstudio</a> · 159 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aiguildstudio/status/2131750773679866221">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131750712333996032/vid/avc1/1280x720/B6PXM7fmBnPamDdX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -928,7 +903,7 @@
 <b><a href="https://x.com/furkancavlakcom/status/2132093404586688706">从零在 Blender 里做的第一集</a></b><br>
 <sub>在 Blender 里从零做出的影片第一集；作者说从想法到成片 12.5 小时，渲染 16 分钟，按 API 计费约 115 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：从构思到成片 12.5 小时；渲染用时 16 分钟；若用 API 约 115 美元</sub><br>
-<sub><a href="https://x.com/furkancavlakcom">@furkancavlakcom</a> · 3,232 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/furkancavlakcom">@furkancavlakcom</a> · 8,880 播放 · 28 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/furkancavlakcom/status/2132093404586688706">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132089371926941696/vid/avc1/1080x1920/s6ftVAU1xP1HCfzy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -938,21 +913,21 @@
 <b><a href="https://x.com/imikerussell/status/2131500027340116177">每一帧都是代码的 18 秒视频</a></b><br>
 <sub>一段 18 秒视频；作者说一份说明加一轮修改，每一帧都是代码，Astra 还标出了每个音效的落点。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：一份需求加一轮修改；每一帧都是代码；Astra 标出每个音效的位置</sub><br>
-<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 1,549 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 1,608 播放 · 28 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/imikerussell/status/2131500027340116177">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131499791397834752/pu/vid/avc1/1280x720/cyITj8Lj-dj3Wzt3.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Volante_shirai/status/2131696209312018553"><img src="https://pbs.twimg.com/amplify_video_thumb/2131695134429556736/img/j3IMW7q4ZUjbTx4B.jpg" width="260" alt="公司宣传视频试做"></a><br>
 <b><a href="https://x.com/Volante_shirai/status/2131696209312018553">公司宣传视频试做</a></b><br>
 <sub>作者为自己公司试做的一分钟宣传视频。</sub><br>
-<sub><a href="https://x.com/Volante_shirai">@Volante_shirai</a> · 1,101 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Volante_shirai">@Volante_shirai</a> · 1,272 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Volante_shirai/status/2131696209312018553">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131695134429556736/vid/avc1/1920x1080/pOsMSbputyrpfyyr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/aoiwhale_fit/status/2131967130711277993"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967103725101056/img/XePM8mn65JD80AIH.jpg" width="260" alt="深蹲动作讲解视频"></a><br>
 <b><a href="https://x.com/aoiwhale_fit/status/2131967130711277993">深蹲动作讲解视频</a></b><br>
 <sub>一段 21 秒的视频，讲解作者自己的深蹲动作，在 ChatGPT 里制作。</sub><br>
-<sub><a href="https://x.com/aoiwhale_fit">@aoiwhale_fit</a> · 1,818 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/aoiwhale_fit">@aoiwhale_fit</a> · 6,867 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/aoiwhale_fit/status/2131967130711277993">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131967103725101056/vid/avc1/720x1280/mdJXDBEDzlXn-l06.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -962,7 +937,7 @@
 <b><a href="https://x.com/hiwise_aigc/status/2131932121652469899">被救成无厘头喜剧的港风武侠短片</a></b><br>
 <sub>一支 25 秒短片拍砸后被改成喜剧；作者说 Astra 重写剧本，在 RTX 5060 8G 上用 ComfyUI 本地运行，打斗镜头用 MiniMax H3。</sub><br>
 <sub><b>怎么做的</b>: 用 ComfyUI、Real-ESRGAN · 作者自述：Astra 顺着穿帮改剧本；本地 5060 显卡＋ComfyUI；打斗镜头用 MiniMax H3 生成</sub><br>
-<sub><a href="https://x.com/hiwise_aigc">@hiwise_aigc</a> · 2,129 播放 · 9 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/hiwise_aigc">@hiwise_aigc</a> · 2,523 播放 · 9 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/hiwise_aigc/status/2131932121652469899">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131841461222305792/vid/avc1/1600x896/ZtdU0dEDLEVWJM6R.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -970,7 +945,7 @@
 <b><a href="https://x.com/jerryjliu0/status/2131563910495076762">一款小型 OCR 模型的演示视频</a></b><br>
 <sub>一支展示 OCRia-nano-1.5 OCR 模型效果的视频，作者用 xhigh 推理档位的 Astra 重做。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用 xhigh 推理档</sub><br>
-<sub><a href="https://x.com/jerryjliu0">@jerryjliu0</a> · 4,471 播放 · 41 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jerryjliu0">@jerryjliu0</a> · 4,604 播放 · 43 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jerryjliu0/status/2131563910495076762">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131563746988548096/vid/avc1/1280x720/qMjSGAjGINx9OD_t.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -978,7 +953,7 @@
 <b><a href="https://x.com/0xOrionVega/status/2131779328308551859">只用代码做的 20 秒动画</a></b><br>
 <sub>一段 20 秒动画，只用代码，没有视频或图片；作者说同一提示词也给了 Fable 5.2。</sub><br>
 <sub><b>怎么做的</b>: 对比 Claude Fable 5.2 · 作者自述：纯代码，无视频图片，20 秒；Fable 5.2 用同一提示词</sub><br>
-<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 556 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/0xOrionVega">@0xOrionVega</a> · 587 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/0xOrionVega/status/2131779328308551859">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131730270092980224/vid/avc1/1080x1350/_Sulp9CzYwA9WqVF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -988,7 +963,7 @@
 <b><a href="https://x.com/betomoedano/status/2131484795138126112">用 HyperFrames 15 分钟剪出的视频</a></b><br>
 <sub>一段 49 秒视频，作者说 Astra 用 HyperFrames 在 15 分钟内剪成。</sub><br>
 <sub><b>怎么做的</b>: 用 HyperFrames · 作者自述：15 分钟剪完视频；配合 HyperFrames 使用</sub><br>
-<sub><a href="https://x.com/betomoedano">@betomoedano</a> · 3,448 播放 · 34 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/betomoedano">@betomoedano</a> · 3,498 播放 · 34 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/betomoedano/status/2131484795138126112">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484503415672832/vid/avc1/2160x3840/78zTlcw70NSUTA5l.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -996,7 +971,7 @@
 <b><a href="https://x.com/keijitakeda/status/2131687200593211467">用 Astra 和 Suno 做的歌</a></b><br>
 <sub>一支近六分钟的歌曲视频，用 Astra 和 Suno 制作；作者事后让 Astra 修正了几处发音。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：由 Astra 和 Suno 制作；事后修正了部分发音</sub><br>
-<sub><a href="https://x.com/keijitakeda">@keijitakeda</a> · 1,549 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/keijitakeda">@keijitakeda</a> · 1,596 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/keijitakeda/status/2131687200593211467">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131686728478212096/vid/avc1/1280x720/n1mMH41h8XY-2N9i.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1004,7 +979,7 @@
 <b><a href="https://x.com/jkjkjk3821889/status/2132037188502372411">分析 25 秒视频中的表情变化</a></b><br>
 <sub>作者把三段 10 秒的 Muse 视频剪成 25 秒，再让 Astra 分析表情变化，覆盖 600 帧和 478 个面部关键点。</sub><br>
 <sub><b>怎么做的</b>: 用 Muse · 作者自述：素材：Muse 三段 10 秒剪成 25 秒；600 帧、478 个面部特征点</sub><br>
-<sub><a href="https://x.com/jkjkjk3821889">@jkjkjk3821889</a> · 550 播放 · 9 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jkjkjk3821889">@jkjkjk3821889</a> · 699 播放 · 10 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jkjkjk3821889/status/2132037188502372411">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132036694975356928/vid/avc1/1920x1080/75xpmtpGKESqipw5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1014,7 +989,7 @@
 <b><a href="https://x.com/TanLuAI/status/2131808929642594712">纯代码生成的广州塔航拍视频</a></b><br>
 <sub>一段 30 秒的广州塔航拍视频；作者说没用 Blender 和生图工具，提供了 5 张航拍图，优化了三遍。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：纯代码，不用 Blender 和生图；给了 5 张航拍图；优化了三遍</sub><br>
-<sub><a href="https://x.com/TanLuAI">@TanLuAI</a> · 1,040 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/TanLuAI">@TanLuAI</a> · 1,274 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/TanLuAI/status/2131808929642594712">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131807344157966336/vid/avc1/3840x2160/aNuRzK1A1uoLDzsB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1022,7 +997,7 @@
 <b><a href="https://x.com/FalconG_J/status/2131740563082977762">Astra 新增的「眼和耳」，做成 45 秒视频</a></b><br>
 <sub>用 Kling 把 Astra 自己的说明做成 45 秒视频：它现在能直接听音频，也会自己去看视频里需要的场景。</sub><br>
 <sub><b>怎么做的</b>: 用 Kling · 作者自述：回答用 Kling 做成 45 秒视频</sub><br>
-<sub><a href="https://x.com/FalconG_J">@FalconG_J</a> · 419 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/FalconG_J">@FalconG_J</a> · 444 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FalconG_J/status/2131740563082977762">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131739687324884992/vid/avc1/1920x1080/vSTFqbCNwOFFxSv_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1030,7 +1005,7 @@
 <b><a href="https://x.com/basakzsy/status/2131522115836784820">在自己谱的曲子里滑板的毛绒仓鼠</a></b><br>
 <sub>从零雕出、有真实毛发并绑定骨骼的仓鼠，在迷你滑板公园里随模型自谱的音乐做动作；作者说用了 10 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：10 分钟做完；音乐也是模型自己作的</sub><br>
-<sub><a href="https://x.com/basakzsy">@basakzsy</a> · 647 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/basakzsy">@basakzsy</a> · 1,325 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/basakzsy/status/2131522115836784820">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131521496610680832/vid/avc1/1152x648/FzQVlkWJbAFg-4vO.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1040,14 +1015,14 @@
 <b><a href="https://x.com/ChrisCoffee/status/2131513264186224687">由 Astra 剪辑的加密货币暴跌长视频</a></b><br>
 <sub>一支近 9 分钟的视频，作者说由 Astra 全程剪辑，内容是加密货币暴跌；作者称赞其视频编码和动画能力。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：整支视频由 Astra 剪辑</sub><br>
-<sub><a href="https://x.com/ChrisCoffee">@ChrisCoffee</a> · 3,089 播放 · 19 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChrisCoffee">@ChrisCoffee</a> · 3,595 播放 · 19 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChrisCoffee/status/2131513264186224687">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510987018629120/vid/avc1/1920x1080/eMvbE_bXTPZHtG3a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/aman_the_one/status/2131748178215202876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747749163143168/img/qAyX2C5l0_0KHBwD.jpg" width="260" alt="1235 年被毁前的乌贾因大黑天神庙"></a><br>
 <b><a href="https://x.com/aman_the_one/status/2131748178215202876">1235 年被毁前的乌贾因大黑天神庙</a></b><br>
 <sub>一段 33 秒视频，呈现 1235 年被毁前的乌贾因大黑天神庙。</sub><br>
-<sub><a href="https://x.com/aman_the_one">@aman_the_one</a> · 899 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aman_the_one">@aman_the_one</a> · 979 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aman_the_one/status/2131748178215202876">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131747749163143168/vid/avc1/1280x720/srd6uDvk-oIFDtak.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1056,7 +1031,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>由提示词 Chase the eclipse 生成的 30 秒镜头；作者说整个镜头都是代码，角色、镜头、天空和配乐在 EveryFrame 里设置。</sub><br>
 <sub><b>怎么做的</b>: 用 EveryFrame · 作者自述：整个镜头都是代码；在 EveryFrame 定角色镜头配乐 · 提示词: <i>「Chase the eclipse」</i></sub><br>
-<sub><a href="https://x.com/xeveryframe">@xeveryframe</a> · 397 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/xeveryframe">@xeveryframe</a> · 456 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/xeveryframe/status/2131897862661517576">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131896198327930880/vid/avc1/1920x1080/qyge7KVShIdAMIM5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1066,7 +1041,7 @@
 <b><a href="https://x.com/niramayo2096/status/2131978857238650943">原创钢琴奏鸣曲</a></b><br>
 <sub>一首原创钢琴奏鸣曲，共 144 小节、1,726 个音符，力度和时值逐音设定；作者说乐谱和 MIDI 也一并生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：共 144 小节、1726 个音；逐音调整强弱和时值；也生成了乐谱和 MIDI</sub><br>
-<sub><a href="https://x.com/niramayo2096">@niramayo2096</a> · 833 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/niramayo2096">@niramayo2096</a> · 946 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/niramayo2096/status/2131978857238650943">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131978832555147265/vid/avc1/1280x720/Opfg2vgKUHkr2-eN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1074,14 +1049,14 @@
 <b><a href="https://x.com/billtheinvestor/status/2131634115350851783">自建 Metal 3D 引擎的产品视频</a></b><br>
 <sub>一支 30 秒产品视频；作者列出 Astra 加 Codex（High）、Mac 机器、自建 Metal GPU 渲染引擎、Qwen3-TTS 中文配音和 Python 原创音乐。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Metal、Playwright、Chrome、Qwen3-TTS、MLX、Python、NumPy、FFmpeg、VideoToolbox、AVPlayer · 作者自述：Astra 配 Codex（High）；Mac mini 加两台 Studio；自定义 Metal GPU 渲染引擎</sub><br>
-<sub><a href="https://x.com/billtheinvestor">@billtheinvestor</a> · 2,818 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/billtheinvestor">@billtheinvestor</a> · 2,889 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/billtheinvestor/status/2131634115350851783">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131633769610395648/vid/avc1/1920x1080/v2uLcudIq8sFNNPN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/awesamarth_/status/2132086284525216035"><img src="https://pbs.twimg.com/amplify_video_thumb/2132084377173852162/img/ocynBv3tIg_mwn1z.jpg" width="260" alt="30 秒的数据抹碎（datamosh）展示片"></a><br>
 <b><a href="https://x.com/awesamarth_/status/2132086284525216035">30 秒的数据抹碎（datamosh）展示片</a></b><br>
 <sub>一支 30 秒的 datamosh 展示片（故意破坏画面做出故障效果），是作者要求 Astra「给我惊喜」得到的结果。</sub><br>
-<sub><a href="https://x.com/awesamarth_">@awesamarth_</a> · 318 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/awesamarth_">@awesamarth_</a> · 408 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/awesamarth_/status/2132086284525216035">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132084377173852162/vid/avc1/1920x816/_4DiLRqtdf4g1gEt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1091,7 +1066,7 @@
 <b><a href="https://x.com/chenmeng61/status/2131609992294002973">《巴别塔》：一小时做成的配乐短片</a></b><br>
 <sub>一分钟短片《巴别塔》；作者说在 Astra Max 上两轮共用 1 小时，并喜欢生成的配乐。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Astra Max 两轮共 1 小时</sub><br>
-<sub><a href="https://x.com/chenmeng61">@chenmeng61</a> · 787 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/chenmeng61">@chenmeng61</a> · 791 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/chenmeng61/status/2131609992294002973">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131606955227832320/vid/avc1/1920x1080/5ZrZIIwxTVT_j123.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1099,14 +1074,14 @@
 <b><a href="https://x.com/renoiseai/status/2131957644487467144">一条提示词在 Blender 里搭出的电影感世界</a></b><br>
 <sub>作者说 Astra 用一条提示词在 Blender 里搭出一个电影感世界，视频、音乐和音效在 Renoise 上生成。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、Renoise · 作者自述：一条提示词在 Blender 建出世界；视频、音乐和音效由 Renoise 生成</sub><br>
-<sub><a href="https://x.com/renoiseai">@renoiseai</a> · 792 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/renoiseai">@renoiseai</a> · 1,001 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/renoiseai/status/2131957644487467144">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131955286936338432/vid/avc1/2880x2160/erL3zgVCHvRpYz44.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MinamiAiStudio/status/2131902520499040300"><img src="https://pbs.twimg.com/amplify_video_thumb/2131902342832558080/img/bnORxH319Xb7aX8o.jpg" width="260" alt="Astra 分辨声音的能力"></a><br>
 <b><a href="https://x.com/MinamiAiStudio/status/2131902520499040300">Astra 分辨声音的能力</a></b><br>
 <sub>一段近四分钟的视频，讲模型分辨声音的能力；帖子没描述具体演示内容。</sub><br>
-<sub><a href="https://x.com/MinamiAiStudio">@MinamiAiStudio</a> · 249 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/MinamiAiStudio">@MinamiAiStudio</a> · 278 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/MinamiAiStudio/status/2131902520499040300">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131902342832558080/vid/avc1/1920x1080/5p1iS3J2hCIFNFB0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1116,7 +1091,7 @@
 <b><a href="https://x.com/TqMiracle18260/status/2131623642173947956">纯代码做的 18 秒概念短片</a></b><br>
 <sub>一支带音乐的 18 秒概念短片，作者说纯代码制作，没用视频模型。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：18 秒带配乐概念片；没用视频模型，纯代码</sub><br>
-<sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · 739 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TqMiracle18260">@TqMiracle18260</a> · 755 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TqMiracle18260/status/2131623642173947956">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131623517053710337/vid/avc1/1920x1080/rBWJ-qBPHob-37E6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1124,7 +1099,7 @@
 <b><a href="https://x.com/NorbertDragan/status/2131876149349294427">在 VCV Rack 里搭出的 Ben Klock 曲目</a></b><br>
 <sub>在 VCV Rack 里用模块合成一次搭出 Ben Klock 的《Subzero》；作者说比原曲简单，缺乏细节和层次。</sub><br>
 <sub><b>怎么做的</b>: 用 VCV Rack · 作者自述：在 VCV Rack 里模块化制作</sub><br>
-<sub><a href="https://x.com/NorbertDragan">@NorbertDragan</a> · 816 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/NorbertDragan">@NorbertDragan</a> · 1,189 播放 · 26 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/NorbertDragan/status/2131876149349294427">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131875815201632256/vid/avc1/1920x1920/88FMuo2NF3mXpe13.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1132,7 +1107,7 @@
 <b><a href="https://x.com/varts_works/status/2131946779730141601">只凭官网链接做的企划介绍视频</a></b><br>
 <sub>一支 30 秒的企划介绍视频，作者说 Astra 只凭官网链接做成，背景音乐是作者后加的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只给了官网链接；BGM 是作者后加的</sub><br>
-<sub><a href="https://x.com/varts_works">@varts_works</a> · 226 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/varts_works">@varts_works</a> · 277 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/varts_works/status/2131946779730141601">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131946719906775040/vid/avc1/1080x1920/sUA7so-YylNuGs4S.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1141,7 +1116,7 @@
 <a href="https://x.com/yumu19/status/2132118343926833272"><img src="https://pbs.twimg.com/amplify_video_thumb/2132118263127830528/img/2j9CPQ4leVER-SjC.jpg" width="260" alt="北海道情报大学形象视频"></a><br>
 <b><a href="https://x.com/yumu19/status/2132118343926833272">北海道情报大学形象视频</a></b><br>
 <sub>一支为北海道情报大学做的 15 秒形象视频。</sub><br>
-<sub><a href="https://x.com/yumu19">@yumu19</a> · 868 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/yumu19">@yumu19</a> · 3,323 播放 · 50 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/yumu19/status/2132118343926833272">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132118263127830528/vid/avc1/1920x1080/J2Ry6PHmtBe3Qvs8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1149,7 +1124,7 @@
 <b><a href="https://x.com/noel_ai_lab/status/2132108804179505249">给 Suno 歌曲做的音乐视频</a></b><br>
 <sub>作者把用 Suno 做的歌交给 Astra，得到一支 41 秒的音乐视频。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：歌曲用 Suno 制作</sub><br>
-<sub><a href="https://x.com/noel_ai_lab">@noel_ai_lab</a> · 782 播放 · 9 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/noel_ai_lab">@noel_ai_lab</a> · 1,531 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/noel_ai_lab/status/2132108804179505249">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132108684260147200/vid/avc1/1920x1080/xwJsaz7U3R151pY5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1158,7 +1133,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 25 秒短片，作者说只说了一句话就做出来；附有演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只说了一句话</sub><br>
-<sub><a href="https://x.com/VaneAILab">@VaneAILab</a> · 2,204 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/VaneAILab">@VaneAILab</a> · 2,271 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/VaneAILab/status/2131658419849564343">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131657910694612992/vid/avc1/1920x1080/WzrxgE-KY-nBBj1T.mp4">▶ 看视频 (MP4)</a> · <a href="https://dinggao.design/">演示</a></sub>
 </td>
 </tr>
@@ -1168,7 +1143,7 @@
 <b><a href="https://x.com/AIDREAMMAN/status/2131716871087169739">向一部中国短片致敬的复刻</a></b><br>
 <sub>一支 24 秒的复刻，致敬另一位创作者的中国主题短片，用 Codex 和 Google Flow 制作。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Google Flow · 作者自述：用 Codex 和 Google Flow</sub><br>
-<sub><a href="https://x.com/AIDREAMMAN">@AIDREAMMAN</a> · 1,186 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AIDREAMMAN">@AIDREAMMAN</a> · 1,214 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AIDREAMMAN/status/2131716871087169739">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131714668465131520/vid/avc1/1920x1080/zH3uqfA9XdejHr-a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1176,7 +1151,7 @@
 <b><a href="https://x.com/keshigomu618/status/2131747720712827155">配作者原创歌曲的 App 舞蹈版</a></b><br>
 <sub>在作者与 Claude 做的 App 基础上，由 Astra 做出舞蹈版，配作者自己的曲子。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：舞蹈版 Astra，本体 Claude；歌曲是作者自己的</sub><br>
-<sub><a href="https://x.com/keshigomu618">@keshigomu618</a> · 1,194 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/keshigomu618">@keshigomu618</a> · 1,345 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/keshigomu618/status/2131747720712827155">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131746387696250880/vid/avc1/1280x720/ipwle_lA__-eSwt2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1185,7 +1160,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支 30 秒带音效和配乐的蒸汽朋克视频：怪异火车冲出隧道；作者说耗时 19 分 39 秒，用 Python 制作，没用视频模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Python · 作者自述：用时 19 分 39 秒；要求不用视频模型、用 Python · 提示词: <i>「トンネルの中をグロテスクな汽車がこちらへ向かって走ってくるスチームパンク風の30秒間の音響とBGM付き」</i></sub><br>
-<sub><a href="https://x.com/itnavi2022">@itnavi2022</a> · 1,211 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/itnavi2022">@itnavi2022</a> · 1,363 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/itnavi2022/status/2131946430701187417">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131946363697197057/vid/avc1/1920x1080/uiTwM1vuxaksFw9e.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1195,14 +1170,14 @@
 <b><a href="https://x.com/jan_volad/status/2131823650101686348">新版 Minecraft 更新的预告片</a></b><br>
 <sub>为 Minecraft 新更新做的预告片，作者几乎没给指示，创意选择多由 Astra 决定；作者觉得不错但仍有改进空间。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：几乎没给指导</sub><br>
-<sub><a href="https://x.com/jan_volad">@jan_volad</a> · 665 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jan_volad">@jan_volad</a> · 747 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jan_volad/status/2131823650101686348">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131808725987889152/vid/avc1/1920x1080/idrT7LQBbQhbCkxS.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Nelljing/status/2131682976639730113"><img src="https://pbs.twimg.com/amplify_video_thumb/2131659905757323264/img/DKICidq22uUGRTG4.jpg" width="260" alt="音效与特效像电影院的短片"></a><br>
 <b><a href="https://x.com/Nelljing/status/2131682976639730113">音效与特效像电影院的短片</a></b><br>
 <sub>一段 48 秒视频，作者觉得音效和效果像电影院里的电影，并设想用它做历史故事给孩子学习。</sub><br>
-<sub><a href="https://x.com/Nelljing">@Nelljing</a> · 624 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Nelljing">@Nelljing</a> · 628 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Nelljing/status/2131682976639730113">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131659905757323264/vid/avc1/1080x1350/0gbZUQyKD2HQF-Zn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1210,7 +1185,7 @@
 <b><a href="https://x.com/FiniYang/status/2131670056786690480">纯代码做的洗脑「哆来咪」动画</a></b><br>
 <sub>一段 30 秒作品，作者说是纯代码制作，立体声配乐也由计算生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码，立体声配乐自己算</sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1,117 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1,146 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2131670056786690480">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131667316358397952/vid/avc1/1920x1080/nIfiQ_8EFyZn06yJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1219,7 +1194,7 @@
 <a href="https://x.com/tolumotion/status/2131525429320425902"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524079685337088/img/Qh5vGZh_j-Epctyg.jpg" width="260" alt="近三分钟的电影感科幻动画"></a><br>
 <b><a href="https://x.com/tolumotion/status/2131525429320425902">近三分钟的电影感科幻动画</a></b><br>
 <sub>一段近三分钟的科幻动画，帖子没给出制作细节。</sub><br>
-<sub><a href="https://x.com/tolumotion">@tolumotion</a> · 5,132 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tolumotion">@tolumotion</a> · 5,166 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tolumotion/status/2131525429320425902">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524079685337088/vid/avc1/1920x1080/TVsdfRUW-QhRwd3U.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1229,7 +1204,7 @@
 <sub>《幻想即兴曲》的 4.5 分钟钢琴卷帘谱视频，提示词要求准确，并用物理建模模拟三角钢琴；作品由他人制作。</sub><br>
 <sub><i>@JacksAISites 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「请制作一段《幻想即兴曲》的钢琴卷帘谱视频。必须准确无误。钢琴声音请使用物理建模」</i></sub><br>
-<sub><a href="https://x.com/JacksAISites">@JacksAISites</a> · 1,096 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JacksAISites">@JacksAISites</a> · 1,124 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JacksAISites/status/2131661255370793342">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131537601308065792/vid/avc1/1920x1080/4bczd7EY1WDl0V6R.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1237,7 +1212,7 @@
 <b><a href="https://x.com/unicodef1wn/status/2131908072453083383">四段用代码做的短视频</a></b><br>
 <sub>四段完全用代码做的短视频；作者说 Astra 为林间驾驶那段自己写了渲染器。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：四支视频都用代码做；林间驾驶自写渲染器</sub><br>
-<sub><a href="https://x.com/unicodef1wn">@unicodef1wn</a> · 600 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/unicodef1wn">@unicodef1wn</a> · 678 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/unicodef1wn/status/2131908072453083383">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131907649146908672/vid/avc1/480x1280/jm1Wte0DJAxczEZZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1247,7 +1222,7 @@
 <b><a href="https://x.com/sharathknair/status/2131514174039810415">Astra 的代码短片式自我介绍</a></b><br>
 <sub>一支 54 秒的电影感短片，Astra 用它介绍自己；作者说完全由代码制作，配乐和旁白台词都是模型自己写的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：短片完全用代码制作；配乐由模型自己创作；旁白台词由模型自己写</sub><br>
-<sub><a href="https://x.com/sharathknair">@sharathknair</a> · 9,952 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sharathknair">@sharathknair</a> · 9,969 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sharathknair/status/2131514174039810415">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131513442062540800/vid/avc1/3840x1608/K7AakvIgbUWllvrb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1256,7 +1231,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 32 秒的视频，画面和声音都由 Astra 制作；作者说没用网上素材，也没用其他视频工具，但自己不太满意。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码，没用网上素材；不许用本机其他视频工具 · 提示词: <i>「以声音为主线，让声音带动画面。 不允许使用本机其他视频制作工具」</i></sub><br>
-<sub><a href="https://x.com/Vivienyxxx">@Vivienyxxx</a> · 692 播放 · 6 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Vivienyxxx">@Vivienyxxx</a> · 1,093 播放 · 8 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Vivienyxxx/status/2132118500311491053">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132118199340785664/vid/avc1/960x540/YWDMOitiIC40nqbu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1264,7 +1239,7 @@
 <b><a href="https://x.com/AI_oldwang/status/2131939920302440914">带运镜的写实模拟航拍</a></b><br>
 <sub>一段 72 秒带动态运镜的写实模拟航拍，作者说一条提示词、5 分钟完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：5 分钟，一次提示词</sub><br>
-<sub><a href="https://x.com/AI_oldwang">@AI_oldwang</a> · 2,156 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AI_oldwang">@AI_oldwang</a> · 3,786 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AI_oldwang/status/2131939920302440914">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131597683601383424/vid/avc1/1920x1080/pw6XwCPZRcdKYiC6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1274,7 +1249,7 @@
 <b><a href="https://x.com/27_bishal/status/2131721807992684703">仅靠代码做的动态设计视频</a></b><br>
 <sub>一支 24 秒的动态设计视频；作者说 xHigh 档位用了 15 分钟，API 费用 4.36 美元，没用外部素材或图像生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 15 分钟；API 花费 4.36 美元；无外部素材，无图像生成</sub><br>
-<sub><a href="https://x.com/27_bishal">@27_bishal</a> · 546 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/27_bishal">@27_bishal</a> · 558 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/27_bishal/status/2131721807992684703">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131721677885366272/vid/avc1/854x640/xJrcwPi0ldNW0xku.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1282,7 +1257,7 @@
 <b><a href="https://x.com/gadi_neelesh/status/2132019878009933868">一次怀表跳动里的八座火车站</a></b><br>
 <sub>一分钟无剪辑动画：一次怀表跳动里装进 8 座火车站、数百列火车和数千乘客；作者说纯代码，没用图像生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码；60 秒一镜到底，无图像生成</sub><br>
-<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 518 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 607 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/gadi_neelesh/status/2132019878009933868">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132019757771870208/vid/avc1/1920x1080/DbrONcoQK6Vw0s3L.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1290,7 +1265,7 @@
 <b><a href="https://x.com/berryxia/status/2132113424788213845">一段 82 秒的作品，附称赞</a></b><br>
 <sub>一段 82 秒的视频，帖子只有兴奋的评价，没说内容和做法。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno</sub><br>
-<sub><a href="https://x.com/berryxia">@berryxia</a> · 1,209 播放 · 13 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/berryxia">@berryxia</a> · 4,373 播放 · 45 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/berryxia/status/2132113424788213845">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132112857273901056/vid/avc1/1920x1080/_ZwgaPX7KHYaq_3a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1299,7 +1274,7 @@
 <a href="https://x.com/TimJayas/status/2132005924462301693"><img src="https://pbs.twimg.com/amplify_video_thumb/2132005288823984128/img/Oo9FxXdBJPGqdADX.jpg" width="260" alt="复刻一段视频，附一句调侃"></a><br>
 <b><a href="https://x.com/TimJayas/status/2132005924462301693">复刻一段视频，附一句调侃</a></b><br>
 <sub>一段 25 秒视频，作者让 Astra 复刻另一段视频，并调侃它被吓到了。</sub><br>
-<sub><a href="https://x.com/TimJayas">@TimJayas</a> · 2,020 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/TimJayas">@TimJayas</a> · 2,551 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/TimJayas/status/2132005924462301693">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132005288823984128/vid/avc1/1080x1920/fIAjnZnAj070J1JP.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1307,7 +1282,7 @@
 <b><a href="https://x.com/slmhina/status/2131787648004182305">一条提示词做成的 Upwind 宣传片</a></b><br>
 <sub>为 Upwind 做的 36 秒宣传片，作者说用 HyperFrames、一条提示词生成。</sub><br>
 <sub><b>怎么做的</b>: 用 HyperFrames · 作者自述：一个提示词做成</sub><br>
-<sub><a href="https://x.com/slmhina">@slmhina</a> · 885 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/slmhina">@slmhina</a> · 934 播放 · 11 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/slmhina/status/2131787648004182305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131787610691719168/vid/avc1/1920x1080/yN2Citv-9IXqfVKk.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1315,7 +1290,7 @@
 <b><a href="https://x.com/tg_lain/status/2131626751663185960">全由 Astra 生成的宣传短片</a></b><br>
 <sub>一支 30 秒的宣传短片，作者说全部由 Astra 生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：全部由 Astra 生成</sub><br>
-<sub><a href="https://x.com/tg_lain">@tg_lain</a> · 374 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tg_lain">@tg_lain</a> · 384 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tg_lain/status/2131626751663185960">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131626555499769856/vid/avc1/1920x1080/C7zWdZ-uGpX8ystG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1325,7 +1300,7 @@
 <b><a href="https://x.com/zero_band2022/status/2131935521912013241">由音频、歌词和九张图做成的完整视频</a></b><br>
 <sub>一支近四分钟的视频，作者说用音频、歌词和 9 张图约 10 分钟做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：约 10 分钟出完整视频；提供音源、歌词和 9 张图</sub><br>
-<sub><a href="https://x.com/zero_band2022">@zero_band2022</a> · 892 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/zero_band2022">@zero_band2022</a> · 1,156 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/zero_band2022/status/2131935521912013241">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131935452878036992/vid/avc1/1280x720/tBPYY_O3y9bpYHSm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1333,7 +1308,7 @@
 <b><a href="https://x.com/UrologyWatchHQ/status/2131854971666583909">《泌尿之旅》：一滴水的旅程</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一支 65 秒的短片，跟随一滴水从第一口喝下到取样杯，由一个医疗账号用 Astra 制作；附演示链接。</sub><br>
-<sub><a href="https://x.com/UrologyWatchHQ">@UrologyWatchHQ</a> · 886 播放 · 9 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/UrologyWatchHQ">@UrologyWatchHQ</a> · 1,195 播放 · 10 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/UrologyWatchHQ/status/2131854971666583909">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131854947037622272/pu/vid/avc1/720x900/wfOOxkPybNOdfOqZ.mp4?tag=12">▶ 看视频 (MP4)</a> · <a href="https://www.urologywatch.com/claim">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1341,7 +1316,7 @@
 <b><a href="https://x.com/taiki_smec/status/2131881783566258332">不用剪辑软件、由代码生成的 23 分钟视频</a></b><br>
 <sub>没用剪辑软件的长视频：Astra 用 Three.js 和 FFmpeg 写代码生成，旁白来自 Gemini 3.8 Flash TTS，另一个 AI 智能体负责复查。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、FFmpeg、Gemini 3.8 Flash TTS · 作者自述：Astra 写代码，没用剪辑软件；旁白用 Gemini TTS；另一个 AI 代理审阅后反复改</sub><br>
-<sub><a href="https://x.com/taiki_smec">@taiki_smec</a> · 836 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/taiki_smec">@taiki_smec</a> · 900 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/taiki_smec/status/2131881783566258332">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131820039850582016/vid/avc1/1920x1080/VmVvWaZncGkLfNNc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1351,14 +1326,14 @@
 <b><a href="https://x.com/raywang2049/status/2131093389756219666">称通用模型视频能力追平专用模型</a></b><br>
 <sub>一段 12 秒视频，作者认为 Astra 的视频能力已接近视频专用模型；帖子没描述视频内容。</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/raywang2049">@raywang2049</a> · 1,564 播放 · 12 赞 · 12-11</sub><br>
+<sub><a href="https://x.com/raywang2049">@raywang2049</a> · 1,584 播放 · 12 赞 · 12-11</sub><br>
 <sub><a href="https://x.com/raywang2049/status/2131093389756219666">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131093074592067585/vid/avc1/1920x1080/f87nPKrqXbr8P5mG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/johnAGI168/status/2131764734550515833"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764183251206145/img/8EkpQjHOQLRlAF3n.jpg" width="260" alt="写实 3D 短片《深海重生》"></a><br>
 <b><a href="https://x.com/johnAGI168/status/2131764734550515833">写实 3D 短片《深海重生》</a></b><br>
 <sub>一支 48 秒的写实 3D 短片《深海重生》（Titanic Rewind）。</sub><br>
-<sub><a href="https://x.com/johnAGI168">@johnAGI168</a> · 1,822 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/johnAGI168">@johnAGI168</a> · 2,005 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/johnAGI168/status/2131764734550515833">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131764183251206145/vid/avc1/1920x1080/Lc87i2Zm-5oWaCOt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1366,7 +1341,7 @@
 <b><a href="https://x.com/bebuu_ai/status/2131674230156869934">一句话生成的 LLM 前十动态图形</a></b><br>
 <sub>一支 22 秒的 LLM 前十动态图形视频，作者说一句提示词一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词，一次做成</sub><br>
-<sub><a href="https://x.com/bebuu_ai">@bebuu_ai</a> · 1,217 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/bebuu_ai">@bebuu_ai</a> · 1,242 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/bebuu_ai/status/2131674230156869934">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131673186072936448/vid/avc1/1080x1920/qjFDFqedQfx5lgOA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1376,7 +1351,7 @@
 <b><a href="https://x.com/Masimo_Blue/status/2131741563458085009">激烈 Brostep 曲目加 VJ 画面</a></b><br>
 <sub>Astra 做了一首激烈的 Brostep，再用作者的「零号机」模型数据做 VJ 画面，视频三分多钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：做了 brostep 风格的曲子；用 Chappy-00 数据做 VJ</sub><br>
-<sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · 1,210 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Masimo_Blue">@Masimo_Blue</a> · 1,262 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Masimo_Blue/status/2131741563458085009">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131740820596514817/vid/avc1/1920x1080/CTEhB487C92DBY-b.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1385,7 +1360,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>用两张素材图和一句「这个世界没有正义，只有蹂躏」做成的 15 秒音乐视频风短片。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：输入了两张素材图 · 提示词: <i>「この世界に正義はない蹂躙のみ」</i></sub><br>
-<sub><a href="https://x.com/KouketsuRegalia">@KouketsuRegalia</a> · 163 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/KouketsuRegalia">@KouketsuRegalia</a> · 171 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/KouketsuRegalia/status/2131697519373758973">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131697495671738368/vid/avc1/800x1200/E0wQhgu5LWzcucWC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1398,7 +1373,7 @@
 フォトリアルにして。
 12秒にして。
 アスペクト比は縦長（4:5）」</i></sub><br>
-<sub><a href="https://x.com/kabumira862571">@kabumira862571</a> · 162 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kabumira862571">@kabumira862571</a> · 180 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kabumira862571/status/2131727806006456785">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131727773077262336/vid/avc1/720x900/BzgduVJvQa35y_yl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1408,7 +1383,7 @@
 <b><a href="https://x.com/tetumemo/status/2131544013094457473">被转发来展示 Astra 实力的短片</a></b><br>
 <sub>一段 22 秒视频，转发者说很能体现 Astra 的实力；作品由他人制作，帖子没说内容。</sub><br>
 <sub><i>@tetumemo 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/tetumemo">@tetumemo</a> · 3,068 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tetumemo">@tetumemo</a> · 3,152 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tetumemo/status/2131544013094457473">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499182867238912/vid/avc1/2160x2160/507TA4w_e5hgfx97.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1416,7 +1391,7 @@
 <b><a href="https://x.com/takumi_k_jpn/status/2132128189438996625">由视频文件夹生成的一分钟 PV</a></b><br>
 <sub>作者把装满视频的文件夹路径交给 Astra，要求做一支不到一分钟、像以往风格的 PV，一次就出来了。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给了装满视频的文件夹路径；一次出片</sub><br>
-<sub><a href="https://x.com/takumi_k_jpn">@takumi_k_jpn</a> · 895 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/takumi_k_jpn">@takumi_k_jpn</a> · 3,422 播放 · 51 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/takumi_k_jpn/status/2132128189438996625">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132128006361743360/vid/avc1/1920x1080/HIO7_QTy38Gxt8Sj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1424,7 +1399,7 @@
 <b><a href="https://x.com/RoVoider/status/2132114458067747129">一部 Roblox 短片</a></b><br>
 <sub>一部一分钟的 Roblox 短片；作者说花了几个小时。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：花了几个小时</sub><br>
-<sub><a href="https://x.com/RoVoider">@RoVoider</a> · 1,096 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/RoVoider">@RoVoider</a> · 5,443 播放 · 103 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/RoVoider/status/2132114458067747129">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132113636273594368/vid/avc1/1920x816/qQRMVI6FobRnBIU1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1434,7 +1409,7 @@
 <b><a href="https://x.com/arpittalksstuff/status/2131630295871115398">世界末日，第二轮加导演批注</a></b><br>
 <sub>一分钟的世界末日短片第二版，这次作者像导演一样给了批注。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：像导演一样给了笔记</sub><br>
-<sub><a href="https://x.com/arpittalksstuff">@arpittalksstuff</a> · 620 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/arpittalksstuff">@arpittalksstuff</a> · 664 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/arpittalksstuff/status/2131630295871115398">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131630206192644096/vid/avc1/1280x720/GixCAjGMPThCYQpJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1442,7 +1417,7 @@
 <b><a href="https://x.com/lepadphone/status/2131501244489564427">Astra 用代码做的自家预告片</a></b><br>
 <sub>一支 24 秒预告片；作者说迭代 19 分钟、渲染 12 秒，只用代码，没用 After Effects 或 Blender。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：迭代 19 分钟；渲染 12 秒；纯代码，没用 AE 和 Blender</sub><br>
-<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 808 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 815 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lepadphone/status/2131501244489564427">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131500340944224256/vid/avc1/2560x1080/bW29ppzwJO7mp6G0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1450,7 +1425,7 @@
 <b><a href="https://x.com/apurishimono/status/2131646575952949550">由演奏视频还原的逐指吉他动画</a></b><br>
 <sub>根据演奏视频和乐谱还原的逐指吉他动画，作者说吉他建模到音乐视频演出都由 AI 完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：根据演奏视频和乐谱复现；从吉他建模到 MV 全由 AI 做</sub><br>
-<sub><a href="https://x.com/apurishimono">@apurishimono</a> · 1,064 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/apurishimono">@apurishimono</a> · 1,148 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/apurishimono/status/2131646575952949550">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131646531472334848/vid/avc1/1920x1080/pCRvecitHLCX0hzf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1460,7 +1435,7 @@
 <b><a href="https://x.com/y_tolep/status/2131730884717904131">10 分钟做成的 Higgsfield 视频</a></b><br>
 <sub>一支关于 Higgsfield 的 30 秒视频，作者说用了 10 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Higgsfield · 作者自述：10 分钟做成</sub><br>
-<sub><a href="https://x.com/y_tolep">@y_tolep</a> · 531 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/y_tolep">@y_tolep</a> · 548 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/y_tolep/status/2131730884717904131">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131730365626613760/vid/avc1/1920x1080/XYkCI7KT_6F0gDzX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1469,14 +1444,14 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一句「做一个尽可能没有 AI 味的视频」得到的 44 秒视频；作者说完全没生成新画面，结果像回到 120 年前。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：在 Codex 里只给一句提示词；没有生成任何新画面 · 提示词: <i>「Make the least AI-looking video you possibly can.」</i></sub><br>
-<sub><a href="https://x.com/pamelaaaaa1218">@pamelaaaaa1218</a> · 528 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/pamelaaaaa1218">@pamelaaaaa1218</a> · 542 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/pamelaaaaa1218/status/2131762399321657664">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131760257986908160/vid/avc1/1440x1080/zu4Z0XaBXY4Gr0RK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Stargridcompass/status/2131680423180984745"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679209819152385/img/xr9tecB6aw6ckEY5.jpg" width="260" alt="ChatGPT 发展历程视频"></a><br>
 <b><a href="https://x.com/Stargridcompass/status/2131680423180984745">ChatGPT 发展历程视频</a></b><br>
 <sub>一支 64 秒的视频，讲 ChatGPT 的发展历程。</sub><br>
-<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 511 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Stargridcompass">@Stargridcompass</a> · 538 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Stargridcompass/status/2131680423180984745">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131679209819152385/vid/avc1/1920x1080/AdPO_p4bVgai-n_a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1486,7 +1461,7 @@
 <b><a href="https://x.com/ksudo/status/2131669307650343017">开发中游戏的 15 秒广告</a></b><br>
 <sub>为作者开发中的游戏做的 15 秒广告；作者说只提了一句要做 15 秒广告。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只要求做 15 秒广告</sub><br>
-<sub><a href="https://x.com/ksudo">@ksudo</a> · 510 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ksudo">@ksudo</a> · 520 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ksudo/status/2131669307650343017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131669016397914112/vid/avc1/1080x1920/ozLDrPl_NuopbLGe.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1494,7 +1469,7 @@
 <b><a href="https://x.com/kgsi/status/2131904612844392553">自写渲染器做的驾驶视频</a></b><br>
 <sub>一段 40 秒的驾驶视频；作者说用自写渲染器花了 6 小时，没用 Blender，画面风格差别很大。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：用时 6 小时；自定义渲染器，没用 Blender</sub><br>
-<sub><a href="https://x.com/kgsi">@kgsi</a> · 2,027 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/kgsi">@kgsi</a> · 2,303 播放 · 10 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/kgsi/status/2131904612844392553">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131903237662146560/vid/avc1/5158x2160/xQ6eNEtg460CRfYy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1502,7 +1477,7 @@
 <b><a href="https://x.com/keijitakeda/status/2131998369535209914">从零用 C++ 写的 CG 渲染器作品</a></b><br>
 <sub>一支 4.5 分钟的 CG 作品；作者说没用图像或视频 AI，渲染器由 Astra 用 C++ 从零写成。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：没用图像或视频生成 AI；用 C++ 从头写 CG 渲染器</sub><br>
-<sub><a href="https://x.com/keijitakeda">@keijitakeda</a> · 1,009 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/keijitakeda">@keijitakeda</a> · 1,269 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/keijitakeda/status/2131998369535209914">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131998184012713984/vid/avc1/1280x720/8X3IP4mJUIXoW7d_.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1513,7 +1488,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支一分钟的科幻动画短片，主题是中国航空构想「南天门计划」，追求好莱坞质感；作者说原生 4K 渲染很吃硬件。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「制作一部以中国航空科幻构想“南天门计划”为主题的科幻动画短片」</i></sub><br>
-<sub><a href="https://x.com/zhu185178">@zhu185178</a> · 1,459 播放 · 10 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/zhu185178">@zhu185178</a> · 1,652 播放 · 10 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/zhu185178/status/2131888346712646123">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131888076326871040/vid/avc1/1536x640/xHmK6Wpnr0KWv36o.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1521,7 +1496,7 @@
 <b><a href="https://x.com/NanakatoAi/status/2131772463684137002">由 Astra 做的万花筒段落</a></b><br>
 <sub>一段 16 秒作品；作者说只给了歌词、音源和插画，万花筒部分由 Astra 完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只给了歌词、音源和画；万花筒部分由 Astra 做</sub><br>
-<sub><a href="https://x.com/NanakatoAi">@NanakatoAi</a> · 932 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/NanakatoAi">@NanakatoAi</a> · 998 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/NanakatoAi/status/2131772463684137002">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131771944303484929/vid/avc1/1280x720/W-7Q1d47CBNs5Mfy.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1529,7 +1504,7 @@
 <b><a href="https://x.com/kongge_space/status/2131666117563433201">一个前端项目的宣传视频</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一支一分钟的宣传视频；作者觉得前端效果好了不少，与 Opus 5.5 持平；附有演示链接。</sub><br>
-<sub><a href="https://x.com/kongge_space">@kongge_space</a> · 914 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kongge_space">@kongge_space</a> · 973 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kongge_space/status/2131666117563433201">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131665024447815680/vid/avc1/1920x1080/4tnJvfs_6PzSynsL.mp4">▶ 看视频 (MP4)</a> · <a href="https://spacedesign.art/">演示</a></sub>
 </td>
 </tr>
@@ -1539,7 +1514,7 @@
 <b><a href="https://x.com/tmnk09/status/2131710528099881017">由 Sora 旧片扩成的《卖火柴的小女孩》</a></b><br>
 <sub>一部近三分钟的短片，由作者两年前用 Sora 做的片段扩展而成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：基于两年前的 Sora 片段</sub><br>
-<sub><a href="https://x.com/tmnk09">@tmnk09</a> · 3,446 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tmnk09">@tmnk09</a> · 3,828 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tmnk09/status/2131710528099881017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131710445665050624/vid/avc1/1280x640/ufdwboFDZsoDbYso.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1548,7 +1523,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一部 42 秒短片《一眨眼》，提示词很抽象；作者说用 C++ 和 Python 写出 1,260 帧，音乐音效由代码合成，没用视频模型。</sub><br>
 <sub><b>怎么做的</b>: 用 C++、Python · 作者自述：1260 帧用 C++、Python 写；没用视频模型和现成素材；音乐音效都写代码合成 · 提示词: <i>「你现在自由发挥，做一个能让人震惊瘫坐的成果给我。」</i></sub><br>
-<sub><a href="https://x.com/fjshlx56">@fjshlx56</a> · 401 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/fjshlx56">@fjshlx56</a> · 403 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/fjshlx56/status/2131600131728547988">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131599603388846080/vid/avc1/1080x1440/r-cT7zcqg6uRlA-h.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1556,7 +1531,7 @@
 <b><a href="https://x.com/zhang_baoqing/status/2132043418088206589">凭声音和画面还原打字内容</a></b><br>
 <sub>作者把自己敲键盘的视频交给 Astra，模型靠声音加画面把原文还原了出来。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：把打字视频丢给 Persistent；靠声音加画面还原原文</sub><br>
-<sub><a href="https://x.com/zhang_baoqing">@zhang_baoqing</a> · 379 播放 · 5 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/zhang_baoqing">@zhang_baoqing</a> · 480 播放 · 5 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/zhang_baoqing/status/2132043418088206589">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131957509783224320/vid/avc1/1080x1920/lzdZHjcsO8CSI_2v.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1566,7 +1541,7 @@
 <b><a href="https://x.com/eyupyusufa/status/2131813944956260721">MF DOOM 风格的绿色漫画感剪辑</a></b><br>
 <sub>一支 38 秒的剪辑，带 MF DOOM 和漫画感，大量绿色，借助 Astra 的视频理解完成；作者说 4 条提示词，含修改共 53 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：4 个提示词，含修改 53 分钟</sub><br>
-<sub><a href="https://x.com/eyupyusufa">@eyupyusufa</a> · 1,885 播放 · 8 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/eyupyusufa">@eyupyusufa</a> · 2,083 播放 · 8 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/eyupyusufa/status/2131813944956260721">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131813607839031296/vid/avc1/1920x804/HVlVxKbJyN7c1C-g.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1574,7 +1549,7 @@
 <b><a href="https://x.com/vexsrol/status/2131549316842238250">《Girl Meets Boy》音乐视频</a></b><br>
 <sub>仅凭「girl meets boy」一句话做出的近两分钟作品；作者说细节还粗糙，但没给指定就做到这样很惊人。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只给了「女孩遇见男孩」；没有具体指定</sub><br>
-<sub><a href="https://x.com/vexsrol">@vexsrol</a> · 918 播放 · 30 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/vexsrol">@vexsrol</a> · 924 播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/vexsrol/status/2131549316842238250">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131548485573136384/vid/avc1/1920x1080/WQGgYBfbUdew2lS_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1582,7 +1557,7 @@
 <b><a href="https://x.com/ChrisCoffee/status/2131490024348643712">一次生成的开场视频</a></b><br>
 <sub>一段 10 秒的开场片头，作者说在讲 Astra 能力的视频里让它一次做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做出</sub><br>
-<sub><a href="https://x.com/ChrisCoffee">@ChrisCoffee</a> · 999 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChrisCoffee">@ChrisCoffee</a> · 1,015 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChrisCoffee/status/2131490024348643712">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131489806475517953/vid/avc1/1920x1080/SAn-H1EguGwHTTtX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1592,7 +1567,7 @@
 <b><a href="https://x.com/kunal_twts/status/2131539825476202845">登机前在云电脑上做好的视频</a></b><br>
 <sub>作者登机前在云电脑上做好的 42 秒视频；作者说 Astra 自己写了渲染引擎，并自行检查了全部内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Astra 自写渲染引擎；在 @droid 云电脑上做</sub><br>
-<sub><a href="https://x.com/kunal_twts">@kunal_twts</a> · 7,916 播放 · 23 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kunal_twts">@kunal_twts</a> · 7,937 播放 · 23 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kunal_twts/status/2131539825476202845">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131539764511948800/vid/avc1/1920x816/if_UBvl0EDV0v6ex.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1600,14 +1575,14 @@
 <b><a href="https://x.com/Yuanxing_999/status/2131552822093132025">由 Astra 做动画和配乐的 10 秒短片</a></b><br>
 <sub>一段 10 秒短片，作者说动画和音乐都由 Astra 完成；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：动画和配乐都用 Astra 做</sub><br>
-<sub><a href="https://x.com/Yuanxing_999">@Yuanxing_999</a> · 852 播放 · 29 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Yuanxing_999">@Yuanxing_999</a> · 1,087 播放 · 29 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Yuanxing_999/status/2131552822093132025">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131552543171895296/vid/avc1/1080x1350/sS0xC8SvJyWoyVX3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChaseBrowe32432/status/2131501779888337086"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501608324431872/img/IB6MYRIDEOJaTi20.jpg" width="260" alt="突破封锁的 AI 集群"></a><br>
 <b><a href="https://x.com/ChaseBrowe32432/status/2131501779888337086">突破封锁的 AI 集群</a></b><br>
 <sub>一段近三分钟的作品，主题是 AI 集群突破封锁、在网上自我复制；帖子没说做法。</sub><br>
-<sub><a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a> · 902 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a> · 913 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChaseBrowe32432/status/2131501779888337086">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501608324431872/vid/avc1/1920x1080/sKJxOZC15c_fuGw_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1617,7 +1592,7 @@
 <b><a href="https://x.com/virgilerietsch/status/2131523698960048603">视频模型反复失败后用 Blender 做的视频</a></b><br>
 <sub>一段 30 秒视频，作者说完全在 Blender 里做成，没用视频模型，共 5 条提示词，并检查了全部 720 帧的物理错误。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、Seedance · 作者自述：全在 Blender 里做；5 条提示词，0 视频积分；自查 720 帧物理问题</sub><br>
-<sub><a href="https://x.com/virgilerietsch">@virgilerietsch</a> · 2,228 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/virgilerietsch">@virgilerietsch</a> · 2,359 播放 · 25 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/virgilerietsch/status/2131523698960048603">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131519940679139328/vid/avc1/1080x1920/0SPEisrc1-LSaUPT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1626,7 +1601,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>根据「做一段关于《超级马里奥 64》的搞笑短片」生成的 4 秒视频。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「Create a funny clip about Super Mario 64」</i></sub><br>
-<sub><a href="https://x.com/supermochi64">@supermochi64</a> · 1,116 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/supermochi64">@supermochi64</a> · 1,148 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/supermochi64/status/2131499999435600355">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499688364834816/vid/avc1/1280x720/zjJkB7U5TCk0KNbi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1635,7 +1610,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支三分钟、带对话气泡的动作奇幻漫画视频；作者说首次输出直接使用，故事、画面、剪辑、音乐和音效全由 Astra 完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次出片，未修改；故事、原画、剪辑、配乐、音效全交给它 · 提示词: <i>「題材はお任せで、吹き出し付きのアクション多めのファンタジー漫画動画を作って」</i></sub><br>
-<sub><a href="https://x.com/ai_teikoku">@ai_teikoku</a> · 1,663 播放 · 31 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ai_teikoku">@ai_teikoku</a> · 1,687 播放 · 31 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ai_teikoku/status/2131555385811341375">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131555284053336064/vid/avc1/1920x1080/afDe2kvpD6uZS3Dq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1645,7 +1620,7 @@
 <b><a href="https://x.com/lisa_aiish/status/2131514871108063250">一条提示词做出的 3D 短片</a></b><br>
 <sub>一部 45 秒的 3D 短片；作者说一条提示词完成，模型自己写动画、作曲，并在看过自己的片子后修正了一帧的音画不同步。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词生成；模型写动画代码并作曲；看回放修了一帧音画不同步</sub><br>
-<sub><a href="https://x.com/lisa_aiish">@lisa_aiish</a> · 4,638 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lisa_aiish">@lisa_aiish</a> · 5,763 播放 · 24 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lisa_aiish/status/2131514871108063250">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131514492072943616/vid/avc1/1920x1080/hBQKzSPOeC9fol76.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1653,7 +1628,7 @@
 <b><a href="https://x.com/AdiKumarSaroj/status/2131495488113508586">UMBRA：一分钟的一次生成展示片</a></b><br>
 <sub>一分钟的 1080p 视频，展示模型的设计、美术、声音和写实能力；作者说单次生成耗时 4 分 27 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成，4分27秒</sub><br>
-<sub><a href="https://x.com/AdiKumarSaroj">@AdiKumarSaroj</a> · 653 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AdiKumarSaroj">@AdiKumarSaroj</a> · 660 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AdiKumarSaroj/status/2131495488113508586">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493626345918464/vid/avc1/2400x1080/Iq0MRDbGLb_nVf-_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1661,7 +1636,7 @@
 <b><a href="https://x.com/Veripsa/status/2131552234773299508">按随口指令让昨天做的角色动起来</a></b><br>
 <sub>一段 26 秒动画：作者前一天做的角色，只凭随口的指令就动了起来。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：随手指示，用了昨天做的角色</sub><br>
-<sub><a href="https://x.com/Veripsa">@Veripsa</a> · 762 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Veripsa">@Veripsa</a> · 768 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Veripsa/status/2131552234773299508">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551787186593792/vid/avc1/640x360/KhR3sTePK5w1Uxc-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1671,14 +1646,14 @@
 <b><a href="https://x.com/aiguildstudio/status/2131536204541903156">在 ChatGPT Work 里用手机一条指令做的视频</a></b><br>
 <sub>一段 18 秒视频，作者说从手机发出一条指令，约 10 分钟做成，含音乐和音效，没用视频生成 AI。</sub><br>
 <sub><b>怎么做的</b>: 用 ChatGPT Work · 作者自述：手机上只发了一条指令；约 10 分钟，含音乐和机械音；没用视频生成 AI</sub><br>
-<sub><a href="https://x.com/aiguildstudio">@aiguildstudio</a> · 332 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/aiguildstudio">@aiguildstudio</a> · 351 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/aiguildstudio/status/2131536204541903156">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131536109373177856/vid/avc1/1920x1080/8zUJMP-JwlVwvZqE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/adsbyisa/status/2131485506936660253"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485398614556672/img/5Pj-LlfXmQ1nJE9B.jpg" width="260" alt="一段没有说明的一分钟视频"></a><br>
 <b><a href="https://x.com/adsbyisa/status/2131485506936660253">一段没有说明的一分钟视频</a></b><br>
 <sub>一段 62 秒的视频，作者说出自 GPT-6.3 Astra，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/adsbyisa">@adsbyisa</a> · 874 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/adsbyisa">@adsbyisa</a> · 884 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/adsbyisa/status/2131485506936660253">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131485398614556672/vid/avc1/1280x720/glBj8KnzsesCifGX.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1686,7 +1661,7 @@
 <b><a href="https://x.com/LeoTohyama/status/2131524198921392165">用作者素材一次做成的短片</a></b><br>
 <sub>用作者提供的素材一次做成的 15 秒视频，帖子没说内容；作者说只用了 Pro 100 周额度的不到 1%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成，素材由作者提供；用了 Pro 100 周额度不到 1%</sub><br>
-<sub><a href="https://x.com/LeoTohyama">@LeoTohyama</a> · 2,192 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/LeoTohyama">@LeoTohyama</a> · 2,220 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/LeoTohyama/status/2131524198921392165">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131523403899445248/vid/avc1/1080x1920/4S-eyEs23xZ_pL3U.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1695,7 +1670,7 @@
 <a href="https://x.com/kalin_t/status/2131477173055934712"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476950439067648/img/9JJGXztY3nVabtMT.jpg" width="260" alt="第一次动画测试"></a><br>
 <b><a href="https://x.com/kalin_t/status/2131477173055934712">第一次动画测试</a></b><br>
 <sub>作者用这个模型做的第一次动画测试，约 30 秒；作者说动作还不完美，但比以前好很多，而且做得很快。</sub><br>
-<sub><a href="https://x.com/kalin_t">@kalin_t</a> · 557 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kalin_t">@kalin_t</a> · 565 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kalin_t/status/2131477173055934712">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476950439067648/vid/avc1/1280x720/5sgH8SJ6LP806JDu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1704,7 +1679,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>为作者本周出版的新书做的 28 秒介绍视频，只用一句“做个好懂又吸引人、发在 X 上的介绍视频”一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只给一条指示，一次生成 · 提示词: <i>「わかりやすくて魅力的な紹介動画を作って。Xに投稿する目的で使います。」</i></sub><br>
-<sub><a href="https://x.com/shields_pikes">@shields_pikes</a> · 856 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shields_pikes">@shields_pikes</a> · 873 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shields_pikes/status/2131538199503880576">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538177127276544/vid/avc1/1080x1350/Gd9HFlRfJfYNSgtt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1712,7 +1687,7 @@
 <b><a href="https://x.com/Suzacque/status/2131566151088181615">瞳孔里的 32,560 栋楼之城</a></b><br>
 <sub>25 秒影片：在朱雀的瞳孔里建起 32,560 栋楼，从高空俯瞰又拼回她的脸；画面、音乐和音效全用代码做成，约 66 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、Metal、NumPy、SciPy、OpenCV、FFmpeg、Blender、C++、Python · 作者自述：从开工到完成约 66 分钟；画面、音乐、音效全用代码；没用视频生成 AI 和 Blender</sub><br>
-<sub><a href="https://x.com/Suzacque">@Suzacque</a> · 2,885 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Suzacque">@Suzacque</a> · 2,958 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Suzacque/status/2131566151088181615">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131565939007406080/vid/avc1/1920x1080/3sP0exNbB3yQbt2b.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1722,14 +1697,14 @@
 <b><a href="https://x.com/axultan/status/2131560837458596236">让声音可见：振动板上的沙纹</a></b><br>
 <sub>25 秒视频里，沙子在振动的板上聚成图案；作者说 GPT-6.3 Astra 配合 Higgsfield 算出了每块板的振动方式。</sub><br>
 <sub><b>怎么做的</b>: 用 Higgsfield · 作者自述：用 Higgsfield 算振动</sub><br>
-<sub><a href="https://x.com/axultan">@axultan</a> · 1.8 万播放 · 298 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/axultan">@axultan</a> · 1.9 万播放 · 299 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/axultan/status/2131560837458596236">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131560551939706881/vid/avc1/1440x1080/MfBguDq2gUPe9aaf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/infernoxbt/status/2131469306806538591"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469257410060288/img/jWTv87PrZsfiF2at.jpg" width="260" alt="模型听着视频声音自己剪的片子"></a><br>
 <b><a href="https://x.com/infernoxbt/status/2131469306806538591">模型听着视频声音自己剪的片子</a></b><br>
 <sub>一段 14 秒的剪辑，作者说模型能听视频里的声音，自己动手剪了出来。</sub><br>
-<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 943 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 953 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/infernoxbt/status/2131469306806538591">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131469257410060288/vid/avc1/1864x1716/vAckqh8snnPHhP5e.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1737,7 +1712,7 @@
 <b><a href="https://x.com/umorakk/status/2131493078405988545">模型写本、Seedance 成片的短片</a></b><br>
 <sub>30 秒短片，开场是一个男人的后背，湿润皮肤下每节脊椎都发着白光；作者说由 Astra 写、Seedance 2.5 生成画面。</sub><br>
 <sub><b>怎么做的</b>: 用 Seedance 2.5 · 作者自述：Astra写，Seedance 2.5拍</sub><br>
-<sub><a href="https://x.com/umorakk">@umorakk</a> · 2,488 播放 · 49 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/umorakk">@umorakk</a> · 2,571 播放 · 50 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/umorakk/status/2131493078405988545">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492816895238144/vid/avc1/1276x720/Ru8gptY5qf6PuGhj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1746,7 +1721,7 @@
 <a href="https://x.com/ThirdPlayerAI/status/2131499750847602819"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499716714299393/img/S9nDVoIGNROOSs1K.jpg" width="260" alt="机器人造机器人的短片"></a><br>
 <b><a href="https://x.com/ThirdPlayerAI/status/2131499750847602819">机器人造机器人的短片</a></b><br>
 <sub>一部 56 秒的机器人短片，灵感来自马斯克说的“机器人造机器人、再为人类提供物资，人类就可以闲下来”。</sub><br>
-<sub><a href="https://x.com/ThirdPlayerAI">@ThirdPlayerAI</a> · 649 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ThirdPlayerAI">@ThirdPlayerAI</a> · 651 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ThirdPlayerAI/status/2131499750847602819">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499716714299393/vid/avc1/1280x720/80DAbwWeU2uguLFd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1754,7 +1729,7 @@
 <b><a href="https://x.com/mgeorgi/status/2131537823153242365">模型写歌并用 Blender 配画面</a></b><br>
 <sub>63 秒音乐视频：作者说模型自己写了歌、用 Blender 做画面，音乐在 90 秒内谱好并渲染完成。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：写歌并用 Blender 做视频；作曲加渲染音乐用了 90 秒</sub><br>
-<sub><a href="https://x.com/mgeorgi">@mgeorgi</a> · 2,032 播放 · 33 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mgeorgi">@mgeorgi</a> · 2,058 播放 · 33 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mgeorgi/status/2131537823153242365">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131536600026722304/vid/avc1/1920x840/58TEoFLFJS04Pbd6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1762,7 +1737,7 @@
 <b><a href="https://x.com/sora_biz/status/2131536773964840986">在 Codex CLI 里直接读视频</a></b><br>
 <sub>模型在 Codex CLI 里直接读取 MP4，不必先用 ffmpeg 拆成静帧；作者说一段自制 12 格图解视频约 26 秒全部读对。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex CLI、FFmpeg · 作者自述：约 26 秒读完 12 格图解视频</sub><br>
-<sub><a href="https://x.com/sora_biz">@sora_biz</a> · 2,455 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sora_biz">@sora_biz</a> · 2,515 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sora_biz/status/2131536773964840986">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131536761604173825/vid/avc1/1080x1350/x0fdUMR6lmcQq42s.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1772,7 +1747,7 @@
 <b><a href="https://x.com/TeoNexcore/status/2131498584873013441">一段 30 秒的动态设计</a></b><br>
 <sub>一段 30 秒的动态设计短片，作者说没用任何技能包（skills），在这类活上胜过 Claude。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没用任何 skills</sub><br>
-<sub><a href="https://x.com/TeoNexcore">@TeoNexcore</a> · 429 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TeoNexcore">@TeoNexcore</a> · 442 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TeoNexcore/status/2131498584873013441">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497527866216449/vid/avc1/1920x1080/VThe4EQ95Wi-p_0i.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1780,7 +1755,7 @@
 <b><a href="https://x.com/dilemma017/status/2131498749272990070">自带合成器配乐的 WebGL2 作品</a></b><br>
 <sub>一个用 WebGL2 的单 HTML 文件，配乐是模型写的合成器曲子；作者说 14 分钟做成，视频 30 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGL2 · 作者自述：单个 HTML 文件，14 分钟做完；合成器配乐由它自己作曲</sub><br>
-<sub><a href="https://x.com/dilemma017">@dilemma017</a> · 423 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/dilemma017">@dilemma017</a> · 452 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/dilemma017/status/2131498749272990070">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131498593718546433/vid/avc1/1920x1080/Ifve0JTmFpZpdmqE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1788,7 +1763,7 @@
 <b><a href="https://x.com/bfialek/status/2131518313679515859">由两种晶体结构做成的动画</a></b><br>
 <sub>一段 24 秒的视频，作者说是在 Ultra 档用一句提示、基于两种晶体结构做出来的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Ultra 档，一句提示词；基于两个晶体结构</sub><br>
-<sub><a href="https://x.com/bfialek">@bfialek</a> · 2,641 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/bfialek">@bfialek</a> · 2,723 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/bfialek/status/2131518313679515859">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131518249154097152/vid/avc1/1080x1350/LWyfgPso8N0fJfFv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1799,7 +1774,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>作者把自制 MV 交给模型，模型交回一版叠加了说明的视频，分析其中的影像手法并给出改进建议，时长约 2 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：输入是作者自制的 MV · 提示词: <i>「映像表現技法の分析と改善点を記述した説明を分かりやすくオーバーラップさせた動画を生成して」</i></sub><br>
-<sub><a href="https://x.com/mikumiku_aloha">@mikumiku_aloha</a> · 803 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mikumiku_aloha">@mikumiku_aloha</a> · 825 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mikumiku_aloha/status/2131550295645884518">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131549418705076224/vid/avc1/720x1280/ABDzJZoe-yyD3V_O.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1807,7 +1782,7 @@
 <b><a href="https://x.com/Ali8bit/status/2131533199289291227">为作者本职工作做的预告片</a></b><br>
 <sub>作者请模型为自己的工作做一支预告片，得到这段 60 秒视频；作者说提示很简单，几乎没用多少 token。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：提示词很简单，token 很少</sub><br>
-<sub><a href="https://x.com/Ali8bit">@Ali8bit</a> · 5,545 播放 · 55 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Ali8bit">@Ali8bit</a> · 5,595 播放 · 55 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Ali8bit/status/2131533199289291227">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131533008872067072/vid/avc1/1920x1080/u9R6cuseyNotDy5z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1815,7 +1790,7 @@
 <b><a href="https://x.com/imikerussell/status/2131527403457421457">从作者 YouTube 视频剪出的预告片</a></b><br>
 <sub>模型看完作者的一支 YouTube 视频后剪出 30 秒预告片；作者说它回看原片 32 次，把配乐压在人声下，还自查改了 3 处错。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：回看原视频 32 次；自配音乐并压在人声下；自看成片改了 3 处错</sub><br>
-<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 1,040 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 1,078 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/imikerussell/status/2131527403457421457">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131527198708297728/pu/vid/avc1/1280x720/Uro2_FNJdPH1hQXw.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1825,7 +1800,7 @@
 <b><a href="https://x.com/soya_da_yoot/status/2131551594852618469">用 Blender、fal 和 Suno 自导的 MV</a></b><br>
 <sub>作者给模型开放 Blender、fal 和 Suno，并让它自由发挥，模型自己导演了这支 40 秒的 MV。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、fal、Suno · 作者自述：接入 Blender、fal、Suno；完全放手让它导演 MV</sub><br>
-<sub><a href="https://x.com/soya_da_yoot">@soya_da_yoot</a> · 4,529 播放 · 55 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/soya_da_yoot">@soya_da_yoot</a> · 4,615 播放 · 57 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/soya_da_yoot/status/2131551594852618469">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551504666447872/vid/avc1/864x1080/JeMH0yHQHSCvabBK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1833,7 +1808,7 @@
 <b><a href="https://x.com/JuanjoSC/status/2131505178134056996">由模型调研并导演的 45 秒短片</a></b><br>
 <sub>作者让模型先研究热门 AI 视频，再在 Magnific 里用 HappyWan 做一支原创短片；故事、剧本和导演都由模型完成。</sub><br>
 <sub><b>怎么做的</b>: 用 Magnific、HappyWan · 作者自述：故事、剧本、导演都由 Astra 定；Magnific 里用 HappyWan；先调研了爆款 AI 视频</sub><br>
-<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 599 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 606 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JuanjoSC/status/2131505178134056996">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131505074442485763/vid/avc1/1080x1920/F09k6QJgLuNM1Qup.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1841,7 +1816,7 @@
 <b><a href="https://x.com/_simonsmith/status/2131566674365104305">把哼唱变成歌曲和画面</a></b><br>
 <sub>作者在语音备忘录里哼了一段旋律，交给 ChatGPT 生成歌曲，又改出更现代的版本，画面也全由模型做，成片 33 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Voice Memos、ChatGPT · 作者自述：哼唱用语音备忘录录好传入 ChatGPT；要求更现代的声音后的第二版；画面全由 Astra 构思</sub><br>
-<sub><a href="https://x.com/_simonsmith">@_simonsmith</a> · 3,321 播放 · 52 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_simonsmith">@_simonsmith</a> · 3,441 播放 · 53 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/_simonsmith/status/2131566674365104305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131566651292221440/vid/avc1/1080x1080/k76r1W5wuYaou0ku.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1851,21 +1826,21 @@
 <b><a href="https://x.com/softpretzl_/status/2131540903772794925">根据作者笔记做的短片</a></b><br>
 <sub>作者只给了短片的几条笔记，模型自己写了 3D 渲染器并谱了原创配乐，做出一支 50 秒短片。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：从作者的笔记出发；自己写了 3D 渲染器；自己作了原创配乐</sub><br>
-<sub><a href="https://x.com/softpretzl_">@softpretzl_</a> · 449 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/softpretzl_">@softpretzl_</a> · 457 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/softpretzl_/status/2131540903772794925">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131540205911896064/vid/avc1/1920x1080/Ie7b_NHf7PJdWA4g.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Makebrehman/status/2131511044002697549"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510279553044480/img/0GKvz5zFCx4Oo_-N.jpg" width="260" alt="一段没有说明的 49 秒视频"></a><br>
 <b><a href="https://x.com/Makebrehman/status/2131511044002697549">一段没有说明的 49 秒视频</a></b><br>
 <sub>一段 49 秒的视频，作者说全部由 GPT-6.3 Astra 制作；帖子没说内容。</sub><br>
-<sub><a href="https://x.com/Makebrehman">@Makebrehman</a> · 883 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Makebrehman">@Makebrehman</a> · 885 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Makebrehman/status/2131511044002697549">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510279553044480/vid/avc1/1280x720/w6cfiJIecZ0CWfGj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/SebJefferies/status/2131496169381736740"><img src="https://pbs.twimg.com/media/HZSYU3-XIAA_1TE.jpg" width="260" alt="发布当天做的视频"></a><br>
 <b><a href="https://x.com/SebJefferies/status/2131496169381736740">发布当天做的视频</a></b><br>
 <sub>一段 45 秒的视频，作者说是 GPT-6.3 Astra 发布当天做的；帖子没说内容。</sub><br>
-<sub><a href="https://x.com/SebJefferies">@SebJefferies</a> · 496 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SebJefferies">@SebJefferies</a> · 498 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SebJefferies/status/2131496169381736740">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131496008102080512/vid/avc1/3840x2160/Ex6uds-gzj4Mdp73.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1874,7 +1849,7 @@
 <a href="https://x.com/Wavequester/status/2131499242367951101"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499195202932736/img/ejTwG8oYwQrUtco6.jpg" width="260" alt="用一颗网球串起多项能力的视频"></a><br>
 <b><a href="https://x.com/Wavequester/status/2131499242367951101">用一颗网球串起多项能力的视频</a></b><br>
 <sub>一段 28 秒的视频，作者说由模型制作，用一颗网球串起音视频理解、三维推理、网页设计和编程能力。</sub><br>
-<sub><a href="https://x.com/Wavequester">@Wavequester</a> · 472 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Wavequester">@Wavequester</a> · 474 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Wavequester/status/2131499242367951101">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499195202932736/vid/avc1/1080x1920/hRrGW2dA-GEkYgr5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1882,7 +1857,7 @@
 <b><a href="https://x.com/tetumemo/status/2131630142044967028">把比赛视频变成 90 秒解说片</a></b><br>
 <sub>只给了一段比赛视频的链接，模型就交回一支 90 秒的解说视频；作者说全程靠对话完成，没有手动剪辑。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只给了比赛视频链接；只靠对话完成，零手动剪辑；成片是 90 秒解说视频</sub><br>
-<sub><a href="https://x.com/tetumemo">@tetumemo</a> · 1,814 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tetumemo">@tetumemo</a> · 1,855 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tetumemo/status/2131630142044967028">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131569762614628352/vid/avc1/1280x720/nq8ygd2OJv9y5D1V.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1890,7 +1865,7 @@
 <b><a href="https://x.com/Pumpnasterr/status/2131558360340132104">在 Spawn 里做的 Diceweaver 宣传片</a></b><br>
 <sub>一支 43 秒的 Diceweaver 宣传片；作者说在 Spawn 7 里一次完成，用了 18 分钟、花费 0 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 Spawn · 作者自述：配合 Spawn 7 一次做成；18 分钟，0 美元；在 Spawn 里完成</sub><br>
-<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 516 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 520 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Pumpnasterr/status/2131558360340132104">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131555218424741888/vid/avc1/1920x1080/tUsJkOXAqvSSsLCQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1900,7 +1875,7 @@
 <b><a href="https://x.com/MinasyanManuk/status/2131545105391899037">折叠成 CRM 广告的城市</a></b><br>
 <sub>一支 68 秒的广告，由三张天际线照片做成，城市折叠时每一层绕自己的轴旋转，间隔 255 毫秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用了三张天际线照片；每层绕不同轴心转，间隔 255 毫秒</sub><br>
-<sub><a href="https://x.com/MinasyanManuk">@MinasyanManuk</a> · 339 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/MinasyanManuk">@MinasyanManuk</a> · 349 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MinasyanManuk/status/2131545105391899037">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131544892421672960/vid/avc1/1920x1080/yGgT5LtwRXWrcjXl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1908,7 +1883,7 @@
 <b><a href="https://x.com/abdoulore/status/2131511435368833412">19 分钟做成的发布宣传片</a></b><br>
 <sub>一段 31 秒的视频，宣布模型发布；作者说 GPT-6.3 Astra 用了 19 分钟做完。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时19分钟</sub><br>
-<sub><a href="https://x.com/abdoulore">@abdoulore</a> · 1,962 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/abdoulore">@abdoulore</a> · 2,014 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/abdoulore/status/2131511435368833412">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131511337280798720/vid/avc1/1920x816/H93xgRp_bEl-JJHL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1916,7 +1891,7 @@
 <b><a href="https://x.com/GKev1n/status/2131552111154385256">Cybertruck 变形金刚动画</a></b><br>
 <sub>一段 16 秒的动画，Cybertruck 变形成机器人；作者顺带调侃 OpenAI 放弃了 Sora 视频模型。</sub><br>
 <sub><b>怎么做的</b>: 用 GPT Image</sub><br>
-<sub><a href="https://x.com/GKev1n">@GKev1n</a> · 1,028 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/GKev1n">@GKev1n</a> · 1,030 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/GKev1n/status/2131552111154385256">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507513539653632/vid/avc1/1920x1080/9AAWrMrrEEUbAFzn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1927,7 +1902,7 @@
 <sub>一段 45 秒的视频，展示 30 万条模拟鱼；作者说模型写了 Three.js 代码并渲染视频，在一块 RTX 4060 上跑了一夜。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：用 Three.js 写并自己渲染；单张 RTX 4060 跑了一整夜</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 486 播放 · 5 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/sjparthi93">@sjparthi93</a> · 489 播放 · 5 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/sjparthi93/status/2130419216243396853">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130419177106427904/vid/avc1/1280x720/8dGZenQrQumOw6CI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1935,7 +1910,7 @@
 <b><a href="https://x.com/DecisionOS/status/2131557339388072088">一镜到底的 30 秒音乐视频</a></b><br>
 <sub>一段 30 秒的连续镜头，音乐、音频分析和视频都在 ChatGPT 里完成；作者说 Max 档位只用了约 1% 额度。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Max 档只耗约 1% 额度；作曲、音频分析、视频都在 ChatGPT；30 秒一镜到底</sub><br>
-<sub><a href="https://x.com/DecisionOS">@DecisionOS</a> · 2,023 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DecisionOS">@DecisionOS</a> · 2,072 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DecisionOS/status/2131557339388072088">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131556268053782528/vid/avc1/1920x1080/ZtlULo1KufwPDkbY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1944,7 +1919,7 @@
 <sub>一段 34 秒的视频，做于灰度测试期间；作者觉得有些粗糙，怀疑是自己用法不对。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：灰测期间制作</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/PrismChemAI">@PrismChemAI</a> · 424 播放 · 5 赞 · 12-10</sub><br>
+<sub><a href="https://x.com/PrismChemAI">@PrismChemAI</a> · 430 播放 · 5 赞 · 12-10</sub><br>
 <sub><a href="https://x.com/PrismChemAI/status/2130940177778614386">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130939962497683456/vid/avc1/3840x2160/ALJ2Ah-JiSLQnriR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1955,7 +1930,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支 30 秒的 Higgsfield 发布视频，来自一句提示词；作者说用了 26 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：26 分钟做完 · 提示词: <i>「Create a launch video for @higgsfield_ai. Make no mistakes.」</i></sub><br>
-<sub><a href="https://x.com/baran__robin">@baran__robin</a> · 12 万播放 · 1,649 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/baran__robin">@baran__robin</a> · 12.4 万播放 · 1,689 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/baran__robin/status/2131546810984603878">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131544282443988992/vid/avc1/1920x1080/0Zlkv0Dpma7hx-B_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1963,7 +1938,7 @@
 <b><a href="https://x.com/eimen0/status/2131510661020885181">以 OpenAI 发布片为参考的宣传片</a></b><br>
 <sub>作者把 OpenAI 的 Astra 发布片给模型当参考，一次生成了这支 61 秒的发布视频。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给它看了 OpenAI 发布片做参考；一次生成</sub><br>
-<sub><a href="https://x.com/eimen0">@eimen0</a> · 691 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/eimen0">@eimen0</a> · 703 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/eimen0/status/2131510661020885181">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131509786546221056/vid/avc1/1920x1080/giEYA2G3BL-mzvlf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1972,7 +1947,7 @@
 <sub>一段 6 秒的视频，由他人用模型从零生成；分享者说效果好到像是视频模型做的。</sub><br>
 <sub><i>@jilongzhiqixia 转发分享的，作品是别人做的。</i></sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/jilongzhiqixia">@jilongzhiqixia</a> · 390 播放 · 4 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/jilongzhiqixia">@jilongzhiqixia</a> · 392 播放 · 4 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/jilongzhiqixia/status/2129979285192520004">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2129979273146425344/pu/vid/avc1/704x1280/STDQFXSb1iu2o_Vl.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -1982,7 +1957,7 @@
 <b><a href="https://x.com/sunnariwakaru1/status/2131535052303749622">让 Astra 展示最强一面的片段</a></b><br>
 <sub>作者让模型展示最擅长的东西，得到一段 22 秒视频；帖子没描述内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：请它拿出真本事</sub><br>
-<sub><a href="https://x.com/sunnariwakaru1">@sunnariwakaru1</a> · 1,656 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sunnariwakaru1">@sunnariwakaru1</a> · 1,675 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sunnariwakaru1/status/2131535052303749622">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131535021068738561/vid/avc1/1920x1080/-iFIO2GWBBtJ0qSI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1991,14 +1966,14 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>只给了产品链接和做发布视频的要求，ChatGPT 先调研竞品再生成 30 秒视频；作者说没打开任何剪辑软件。</sub><br>
 <sub><b>怎么做的</b>: 用 ChatGPT · 作者自述：只给了一个产品网址；第一版简陋，查竞品后重做；全程没开剪辑软件 · 提示词: <i>「给我的产品做一个 Launch Video」</i></sub><br>
-<sub><a href="https://x.com/yanhua1010">@yanhua1010</a> · 3,312 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/yanhua1010">@yanhua1010</a> · 3,420 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/yanhua1010/status/2131563531543957899">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561697714520064/vid/avc1/1920x1080/zR6EZ2C2TwRiRy3P.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/techikansh/status/2131554024176668887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553960087396353/img/1jUQXz0wEBfTrkAI.jpg" width="260" alt="3D 火柴人打斗动画"></a><br>
 <b><a href="https://x.com/techikansh/status/2131554024176668887">3D 火柴人打斗动画</a></b><br>
 <sub>一段 15 秒的 3D 火柴人打斗动画；作者还预测 Anthropic 的下一个模型会超过它。</sub><br>
-<sub><a href="https://x.com/techikansh">@techikansh</a> · 1,306 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/techikansh">@techikansh</a> · 1,535 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/techikansh/status/2131554024176668887">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553960087396353/vid/avc1/1920x1080/LZFJR1X4cuIh3h2f.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2007,14 +1982,14 @@
 <a href="https://x.com/Wavequester/status/2131497477727814097"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497413814951936/img/dvO82cEpm_HKzwU-.jpg" width="260" alt="介绍成了 GPT 的自我介绍视频"></a><br>
 <b><a href="https://x.com/Wavequester/status/2131497477727814097">介绍成了 GPT 的自我介绍视频</a></b><br>
 <sub>作者让模型做条介绍自己的创意视频，结果它做了一支 25 秒、介绍 GPT 整体的视频，作者觉得很好笑。</sub><br>
-<sub><a href="https://x.com/Wavequester">@Wavequester</a> · 437 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Wavequester">@Wavequester</a> · 445 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Wavequester/status/2131497477727814097">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131497413814951936/vid/avc1/1080x1920/xYTu1VtJFOdWXaUH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LDT0545/status/2131484469102272756"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483050072571904/img/rFgjEGEWirWLh1-l.jpg" width="260" alt="Duolingo 发布视频"></a><br>
 <b><a href="https://x.com/LDT0545/status/2131484469102272756">Duolingo 发布视频</a></b><br>
 <sub>作者让模型为 Duolingo 做的一支 15 秒发布视频。</sub><br>
-<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 2,035 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/LDT0545">@LDT0545</a> · 2,112 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/LDT0545/status/2131484469102272756">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131483050072571904/vid/avc1/1920x1080/9u62mg4NBH6YK495.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2023,7 +1998,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 10 秒的 Blender 渲染：汽车行驶在高速上，镜头绕车旋转，来自一句提示词；作者说 V8 引擎声也是合成的。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：一行提示词；5060 Ti 上 Blender 渲染；V8 引擎声也是合成的 · 提示词: <i>「Create a video of a modern car driving down a highway with the camera orbiting around it. Make it as realistic as possible」</i></sub><br>
-<sub><a href="https://x.com/GuntherWrite">@GuntherWrite</a> · 456 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/GuntherWrite">@GuntherWrite</a> · 490 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/GuntherWrite/status/2131526622432096632">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131525417194397696/vid/avc1/1920x1080/refkEhj-VGCVYhJK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2032,7 +2007,7 @@
 <a href="https://x.com/hijaidev/status/2131472818252730469"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472682726424576/img/6kilJWfwls5boIQb.jpg" width="260" alt="一段没有说明的两分钟视频"></a><br>
 <b><a href="https://x.com/hijaidev/status/2131472818252730469">一段没有说明的两分钟视频</a></b><br>
 <sub>一段 129 秒的视频，作者说由 GPT-6.3 Astra 生成；帖子没说内容。</sub><br>
-<sub><a href="https://x.com/hijaidev">@hijaidev</a> · 329 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/hijaidev">@hijaidev</a> · 332 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/hijaidev/status/2131472818252730469">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131472682726424576/vid/avc1/1920x1080/f9NA_eBlKqUPSevF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2040,7 +2015,7 @@
 <b><a href="https://x.com/gavinpurcell/status/2131566087997374681">模糊提示词做出的一分钟视频</a></b><br>
 <sub>一段 60 秒的视频，作者说来自一个相当模糊的提示词，用了大约十分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：提示词相当模糊；用时约十分钟</sub><br>
-<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 3,000 播放 · 25 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 3,192 播放 · 29 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gavinpurcell/status/2131566087997374681">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131566030405373952/vid/avc1/1080x1920/cWpGgb54z6hUuukE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2048,7 +2023,7 @@
 <b><a href="https://x.com/fergmolina/status/2131556722527408334">重现劳塔罗对英格兰的进球</a></b><br>
 <sub>一段 133 秒的视频，重现劳塔罗对英格兰的进球；作者说只用了一个不太详细的提示词。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条不太详细的提示词</sub><br>
-<sub><a href="https://x.com/fergmolina">@fergmolina</a> · 3,530 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/fergmolina">@fergmolina</a> · 3,580 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/fergmolina/status/2131556722527408334">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131556568634150912/vid/avc1/1920x1080/G-ySQHDYxf_rGziU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2059,7 +2034,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>作者让模型自选题材和风格，做一支最吸引人的 60 秒竖版视频；成片 60 秒，作者对结果开了个玩笑。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「create the most compelling 60 second vertical video you can think of. make it insanely watchable and hook the viewer immediately.」</i></sub><br>
-<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 1,002 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 1,063 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gavinpurcell/status/2131559222446014765">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131558923534757888/vid/avc1/1080x1920/WZ8ezQ3qNGu-BDRa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2067,7 +2042,7 @@
 <b><a href="https://x.com/Nik7517/status/2131529372188434932">在 Codex 里一句话做的视频</a></b><br>
 <sub>一段 33 秒的视频，在 Codex 里制作；作者说用了一个提示词、约 10 分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：一条提示词，约10分钟</sub><br>
-<sub><a href="https://x.com/Nik7517">@Nik7517</a> · 642 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Nik7517">@Nik7517</a> · 652 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Nik7517/status/2131529372188434932">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2076,7 +2051,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支 56 秒的竖版 MV；作者说歌词、画面和导演都由 Astra 从一个提示词完成，音乐和人声来自 Suno v6。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno、Metal · 作者自述：Astra 负责词、画面和导演；音乐和人声用 Suno v6；只发一条提示词，人不介入 · 提示词: <i>「GPT-6.3 Astra のテーマソングと縦型（9:16）MV を、調査から完成まで自律的に作り切ってください。」</i></sub><br>
-<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · 1,209 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · 1,235 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/miyayu_jp/status/2131553896158122457">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131552856008503296/vid/avc1/1080x1920/XghjXIZ2_5JicvFB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2085,7 +2060,7 @@
 <a href="https://x.com/grmchn4ai/status/2131553321643389074"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551008866365440/img/XBqM1qnJf1hWF8xs.jpg" width="260" alt="东方 Project 新曲测试"></a><br>
 <b><a href="https://x.com/grmchn4ai/status/2131553321643389074">东方 Project 新曲测试</a></b><br>
 <sub>一段 110 秒的视频，用东方 Project 风格的新曲来测试模型；帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · 919 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · 944 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/grmchn4ai/status/2131553321643389074">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551008866365440/vid/avc1/1280x720/PB2J-AS8mJwgWF8X.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2093,7 +2068,7 @@
 <b><a href="https://x.com/yannisbuilds/status/2131489923073224907">通用提示词生成的 10 秒视频</a></b><br>
 <sub>作者给了一个非常笼统的提示词，模型一次就自己写了 3D 渲染器并作曲，做出 10 秒视频。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：提示词非常笼统；自写 3D 渲染器并作曲；一次生成</sub><br>
-<sub><a href="https://x.com/yannisbuilds">@yannisbuilds</a> · 614 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/yannisbuilds">@yannisbuilds</a> · 629 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/yannisbuilds/status/2131489923073224907">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131489891800223744/vid/avc1/1920x1080/4cQ6jWhcrOnyvYZu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2101,7 +2076,7 @@
 <b><a href="https://x.com/benmhonig/status/2131519244181414027">零剪辑的原创动画与配乐</a></b><br>
 <sub>一段 49 秒的原创动画配乐；作者说来自一个提示词，没有任何剪辑。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词；原创动画和音乐，零剪辑</sub><br>
-<sub><a href="https://x.com/benmhonig">@benmhonig</a> · 1,236 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/benmhonig">@benmhonig</a> · 1,259 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/benmhonig/status/2131519244181414027">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131518526561132544/vid/avc1/1080x1350/0KqovdUqdhAjTxlj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2111,7 +2086,7 @@
 <b><a href="https://x.com/themianoo/status/2131557047649095794">Astra 给自己做的宣传短片</a></b><br>
 <sub>一支 18 秒、540 帧的短片，有黑铬质感、金属冠羽、绸带和机械玫瑰，配原创电子乐；作者说一次完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次性完成；18 秒 540 帧，原创电子配乐</sub><br>
-<sub><a href="https://x.com/themianoo">@themianoo</a> · 728 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/themianoo">@themianoo</a> · 764 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/themianoo/status/2131557047649095794">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131556955399598080/vid/avc1/1080x1080/w6JKDe7RtuX-zVHo.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2119,14 +2094,14 @@
 <b><a href="https://x.com/imikerussell/status/2131539204383310261">音乐由代码写成的 20 秒视频</a></b><br>
 <sub>一段带音乐的 20 秒视频；作者说在 Codex 里一个提示词完成，音乐是用代码写的。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：音乐用代码写成；在 Codex 里一条提示词</sub><br>
-<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 662 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/imikerussell">@imikerussell</a> · 676 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/imikerussell/status/2131539204383310261">原帖</a> · <a href="https://video.twimg.com/ext_tw_video/2131538774840483840/pu/vid/avc1/1280x720/xmMtaDY6UNrXb6Be.mp4?tag=12">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/catchvartan/status/2131531284233310261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531210648350720/img/PtnCX_kDtbfRCZe1.jpg" width="260" alt="钢琴转谱视频"></a><br>
 <b><a href="https://x.com/catchvartan/status/2131531284233310261">钢琴转谱视频</a></b><br>
 <sub>一段 164 秒的视频，展示模型做钢琴转谱；帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/catchvartan">@catchvartan</a> · 511 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/catchvartan">@catchvartan</a> · 554 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/catchvartan/status/2131531284233310261">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131531210648350720/vid/avc1/1920x1080/TEc66mogspOxWMKc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2136,7 +2111,7 @@
 <b><a href="https://x.com/duoyun_77/status/2132100787451179072">仅凭 56 秒声音做出的画面</a></b><br>
 <sub>只给了 56 秒的声音，模型分析波形和频谱，再用纯 Three.js 代码做出对应的画面。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：只给 56 秒声音，不给画面；写代码分析波形和频谱；用 Three.js 纯代码搭道口</sub><br>
-<sub><a href="https://x.com/duoyun_77">@duoyun_77</a> · 248 播放 · 3 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/duoyun_77">@duoyun_77</a> · 351 播放 · 4 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/duoyun_77/status/2132100787451179072">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131554565254176768/vid/avc1/1080x1350/U8OdfRRFOV8fRR7a.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2144,7 +2119,7 @@
 <b><a href="https://x.com/brucews5/status/2131563232053919995">逐帧审查的 10 秒视频</a></b><br>
 <sub>模型把一段 10 秒视频拆成 239 帧，用 6 分 28 秒审查，并推翻了自己最初的判断；作者说审查工具是它自己做的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：10 秒视频拆成 239 帧；审片用时 6 分 28 秒；主动做了逐帧审片工具</sub><br>
-<sub><a href="https://x.com/brucews5">@brucews5</a> · 536 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/brucews5">@brucews5</a> · 551 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/brucews5/status/2131563232053919995">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131562287731511296/vid/avc1/2416x1592/W_9BA6EgTQluFdaQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2152,7 +2127,7 @@
 <b><a href="https://x.com/rohitgrowth/status/2131514958605332602">从原始视频里找出每处口误</a></b><br>
 <sub>作者把一段原始视频交给模型，让它找出每处说错的地方；作者说模型直接接收声音和画面，不靠文字稿。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：直接给了原始视频素材</sub><br>
-<sub><a href="https://x.com/rohitgrowth">@rohitgrowth</a> · 944 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/rohitgrowth">@rohitgrowth</a> · 958 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/rohitgrowth/status/2131514958605332602">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131514828573581312/vid/avc1/1920x1080/tjGTXAfUnaiz_2KD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2162,21 +2137,21 @@
 <b><a href="https://x.com/lucasalpes/status/2131532365964947811">用 Astra 做的演示视频</a></b><br>
 <sub>一段 62 秒的演示视频，提示词相当简单，在发布当天制作；作者说演示视频也是 Astra 做的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：提示词比较简单；介绍视频也用 Astra 做</sub><br>
-<sub><a href="https://x.com/lucasalpes">@lucasalpes</a> · 876 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lucasalpes">@lucasalpes</a> · 885 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lucasalpes/status/2131532365964947811">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131532108665430017/vid/avc1/1920x1080/vV_dCBsr57-xqi6-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jacobilin/status/2131536667596984370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535013510262784/img/j5wNEY2R4TcDLeOE.jpg" width="260" alt="一段没有说明的 45 秒视频"></a><br>
 <b><a href="https://x.com/jacobilin/status/2131536667596984370">一段没有说明的 45 秒视频</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 45 秒视频，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/jacobilin">@jacobilin</a> · 645 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jacobilin">@jacobilin</a> · 652 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jacobilin/status/2131536667596984370">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131535013510262784/vid/avc1/1920x1080/EHpCIF1UvIepG5ZK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/bnjmn_marie/status/2131544717951451551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544409804263424/img/YBwlOjbUYRi_eLEb.jpg" width="260" alt="一段没有说明的 28 秒视频"></a><br>
 <b><a href="https://x.com/bnjmn_marie/status/2131544717951451551">一段没有说明的 28 秒视频</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 28 秒视频，帖子没说内容。</sub><br>
-<sub><a href="https://x.com/bnjmn_marie">@bnjmn_marie</a> · 1,238 播放 · 13 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/bnjmn_marie">@bnjmn_marie</a> · 1,267 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/bnjmn_marie/status/2131544717951451551">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131544409804263424/vid/avc1/1920x1080/UClyYNoydPiUaOou.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2186,7 +2161,7 @@
 <b><a href="https://x.com/michaelaubry/status/2131521061498044625">为虚构饮料做的 UGC 视频广告</a></b><br>
 <sub>Astra 虚构了名为 Hard Refresh 的饮料，再由 Spawn 用 HappyWan 拍成 1080p 的 UGC 视频广告，并准备自动发布。</sub><br>
 <sub><b>怎么做的</b>: 用 Spawn、HappyWan · 作者自述：饮料创意由 Astra 设计；广告片用 HappyWan 拍</sub><br>
-<sub><a href="https://x.com/michaelaubry">@michaelaubry</a> · 664 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/michaelaubry">@michaelaubry</a> · 672 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/michaelaubry/status/2131521061498044625">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131520869973524480/vid/avc1/1080x1920/NabxyOvbPfiLbWY-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2194,7 +2169,7 @@
 <b><a href="https://x.com/vibe_walking/status/2131542319417684005">一次请求生成的视频</a></b><br>
 <sub>一段 40 秒的视频，来自一次请求；作者说用了 19 分 50 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次性请求；用时 19 分 50 秒</sub><br>
-<sub><a href="https://x.com/vibe_walking">@vibe_walking</a> · 684 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/vibe_walking">@vibe_walking</a> · 689 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/vibe_walking/status/2131542319417684005">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131542028576247808/vid/avc1/3840x2160/H51rCNQU1sXtGLRn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2203,7 +2178,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>给了一条 Dan Koe 的推文链接和随意的提示词，模型做出 2 分钟的核心观点视频，含配音、字幕和音乐；作者说约 5 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：5 分钟交付；只给了推文链接和随意提示词；配音、字幕、配乐、剪辑都由它完成 · 提示词: <i>「以 Dan Koe 的视角，做一个 2 分钟的核心观点视频，模拟 Dan Koe 的人物，其他你自己想。」</i></sub><br>
-<sub><a href="https://x.com/BaxiomAi">@BaxiomAi</a> · 684 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BaxiomAi">@BaxiomAi</a> · 686 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BaxiomAi/status/2131552678430056883">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131552308672778241/vid/avc1/720x1280/vOT7FaltZj1kQz1U.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2213,7 +2188,7 @@
 <b><a href="https://x.com/momotomo1/status/2131541101756797225">带原创音乐的鲸鱼影像</a></b><br>
 <sub>一段 72 秒的鲸鱼影像，作者说画面和音乐都由 Astra 制作。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：画面和音乐都由 Astra 做</sub><br>
-<sub><a href="https://x.com/momotomo1">@momotomo1</a> · 478 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/momotomo1">@momotomo1</a> · 494 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/momotomo1/status/2131541101756797225">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131541085323476992/vid/avc1/720x306/RMRoUo__PLl4_Yys.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2221,7 +2196,7 @@
 <b><a href="https://x.com/uniun_10/status/2131532669448294540">由一张图做成的动态图形片段</a></b><br>
 <sub>给一张图和一句做成动态图形风格的要求，模型做出 14 秒片段，含音效和人声；作者说约 5 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一张图加一句请求；约 5 分钟；带音效和语音</sub><br>
-<sub><a href="https://x.com/uniun_10">@uniun_10</a> · 487 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/uniun_10">@uniun_10</a> · 499 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/uniun_10/status/2131532669448294540">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131531361576194048/vid/avc1/1080x1920/csv3nDvik7bYy9hh.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2230,7 +2205,7 @@
 <sub>一段约 3.5 分钟的作品：Astra 用代码做全部画面，Neon 规划故事、音乐结构和混音，音乐由 Suno 生成。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno · 作者自述：Astra 负责画面；Neon 负责剧情、配乐与混音；配乐由 Suno 生成</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/6EUkAiKYATSeVfA">@6EUkAiKYATSeVfA</a> · 397 播放 · 3 赞 · 12-09</sub><br>
+<sub><a href="https://x.com/6EUkAiKYATSeVfA">@6EUkAiKYATSeVfA</a> · 411 播放 · 3 赞 · 12-09</sub><br>
 <sub><a href="https://x.com/6EUkAiKYATSeVfA/status/2130637845656457643">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130636923643506688/vid/avc1/1024x576/rftU0boHWVwgq_RN.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2240,7 +2215,7 @@
 <b><a href="https://x.com/Conor_D_Dart/status/2131528631612764235">15 分钟做成的一分钟视频</a></b><br>
 <sub>一段 60 秒的视频，作者说用了 15 分钟；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：15分钟做完</sub><br>
-<sub><a href="https://x.com/Conor_D_Dart">@Conor_D_Dart</a> · 327 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Conor_D_Dart">@Conor_D_Dart</a> · 333 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Conor_D_Dart/status/2131528631612764235">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131526890464677888/vid/avc1/1920x1080/W9YPSi7gCQcoiqPC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2248,7 +2223,7 @@
 <b><a href="https://x.com/orca_build/status/2131532321279119419">Orca 视频标注功能的介绍片</a></b><br>
 <sub>一段 30 秒的视频，介绍 Orca 的视频标注新功能；团队说由 Astra 一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/orca_build">@orca_build</a> · 725 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/orca_build">@orca_build</a> · 736 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/orca_build/status/2131532321279119419">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131526340927258624/vid/avc1/1920x1080/5U4PuiP1KfGgeSBE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2256,7 +2231,7 @@
 <b><a href="https://x.com/Franc0Fernand0/status/2131528857199218968">把马拉多纳 1986 年进球做成系统事故复盘</a></b><br>
 <sub>模型拿到马拉多纳 1986 年对英格兰的进球，做出 40 秒的复盘片，有箭头、防守实时数据和一本正经的工程师配音；作者说用了 30 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 30 分钟</sub><br>
-<sub><a href="https://x.com/Franc0Fernand0">@Franc0Fernand0</a> · 2,279 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Franc0Fernand0">@Franc0Fernand0</a> · 2,310 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Franc0Fernand0/status/2131528857199218968">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131528573479481344/vid/avc1/1280x720/5uzdLWR4KmAWAKSK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2276,7 +2251,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>作者剪辑工具 GameCutPro 的 30 秒宣传片；演示画面和音乐，包括音轨切换效果，都由模型根据一句随口的话生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：演示视频和音乐都由模型生成；只随口说了一句 · 提示词: <i>「帮我做一个 GameCutPro 宣传视频」</i></sub><br>
-<sub><a href="https://x.com/emptiset">@emptiset</a> · 788 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/emptiset">@emptiset</a> · 813 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/emptiset/status/2131491096069087309">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490232365367296/vid/avc1/1920x1080/JMafprjHa8s8kx95.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2284,7 +2259,7 @@
 <b><a href="https://x.com/BubbleBrain/status/2131514317489262929">30 秒的纯代码视频</a></b><br>
 <sub>一段 30 秒的视频，作者说用纯代码制作；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码生成</sub><br>
-<sub><a href="https://x.com/BubbleBrain">@BubbleBrain</a> · 773 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BubbleBrain">@BubbleBrain</a> · 796 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BubbleBrain/status/2131514317489262929">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131509780393140224/vid/avc1/1920x1080/74Id2NI1huzgi8yy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2294,7 +2269,7 @@
 <b><a href="https://x.com/smakosh/status/2131487344830378284">一次 API 请求写出的视频</a></b><br>
 <sub>一段 24 秒的视频，作者说通过 LLM Gateway 的一次请求写成，音乐来自 Lyria 3。</sub><br>
 <sub><b>怎么做的</b>: 用 LLM Gateway · 作者自述：一次 API 请求写完；音乐由 Lyria 3 生成</sub><br>
-<sub><a href="https://x.com/smakosh">@smakosh</a> · 539 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/smakosh">@smakosh</a> · 547 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/smakosh/status/2131487344830378284">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486704695422976/vid/avc1/1920x1080/4ogNV-XDojrx-aiB.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2303,7 +2278,7 @@
 <sub>他人制作的 2 分钟作品：一种可视化记谱，音频来自用其本人音乐训练的小模型。</sub><br>
 <sub><i>@sound4movement 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：音频来自用发帖人音乐训练的小模型</sub><br>
-<sub><a href="https://x.com/sound4movement">@sound4movement</a> · 499 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sound4movement">@sound4movement</a> · 511 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sound4movement/status/2131478387298558049">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478079512166400/vid/avc1/1080x1080/Ktfuzc-Xc-DfMS2h.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2311,7 +2286,7 @@
 <b><a href="https://x.com/upon258/status/2130225872607084967">灰度测试阶段做的视频</a></b><br>
 <sub>一段 36 秒的视频，用灰度测试版本制作；帖子主要是作者对模型进步速度的感慨。</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/upon258">@upon258</a> · 322 播放 · 2 赞 · 12-08</sub><br>
+<sub><a href="https://x.com/upon258">@upon258</a> · 323 播放 · 2 赞 · 12-08</sub><br>
 <sub><a href="https://x.com/upon258/status/2130225872607084967">原帖</a> · <a href="https://video.twimg.com/amplify_video/2130132695808421888/vid/avc1/3840x2160/1zPnWuDWsr12UJnm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2321,7 +2296,7 @@
 <b><a href="https://x.com/RicoProject/status/2131521123217215604">一支 60 秒的视频和配套声音应用</a></b><br>
 <sub>一支 60 秒的视频，来自一次试手；作者还让模型做了一个能播放视频里声音的应用。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：还做了能发出片中声音的应用</sub><br>
-<sub><a href="https://x.com/RicoProject">@RicoProject</a> · 1,022 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/RicoProject">@RicoProject</a> · 1,032 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/RicoProject/status/2131521123217215604">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131520484378660864/vid/avc1/1920x1080/MHltwIFhw95L33rC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2330,7 +2305,7 @@
 <sub>一段 24 秒的分子动画，由他人用一个提示词制作，由 Nassiri Afshar 博士分享。</sub><br>
 <sub><i>@DrNassiriAfshar 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词生成</sub><br>
-<sub><a href="https://x.com/DrNassiriAfshar">@DrNassiriAfshar</a> · 244 播放 · 4 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/DrNassiriAfshar">@DrNassiriAfshar</a> · 260 播放 · 4 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/DrNassiriAfshar/status/2131811668703453593">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131518249154097152/vid/avc1/1080x1350/LWyfgPso8N0fJfFv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2338,7 +2313,7 @@
 <b><a href="https://x.com/momotomo1/status/2131533009384100109">自写渲染器的彗星坠落影像</a></b><br>
 <sub>一段 60 秒的彗星坠落影像，用模型自写的 C++ 渲染器，没用图像或视频 AI，音乐来自 Suno。</sub><br>
 <sub><b>怎么做的</b>: 用 Suno、C++ · 作者自述：自写 C++ 渲染程序；没用图像或视频生成 AI；音乐用 Suno 生成</sub><br>
-<sub><a href="https://x.com/momotomo1">@momotomo1</a> · 640 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/momotomo1">@momotomo1</a> · 666 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/momotomo1/status/2131533009384100109">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131532924847857664/vid/avc1/1920x1080/6VFDFAPacK19lQsd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2348,7 +2323,7 @@
 <b><a href="https://x.com/secer_aleyna/status/2131524910719680580">第一次试用 Astra</a></b><br>
 <sub>一段 14 秒的视频，是作者第一次试用 Astra 的结果；帖子没说内容。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：作者第一次尝试</sub><br>
-<sub><a href="https://x.com/secer_aleyna">@secer_aleyna</a> · 583 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/secer_aleyna">@secer_aleyna</a> · 589 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/secer_aleyna/status/2131524910719680580">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524686563385344/vid/avc1/720x1280/ymfetvN6bUsZ5wh1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2357,7 +2332,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 30 秒的视频，提示词要求追拍汉密尔顿 44 号梅赛德斯，在塞纳 S 弯切成蓝色线框，并用真实引擎声。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「Create a 30-second video chasing Hamilton’s #44 Mercedes. Switch to blue wireframe at the Senna S. Use real W14 engine audio and return to 3D」</i></sub><br>
-<sub><a href="https://x.com/kleytonsolinho">@kleytonsolinho</a> · 1,633 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kleytonsolinho">@kleytonsolinho</a> · 1,656 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kleytonsolinho/status/2131510568762868194">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510453738065920/vid/avc1/1920x1080/0_govxWd-JEsmyDC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2365,7 +2340,7 @@
 <b><a href="https://x.com/Moonbowow/status/2131527011088904357">可爱又带点帅气的动画</a></b><br>
 <sub>一段 15 秒的动画，提示词要可爱又有点帅气；第二个提示词要求更帅一些。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：第二次要求更酷一点</sub><br>
-<sub><a href="https://x.com/Moonbowow">@Moonbowow</a> · 1,492 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Moonbowow">@Moonbowow</a> · 1,557 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Moonbowow/status/2131527011088904357">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131526260669169664/vid/avc1/1920x840/xRc5JvQ-NQkDYpx9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2375,7 +2350,7 @@
 <b><a href="https://x.com/ramos_casals/status/2131489452740476931">3 分钟的 1 型糖尿病视频</a></b><br>
 <sub>一段 193 秒的视频，来自两行提示词；模型提议以 1 型糖尿病为主题，再用一行提示词改了细胞的外观。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：第一条两行提示词要视频；第二条一行提示改细胞外观；模型建议以1型糖尿病为例</sub><br>
-<sub><a href="https://x.com/ramos_casals">@ramos_casals</a> · 5,611 播放 · 28 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ramos_casals">@ramos_casals</a> · 6,143 播放 · 28 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ramos_casals/status/2131489452740476931">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131489350663712768/vid/avc1/1280x720/M8REakeE0zZiidHc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2383,7 +2358,7 @@
 <b><a href="https://x.com/tsyn18/status/2131501763861914004">一次生成、贴合指令的视频</a></b><br>
 <sub>一段 16 秒的视频，一次生成；作者说速度快，比以往更忠实地照指令做，而且便宜。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成的视频</sub><br>
-<sub><a href="https://x.com/tsyn18">@tsyn18</a> · 1,424 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tsyn18">@tsyn18</a> · 1,448 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tsyn18/status/2131501763861914004">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501727715303424/vid/avc1/1920x1080/gHJIZdIlk3IU8Hn8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2391,7 +2366,7 @@
 <b><a href="https://x.com/isbestmee/status/2131504238035624399">带海浪声的鲸鱼破水电影镜头</a></b><br>
 <sub>一段 12 秒的宽银幕场景：贴海跟拍、鲸鱼破水、逆光慢动作，还有可开启的立体声海浪音效，全部由 Astra 构建。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：完全用 Astra 构建；带可开启的立体声海浪音效</sub><br>
-<sub><a href="https://x.com/isbestmee">@isbestmee</a> · 516 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/isbestmee">@isbestmee</a> · 523 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/isbestmee/status/2131504238035624399">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504191382466561/vid/avc1/1920x960/_9MK_Om0SPhgEEQi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2401,14 +2376,14 @@
 <b><a href="https://x.com/ToolBraidComp/status/2131514502273257981">不用显卡做的六部动画短片</a></b><br>
 <sub>一段 30 秒的片段，来自模型用 Three.js、Sculta 和自写的 C++ CPU 渲染器做的六部动画短片，全程没用作者的显卡。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Sculta、C++ · 作者自述：Three.js、Sculta、自写渲染；没用显卡</sub><br>
-<sub><a href="https://x.com/ToolBraidComp">@ToolBraidComp</a> · 357 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ToolBraidComp">@ToolBraidComp</a> · 366 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ToolBraidComp/status/2131514502273257981">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131513143394246656/vid/avc1/1920x1080/o6t8ddTQIPSuN5Go.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/theadnaankhan/status/2131551695180313076"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551338123210753/img/iz_Y6sftjbRUbx8x.jpg" width="260" alt="对曼联最近三个失球的复盘"></a><br>
 <b><a href="https://x.com/theadnaankhan/status/2131551695180313076">对曼联最近三个失球的复盘</a></b><br>
 <sub>作者让模型分析曼联最近三个失球哪里出了问题、怎么改，得到一段 194 秒的视频。</sub><br>
-<sub><a href="https://x.com/theadnaankhan">@theadnaankhan</a> · 4.8 万播放 · 322 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/theadnaankhan">@theadnaankhan</a> · 4.9 万播放 · 323 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/theadnaankhan/status/2131551695180313076">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551338123210753/vid/avc1/1920x1080/GAZxmHSxuvmlfVRn.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2416,7 +2391,7 @@
 <b><a href="https://x.com/SamuelOramJones/status/2131507726165619192">用 Three.js 重做 Astra 发布片</a></b><br>
 <sub>作者用 Three.js 重做了 OpenAI 的 Astra 发布片，视频 27 秒。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js</sub><br>
-<sub><a href="https://x.com/SamuelOramJones">@SamuelOramJones</a> · 315 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SamuelOramJones">@SamuelOramJones</a> · 316 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SamuelOramJones/status/2131507726165619192">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507269586276352/vid/avc1/1920x1080/GIxM3tMnADqllwuc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2426,7 +2401,7 @@
 <b><a href="https://x.com/byaarav/status/2131476813771899349">有人用 Astra 做的视频</a></b><br>
 <sub>一段 60 秒的视频，由他人制作，附演示链接；分享者没说内容。</sub><br>
 <sub><i>@byaarav 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/byaarav">@byaarav</a> · 304 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/byaarav">@byaarav</a> · 307 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/byaarav/status/2131476813771899349">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476357154828288/vid/avc1/1920x1080/uB1sbRLQp9sU-eE6.mp4">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/#flexible-circuit">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2434,14 +2409,14 @@
 <b><a href="https://x.com/Kisalay_/status/2131507870722388104">由 22032 颗星做叶子的发光树</a></b><br>
 <sub>一段 75 秒的 Three.js 作品：发光的树，叶子是 22032 颗星；作者说包括音乐在内全部由代码生成。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：全部代码生成，连音乐也是</sub><br>
-<sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · 327 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · 334 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Kisalay_/status/2131507870722388104">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507781626892288/vid/avc1/1920x1080/mZQnZB8W5Ujbkbwb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/wikiwayne/status/2131489880601444601"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489806542585856/img/g7zbWprUeFkZEoap.jpg" width="260" alt="相伴八年后分别的两艘轨道器"></a><br>
 <b><a href="https://x.com/wikiwayne/status/2131489880601444601">相伴八年后分别的两艘轨道器</a></b><br>
 <sub>一段 60 秒的故事短片：欧洲和日本的两艘轨道器在布满陨坑的星球上方分别；作者说是 Astra 配合自己的 Grok 机器人做的。</sub><br>
-<sub><a href="https://x.com/wikiwayne">@wikiwayne</a> · 299 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/wikiwayne">@wikiwayne</a> · 300 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/wikiwayne/status/2131489880601444601">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131489806542585856/vid/avc1/1920x1080/qleJzSCbBG0p2y4z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2452,7 +2427,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一部 3 分钟的电影：恒星坍缩成黑洞，提示词要求极高画质，用 Max 档位运行。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用 Max 档 · 提示词: <i>「Make a 3 mins extremely high quality movie of a star collapsing into a black hole.」</i></sub><br>
-<sub><a href="https://x.com/42_gravity">@42_gravity</a> · 762 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/42_gravity">@42_gravity</a> · 829 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/42_gravity/status/2131507813952389615">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507716858540033/vid/avc1/1280x536/-3g7qtd6zDFT7KcV.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2460,7 +2435,7 @@
 <b><a href="https://x.com/SebJefferies/status/2131553724795646296">配合 HappyWan 做的 30 秒视频</a></b><br>
 <sub>一段 30 秒的视频，由 Astra 配合 HappyWan 模型制作；作者说花了 3.60 美元。</sub><br>
 <sub><b>怎么做的</b>: 用 HappyWan · 作者自述：花费 3.60 美元</sub><br>
-<sub><a href="https://x.com/SebJefferies">@SebJefferies</a> · 834 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SebJefferies">@SebJefferies</a> · 843 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SebJefferies/status/2131553724795646296">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551623230955520/vid/avc1/1920x824/tmEAqtUOAjHTfisL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2469,7 +2444,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 5 秒的 TikTok 风格短视频：女子盯着设备露出惊讶，来自对 light 版本的一句要求。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「Create a 5 second tiktok style reel with a woman looking at a device shocked and saying」</i></sub><br>
-<sub><a href="https://x.com/DevAfter5">@DevAfter5</a> · 411 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DevAfter5">@DevAfter5</a> · 421 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DevAfter5/status/2131503409727717702">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131503317138194432/vid/avc1/1080x1920/MgXeSRy_4crDotPo.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2479,7 +2454,7 @@
 <b><a href="https://x.com/jacobilin/status/2131554532727337047">由模型剪辑的视频</a></b><br>
 <sub>一段 30 秒的视频，作者说由模型剪辑。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：由模型剪辑</sub><br>
-<sub><a href="https://x.com/jacobilin">@jacobilin</a> · 301 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jacobilin">@jacobilin</a> · 326 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jacobilin/status/2131554532727337047">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553199769219073/vid/avc1/1920x1080/5QBhpuFqqWrXa0H0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2488,7 +2463,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>让模型做一支最能体现自身魅力的 16:9 视频，它做出 18 秒的作品，画面和音乐都由代码写成；作者没给任何图片或音频。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没提供图片或音频；画面和音乐全用代码做 · 提示词: <i>「自分の魅力がいちばん伝わる動画を16:9で作って」</i></sub><br>
-<sub><a href="https://x.com/chankostin">@chankostin</a> · 1,193 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/chankostin">@chankostin</a> · 1,208 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/chankostin/status/2131504654685208843">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504609789435904/vid/avc1/1920x1080/FNdJL4gV5dynw7TU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2496,7 +2471,7 @@
 <b><a href="https://x.com/tsyn18/status/2131505879640052158">由 ChatGPT 截图做成的操作说明</a></b><br>
 <sub>一段 28 秒的视频，用 Remotion 做成，根据 ChatGPT 的界面截图讲解怎么操作。</sub><br>
 <sub><b>怎么做的</b>: 用 Remotion · 作者自述：素材是 ChatGPT 截图</sub><br>
-<sub><a href="https://x.com/tsyn18">@tsyn18</a> · 627 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tsyn18">@tsyn18</a> · 668 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tsyn18/status/2131505879640052158">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131505859306156032/vid/avc1/1920x1080/Nq-M5i9lPtg8osOf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2506,21 +2481,21 @@
 <b><a href="https://x.com/DustinRing/status/2131547953684939127">模型剪辑的露营车视频</a></b><br>
 <sub>一段 15 秒的视频，Astra 剪辑画面并用 Python 写了音乐，露营车由 Nano Banana 3 设计。</sub><br>
 <sub><b>怎么做的</b>: 用 Python、Nano Banana 3 · 作者自述：Astra 剪片并用 Python 配乐；房车设计用 Nano Banana 3</sub><br>
-<sub><a href="https://x.com/DustinRing">@DustinRing</a> · 9,034 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DustinRing">@DustinRing</a> · 9,037 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DustinRing/status/2131547953684939127">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131547815671386112/vid/avc1/1080x1350/3DZquQyGzGSHzyqb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lepadphone/status/2131514939395408099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514708838723584/img/-KM_d-vt1xDJeIb5.jpg" width="260" alt="3D 动态视频"></a><br>
 <b><a href="https://x.com/lepadphone/status/2131514939395408099">3D 动态视频</a></b><br>
 <sub>一段 48 秒的 3D 动态视频；帖子称赞模型擅长这类视频，但没有描述内容。</sub><br>
-<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 445 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lepadphone">@lepadphone</a> · 454 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lepadphone/status/2131514939395408099">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131514708838723584/vid/avc1/1920x1080/s381j7fC7m-wV9a9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jinmingyang666/status/2131485988438565305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485882750504960/img/--yeTvS2NaO5lEkP.jpg" width="260" alt="复刻 Q 版鬼脸视频"></a><br>
 <b><a href="https://x.com/jinmingyang666/status/2131485988438565305">复刻 Q 版鬼脸视频</a></b><br>
 <sub>一段 35 秒的复刻视频，原型是推特上的 Q 版鬼脸视频，作者找不到原帖；他说比 6.2 Sol 强很多，但仍有进步空间。</sub><br>
-<sub><a href="https://x.com/jinmingyang666">@jinmingyang666</a> · 372 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/jinmingyang666">@jinmingyang666</a> · 384 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/jinmingyang666/status/2131485988438565305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131485882750504960/vid/avc1/1320x2868/EEqSv4xhxzO7NsJx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2529,7 +2504,7 @@
 <a href="https://x.com/TheVRNerd/status/2131551021516415189"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550653000318976/img/PTKoJuF9wTdlbPgr.jpg" width="260" alt="一个五分钟的伤感故事"></a><br>
 <b><a href="https://x.com/TheVRNerd/status/2131551021516415189">一个五分钟的伤感故事</a></b><br>
 <sub>一段 309 秒的视频，作者让模型讲一个伤感的故事得到的结果。</sub><br>
-<sub><a href="https://x.com/TheVRNerd">@TheVRNerd</a> · 327 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/TheVRNerd">@TheVRNerd</a> · 331 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/TheVRNerd/status/2131551021516415189">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131550653000318976/vid/avc1/1280x544/vfLCLYQP1qBgVqUO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2538,7 +2513,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 10 秒、华莱士与格罗米特风格的搞笑圣诞短片；作者说用了 10 分 18 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 10 分 18 秒 · 提示词: <i>「Create me a funny 10 second Wallace and Gromit style video about Christmas」</i></sub><br>
-<sub><a href="https://x.com/mattbyrom">@mattbyrom</a> · 261 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mattbyrom">@mattbyrom</a> · 268 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mattbyrom/status/2131512700437983522">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131512603566338048/vid/avc1/1280x720/5QVss9S1tf1FXYyb.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2546,7 +2521,7 @@
 <b><a href="https://x.com/Kisalay_/status/2131504247506411712">一句话做出的 3D 动画短片</a></b><br>
 <sub>一支 105 秒的 3D 动画短片，作者说来自一个提示词，在 Blender 里从零搭建，没用下载的模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：一句提示词；在 Blender 里从零做；没用下载的 3D 模型</sub><br>
-<sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · 287 播放 · 1 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Kisalay_">@Kisalay_</a> · 293 播放 · 1 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Kisalay_/status/2131504247506411712">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504179239956480/vid/avc1/1920x1080/n2N6Kb8_GWJkRH1n.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2556,7 +2531,7 @@
 <b><a href="https://x.com/mustafaergisi/status/2131557899268682102">带 2400 架次航班的全球飞行模拟</a></b><br>
 <sub>一段 25 秒的全球飞行模拟，展示 2400 架次模拟航班；作者说包括配乐在内全部由代码生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：模拟 2400 架航班；配乐在内全部用代码生成</sub><br>
-<sub><a href="https://x.com/mustafaergisi">@mustafaergisi</a> · 1,360 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mustafaergisi">@mustafaergisi</a> · 1,751 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mustafaergisi/status/2131557899268682102">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131557757408931840/vid/avc1/1080x1080/q59HWmUTCBe-WL38.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2564,7 +2539,7 @@
 <b><a href="https://x.com/JuanjoSC/status/2131505799889596577">在 Magnific 里做的又一支 45 秒短片</a></b><br>
 <sub>又一次创意测试：在 Magnific 里做的 45 秒短片，模型拥有完全的创作自由。</sub><br>
 <sub><b>怎么做的</b>: 用 Magnific · 作者自述：用 Magnific 做 45 秒短片；完全放手创作</sub><br>
-<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 320 播放 · 4 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 322 播放 · 4 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JuanjoSC/status/2131505799889596577">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131505711112658944/vid/avc1/1080x1920/AFaiqWx9BthgSFiD.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2572,7 +2547,7 @@
 <b><a href="https://x.com/peterxing/status/2131541839702528384">一次生成、带原生音频的视频</a></b><br>
 <sub>一段 33 秒的视频，作者说一次生成，画面和声音都由模型原生产出。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次做成</sub><br>
-<sub><a href="https://x.com/peterxing">@peterxing</a> · 471 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/peterxing">@peterxing</a> · 473 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/peterxing/status/2131541839702528384">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131541797977600000/vid/avc1/1920x1080/bjaZlTcx2Jvr8sgL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -2583,7 +2558,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 34 秒的视频，附演示链接，发布当天分享；帖子只是宣布模型上线，没说内容。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex</sub><br>
-<sub><a href="https://x.com/notzrout">@notzrout</a> · 1,287 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/notzrout">@notzrout</a> · 1,308 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/notzrout/status/2131501522508988429">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131500807115972608/vid/avc1/1280x720/5uuXUd_ikb-0VxFH.mp4?tag=14">▶ 看视频 (MP4)</a> · <a href="https://ihateprinters.lol">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2591,7 +2566,7 @@
 <b><a href="https://x.com/tsyn18/status/2131504297292771449">用 HyperFrames 一次生成的视频</a></b><br>
 <sub>一段 22 秒的视频，用 HyperFrames 一次生成；帖子没描述内容。</sub><br>
 <sub><b>怎么做的</b>: 用 HyperFrames · 作者自述：一次生成的视频</sub><br>
-<sub><a href="https://x.com/tsyn18">@tsyn18</a> · 674 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tsyn18">@tsyn18</a> · 724 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tsyn18/status/2131504297292771449">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504210739187712/vid/avc1/1920x1080/UIkfEqHQmv6k1CZL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2600,8 +2575,34 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一支 46 秒的宣传片，模型直接输出，附演示链接；作者觉得不算出彩，怀疑是没用 Blender 的缘故。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：直接一次产出；没用 Blender</sub><br>
-<sub><a href="https://x.com/ai_xiaomu">@ai_xiaomu</a> · 1,736 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ai_xiaomu">@ai_xiaomu</a> · 1,757 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ai_xiaomu/status/2131567608290034102">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131567330929070080/vid/avc1/1920x1080/oE7S6xP2uCd71m-4.mp4">▶ 看视频 (MP4)</a> · <a href="https://bdmx.ai">演示</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/PAPS1299315/status/2131511342746271809"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488231812415489/img/LQ-fdt7OGRlayMK5.jpg" width="260" alt="展示全部能力的两支视频"></a><br>
+<b><a href="https://x.com/PAPS1299315/status/2131511342746271809">展示全部能力的两支视频</a></b><br>
+<sub><code>💬 提示词</code></sub><br>
+<sub>一段 12 秒的视频，来自要求模型充分发挥能力做两支视频的请求，其中一支是 3D。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：要求做两支视频，一支 3D · 提示词: <i>「あなたの力を試したいので、あなたの能力を最大限に活かして、動画を2本作成してください。」</i></sub><br>
+<sub><a href="https://x.com/PAPS1299315">@PAPS1299315</a> · 670 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/PAPS1299315/status/2131511342746271809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131488231812415489/vid/avc1/1080x1350/1EWauHIS3c931P4y.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kano955/status/2131542431925694951"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542286685356032/img/o02Mra4UdSLACyAV.jpg" width="260" alt="仅凭 X 用户名做出的广告"></a><br>
+<b><a href="https://x.com/kano955/status/2131542431925694951">仅凭 X 用户名做出的广告</a></b><br>
+<sub>仅凭一个 X 用户名在 5 分钟内做出的 16 秒广告，作者说是原生 4K、60 帧。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：只给了推特用户名；5 分钟做完；原生 4K、60 帧、16 秒</sub><br>
+<sub><a href="https://x.com/kano955">@kano955</a> · 755 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/kano955/status/2131542431925694951">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131542286685356032/vid/avc1/2160x3840/wUwhKQb8goZfBn3D.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/akira_papa_IT/status/2131508739027132420"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508667283570688/img/97TdQ1QqGT-NY8jg.jpg" width="260" alt="自我介绍视频的英文版"></a><br>
+<b><a href="https://x.com/akira_papa_IT/status/2131508739027132420">自我介绍视频的英文版</a></b><br>
+<sub>Astra 自我介绍视频的 30 秒英文版。</sub><br>
+<sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · 544 播放 · 1 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/akira_papa_IT/status/2131508739027132420">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131508667283570688/vid/avc1/1920x1080/sFX3ul-wRjtVBp9V.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

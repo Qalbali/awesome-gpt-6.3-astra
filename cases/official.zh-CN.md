@@ -5,7 +5,7 @@
 
 **共 11 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) 写代码、Blender 和各类模型都在一张画布上。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 00:54</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 16:59</sub>
 
 <table>
 <tr>
@@ -14,14 +14,14 @@
 <b><a href="https://x.com/OpenAI/status/2131466959531442389">6.3 Astra 自己做的发布片</a></b><br>
 <sub><code>📖 做法</code></sub><br>
 <sub>OpenAI 给这个模型做的发布片。OpenAI 说片子是模型自己从头做到尾的。我们没找到公开的制作过程，也不知道人参与了多少。</sub><br>
-<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 1869 万播放 · 9 万赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 1925 万播放 · 9.1 万赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAI/status/2131466959531442389">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">演示</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/gpt-6-3-astra-launch-film.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra 官方发布视频"></a><br>
 <b><a href="https://x.com/OpenAIDevs/status/2131467777986945381">GPT-6.3 Astra 官方发布视频</a></b><br>
 <sub>OpenAI Devs 发布的 76 秒介绍视频，称 GPT-6.3 Astra 是面向编程、设计和专业工作的新旗舰模型。</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 231 万播放 · 1.2 万赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 237 万播放 · 1.2 万赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467777986945381">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -29,7 +29,7 @@
 <b><a href="https://x.com/ChatGPT/status/2131482018211140040">ChatGPT 官方的新旧模型对比</a></b><br>
 <sub>ChatGPT 官方账号的 49 秒视频，对比 GPT-6.3 Astra 与 GPT-6.2，附演示链接，没说比的是什么任务。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 84.2 万播放 · 1 万赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 88.7 万播放 · 1.1 万赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131482018211140040">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">演示</a></sub>
 </td>
 </tr>
@@ -38,7 +38,7 @@
 <a href="https://x.com/OpenAI/status/2131478217202823298"><img src="https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg" width="260" alt="OpenAI 演示 Astra 感知动作和声音"></a><br>
 <b><a href="https://x.com/OpenAI/status/2131478217202823298">OpenAI 演示 Astra 感知动作和声音</a></b><br>
 <sub>OpenAI 发布的 75 秒视频，演示 GPT-6.3 Astra 直接感知画面里的动作和声音，OpenAI 称这是首次做到。</sub><br>
-<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 109 万播放 · 6,984 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 111 万播放 · 7,029 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAI/status/2131478217202823298">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -46,7 +46,7 @@
 <b><a href="https://x.com/ChatGPT/status/2131516978896703535">ChatGPT 官方转发的社区作品集锦</a></b><br>
 <sub>ChatGPT 官方账号发布的 60 秒集锦，展示大家用该模型做的作品，带声音。</sub><br>
 <sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 46.1 万播放 · 5,881 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 47.6 万播放 · 5,970 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131516978896703535">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -54,7 +54,7 @@
 <b><a href="https://x.com/OpenAIDevs/status/2131497013447729453">Codex 与 API 的音视频理解</a></b><br>
 <sub>OpenAI Devs 的 151 秒视频，带演示，介绍模型在 Codex 以及 Responses 和 Agents 两个 API 中理解音频与视频。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 23 万播放 · 2,112 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 24.3 万播放 · 2,134 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131497013447729453">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4">▶ 看视频 (MP4)</a> · <a href="https://developers.openai.com/api/docs/guides/audio-understanding?utm_source">演示</a> · <a href="https://developers.openai.com/api/docs/guides/tools-video-understanding">演示</a></sub>
 </td>
 </tr>
@@ -64,21 +64,21 @@
 <b><a href="https://x.com/OpenAIDevs/status/2131467829304320247">Codex 与 API 的 Persistent 模式</a></b><br>
 <sub>OpenAI Devs 的 17 秒演示，介绍 persistent 模式：可设定期限，也可让模型不间断工作到任务完成，附演示。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 9.1 万播放 · 736 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 9.3 万播放 · 740 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467829304320247">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">演示</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChatGPT/status/2131482222347882591"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482020492824576/img/LCmw60J_XFByaVSi.jpg" width="260" alt="ChatGPT 官方介绍协作能力的视频"></a><br>
 <b><a href="https://x.com/ChatGPT/status/2131482222347882591">ChatGPT 官方介绍协作能力的视频</a></b><br>
 <sub>ChatGPT 官方的 28 秒视频，介绍该模型更快、更善于协作，沟通清晰并能用好上下文。</sub><br>
-<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 9.3 万播放 · 622 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 9.7 万播放 · 628 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131482222347882591">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131482020492824576/vid/avc1/1440x1080/Yb1VWbTxztNUEblz.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAIDevs/status/2131467944186233146"><img src="https://pbs.twimg.com/media/HZR_ejSaEAEOpl9.jpg" width="260" alt="直接把音频当 token 处理"></a><br>
 <b><a href="https://x.com/OpenAIDevs/status/2131467944186233146">直接把音频当 token 处理</a></b><br>
 <sub>OpenAI Devs 的 75 秒演示，模型像处理文本和图像一样直接把音频当作 token 处理，附演示链接。</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 4.9 万播放 · 518 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 5 万播放 · 521 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467944186233146">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467842944196608/vid/avc1/1920x1080/2zOLarqaGsBLBO1k.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">演示</a></sub>
 </td>
 </tr>
@@ -87,14 +87,14 @@
 <a href="https://x.com/victornunez/status/2131467269821886877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467202612076544/img/5CK92bhFJkiFAO9k.jpg" width="260" alt="GPT-6.3 Astra 发布预告"></a><br>
 <b><a href="https://x.com/victornunez/status/2131467269821886877">GPT-6.3 Astra 发布预告</a></b><br>
 <sub>OpenAI 员工发布的 18 秒发布短片，介绍 GPT-6.3 Astra 为新的旗舰模型。</sub><br>
-<sub><a href="https://x.com/victornunez">@victornunez</a> · 1.8 万播放 · 332 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/victornunez">@victornunez</a> · 1.9 万播放 · 337 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/victornunez/status/2131467269821886877">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131467202612076544/vid/avc1/2622x1206/gr6eKvPNwOdsDH3i.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DylanAbruscato/status/2131490848307380497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg" width="260" alt="发布页上的一个彩蛋"></a><br>
 <b><a href="https://x.com/DylanAbruscato/status/2131490848307380497">发布页上的一个彩蛋</a></b><br>
 <sub>一段约 21 秒的视频，展示 GPT-6.3 Astra 发布页上藏的一个小彩蛋，帖子没说是怎么做的。</sub><br>
-<sub><a href="https://x.com/DylanAbruscato">@DylanAbruscato</a> · 9,589 播放 · 81 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/DylanAbruscato">@DylanAbruscato</a> · 9,867 播放 · 82 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DylanAbruscato/status/2131490848307380497">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490771333517312/vid/avc1/1320x2268/U92xP2v2JDRzkISR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>

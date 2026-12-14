@@ -3,42 +3,42 @@
 
 # 📊 从作品里看出的规律
 
-从 2,906 个作品和作者自己的话里，看用 GPT‑6.3 Astra 做东西是什么样子。每个数字都是每次生成页面时从清单里现算的。
+从 2,896 个作品和作者自己的话里，看用 GPT‑6.3 Astra 做东西是什么样子。每个数字都是每次生成页面时从清单里现算的。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 17:10</sub>
 
 ## 一眼看全
 
-- **2,906 个作品**，来自 **1,768 位作者**，发于北京时间 12 月 5 日 22:43 至 12 月 13 日 23:49；其中 273 个是正式发布前的测试帖。
-- 最热的 1% 作品拿走了全部播放的 **54%**，最热的 10% 拿走 **88%**。作品播放的中位数是 2,870。
-- **366 个作品（13%）**附了能上手的东西：作者的代码（25）、在线演示（108）、提示词（224）或我们写的做法（25）。另有 1,847 个只有作者说的做法；693 个只有原帖。
+- **2,896 个作品**，来自 **1,761 位作者**，发于北京时间 12 月 5 日 22:43 至 12 月 13 日 23:49；其中 273 个是正式发布前的测试帖。
+- 最热的 1% 作品拿走了全部播放的 **55%**，最热的 10% 拿走 **89%**。作品播放的中位数是 3,486。
+- **364 个作品（13%）**附了能上手的东西：作者的代码（25）、在线演示（106）、提示词（224）或我们写的做法（25）。另有 1,841 个只有作者说的做法；691 个只有原帖。
 
 ## 作者说自己是怎么做的
 
-2,067 个作品的作者说了是怎么做的。下面都是作者自己的说法，我们没有重跑验证。
+2,059 个作品的作者说了是怎么做的。下面都是作者自己的说法，我们没有重跑验证。
 
-- **一句提示词或一次做成：** 351 个。
-- **说了花多久：** 598 个，中位数 **25 分钟**：30 分钟以内 328 · 30 分钟到 2 小时 184 · 2 到 12 小时 62 · 12 小时以上 24。
+- **一句提示词或一次做成：** 350 个。
+- **说了花多久：** 597 个，中位数 **25 分钟**：30 分钟以内 328 · 30 分钟到 2 小时 184 · 2 到 12 小时 61 · 12 小时以上 24。
 - **用的推理档位：** max 36 · xhigh 28 · high 28 · medium 6 · low 2。
 - **纯代码，没用 AI 生成画面或视频：** 144 个。
-- **写代码之外还用了 AI 媒体工具：** 写明工具的作品里每 5 个有 1 个（Suno、Nano Banana、Seedance、Higgsfield、ElevenLabs…）。
+- **写代码之外还用了 AI 媒体工具：** 写明工具的作品里每 5 个有 1 个（Suno、Nano Banana、Seedance、Higgsfield、Midjourney…）。
 
 ## 大家做了什么
 
 | 分类 | 作品 | 占比 | 播放中位数 | 附了能上手的东西 |
 |---|---:|---:|---:|---:|
-| 🎬 [音视频与多模态](cases/av.zh-CN.md) | 910 | 31% | 2,500 | 142 |
-| ⚖️ [模型对比实测](cases/compare.zh-CN.md) | 382 | 13% | 3,098 | 50 |
-| 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) | 560 | 19% | 3,187 | 63 |
-| 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) | 344 | 12% | 3,263 | 49 |
-| 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) | 84 | 3% | 3,079 | 20 |
-| 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) | 98 | 3% | 4,009 | 7 |
-| 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) | 114 | 4% | 1,974 | 12 |
-| 🚀 [官方发布与基准演示](cases/official.zh-CN.md) | 11 | <1% | 23 万 | 1 |
-| ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) | 18 | 1% | 5,190 | 2 |
-| 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) | 11 | <1% | 1,869 | 0 |
-| 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 44 | 2% | 7,102 | 4 |
-| ✨ [其他惊艳案例](cases/more.zh-CN.md) | 330 | 11% | 1,955 | 16 |
+| 🎬 [音视频与多模态](cases/av.zh-CN.md) | 907 | 31% | 3,108 | 142 |
+| ⚖️ [模型对比实测](cases/compare.zh-CN.md) | 382 | 13% | 3,513 | 50 |
+| 🧊 [3D 与物理仿真](cases/3d.zh-CN.md) | 557 | 19% | 3,944 | 62 |
+| 🎮 [游戏与交互娱乐](cases/games.zh-CN.md) | 343 | 12% | 3,974 | 48 |
+| 🖥️ [前端 UI 与网页设计](cases/ui.zh-CN.md) | 84 | 3% | 3,358 | 20 |
+| 🤖 [Agent 与自动化工作流](cases/agents.zh-CN.md) | 98 | 3% | 5,057 | 7 |
+| 🎨 [创意视觉与 SVG/Shader](cases/visuals.zh-CN.md) | 114 | 4% | 2,197 | 12 |
+| 🚀 [官方发布与基准演示](cases/official.zh-CN.md) | 11 | <1% | 24.3 万 | 1 |
+| ⚙️ [代码工程与算法](cases/engineering.zh-CN.md) | 18 | 1% | 7,066 | 2 |
+| 📊 [数据可视化与动画](cases/dataviz.zh-CN.md) | 10 | <1% | 2,760 | 0 |
+| 🧪 [教育与科学模拟](cases/education.zh-CN.md) | 44 | 2% | 7,817 | 4 |
+| ✨ [其他惊艳案例](cases/more.zh-CN.md) | 328 | 11% | 2,113 | 16 |
 
 ## 用什么做的
 
@@ -46,16 +46,16 @@
 
 | 技术栈 | 作品 | 播放中位数 | 附了能上手的东西 |
 |---|---:|---:|---:|
-| 🟠 [Blender](cases/stack-blender.zh-CN.md) | 300 | 3,875 | 32 |
-| 🎨 [配合 AI 生图、视频、3D 或音乐模型](cases/stack-media-ai.zh-CN.md) | 210 | 2,521 | 31 |
-| 🧊 [Three.js](cases/stack-threejs.zh-CN.md) | 191 | 3,123 | 35 |
-| 💻 [在 Codex 里做的](cases/stack-codex.zh-CN.md) | 120 | 3,827 | 25 |
-| ⚙️ [C++、Rust 等原生代码](cases/stack-native.zh-CN.md) | 65 | 3,054 | 9 |
-| 🎛️ [WebGL、WebGPU 和 Shader](cases/stack-gpu.zh-CN.md) | 59 | 2,533 | 13 |
-| 🐍 [Python](cases/stack-python.zh-CN.md) | 55 | 4,685 | 11 |
-| 🕹️ [游戏引擎（Unreal、Unity、Godot）](cases/stack-engines.zh-CN.md) | 37 | 2,158 | 3 |
-| 🎞️ [用代码做视频（FFmpeg、Remotion、Manim）](cases/stack-code-video.zh-CN.md) | 22 | 2,637 | 1 |
-| 🌐 [HTML、SVG 和 p5.js](cases/stack-web.zh-CN.md) | 22 | 4,383 | 7 |
+| 🟠 [Blender](cases/stack-blender.zh-CN.md) | 300 | 5,663 | 32 |
+| 🎨 [配合 AI 生图、视频、3D 或音乐模型](cases/stack-media-ai.zh-CN.md) | 209 | 3,400 | 31 |
+| 🧊 [Three.js](cases/stack-threejs.zh-CN.md) | 191 | 3,643 | 35 |
+| 💻 [在 Codex 里做的](cases/stack-codex.zh-CN.md) | 120 | 5,255 | 25 |
+| ⚙️ [C++、Rust 等原生代码](cases/stack-native.zh-CN.md) | 65 | 5,018 | 9 |
+| 🎛️ [WebGL、WebGPU 和 Shader](cases/stack-gpu.zh-CN.md) | 59 | 2,868 | 13 |
+| 🐍 [Python](cases/stack-python.zh-CN.md) | 55 | 7,020 | 11 |
+| 🕹️ [游戏引擎（Unreal、Unity、Godot）](cases/stack-engines.zh-CN.md) | 37 | 4,815 | 3 |
+| 🎞️ [用代码做视频（FFmpeg、Remotion、Manim）](cases/stack-code-video.zh-CN.md) | 22 | 2,924 | 1 |
+| 🌐 [HTML、SVG 和 p5.js](cases/stack-web.zh-CN.md) | 22 | 9,050 | 7 |
 
 ## 怎么看这些数字
 

@@ -5,7 +5,7 @@
 
 **共 114 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-visuals) 写代码、Blender 和各类模型都在一张画布上。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
+<sub>X 数据查于北京时间 12 月 14 日 16:54 至 12 月 14 日 17:10 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
 <table>
 <tr>
@@ -14,7 +14,7 @@
 <b><a href="https://x.com/teKa088/status/2131741919051137442">一笔笔画出的超级赛亚人 3 悟空</a></b><br>
 <sub>一段约 1 分钟的视频，完整展示超级赛亚人 3 形态悟空的绘制过程。作者说提示词很简单，5 分钟就完成了。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：5 分钟完成</sub><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · 104 万播放 · 3,874 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · 189 万播放 · 4,390 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/teKa088/status/2131741919051137442">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131740989156929536/vid/avc1/1280x720/VRjNibK7jfF2599w.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -22,7 +22,7 @@
 <b><a href="https://x.com/spacework3690/status/2131606249628369096">逐笔呈现的绘画过程视频</a></b><br>
 <sub>一段 1 分钟的绘画过程视频，展示一幅画逐步成形，在社区里被当作 GPT-6.3 Astra 画画能力的例子传开。</sub><br>
 <sub><i>@spacework3690 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/spacework3690">@spacework3690</a> · 130 万播放 · 1,511 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/spacework3690">@spacework3690</a> · 137 万播放 · 1,533 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/spacework3690/status/2131606249628369096">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131606238437969920/vid/avc1/400x400/jDbbDTR6oNyWAPw5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -30,7 +30,7 @@
 <b><a href="https://x.com/petergostev/status/2131720868820656458">C++ 光线追踪渲染器生成的图像</a></b><br>
 <sub>由使用 BVH 的 C++ 渲染器在 12 个 CPU 线程上生成的图像；作者说一次生成、离线渲染，网页只加载成品 WebP。</sub><br>
 <sub><b>怎么做的</b>: 用 C++、SVG · 作者自述：Astra 一次生成；C++ 渲染器，12 线程+BVH；离线渲染，网站只加载 WebP</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 26.1 万播放 · 2,164 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · 28.7 万播放 · 2,285 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131720868820656458">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131718597865041920/vid/avc1/3840x2160/7HdTFw-VX2fDjAhH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -40,7 +40,7 @@
 <b><a href="https://x.com/Kiratchi0328/status/2131903887515038140">用 Codex 官方插件做的 SVG 与 3D 设计</a></b><br>
 <sub>一段 60 秒的 SVG 与 3D 设计作品，用 Codex 官方的 SVG &amp; 3D Design 插件制作。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、SVG · 作者自述：用 Codex 官方 3D 设计插件</sub><br>
-<sub><a href="https://x.com/Kiratchi0328">@Kiratchi0328</a> · 9.9 万播放 · 1,363 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Kiratchi0328">@Kiratchi0328</a> · 16.2 万播放 · 1,734 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Kiratchi0328/status/2131903887515038140">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131903808125214720/vid/avc1/1920x1080/fYqWOmSgWGXLZW-y.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -49,7 +49,7 @@
 <sub>纯程序化 3D 渲染，无外部资产，用 Python、ModernGL 和 GLSL；作者说在笔记本核显上渲出 2400 帧 4K。</sub><br>
 <sub><i>@cfenghub 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Python、ModernGL、GLSL · 作者自述：Python 加 ModernGL 和 GLSL；在笔记本 R780M 核显上渲染；全片 2400 帧原生 4K</sub><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 8.4 万播放 · 1,171 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 11.9 万播放 · 1,651 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/cfenghub/status/2131912233974223012">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/3840x2160/nrpOq_9fjwGWBk8V.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -57,7 +57,7 @@
 <b><a href="https://x.com/AravSrinivas/status/2131794295946686700">Fable 5.2 调度 Astra 子代理</a></b><br>
 <sub>一段 60 秒视觉作品，Three.js 与 GLSL 着色器在云端 GPU 渲染，配 ElevenLabs 音乐；作者说由 Fable 5.2 调度 Max 档 Astra。</sub><br>
 <sub><b>怎么做的</b>: 用 Perplexity、Three.js、GLSL、ElevenLabs、Blender · 作者自述：Fable 调度 Astra 子代理；Three.js+GLSL 云端渲染；配乐用 ElevenLabs API</sub><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · 5.5 万播放 · 830 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · 6 万播放 · 862 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AravSrinivas/status/2131794295946686700">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131794178963300352/vid/avc1/1920x1080/yy1e9BBqTK77s5kW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -66,7 +66,7 @@
 <a href="https://x.com/linaqruf_/status/2131811265928729007"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811204075261952/img/fJ8iCYBz6Cqwb0Eu.jpg" width="260" alt="让模型画图并修正错误"></a><br>
 <b><a href="https://x.com/linaqruf_/status/2131811265928729007">让模型画图并修正错误</a></b><br>
 <sub>一段 58 秒视频，模型画一幅图并修正其中的错误，帖子没说画的是什么。</sub><br>
-<sub><a href="https://x.com/linaqruf_">@linaqruf_</a> · 3.9 万播放 · 730 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/linaqruf_">@linaqruf_</a> · 4.4 万播放 · 768 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/linaqruf_/status/2131811265928729007">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131811204075261952/vid/avc1/1410x1216/e-IC4Xrnfm4LupSe.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -74,7 +74,7 @@
 <b><a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">C++ 与 Metal 做的波浪渲染</a></b><br>
 <sub>一段 21 秒演示，用 C++ 和 Metal 渲染的波浪。</sub><br>
 <sub><b>怎么做的</b>: 用 C++、Metal · 作者自述：用 C++ 和 Metal</sub><br>
-<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · 3.3 万播放 · 706 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · 3.9 万播放 · 711 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131679032009949184/vid/avc1/3024x1898/A5MCWIDVzamGfhM8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -82,7 +82,7 @@
 <b><a href="https://x.com/lkzxst/status/2131732711031402751">还原成品图的 60fps 速涂动画</a></b><br>
 <sub>一段 40 秒的速涂动画，由一张现成插画反推而成；作者说最终与原图逐像素一致。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给它一张现成插画来反推</sub><br>
-<sub><a href="https://x.com/lkzxst">@lkzxst</a> · 6.3 万播放 · 556 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lkzxst">@lkzxst</a> · 7.3 万播放 · 568 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lkzxst/status/2131732711031402751">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131732587655938048/vid/avc1/1344x1792/m5mjwufCLQnCLS6u.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -91,14 +91,14 @@
 <a href="https://x.com/Anukhan3220/status/2132106287404216641"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106259122016256/img/nqk0dwXuGtEd4Ylm.jpg" width="260" alt="一次生成的爆款视觉错觉"></a><br>
 <b><a href="https://x.com/Anukhan3220/status/2132106287404216641">一次生成的爆款视觉错觉</a></b><br>
 <sub>一段 14 秒的视觉错觉视频，作者说模型一次生成，帖子没解释原理。</sub><br>
-<sub><a href="https://x.com/Anukhan3220">@Anukhan3220</a> · 4,225 播放 · 167 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Anukhan3220">@Anukhan3220</a> · 1.7 万播放 · 295 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Anukhan3220/status/2132106287404216641">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132106259122016256/vid/avc1/400x368/yzGjAgHzxpePL4Fr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131679842412425635"><img src="https://pbs.twimg.com/amplify_video_thumb/2131679790511869952/img/Y22LOYSX8s_-SPWw.jpg" width="260" alt="一段像素画作品"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131679842412425635">一段像素画作品</a></b><br>
 <sub>一段像素画短片，作者认为 GPT-6.3 Astra 是做像素画最强的模型，帖子没说画的内容。</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 7,170 播放 · 276 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 7,361 播放 · 281 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131679842412425635">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131679790511869952/vid/avc1/3840x2160/SmxAyivnqAwJJNk-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -106,7 +106,7 @@
 <b><a href="https://x.com/leo114119/status/2131652776677589242">用纯 SVG 重绘的二次元插画</a></b><br>
 <sub>一张二次元插画被完全用 SVG 代码重绘，原图放在画面右上角作对照。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 作者自述：全用纯 SVG 代码画出；右上角是原图</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.7 万播放 · 205 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.7 万播放 · 209 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131652776677589242">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131618903927463936/vid/avc1/1890x850/H39ksNhnMTYLhZ0e.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -115,7 +115,7 @@
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="纯代码画的水墨中国龙"></a><br>
 <b><a href="https://x.com/j4kcdq/status/2131519395314925694">纯代码画的水墨中国龙</a></b><br>
 <sub>一段 20 秒的水墨风中国龙动画，作者说是纯代码，没有用别的东西。</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 14.2 万播放 · 1,229 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 14.5 万播放 · 1,238 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131519395314925694">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -123,7 +123,7 @@
 <b><a href="https://x.com/Gorden_Sun/status/2131745087348683091">2D 绘画视频是怎么做出来的</a></b><br>
 <sub>作者澄清不少绘画视频有水分：一种先用 GPT 生图再让模型模拟绘制，另一种由模型逐笔绘制。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：其一：GPT 出图，6.3 模拟手绘；其二：6.3 一笔一笔真手绘</sub><br>
-<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · 2.5 万播放 · 136 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Gorden_Sun">@Gorden_Sun</a> · 2.5 万播放 · 137 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Gorden_Sun/status/2131745087348683091">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131744768871006208/vid/avc1/1440x1440/pGfr_UJHXGbDy2dQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -141,7 +141,7 @@
 <b><a href="https://x.com/icreatelife/status/2131786153502138770">一句话生成的树木生长动画</a></b><br>
 <sub>一段 21 秒的树木生长动画，作者说一条提示词、5 分钟完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词完成；用时 5 分钟</sub><br>
-<sub><a href="https://x.com/icreatelife">@icreatelife</a> · 9,966 播放 · 163 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/icreatelife">@icreatelife</a> · 1.1 万播放 · 171 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/icreatelife/status/2131786153502138770">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131786082672852992/vid/avc1/1920x1080/QdRpsJXMsVmVTRsy.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -149,14 +149,14 @@
 <b><a href="https://x.com/microdurian/status/2131678000555164074">让模型在画布上自由作画</a></b><br>
 <sub>一段 35 秒的视频，模型在画布上作画；作者说结果出乎意料地好。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：给了它一块绘画画布</sub><br>
-<sub><a href="https://x.com/microdurian">@microdurian</a> · 1.4 万播放 · 113 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/microdurian">@microdurian</a> · 1.5 万播放 · 114 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/microdurian/status/2131678000555164074">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131677969961947136/vid/avc1/720x1080/IG4IuiWtPHFg12C8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Majed_/status/2131999403351191805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131999021132582912/img/V2s1iUSnI0ljZ0I9.jpg" width="260" alt="暂停就会消失的马：视错觉视频"></a><br>
 <b><a href="https://x.com/Majed_/status/2131999403351191805">暂停就会消失的马：视错觉视频</a></b><br>
 <sub>一段 15 秒的视错觉视频，暂停后那匹马就会消失。</sub><br>
-<sub><a href="https://x.com/Majed_">@Majed_</a> · 4.8 万播放 · 49 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Majed_">@Majed_</a> · 6.7 万播放 · 60 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Majed_/status/2131999403351191805">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131999021132582912/vid/avc1/804x1320/H1Xyor23FroOmkb3.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -174,7 +174,7 @@
 <b><a href="https://x.com/ivanfioravanti/status/2131621317094875325">为 M5 Max 写的 Swift 与 Metal 演示</a></b><br>
 <sub>一段 2 分半的 Swift 与 Metal 图形演示，用 Ultra 档位制作；作者说可执行文件加着色器共 271KB，没有外部素材。</sub><br>
 <sub><b>怎么做的</b>: 用 Swift、Metal、C++ · 作者自述：Ultra 档，为 M5 Max 打造；程序加着色器共 271 KB；无外部素材</sub><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 5,489 播放 · 96 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · 5,663 播放 · 97 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ivanfioravanti/status/2131621317094875325">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131607945452351488/vid/avc1/1920x1080/ubTOTnA_NMDMH4AF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -182,7 +182,7 @@
 <b><a href="https://x.com/shaunralston/status/2131615412878189024">塞进 GBC ROM 的 12 秒动画</a></b><br>
 <sub>一段 12 秒的像素动画，分辨率 160×144，装进 512KB 的 GBC ROM，用 Codex 制作。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：用 Codex 制作；12 秒动画装进 512 KB 卡带；160×144 像素</sub><br>
-<sub><a href="https://x.com/shaunralston">@shaunralston</a> · 3,990 播放 · 97 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/shaunralston">@shaunralston</a> · 4,108 播放 · 99 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shaunralston/status/2131615412878189024">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131614470288142336/vid/avc1/1044x1856/nIlVz2Tn7sbbzGbd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -208,7 +208,7 @@
 <b><a href="https://x.com/YxzRainy/status/2132042344832893180">小青蛙要去海的尽头</a></b><br>
 <sub>一段 20 秒的动画，讲小青蛙要去海的尽头看看，作者说是纯代码生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码生成</sub><br>
-<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 2,983 播放 · 60 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 3,631 播放 · 64 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/YxzRainy/status/2132042344832893180">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132041261565820928/vid/avc1/1280x720/1WAJhYIXrUNHHZPe.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -218,21 +218,21 @@
 <b><a href="https://x.com/Jason23818126/status/2131738622248489442">十分钟左右完成的纯代码像素动画</a></b><br>
 <sub>一段 75 秒、共 2250 帧的纯代码像素动画；作者说约 10 分钟完成，对速度感到惊讶。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码像素动画；75 秒 2250 帧，耗时 10 分钟</sub><br>
-<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 6,191 播放 · 44 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 1.1 万播放 · 44 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Jason23818126/status/2131738622248489442">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131736873601249280/vid/avc1/1920x1080/gLVXRNNUUlnG1rOu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/YxzRainy/status/2131686999731953836"><img src="https://pbs.twimg.com/amplify_video_thumb/2131681032974086144/img/z9jid9jetDN4kkVQ.jpg" width="260" alt="模型画的 2D 鹈鹕"></a><br>
 <b><a href="https://x.com/YxzRainy/status/2131686999731953836">模型画的 2D 鹈鹕</a></b><br>
 <sub>一段 20 秒的 2D 鹈鹕片段，作者说这是迄今最好的 2D 鹈鹕。</sub><br>
-<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 4,266 播放 · 53 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/YxzRainy">@YxzRainy</a> · 4,338 播放 · 53 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/YxzRainy/status/2131686999731953836">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131681032974086144/vid/avc1/1920x1080/f1Av-NacguD8LTKl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131782398870217077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131782111237480448/img/OoSv4W5Ywv3wuwbS.jpg" width="260" alt="随机细胞演化成会求生的生物"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131782398870217077">随机细胞演化成会求生的生物</a></b><br>
 <sub>一个强化学习模拟：随机的细胞群演化成学会求生的生物；视频 20 秒。</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 3,968 播放 · 71 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 4,100 播放 · 72 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131782398870217077">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131782111237480448/vid/avc1/1920x1080/Uj9GKClRFxziTgZm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -243,14 +243,14 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>Extra High 档位的提示测试：不借助技能、图像生成或旧对话，在不到 100 KB 的单个 HTML 里做出最酷的视觉作品。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Extra High 档；单个 HTML，小于 100KB · 提示词: <i>「Without any skills/imagegen/referencing old chats, create the coolest visual you can create in a single HTML file &lt;100KB」</i></sub><br>
-<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · 4,564 播放 · 71 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · 4,642 播放 · 71 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gabrielchua/status/2131581548998840666">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131581214821904384/vid/avc1/1920x1080/U1r2uBbWwAy5041c.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/CodeByPoonam/status/2131713738000699435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713718732083200/img/nk4uyxh0lzTS08Q9.jpg" width="260" alt="模型画的萨姆·奥特曼肖像"></a><br>
 <b><a href="https://x.com/CodeByPoonam/status/2131713738000699435">模型画的萨姆·奥特曼肖像</a></b><br>
 <sub>一段 34 秒的片段，模型画出萨姆·奥特曼的肖像；帖子主要在宣布模型上线。</sub><br>
-<sub><a href="https://x.com/CodeByPoonam">@CodeByPoonam</a> · 6,806 播放 · 64 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/CodeByPoonam">@CodeByPoonam</a> · 7,101 播放 · 64 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/CodeByPoonam/status/2131713738000699435">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131713718732083200/vid/avc1/1296x1080/YirgjdHtHLjzPeNt.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -258,7 +258,7 @@
 <b><a href="https://x.com/linlin454136/status/2131742257846038613">被模型补全创作的九寨沟照片</a></b><br>
 <sub>作者上传一张在九寨沟拍的照片，只画了个框让模型创意补充，结果是一段 46 秒的视频。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用作者拍的九寨沟照片；只画了个框让它补充</sub><br>
-<sub><a href="https://x.com/linlin454136">@linlin454136</a> · 1.5 万播放 · 44 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/linlin454136">@linlin454136</a> · 1.6 万播放 · 45 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/linlin454136/status/2131742257846038613">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131742087746043904/vid/avc1/1152x2048/XEYg96NIafv9gyrl.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -268,7 +268,7 @@
 <b><a href="https://x.com/AnikaCodes/status/2131496466455871739">骑马的鹈鹕</a></b><br>
 <sub>一段 18 秒的鹈鹕骑马动画；作者说用量上限耗尽时才停下。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用量额度用完就停了</sub><br>
-<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 2,217 播放 · 70 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 2,230 播放 · 70 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AnikaCodes/status/2131496466455871739">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131496389792374784/vid/avc1/1080x1350/P0UR2mE3vKeGl-EW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -285,7 +285,7 @@
 <b><a href="https://x.com/evanpunk2077/status/2131707636202783182">用代码逐笔模拟的绘画</a></b><br>
 <sub>先生成一张图，再用代码模拟绘画过程，仅线稿就有 321 笔，铅笔划过纸面的声音随每一笔响起。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、ImageGen、C++ · 作者自述：先生图，再用代码模拟手绘；光勾线就画了 321 笔</sub><br>
-<sub><a href="https://x.com/evanpunk2077">@evanpunk2077</a> · 4,979 播放 · 54 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/evanpunk2077">@evanpunk2077</a> · 5,018 播放 · 54 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/evanpunk2077/status/2131707636202783182">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131679335665065984/vid/avc1/1024x1536/rKEKUwRF83GcyeWm.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -305,7 +305,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一支 20 秒的水墨短片《山河入盏》，一滴墨晕成山水；作者说纯代码，配乐也由代码算出。附提示词。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex · 作者自述：纯代码，20 秒短片；画面和配乐都由代码算出 · 提示词: <i>「请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》」</i></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 3,626 播放 · 41 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 4,456 播放 · 49 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2131974820321706037">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131973574693130240/vid/avc1/1920x1080/EF40T-2sxyVCyjCt.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -314,7 +314,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 6 秒的视频，附演示链接；作者说 SVG 一次画对，3D 代码不用改就能运行。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 作者自述：SVG 一次成型；3D 代码零修改跑通</sub><br>
-<sub><a href="https://x.com/airekeblz">@airekeblz</a> · 1 万播放 · 34 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/airekeblz">@airekeblz</a> · 1.1 万播放 · 34 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/airekeblz/status/2131719325484773400">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131719266017878016/vid/avc1/960x540/QwyIw7HayhLuUO11.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.nodeloc.com">演示</a> · <a href="https://idc-new.ulzix.com/svcaittokens/models/11">演示</a></sub>
 </td>
 </tr>
@@ -324,7 +324,7 @@
 <b><a href="https://x.com/tandavas/status/2131648733914022100">带 Blender 模型和音效的 Three.js 作品</a></b><br>
 <sub>一段 59 秒的作品，作者说来自一个提示词，用了 Three.js、Blender 模型和 ElevenLabs 音效；帖子没说内容是什么。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender、ElevenLabs、GLSL · 作者自述：一条提示词；模型用 Blender；音效用 ElevenLabs</sub><br>
-<sub><a href="https://x.com/tandavas">@tandavas</a> · 1,399 播放 · 27 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tandavas">@tandavas</a> · 1,487 播放 · 28 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tandavas/status/2131648733914022100">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131647272635285504/vid/avc1/1920x1080/pJ7OTdTGpNxRrW9Y.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -332,14 +332,14 @@
 <b><a href="https://x.com/gadi_neelesh/status/2131710842773307445">由 10 万个字母组成的动画</a></b><br>
 <sub>一段 30 秒的动画，作者说用纯代码、以 10 万个英文字母组成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码，用 10 万个字母</sub><br>
-<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 1,241 播放 · 47 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 1,283 播放 · 47 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gadi_neelesh/status/2131710842773307445">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131710478930096128/vid/avc1/1920x1080/PqpUJc9jtoq_su8w.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Cranefomo/status/2131816645421064517"><img src="https://pbs.twimg.com/amplify_video_thumb/2131816221515337728/img/_JWNOEomeSqR28Ea.jpg" width="260" alt="应要求做的视错觉"></a><br>
 <b><a href="https://x.com/Cranefomo/status/2131816645421064517">应要求做的视错觉</a></b><br>
 <sub>一段 25 秒的视错觉动画，作者让模型来做；帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/Cranefomo">@Cranefomo</a> · 2,880 播放 · 30 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Cranefomo">@Cranefomo</a> · 3,468 播放 · 31 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Cranefomo/status/2131816645421064517">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131816221515337728/vid/avc1/1080x1350/K8h-tOjSTM0oLxnG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -349,14 +349,14 @@
 <b><a href="https://x.com/BratDotAI/status/2132075566635372608">一次生成的热门视错觉</a></b><br>
 <sub>一段 14 秒的热门视错觉视频，作者说模型一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/BratDotAI">@BratDotAI</a> · 8,221 播放 · 40 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/BratDotAI">@BratDotAI</a> · 22.5 万播放 · 1,060 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/BratDotAI/status/2132075566635372608">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131994707601338368/vid/avc1/1080x1080/84bqY_G38nIkS1Dr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChaseBrowe32432/status/2131836992593985663"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836895051321344/img/0xAgRgn67GbKxo6H.jpg" width="260" alt="让模型做水的结果"></a><br>
 <b><a href="https://x.com/ChaseBrowe32432/status/2131836992593985663">让模型做水的结果</a></b><br>
 <sub>一段 3 秒的视频，作者说这是让模型做水的结果，作为回复发出，没有更多说明。</sub><br>
-<sub><a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a> · 3,818 播放 · 42 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a> · 4,074 播放 · 44 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ChaseBrowe32432/status/2131836992593985663">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131836895051321344/vid/avc1/1954x1854/JQVNAiRxIU4oWwhg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@
 <b><a href="https://x.com/mylesBaiM/status/2131720727560618462">Three.js 与 GLSL 召唤的神龙</a></b><br>
 <sub>一段 30 秒的神龙场景，用 Three.js、WebGL 和 GLSL 做成；作者提醒 Plus 用户可能要耗 5 小时额度。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、WebGL、GLSL · 作者自述：Three.js+WebGL+GLSL</sub><br>
-<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 1,157 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/mylesBaiM">@mylesBaiM</a> · 1,176 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/mylesBaiM/status/2131720727560618462">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131713381749116928/vid/avc1/1920x816/M_zNOcM4We46XSP9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -374,7 +374,7 @@
 <b><a href="https://x.com/korodesign/status/2131762211412717979">真的能施展的魔法杖特效</a></b><br>
 <sub>一段 41 秒的魔法杖演示；作者说追踪了杖尖轨迹，特效用 C++ 写成。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：追踪杖尖轨迹，用 C++ 加特效</sub><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · 2,829 播放 · 31 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · 2,966 播放 · 31 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/korodesign/status/2131762211412717979">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131760427482951680/vid/avc1/1920x1080/WzFVFxWZGmqvJJzc.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -382,7 +382,7 @@
 <b><a href="https://x.com/grmchn4ai/status/2131913181648044124">让一张插画里的角色动起来</a></b><br>
 <sub>一段 12 秒的实验，让单张插画里的角色动起来；作者说 Nano Banana 3 拆分部件，模型按 Live2D 方式排布，手部用 3D。</sub><br>
 <sub><b>怎么做的</b>: 用 Nano Banana 3 · 作者自述：NB3 拆件，Astra 排布；手是 3D，脸和身体保持 2D</sub><br>
-<sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · 3,698 播放 · 35 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/grmchn4ai">@grmchn4ai</a> · 3,982 播放 · 35 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/grmchn4ai/status/2131913181648044124">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131909556385284096/vid/avc1/1922x1904/rB0n0NDUm9O9b7uO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -390,7 +390,7 @@
 <b><a href="https://x.com/Ada_Lovelace49/status/2132086832901005434">让模型清稿的数字插画</a></b><br>
 <sub>一段 40 秒的实验，作者用 CLIP STUDIO 画的数字插画交给模型清稿。</sub><br>
 <sub><b>怎么做的</b>: 用 Clip Studio Paint · 作者自述：原画用 CLIP STUDIO 绘制</sub><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · 3,649 播放 · 41 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · 1.7 万播放 · 130 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Ada_Lovelace49/status/2132086832901005434">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132086079159476224/vid/avc1/1440x1440/2yS6BPFYdodO5vOu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -400,7 +400,7 @@
 <b><a href="https://x.com/Asehunyoyo/status/2131718205680865423">代码绘制的画面与本地生成的音乐</a></b><br>
 <sub>一段 22 秒的作品，作者说画面纯由代码绘制，音乐来自本地运行的 Stable Audio。</sub><br>
 <sub><b>怎么做的</b>: 用 Stable Audio 3.0 Medium · 作者自述：画面纯代码绘制；配乐用本地 Stable Audio</sub><br>
-<sub><a href="https://x.com/Asehunyoyo">@Asehunyoyo</a> · 925 播放 · 22 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Asehunyoyo">@Asehunyoyo</a> · 945 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Asehunyoyo/status/2131718205680865423">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131713092761620480/vid/avc1/1560x1170/4Q6-oYIksr1_MCiR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -408,7 +408,7 @@
 <b><a href="https://x.com/orcdev/status/2131801747240722545">一个提示词做的四元素</a></b><br>
 <sub>一段 12 秒的四元素作品；作者说一个提示词，用了 12 分 35 秒，约花 2.50 美元。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词；用时 12 分 35 秒；花费约 2.5 美元</sub><br>
-<sub><a href="https://x.com/orcdev">@orcdev</a> · 1,920 播放 · 35 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/orcdev">@orcdev</a> · 2,037 播放 · 35 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/orcdev/status/2131801747240722545">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131801190832783360/vid/avc1/1920x1080/D6Soe_BoxyXNJYWr.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -416,7 +416,7 @@
 <b><a href="https://x.com/qaHEqxyzUF99214/status/2131769495404548176">35 万点粒子与合成音效的短片</a></b><br>
 <sub>一段 10 秒的短片，用 Python 渲染约 35 万个运动点，含粒子噪点与故障效果，合成木鱼和重低音，画面随敲击变形，用 FFmpeg 转成 MP4。</sub><br>
 <sub><b>怎么做的</b>: 用 Python、FFmpeg · 作者自述：Python 渲染约 35 万个点；音乐由波形合成；用 FFmpeg 转成 MP4</sub><br>
-<sub><a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a> · 1,560 播放 · 29 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a> · 1,648 播放 · 29 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/qaHEqxyzUF99214/status/2131769495404548176">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131769461187506176/vid/avc1/720x1280/xT2aJHIBVDvNriZp.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -426,7 +426,7 @@
 <b><a href="https://x.com/saidotdev/status/2132091215718089083">复刻一个走红的视错觉</a></b><br>
 <sub>一段 14 秒的视频，重现一个网上流行的视错觉，作者说模型一次就做出来了。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/saidotdev">@saidotdev</a> · 812 播放 · 22 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/saidotdev">@saidotdev</a> · 1,693 播放 · 26 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/saidotdev/status/2132091215718089083">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132091196969562112/vid/avc1/512x464/J5CFu8NSDlgNeR2Z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -434,14 +434,14 @@
 <b><a href="https://x.com/_mtrx_/status/2131900358184091724">纯着色器代码写成的短片</a></b><br>
 <sub>一段 86 秒的短片，只用 WebGL 2 渲染，没有 JS 代码和 3D 模型，全靠近 4000 行着色器代码。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGL 2 · 作者自述：只用 WebGL 2；没有用 3D 模型；不到 4000 行着色器代码</sub><br>
-<sub><a href="https://x.com/_mtrx_">@_mtrx_</a> · 3,681 播放 · 27 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/_mtrx_">@_mtrx_</a> · 5,720 播放 · 39 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/_mtrx_/status/2131900358184091724">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131899115512487936/vid/avc1/3840x2160/Mp8WWwAzWhOu9T9B.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/evgenia_vibes/status/2132115223246946673"><img src="https://pbs.twimg.com/amplify_video_thumb/2132115152732307456/img/Pb_BKFHhiwoFyOSH.jpg" width="260" alt="一段视觉错觉视频"></a><br>
 <b><a href="https://x.com/evgenia_vibes/status/2132115223246946673">一段视觉错觉视频</a></b><br>
 <sub>一段用 GPT-6.3 Astra 做的 30 秒视觉错觉视频，帖子没有更多说明。</sub><br>
-<sub><a href="https://x.com/evgenia_vibes">@evgenia_vibes</a> · 986 播放 · 28 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/evgenia_vibes">@evgenia_vibes</a> · 6,824 播放 · 60 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/evgenia_vibes/status/2132115223246946673">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132115152732307456/vid/avc1/624x1280/UuVMSyMC44h93U9Z.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -452,7 +452,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 58 秒动画，提示词要求只用一个 HTML 文件做出电影感代码动画，不用外部库和文件。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：提示词要求单个 HTML 文件；不用外部库和外部文件 · 提示词: <i>「単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。」</i></sub><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · 3,735 播放 · 39 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · 3,773 播放 · 39 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nayuengin/status/2131482349670166902">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131482160016293888/vid/avc1/1280x720/Y8teHuKNVgGNTxAd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -460,7 +460,7 @@
 <b><a href="https://x.com/NFT_Chen/status/2131539385703350534">纯前端代码画的日漫风海上列车</a></b><br>
 <sub>一段 78 秒的海上列车动画。作者说只提了让海更生动，水面动态、列车路线和镜头由模型决定，纯前端代码。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：人只说了一句“海再灵动一点”；水面、列车、镜头几乎由它定；纯前端实现</sub><br>
-<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 1.4 万播放 · 59 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 1.4 万播放 · 60 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/NFT_Chen/status/2131539385703350534">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131539323287932928/vid/avc1/1280x720/NLd2GiL9vk_J8lR6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -468,7 +468,7 @@
 <b><a href="https://x.com/lunaL12U21N14A1/status/2131655151144640843">黑金水墨风的四大神兽</a></b><br>
 <sub>一段 30 秒的四大神兽，黑金水墨风格，作者说 100% 纯代码制作。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：100% 纯代码</sub><br>
-<sub><a href="https://x.com/lunaL12U21N14A1">@lunaL12U21N14A1</a> · 1,054 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lunaL12U21N14A1">@lunaL12U21N14A1</a> · 1,254 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lunaL12U21N14A1/status/2131655151144640843">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131654480748019712/vid/avc1/1920x1080/sQrMwDpl9xtoXv9_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -478,7 +478,7 @@
 <b><a href="https://x.com/Rainandust/status/2131993735500308527">纯代码公式画出的黑洞</a></b><br>
 <sub>一段 15 秒的黑洞动画。作者说一次生成，纯代码，没有用 Three.js 或 Blender。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 作者自述：纯代码一次完成；没用 three.js 和 Blender</sub><br>
-<sub><a href="https://x.com/Rainandust">@Rainandust</a> · 1,519 播放 · 24 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Rainandust">@Rainandust</a> · 1,858 播放 · 31 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Rainandust/status/2131993735500308527">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131992924594552832/vid/avc1/3840x2160/bLDvtJwKelh0FAo9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -486,7 +486,7 @@
 <b><a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639">Blender、C++、GLSL 的 160 BPM 视觉</a></b><br>
 <sub>一段 12 秒、节奏 160 BPM 的视觉片，用 Blender、C++ 和 GLSL 做成，帖子没有更多说明。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、C++、GLSL · 作者自述：用 Blender、C++、GLSL</sub><br>
-<sub><a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a> · 1,344 播放 · 28 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/qaHEqxyzUF99214">@qaHEqxyzUF99214</a> · 1,546 播放 · 28 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/qaHEqxyzUF99214/status/2131933499083108639">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131933462882045952/vid/avc1/720x1280/E5fRiB3NT17z3X6q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -494,7 +494,7 @@
 <b><a href="https://x.com/theaidesk_/status/2132049707493134583">用 Python 画出的 11.6 万笔画作</a></b><br>
 <sub>一段 15 秒的绘画动画，由 116,322 笔画成并配有合成音频。作者说全部用 Python 写成。</sub><br>
 <sub><b>怎么做的</b>: 用 Python · 作者自述：116322 笔触加合成音频；全部用 Python 编写</sub><br>
-<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 1,009 播放 · 31 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/theaidesk_">@theaidesk_</a> · 1,285 播放 · 36 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/theaidesk_/status/2132049707493134583">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132049650584879104/vid/avc1/1024x1280/IrstQZXrePxZkuoY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -504,7 +504,7 @@
 <b><a href="https://x.com/MrTacticalX/status/2131520787115049238">由 69,208 笔画成的油画</a></b><br>
 <sub>一段 58 秒、逐笔画出的油画。作者说用了 21 分钟，花费 3.89 美元，共 69,208 笔。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 21 分钟；花费 3.89 美元；逐笔画出，共 69,208 笔</sub><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 2,101 播放 · 41 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · 2,164 播放 · 41 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/MrTacticalX/status/2131520787115049238">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131520587231076352/vid/avc1/1080x1350/h_zLXFSetNkDdk97.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -512,7 +512,7 @@
 <b><a href="https://x.com/qwjcool/status/2132015775045095581">取自《乾》卦的水墨龙，离线渲染</a></b><br>
 <sub>一段 67 秒、以《乾》卦为题的水墨龙。作者说在自己的水墨引擎上离线渲染，水面与云雾是新写的着色器，音乐由 Astra 以古筝和笛子完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：结合之前写的水墨引擎；水面和云雾是新写的着色器；音乐由 Astra 做，古筝和笛子</sub><br>
-<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 744 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 849 播放 · 17 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/qwjcool/status/2132015775045095581">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132012314375106560/vid/avc1/1920x1080/DpMwqScN4AjP7aR5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -520,7 +520,7 @@
 <b><a href="https://x.com/leo114119/status/2131645228897423493">《候鸟迁移》：纯 SVG 的 HTML 动画</a></b><br>
 <sub>一段 51 秒的候鸟迁移 HTML 动画，纯 SVG 绘制。作者说这是他第一次把一段代码作品完整看完。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 作者自述：纯 SVG 写的 HTML 动画</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,196 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1,214 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131645228897423493">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131615505111007232/vid/avc1/1280x580/JK3vvw0nuPlhdkc1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -531,7 +531,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 25 秒的 3D 头像，在 Codex 云端用 C++ 以 Max 档生成，没用 Blender。作者说目前已花 1.2 小时。</sub><br>
 <sub><b>怎么做的</b>: 用 Codex、C++、Blender、SVG · 作者自述：Codex 云端 Max 档，用 C++；没用 Blender；目前制作用时 1.2 小时 · 提示词: <i>「お仕事内容は、C++を使って3Dアバターの生成する事だよ。」</i></sub><br>
-<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 3,133 播放 · 71 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 5.7 万播放 · 706 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/hajimetwi3/status/2132131703481360391">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132130185730527232/vid/avc1/714x832/xGbvfm0_b2xMRllf.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -539,7 +539,7 @@
 <b><a href="https://x.com/tkm_hmng8/status/2131700242240442589">蒲公英绒球烟花</a></b><br>
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一段 32 秒的作品，蒲公英绒球化作烟花，来自这条请求；附有演示链接。</sub><br>
-<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · 3,033 播放 · 21 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · 3,280 播放 · 22 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/tkm_hmng8/status/2131700242240442589">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131699821623021568/vid/avc1/1080x1920/bHeQAvnWxRg31cvm.mp4">▶ 看视频 (MP4)</a> · <a href="https://supernatural-ft.vercel.app/dandelion-fireworks/">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -548,7 +548,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>许多人在试的那条提示词：30 秒、带背景音乐、不用媒体生成工具、程序化实现。成片 30 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：要求30秒配乐、程序化、不用生成工具 · 提示词: <i>「30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装」</i></sub><br>
-<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · 4,827 播放 · 54 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · 4,973 播放 · 54 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/de_nier_ai/status/2131543331243208716">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131543167145299968/vid/avc1/1920x1080/0GOtqWUXpB_BWtaI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -560,14 +560,14 @@
 <sub><i>@RainG999 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 作者自述：纯 SVG 代码写的动画</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/RainG999">@RainG999</a> · 2,131 播放 · 17 赞 · 12-05</sub><br>
+<sub><a href="https://x.com/RainG999">@RainG999</a> · 2,132 播放 · 17 赞 · 12-05</sub><br>
 <sub><a href="https://x.com/RainG999/status/2129230692219564295">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131524442060939668"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517142466220032/img/vJSY9XqRBYeoPyvc.jpg" width="260" alt="写实版鹈鹕骑车测试"></a><br>
 <b><a href="https://x.com/leo114119/status/2131524442060939668">写实版鹈鹕骑车测试</a></b><br>
 <sub>鹈鹕骑车测试的 4 秒写实版，作者说看起来像生图模型出的图。</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 2,149 播放 · 27 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 2,162 播放 · 27 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131524442060939668">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131517142466220032/vid/avc1/928x522/VuAlZX_Gx-XU38kC.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -575,7 +575,7 @@
 <b><a href="https://x.com/Manto_ai/status/2131788669011075445">一句话生成的水下视觉体验</a></b><br>
 <sub>一段 28 秒的水下视觉作品。作者说一条提示词通过代码生成，没有关键帧或手动剪辑。</sub><br>
 <sub><b>怎么做的</b>: 用 Manto · 作者自述：一条提示词，代码生成；无关键帧，无手工剪辑</sub><br>
-<sub><a href="https://x.com/Manto_ai">@Manto_ai</a> · 781 播放 · 26 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Manto_ai">@Manto_ai</a> · 880 播放 · 30 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Manto_ai/status/2131788669011075445">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131788010438139904/vid/avc1/1920x1080/W4ILOFVCP_VLn18G.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -585,14 +585,14 @@
 <b><a href="https://x.com/Charlotteqozf/status/2131736080269684841">纯代码画的圣诞维也纳</a></b><br>
 <sub>一段 18 秒的圣诞维也纳场景，作者说 Astra 只用代码画成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：只用代码绘制</sub><br>
-<sub><a href="https://x.com/Charlotteqozf">@Charlotteqozf</a> · 641 播放 · 27 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Charlotteqozf">@Charlotteqozf</a> · 654 播放 · 28 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Charlotteqozf/status/2131736080269684841">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131735166465007616/vid/avc1/1080x1920/tojJtKs2_JzW3boX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Naoki_GPT/status/2132109511490199739"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108819371294720/img/dDioNYj_6rhI21IF.jpg" width="260" alt="一粒光孕育出的宇宙"></a><br>
 <b><a href="https://x.com/Naoki_GPT/status/2132109511490199739">一粒光孕育出的宇宙</a></b><br>
 <sub>模型按自己的构想做的 24 秒作品，用它的话说，表现的是一粒光也能孕育出宇宙的世界。</sub><br>
-<sub><a href="https://x.com/Naoki_GPT">@Naoki_GPT</a> · 906 播放 · 27 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Naoki_GPT">@Naoki_GPT</a> · 1,456 播放 · 43 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Naoki_GPT/status/2132109511490199739">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132108819371294720/vid/avc1/1280x720/6nVHj36tr2-0CM5l.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -600,7 +600,7 @@
 <b><a href="https://x.com/Q1n9H/status/2131671179551531172">纯代码直出梵高《星空》</a></b><br>
 <sub>用代码重现梵高《星空》的 48 秒作品，作者说是纯代码、一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码一次直出</sub><br>
-<sub><a href="https://x.com/Q1n9H">@Q1n9H</a> · 1,084 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Q1n9H">@Q1n9H</a> · 1,093 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Q1n9H/status/2131671179551531172">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131666284660334592/vid/avc1/3840x2160/Ms7Kq7Jk9Uluc-ds.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -609,14 +609,14 @@
 <a href="https://x.com/YGandelsman/status/2131901767193706675"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901736856289280/img/42XlZZrTW_qv3phG.jpg" width="260" alt="一个全新的视错觉"></a><br>
 <b><a href="https://x.com/YGandelsman/status/2131901767193706675">一个全新的视错觉</a></b><br>
 <sub>作者让模型创造一个前所未见的视觉错觉，30 秒视频展示了它的结果。</sub><br>
-<sub><a href="https://x.com/YGandelsman">@YGandelsman</a> · 1,304 播放 · 22 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/YGandelsman">@YGandelsman</a> · 1,471 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/YGandelsman/status/2131901767193706675">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131901736856289280/vid/avc1/1080x1350/01HQZv0HT0yE1t-_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/dedene/status/2131857436135063746"><img src="https://pbs.twimg.com/amplify_video_thumb/2131857407789981696/img/Eyyr1i1IMEMw0pWM.jpg" width="260" alt="模型做的视错觉"></a><br>
 <b><a href="https://x.com/dedene/status/2131857436135063746">模型做的视错觉</a></b><br>
 <sub>一段 17 秒的视错觉作品，作者说模型在这方面挺拿手。</sub><br>
-<sub><a href="https://x.com/dedene">@dedene</a> · 1,547 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/dedene">@dedene</a> · 1,697 播放 · 20 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/dedene/status/2131857436135063746">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131857407789981696/vid/avc1/1080x1350/zG4bM_d9vH_GztHg.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -624,7 +624,7 @@
 <b><a href="https://x.com/lomdaso/status/2129670880590729552">限量推送阶段做出的折射效果</a></b><br>
 <sub>一段 40 秒的折射效果演示，用 GPT-6.3 Astra 在限量推送期间做成，帖子没有更多细节。</sub><br>
 <sub><code>发布前的测试帖</code></sub><br>
-<sub><a href="https://x.com/lomdaso">@lomdaso</a> · 915 播放 · 23 赞 · 12-07</sub><br>
+<sub><a href="https://x.com/lomdaso">@lomdaso</a> · 925 播放 · 24 赞 · 12-07</sub><br>
 <sub><a href="https://x.com/lomdaso/status/2129670880590729552">原帖</a> · <a href="https://video.twimg.com/amplify_video/2129628840494235648/vid/avc1/2560x1440/UFFH52SSKhhvVF6v.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -634,7 +634,7 @@
 <b><a href="https://x.com/Vikramaditya_V1/status/2131984965315260696">在 Colab 里用 Extra High 做的太空战</a></b><br>
 <sub>一段 6 秒的太空战片段；作者说 Astra 设为 Extra High，并获得了 Colab 权限。</sub><br>
 <sub><b>怎么做的</b>: 用 Colab · 作者自述：Extra High 档，用 Colab</sub><br>
-<sub><a href="https://x.com/Vikramaditya_V1">@Vikramaditya_V1</a> · 1,181 播放 · 17 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Vikramaditya_V1">@Vikramaditya_V1</a> · 1,390 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Vikramaditya_V1/status/2131984965315260696">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131980076246052864/vid/avc1/900x1600/FnM6Qz54DsN4Hxx_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -642,7 +642,7 @@
 <b><a href="https://x.com/pipikacyuu/status/2132052926634017205">一次生成的热门错视图</a></b><br>
 <sub>一段 10 秒的热门错视图，作者说 Astra 一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/pipikacyuu">@pipikacyuu</a> · 1,323 播放 · 12 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/pipikacyuu">@pipikacyuu</a> · 1,506 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/pipikacyuu/status/2132052926634017205">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132040180756631552/vid/avc1/768x704/A4AvdmTnmLyfFGiR.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -650,7 +650,7 @@
 <b><a href="https://x.com/gadi_neelesh/status/2131967328166531088">瓷花瓶变成活龙</a></b><br>
 <sub>一段 30 秒片段：瓷花瓶变成一条龙，身上有 5 万片各自动画的鳞片；作者说纯代码，没用图像生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码，无图像生成</sub><br>
-<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 522 播放 · 20 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 556 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/gadi_neelesh/status/2131967328166531088">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131967146272100352/vid/avc1/1920x1080/wK3vQgCDwEnY-IRi.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -660,7 +660,7 @@
 <b><a href="https://x.com/Mileson07/status/2131621136991650046">骑自行车的鹈鹕</a></b><br>
 <sub>一段一分钟的鹈鹕骑自行车片段，作者说一条提示词、用了 30 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词，30 分钟</sub><br>
-<sub><a href="https://x.com/Mileson07">@Mileson07</a> · 2,250 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Mileson07">@Mileson07</a> · 2,321 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Mileson07/status/2131621136991650046">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131619719321108480/vid/avc1/3840x2160/wKVcYaq-hSmIh6Qx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -668,7 +668,7 @@
 <b><a href="https://x.com/gadi_neelesh/status/2131779888571138458">机械表变成眼睛，再变成罗马数字骷髅</a></b><br>
 <sub>一段 30 秒片段：机械表变成眼睛，再变成由 10 万个罗马数字组成的骷髅；作者说纯代码，4420 个部件，1080p 60 帧无缝循环。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码，无图像生成；4420 个机械与视觉组件；1080p、60 帧、无缝循环</sub><br>
-<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 532 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · 543 播放 · 17 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gadi_neelesh/status/2131779888571138458">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131779673411764224/vid/avc1/1920x1080/Tt_Uju0xLLwC7rXL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -676,7 +676,7 @@
 <b><a href="https://x.com/catboy1006/status/2131947466732003838">倒推模仿画师作画过程</a></b><br>
 <sub>一段 80 秒视频，Astra 从 AI 生成图倒推，模仿画师的作画过程；作者在提示词里加了旋转和缩放动作。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：在提示词里加了旋转和放大</sub><br>
-<sub><a href="https://x.com/catboy1006">@catboy1006</a> · 1,490 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/catboy1006">@catboy1006</a> · 1,653 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/catboy1006/status/2131947466732003838">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131733685900861440/vid/avc1/1080x1350/EaFN76B6D0PXMw0L.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -686,7 +686,7 @@
 <b><a href="https://x.com/AmritNigam2/status/2131822373787906385">由平面像素画叠出的场景</a></b><br>
 <sub>一段 40 秒作品，作者说由叠放平面像素画做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用平面像素图层叠出立体</sub><br>
-<sub><a href="https://x.com/AmritNigam2">@AmritNigam2</a> · 268 播放 · 19 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/AmritNigam2">@AmritNigam2</a> · 315 播放 · 19 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/AmritNigam2/status/2131822373787906385">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131822044220473344/vid/avc1/1280x720/jhg2goJiwrvAYK77.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -694,7 +694,7 @@
 <b><a href="https://x.com/defimeron/status/2131890252306391347">用 Seedance 2.5 把灰色地面变成湖</a></b><br>
 <sub>一段 9 秒的片段，用 Astra 和 Seedance 2.5 做成；作者说后半段灰色地面变成了湖。</sub><br>
 <sub><b>怎么做的</b>: 用 Seedance 2.5 · 作者自述：Seedance 把灰地面当成湖水</sub><br>
-<sub><a href="https://x.com/defimeron">@defimeron</a> · 1,257 播放 · 6 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/defimeron">@defimeron</a> · 3,385 播放 · 6 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/defimeron/status/2131890252306391347">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131890146731585536/vid/avc1/3840x2160/ogr-IUb3JRR3dr9m.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -702,7 +702,7 @@
 <b><a href="https://x.com/JunPan712009/status/2131758283094692202">用 Three.js 与 GLSL 复刻的猫咪写作业</a></b><br>
 <sub>用 Three.js 和 GLSL 纯代码复刻的一段 11 秒猫咪上课写作业动画。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、GLSL · 作者自述：Three.js+GLSL 纯代码</sub><br>
-<sub><a href="https://x.com/JunPan712009">@JunPan712009</a> · 588 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JunPan712009">@JunPan712009</a> · 597 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JunPan712009/status/2131758283094692202">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131757756839563264/vid/avc1/1520x1080/UmerQDiYlgBouI0Q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -713,7 +713,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 8 秒作品；作者从开源水墨山水飞行代码出发，要求换成涩谷，说模型自己改用 Blender Cycles，没用视频生成 AI。</sub><br>
 <sub><b>怎么做的</b>: 用 Blender、Cycles · 作者自述：基于水墨飞越开源代码改；自行改用 Blender Cycles；没用视频生成 AI · 提示词: <i>「渋谷で。」</i></sub><br>
-<sub><a href="https://x.com/shotatykr">@shotatykr</a> · 2,934 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/shotatykr">@shotatykr</a> · 6,319 播放 · 15 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/shotatykr/status/2131972706480636413">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131972686532546560/vid/avc1/1280x536/y0x1xtLl0dHVdivk.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -721,7 +721,7 @@
 <b><a href="https://x.com/laopai1990/status/2131556104899539152">带皮影戏元素的机械鹈鹕骑车</a></b><br>
 <sub>一段 25 秒的鹈鹕骑车片段，机械鹈鹕融合了中国皮影戏元素；作者说一次完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/laopai1990">@laopai1990</a> · 1,028 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/laopai1990">@laopai1990</a> · 1,047 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/laopai1990/status/2131556104899539152">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131525413658902528/vid/avc1/1920x1080/5ZdxQ6pJC04BFR7c.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -731,7 +731,7 @@
 <sub>一张动漫插画经 Nano Banana 3 拆成 47 层，做成 WebGL 2 实时 VTuber；Astra 调了头、眼、嘴的动作，附代码。</sub><br>
 <sub><i>@jurlycat 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Nano Banana 3、WebGL 2、MediaPipe · 作者自述：Nano Banana 3 拆47层；Astra 细化头、眼、嘴动作；MediaPipe 追踪52种表情</sub><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · 529 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/jurlycat">@jurlycat</a> · 663 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/jurlycat/status/2131985763130630605">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131985721263362048/vid/avc1/1000x1400/o7HDU_OLSjV8Gerc.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/Misakago/langcore-live2d-studio">代码</a></sub>
 </td>
 </tr>
@@ -742,7 +742,7 @@
 <sub><code>▶ 在线演示</code></sub><br>
 <sub>一个先学习绘画、再动手画的网页；作者说完全在浏览器里运行，不上传任何内容。附有演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：在浏览器运行，不上传</sub><br>
-<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 676 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 1,217 播放 · 17 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/BreezeOg1/status/2132088296180191313">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132087950531870720/vid/avc1/720x900/R8ycDQ70QK3Pdl25.mp4">▶ 看视频 (MP4)</a> · <a href="https://breeze-and-easel.vercel.app">演示</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -750,7 +750,7 @@
 <b><a href="https://x.com/gamemangaanime/status/2131487763988177091">不用参考图画出的角色</a></b><br>
 <sub>模型在 High 档位下不参考任何图片画出的角色，作者认为全凭模型自己的审美。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：high 档，无参考图</sub><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 1,092 播放 · 19 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · 1,111 播放 · 19 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/gamemangaanime/status/2131487763988177091">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487117792735232/vid/avc1/692x606/MxFgIpRWEHWx60Z-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -758,7 +758,7 @@
 <b><a href="https://x.com/oTheomiranda/status/2131858065742057561">用 C++ 复刻的谷歌动态设计</a></b><br>
 <sub>作者让模型复刻一段谷歌动态设计，并自己从零生成素材；全部用 C++ 编写，画面和素材都由代码生成。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：全部用 C++ 写；画面与素材都用代码做</sub><br>
-<sub><a href="https://x.com/oTheomiranda">@oTheomiranda</a> · 1,087 播放 · 15 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/oTheomiranda">@oTheomiranda</a> · 1,131 播放 · 16 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/oTheomiranda/status/2131858065742057561">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131857831154372608/vid/avc1/720x810/Qifv1JgRI6pUcQaq.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -767,7 +767,7 @@
 <a href="https://x.com/leaf_sanren/status/2132140258196443517"><img src="https://pbs.twimg.com/amplify_video_thumb/2132139991228923904/img/OXmKRrcRh2YsNLai.jpg" width="260" alt="用一万个土豆形象拼成的马斯克"></a><br>
 <b><a href="https://x.com/leaf_sanren/status/2132140258196443517">用一万个土豆形象拼成的马斯克</a></b><br>
 <sub>一段 15 秒的画面：模型用一万个土豆主题头像拼出马斯克肖像，灵感来自另一位用户。</sub><br>
-<sub><a href="https://x.com/leaf_sanren">@leaf_sanren</a> · 1,038 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/leaf_sanren">@leaf_sanren</a> · 2,933 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/leaf_sanren/status/2132140258196443517">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132139991228923904/vid/avc1/1080x1080/ue2hff2HUCtLa1Za.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -775,7 +775,7 @@
 <b><a href="https://x.com/BreezeOg1/status/2131616978745909497">Slice Reveal：像切果冻一样切开图片</a></b><br>
 <sub>一个网页，放入任意图片，刀会像切果冻一样把它切开并露出画面；作者说 Astra 用了 2 分 4 秒做成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：2 分 4 秒做完</sub><br>
-<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 757 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/BreezeOg1">@BreezeOg1</a> · 767 播放 · 15 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/BreezeOg1/status/2131616978745909497">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131616927575334912/vid/avc1/1920x1080/WafiE4IPUAcFx3kY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -793,7 +793,7 @@
 <b><a href="https://x.com/Densitylucky/status/2131479428744319343">天空之镜上的星光鲸鱼</a></b><br>
 <sub>一段 44 秒的画面，鲸鱼从暖色日落过渡到宁静的星空夜晚，背景是天空之镜；作者说一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,539 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,567 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131479428744319343">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478755516502016/vid/avc1/1920x1080/IDXW0tj7LI4wJt97.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -801,7 +801,7 @@
 <b><a href="https://x.com/Jessie19_0509/status/2131753070132617564">单个 HTML 文件里的四维引力空间</a></b><br>
 <sub>纯代码做出的四维引力空间；作者说是小于 1 MB 的单个 HTML 文件，无外部模型、贴图或音频，管风琴音乐实时合成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：单个不到 1 MB 的 HTML；无外部模型、贴图或音频；管风琴实时合成</sub><br>
-<sub><a href="https://x.com/Jessie19_0509">@Jessie19_0509</a> · 601 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Jessie19_0509">@Jessie19_0509</a> · 608 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Jessie19_0509/status/2131753070132617564">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -810,7 +810,7 @@
 <sub>一段手绘动漫少女的延时视频，由别的创作者用一句提示词做成。</sub><br>
 <sub><i>@JacksAISites 转发分享的，作品是别人做的。</i></sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句话提示生成</sub><br>
-<sub><a href="https://x.com/JacksAISites">@JacksAISites</a> · 1,054 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/JacksAISites">@JacksAISites</a> · 1,105 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/JacksAISites/status/2131717953783759220">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131508607036583936/vid/avc1/1024x1536/dSHAHtsD7PdWi_EY.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -819,14 +819,14 @@
 <a href="https://x.com/sao_hui_/status/2131682089603076184"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682048565977089/img/Xzx5yMcjjiB5GXS1.jpg" width="260" alt="扛着自行车的鹈鹕"></a><br>
 <b><a href="https://x.com/sao_hui_/status/2131682089603076184">扛着自行车的鹈鹕</a></b><br>
 <sub>一段 8 秒动画，鹈鹕扛着自行车，自行车说想让你天天骑它。</sub><br>
-<sub><a href="https://x.com/sao_hui_">@sao_hui_</a> · 537 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sao_hui_">@sao_hui_</a> · 539 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/sao_hui_/status/2131682089603076184">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131682048565977089/vid/avc1/1184x800/tJK2F3-6fdB-sGkd.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/darustudio/status/2131492075908542688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490868481630208/img/oxrpZxpQ8I0EV2iE.jpg" width="260" alt="给 Astra 做的氛围测试"></a><br>
 <b><a href="https://x.com/darustudio/status/2131492075908542688">给 Astra 做的氛围测试</a></b><br>
 <sub>某工作室对 GPT-6.3 Astra 做的氛围测试，附 25 秒短片；帖子没说画面内容。</sub><br>
-<sub><a href="https://x.com/darustudio">@darustudio</a> · 1,466 播放 · 20 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/darustudio">@darustudio</a> · 1,566 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/darustudio/status/2131492075908542688">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490868481630208/vid/avc1/3760x2160/wJU15uuMj87fvdlO.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -834,7 +834,7 @@
 <b><a href="https://x.com/lufeiadyr/status/2131703048825434383">六种美术风格的《西游》短片</a></b><br>
 <sub>《西游》主题的六段画面，风格包括水墨山水、皮影、敦煌壁画、剪纸等，用 papercraft 技能制作，合计一分钟。</sub><br>
 <sub><b>怎么做的</b>: 用 xikhar/papercraft · 作者自述：用 papercraft 技能</sub><br>
-<sub><a href="https://x.com/lufeiadyr">@lufeiadyr</a> · 428 播放 · 12 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lufeiadyr">@lufeiadyr</a> · 441 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lufeiadyr/status/2131703048825434383">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131702805576757248/vid/avc1/1920x1080/CpppKTuwt85oCr0H.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -844,7 +844,7 @@
 <b><a href="https://x.com/geeorgey/status/2131686871210316086">不用任何图片的 22 KB HTML 作品</a></b><br>
 <sub>一段 10 秒的作品；作者说是约 22 KB 的单个 HTML 文件，没用图像 AI、照片或图片素材。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没用生图、照片或素材；单个 HTML 文件约 22KB</sub><br>
-<sub><a href="https://x.com/geeorgey">@geeorgey</a> · 773 播放 · 16 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/geeorgey">@geeorgey</a> · 798 播放 · 16 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/geeorgey/status/2131686871210316086">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131686746832420864/vid/avc1/2940x1912/xD3LCsbwMGlBQTgJ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -852,7 +852,7 @@
 <b><a href="https://x.com/Densitylucky/status/2131476112069079207">直接写成 SVG 的骑车鹈鹕</a></b><br>
 <sub>骑自行车鹈鹕 SVG 测试的 10 秒预览：红围巾随风飘，翅膀扶车把，背景有落日渐变；作者说 SVG 直接由代码写成。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 作者自述：纯代码直接输出 SVG</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,944 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 1,975 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131476112069079207">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131475828898971648/vid/avc1/1600x1200/6Wjaob_7B704wbe1.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -861,7 +861,7 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>骑自行车的鹈鹕；作者说静态 SVG 一次成型，动画完全由代码实现。</sub><br>
 <sub><b>怎么做的</b>: 用 SVG · 作者自述：静态 SVG 一次出图；全程用代码实现 · 提示词: <i>「Generate an SVG of a pelican riding a bicycle」</i></sub><br>
-<sub><a href="https://x.com/lixf888">@lixf888</a> · 500 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lixf888">@lixf888</a> · 580 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lixf888/status/2131727568734953614">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131727535910346752/vid/avc1/1200x1020/4rPT4zJlch38nDQj.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -871,7 +871,7 @@
 <b><a href="https://x.com/touhaowanpi/status/2131665908372525245">一次生成的骑车鹈鹕</a></b><br>
 <sub>经典的鹈鹕骑自行车测试，一次生成、未做修改；演示 10 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成，未做修改</sub><br>
-<sub><a href="https://x.com/touhaowanpi">@touhaowanpi</a> · 359 播放 · 7 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/touhaowanpi">@touhaowanpi</a> · 363 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/touhaowanpi/status/2131665908372525245">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131657310120648704/vid/avc1/1920x1080/XFeM3iJJaIG1dkm8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -879,7 +879,7 @@
 <b><a href="https://x.com/Designabe1/status/2132080848388436080">从草图画成透视图的延时</a></b><br>
 <sub>一段 22 秒的延时：草图逐步画成透视图，带放大细化的过程；作者说一条提示词完成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一条提示词完成</sub><br>
-<sub><a href="https://x.com/Designabe1">@Designabe1</a> · 1,822 播放 · 14 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Designabe1">@Designabe1</a> · 3,349 播放 · 23 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Designabe1/status/2132080848388436080">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132080824241803264/vid/avc1/1206x666/XZkDKmf2dGf-O2Ek.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -887,7 +887,7 @@
 <b><a href="https://x.com/Oicai777/status/2131614508762415599">Three.js 与 GLSL 的黑洞模拟</a></b><br>
 <sub>用 Three.js 和 GLSL 着色器写成的黑洞模拟；作者对光影和动态细节感到意外。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、GLSL · 作者自述：Three.js 加 GLSL 着色器</sub><br>
-<sub><a href="https://x.com/Oicai777">@Oicai777</a> · 463 播放 · 8 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Oicai777">@Oicai777</a> · 472 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Oicai777/status/2131614508762415599">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131614115915517952/vid/avc1/1280x720/M7EPGCdBRXALgp-Y.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -897,7 +897,7 @@
 <b><a href="https://x.com/Iamshankhadeep/status/2131925208714137735">由 GLSL 数学生成的 393 万个三角形</a></b><br>
 <sub>一段 16 秒的 WebGL 作品，393 万个三角形由 GLSL 数学生成，Web Audio 合成竹笛配乐，代码约 665 KB。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGL、GLSL、Web Audio · 作者自述：GLSL 数学生成 393 万三角面；笛声配乐用 Web Audio；代码约 665KB</sub><br>
-<sub><a href="https://x.com/Iamshankhadeep">@Iamshankhadeep</a> · 391 播放 · 11 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Iamshankhadeep">@Iamshankhadeep</a> · 554 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Iamshankhadeep/status/2131925208714137735">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131895141510356992/vid/avc1/1920x1080/dV0unv51dHCF31ov.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -906,14 +906,14 @@
 <sub><code>💬 提示词</code></sub><br>
 <sub>一段 46 秒的延时，按顺序展示一幅图被手绘的完整过程，来自一句要求完整展示手绘过程的提示词。</sub><br>
 <sub><b>怎么做的</b>: 提示词: <i>「请制作一段视频，完整、正确地按顺序展示手绘这张图片的过程，做成延时摄影视频。」</i></sub><br>
-<sub><a href="https://x.com/foxnet2000">@foxnet2000</a> · 378 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/foxnet2000">@foxnet2000</a> · 386 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/foxnet2000/status/2131613138105880858">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131613118514257920/vid/avc1/1080x1080/F2cWnvzPq4tTMwQx.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131525939498516927"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517445315731456/img/uPEebryJoVsyC8UL.jpg" width="260" alt="《玻璃里的海洋》"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131525939498516927">《玻璃里的海洋》</a></b><br>
 <sub>一段 30 秒的作品《玻璃里的海洋》，由 Astra 交出；帖子没有进一步描述。</sub><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · 666 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · 675 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/lawery_rolin/status/2131525939498516927">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131517445315731456/vid/avc1/3840x2160/XF_w_6WmuzsNo6b5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -923,7 +923,7 @@
 <b><a href="https://x.com/emptiset/status/2131478946982297738">在 Max 档跑鹈鹕测试</a></b><br>
 <sub>作者照例跑了一次鹈鹕测试，Max 档用时 13 分 31 秒；作者认为风格比之前的版本好很多，视频 13 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：Max 用时 13 分 31 秒</sub><br>
-<sub><a href="https://x.com/emptiset">@emptiset</a> · 5,150 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/emptiset">@emptiset</a> · 5,168 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/emptiset/status/2131478946982297738">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131477918060871680/vid/avc1/2342x1612/NhgCgq_IvVgPjCwo.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -931,7 +931,7 @@
 <b><a href="https://x.com/servasyy_ai/status/2131534134640316646">用代码画出的金属手表</a></b><br>
 <sub>一段 60 秒的视频，展示一块手表，作者说表身的金属质感和反光全是用代码画出来的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：腕表连金属反光都由代码画</sub><br>
-<sub><a href="https://x.com/servasyy_ai">@servasyy_ai</a> · 8,473 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/servasyy_ai">@servasyy_ai</a> · 8,786 播放 · 14 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/servasyy_ai/status/2131534134640316646">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131533954352361472/vid/avc1/1080x1080/1EROBbHglCkXE71q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -939,7 +939,7 @@
 <b><a href="https://x.com/Liuhua/status/2131557015009071435">Max 档位生成的纯代码效果</a></b><br>
 <sub>一段 20 秒的效果视频，作者说是纯代码生成；并说 Max 档位用掉了 Plus 五小时额度的 45%。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码实现；Max档用掉Plus五小时额度45%</sub><br>
-<sub><a href="https://x.com/Liuhua">@Liuhua</a> · 2,004 播放 · 32 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Liuhua">@Liuhua</a> · 2,019 播放 · 32 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Liuhua/status/2131557015009071435">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131555934124253187/vid/avc1/2160x1080/DhbKEwA21FJc6moI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -949,7 +949,7 @@
 <b><a href="https://x.com/xiaojia77888/status/2131562248829276259">纯代码的反重力星际穿梭机</a></b><br>
 <sub>一段 40 秒的纯代码作品，没有外部依赖；作者说总共用了 28 分钟，比 6.2 Astra 强很多。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：纯代码；总耗时 28 分钟；无外部依赖</sub><br>
-<sub><a href="https://x.com/xiaojia77888">@xiaojia77888</a> · 1,188 播放 · 11 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/xiaojia77888">@xiaojia77888</a> · 1,194 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/xiaojia77888/status/2131562248829276259">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131561142074114049/vid/avc1/1280x720/uhLFLpmgZfqR8GnK.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -957,7 +957,7 @@
 <b><a href="https://x.com/Michaelzsguo/status/2131553749780906293">用沙画讲述美国 250 年历史</a></b><br>
 <sub>一段 2 分钟的沙画作品，讲述美国 250 年历史，由一小段提示词完全用代码生成，没用 Blender、Three.js 或图像模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 对比 Claude Opus 5.5 · 作者自述：一小段提示词，纯代码；无Blender、Three.js、生图</sub><br>
-<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 691 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 704 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Michaelzsguo/status/2131553749780906293">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131553657560715264/vid/avc1/1920x1080/jcRs1jV4Fig0n4DI.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -965,7 +965,7 @@
 <b><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">用代码画出的达芬奇风格素描延时</a></b><br>
 <sub>一段 90 秒的达芬奇风格素描延时；模型让笔尖同步 9523 笔轨迹并加上纸面摩擦声，整个绘制过程由代码还原，不是实拍。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：笔尖同步 9523 笔，加了纸声；用程序重现手绘过程，非实拍</sub><br>
-<sub><a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a> · 830 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a> · 853 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SSSS_CRYPTOMAN/status/2131550151957524721">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131549208415223808/vid/avc1/1920x1080/Gc9dt8akEyjPb8ad.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
@@ -983,7 +983,7 @@
 <b><a href="https://x.com/wes_walke/status/2131494198415151387">没有素材做成的 41 秒作品</a></b><br>
 <sub>一段 41 秒的视觉作品；作者说模型工作了 15 分钟，没有提供任何素材。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：跑了 15 分钟；没给任何素材</sub><br>
-<sub><a href="https://x.com/wes_walke">@wes_walke</a> · 1,779 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/wes_walke">@wes_walke</a> · 1,853 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/wes_walke/status/2131494198415151387">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493547295576064/vid/avc1/3248x1952/fJNsp_X32CQxn15u.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -991,7 +991,7 @@
 <b><a href="https://x.com/Michaelzsguo/status/2131511342242926866">用沙画讲述美国 250 年历史</a></b><br>
 <sub>一段 2 分钟的沙画作品，讲述美国 250 年历史，完全由代码生成，没用 Blender、Three.js 或图像模型。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 对比 Claude Opus 5.5 · 作者自述：纯代码无Blender/Three.js；没用图像模型</sub><br>
-<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 492 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · 503 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Michaelzsguo/status/2131511342242926866">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131499797244682240/vid/avc1/1920x1080/5uW8DyloHpVSU6kH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>

@@ -3,9 +3,9 @@
 
 # 🎮 Games &amp; interactive
 
-**344 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) Code, Blender and every media model on one canvas.
+**343 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-games) Code, Blender and every media model on one canvas.
 
-<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
+<sub>Numbers read from X between Dec 14, 08:54 UTC and Dec 14, 09:10 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
 
 <sub>Pages: **1** · [2](games-2.md)</sub>
 
@@ -18,7 +18,7 @@
 <sub>A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.</sub><br>
 <sub><i>The author's X bio lists an investment in Spawn, where the game is hosted.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in one go (“one-shotted”); Tested the model for a week before release</sub><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 6.07M views · 16.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 7.27M views · 17.1K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/aftershock-destruction-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -28,7 +28,7 @@
 <sub>A 3D racing game called LINEA GT: a garage, circuits from snow to canyon to a night city, rain, a cockpit camera and pit stops.</sub><br>
 <sub><i>Posted five minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: One prompt, 24 hours of work in “persistence mode”; 8 cars, 8 circuits, 32 career events, licence tests, endurance races with tyre wear and pit stops, and split-screen multiplayer</sub><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · 660K views · 6.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · 672K views · 6.7K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/skirano/status/2131468244158726622">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/linea-gt-racing-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -37,7 +37,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A Three.js browser game whose 80 meshes came from Python scripts run in Blender; the author says it took 50 minutes and 2% of the Pro quota. Demo linked.</sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js · author says: Took 50 minutes, using 2% of the Pro plan quota; Python scripts made 80 meshes in Blender; Runs in the browser with Three.js</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.83M views · 8.4K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.95M views · 8.5K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131546330287784256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ Watch (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">Demo</a></sub>
 </td>
 </tr>
@@ -48,7 +48,7 @@
 <sub>A realistic video game set in a futuristic city in the spirit of GTA, shown in a 78-second video; the post says it was made in 12 hours with GPT-6.3 Astra.</sub><br>
 <sub><i>Shared by @FrenchRapUS; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in 12 hours</sub><br>
-<sub><a href="https://x.com/FrenchRapUS">@FrenchRapUS</a> · 726K views · 5.7K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/FrenchRapUS">@FrenchRapUS</a> · 857K views · 6.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/FrenchRapUS/status/2131824202516947186">Post</a> · <a href="https://video.twimg.com/amplify_video/2131823855551262720/vid/avc1/1180x652/UHyO7XaC-meQJ70E.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -58,14 +58,14 @@
 <sub>A 3D game about exploring under the sea, made as a step up from the author's earlier “Fishslop” model test. It is live in the browser.</sub><br>
 <sub><i>Posted 24 minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: “A genuinely good game I have spent hours playing”</sub><br>
-<sub><a href="https://x.com/theo">@theo</a> · 798K views · 9.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · 812K views · 9.2K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/slopwater-underwater-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Grrted/status/2131796912684855561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796835220033536/img/IIVBT1t1j71ffS3L.jpg" width="260" alt="A realistic-looking build made from scratch"></a><br>
 <b><a href="https://x.com/Grrted/status/2131796912684855561">A realistic-looking build made from scratch</a></b><br>
 <sub>A 44-second video of a realistic-looking project the author says GPT-6.3 Astra built from scratch; the post doesn't say what it is.</sub><br>
-<sub><a href="https://x.com/Grrted">@Grrted</a> · 1.02M views · 2.9K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Grrted">@Grrted</a> · 1.07M views · 2.9K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Grrted/status/2131796912684855561">Post</a> · <a href="https://video.twimg.com/amplify_video/2131796835220033536/vid/avc1/1920x1080/nGl4aWjiFUMRpqPN.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@
 <sub><code>📖 Recipe</code> <code>💬 Prompt</code></sub><br>
 <sub>A Three.js game in which pirate ships trade cannon fire, built from a one-line request; the author says it took 20 minutes, code only, no Blender.</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: Built in 20 minutes; Three.js code only, no Blender · prompt: <i>“海賊船で大砲で撃ち合うゲーム作って”</i></sub><br>
-<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 927K views · 3.1K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 938K views · 3.1K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/akakuma0219/status/2131561938668945746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/akakuma0219-945746.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -85,7 +85,7 @@
 <sub><code>📖 Recipe</code></sub><br>
 <sub>A racing game built with Python-generated Blender projects, Three.js and WebGPU; the author says two prompts, 1 hour 2 minutes and 3.6% of the Pro quota.</sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js, WebGPU · author says: Two prompts, 1 hour 2 minutes; 3.6% of $200 Pro plan quota; Python scripts generated 10 Blender projects</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 197K views · 2.8K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.68M views · 6.8K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">Post</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-112460.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
@@ -93,7 +93,7 @@
 <b><a href="https://x.com/mindblown_ai/status/2131832153688113499">A formula-driven game in Three.js</a></b><br>
 <sub>A browser game built around a formula, made with Three.js; the author says it came from one shot and runs live in the browser with no offline rendering.</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender, Unreal Engine · author says: One-shot with Three.js; Runs in the browser, no offline rendering</sub><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · 398K views · 2.1K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · 569K views · 2.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/mindblown_ai/status/2131832153688113499">Post</a> · <a href="https://video.twimg.com/amplify_video/2131831967486197760/vid/avc1/2560x1440/T2kosC2jvmQIf1Bi.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -103,7 +103,7 @@
 <b><a href="https://x.com/AieAiillust/status/2131983240953229429">A robot action game built from scratch in a day</a></b><br>
 <sub>A robot action game shown in a 100-second video; the author says it went from nothing to this point in one day.</sub><br>
 <sub><b>How it was made</b>: author says: Built from scratch to this point in one day</sub><br>
-<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · 210K views · 2.1K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · 310K views · 2.8K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/AieAiillust/status/2131983240953229429">Post</a> · <a href="https://video.twimg.com/amplify_video/2131981948067467264/vid/avc1/1920x1080/HB06Myqiop-gR6qm.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -111,7 +111,7 @@
 <b><a href="https://x.com/_MaxBlade/status/2131582084250567106">A game built live in Unreal Engine 5.9 beta</a></b><br>
 <sub>A 59-second look at a game made in the Unreal Engine 5.9 beta; the author says it was built live on stream.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine · author says: Built in Unreal Engine 5.9 beta; Built live on stream</sub><br>
-<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · 160K views · 2.4K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · 172K views · 2.5K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/_MaxBlade/status/2131582084250567106">Post</a> · <a href="https://video.twimg.com/amplify_video/2131581756159451137/vid/avc1/1920x1080/ZvB90tYF-5pL37SH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -120,7 +120,7 @@
 <sub>A 41-second look at a village the author says came from a single paragraph overnight; shared by someone else.</sub><br>
 <sub><i>Shared by @PabloArroyoIA; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Village made from one paragraph overnight</sub><br>
-<sub><a href="https://x.com/PabloArroyoIA">@PabloArroyoIA</a> · 268K views · 1.6K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/PabloArroyoIA">@PabloArroyoIA</a> · 271K views · 1.7K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/PabloArroyoIA/status/2131726887185768891">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497902795026432/vid/avc1/1920x1080/Xs-RFwxPB3dI-9ii.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -130,7 +130,7 @@
 <b><a href="https://x.com/Neoriders_/status/2131746943626096740">A game in one HTML file under 15 MB</a></b><br>
 <sub>A game in a single HTML file with no external assets; the author says it took 1 hour 11 minutes and is under 15 MB.</sub><br>
 <sub><b>How it was made</b>: author says: Built in 1 hour 11 minutes; Single HTML under 15 MB, no external assets</sub><br>
-<sub><a href="https://x.com/Neoriders_">@Neoriders_</a> · 193K views · 1.5K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Neoriders_">@Neoriders_</a> · 200K views · 1.5K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Neoriders_/status/2131746943626096740">Post</a> · <a href="https://video.twimg.com/amplify_video/2129854479952687104/vid/avc1/1280x720/HnTeIeZ8W6AX5oDb.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -139,7 +139,7 @@
 <sub>A 43-second game clip described as made in 50 minutes with the model; shared by someone else, and the claim is reported, not verified.</sub><br>
 <sub><i>Shared by @bosunatiklama; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Reportedly made in 50 minutes</sub><br>
-<sub><a href="https://x.com/bosunatiklama">@bosunatiklama</a> · 448K views · 1.2K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/bosunatiklama">@bosunatiklama</a> · 500K views · 1.2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/bosunatiklama/status/2131707919917879528">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -147,7 +147,7 @@
 <b><a href="https://x.com/cagyjan1/status/2131612331314688254">A Three.js game with Blender-made 3D models</a></b><br>
 <sub>A game on Three.js with 3D models made in Blender through Python; the author says one prompt plus one follow-up.</sub><br>
 <sub><b>How it was made</b>: Blender, Python, Three.js · author says: One prompt and one follow-up; 3D models generated in Blender with Python; Game runs on Three.js</sub><br>
-<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · 85.4K views · 1.6K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · 87.3K views · 1.6K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/cagyjan1/status/2131612331314688254">Post</a> · <a href="https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -158,7 +158,7 @@
 <sub><code>📖 Recipe</code></sub><br>
 <sub>A dark fantasy RPG with a gothic cathedral, flooded courtyards, huge statues and an armored knight in a cape; built in Three.js, some assets in Blender.</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: Built in Three.js; Under an hour, using 2% of the Pro plan quota; Some assets were built in Blender</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 612K views · 5.6K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 705K views · 5.6K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-446770.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -166,7 +166,7 @@
 <b><a href="https://x.com/theLazyLuigi/status/2131795643161252294">A playable map from a Curse of Strahd book photo</a></b><br>
 <sub>A 3.5-minute video of a map built from one photo of a Curse of Strahd book map; the author says it took under 5 hours.</sub><br>
 <sub><b>How it was made</b>: author says: Started from one photo of a book map; Took less than 5 hours</sub><br>
-<sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · 66.4K views · 1.5K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · 75.9K views · 1.7K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/theLazyLuigi/status/2131795643161252294">Post</a> · <a href="https://video.twimg.com/amplify_video/2131793361056980993/vid/avc1/1280x720/HSripFV9QQfSTRxd.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -174,7 +174,7 @@
 <b><a href="https://x.com/gtsplayground/status/2131813319468302489">A game built after seeing what others made</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 41-second game clip with a demo link; the post only says the author was inspired by what others built and gives no details.</sub><br>
-<sub><a href="https://x.com/gtsplayground">@gtsplayground</a> · 64.9K views · 1.4K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/gtsplayground">@gtsplayground</a> · 97.9K views · 1.6K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/gtsplayground/status/2131813319468302489">Post</a> · <a href="https://video.twimg.com/amplify_video/2131811516127305728/vid/avc1/3840x2160/PSi6NS7KkOOU1ZEM.mp4">▶ Watch (MP4)</a> · <a href="https://arena.gtsfun.com">Demo</a></sub>
 </td>
 </tr>
@@ -184,7 +184,7 @@
 <b><a href="https://x.com/Emre1130/status/2131816970924507604">A Three.js game, among many made with the model</a></b><br>
 <sub>A 78-second Three.js game clip; the Turkish post says everyone is making games with the model and Three.js, without more detail.</sub><br>
 <sub><b>How it was made</b>: Three.js</sub><br>
-<sub><a href="https://x.com/Emre1130">@Emre1130</a> · 172K views · 1.2K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Emre1130">@Emre1130</a> · 235K views · 1.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Emre1130/status/2131816970924507604">Post</a> · <a href="https://video.twimg.com/amplify_video/2131816633303732225/vid/avc1/1206x2622/hZD4MG4L2Dk40xHH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -192,7 +192,7 @@
 <b><a href="https://x.com/simonxxoo/status/2131821471932751977">A flying game built from Van Gogh scenes</a></b><br>
 <sub>A 40-second look at a flying game rebuilt from the author's earlier Van Gogh scenes; the author says details are still being tuned.</sub><br>
 <sub><b>How it was made</b>: author says: Built from the author's earlier Van Gogh scenes</sub><br>
-<sub><a href="https://x.com/simonxxoo">@simonxxoo</a> · 52.7K views · 1.4K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/simonxxoo">@simonxxoo</a> · 71.2K views · 1.9K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/simonxxoo/status/2131821471932751977">Post</a> · <a href="https://video.twimg.com/amplify_video/2131819838133907457/vid/avc1/1080x1920/NAWC53s9L0pOvqat.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -200,7 +200,7 @@
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">An open-world beach-town game from one prompt and one follow-up</a></b><br>
 <sub>An open-world game set in a beach town, with missions, a minimap, people on the street and cars you can get into. It runs on three.js.</sub><br>
 <sub><b>How it was made</b>: Blender (Python), three.js · author says: One prompt and one follow-up; All 35 3D models were made from scratch in Blender with Python</sub><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 207K views · 2.3K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 232K views · 2.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/kimmonismus/status/2131522912675156443">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -210,7 +210,7 @@
 <b><a href="https://x.com/mattshumer_/status/2131579748094501333">A cruise ship map for the game Aftershock</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 26-second look at a large new cruise ship map for the game Aftershock; a demo is linked.</sub><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 262K views · 805 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 276K views · 813 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/mattshumer_/status/2131579748094501333">Post</a> · <a href="https://video.twimg.com/amplify_video/2131579664279719936/vid/avc1/1600x900/_fiyQJJ9yHhPPY-M.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -218,7 +218,7 @@
 <b><a href="https://x.com/Angaisb_/status/2131488533055463558">A Minecraft clone, one shot</a></b><br>
 <sub>A 13-second clip of a Minecraft-style game; the author says all of it came from one shot.</sub><br>
 <sub><b>How it was made</b>: author says: One shot</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 198K views · 1.7K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 200K views · 1.7K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131488533055463558">Post</a> · <a href="https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -227,7 +227,7 @@
 <sub><code>💬 Prompt</code></sub><br>
 <sub>A 26-second video of a first-person shooter plus a trailer, from a prompt asking for an ultra-realistic FPS; the author says it took 18 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Took 18 minutes · prompt: <i>“MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4”</i></sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 162K views · 1.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 166K views · 1.4K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131490871396663501">Post</a> · <a href="https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1920x1080/U5Y5mBKZrEgelhHZ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -238,7 +238,7 @@
 <sub><code>💬 Prompt</code></sub><br>
 <sub>A Shibuya open-city game from one prompt in Codex's Persistent mode; the author says it ran about 6 hours and made roughly 500 Blender models.</sub><br>
 <sub><b>How it was made</b>: Codex, Blender · author says: Persistent mode on in Codex; One prompt, left about 6 hours; About 500 3D models made in Blender · prompt: <i>“6時間かけて、できる限り良い物に”</i></sub><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · 116K views · 864 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · 153K views · 1.2K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/SuguruKun_ai/status/2131953259095204072">Post</a> · <a href="https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -247,7 +247,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 36-second game inspired by Howl's Moving Castle; the author says it came from one shot and was faster and cheaper than with Fable 5.2. Demo linked.</sub><br>
 <sub><b>How it was made</b>: author says: One shot</sub><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · 96.3K views · 892 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · 105K views · 928 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/BlendiByl/status/2131625330167402954">Post</a> · <a href="https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/2560x1440/qOTN69keKWOWNRBm.mp4">▶ Watch (MP4)</a> · <a href="https://patch.gg/blendi/the-wandering-house">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -255,7 +255,7 @@
 <b><a href="https://x.com/daradoescode/status/2131632836381962518">A WebGPU biking game with its visuals redone</a></b><br>
 <sub>A 30-second look at a WebGPU biking game whose visuals the model redid; the author says he was floored by the result.</sub><br>
 <sub><b>How it was made</b>: WebGPU · author says: Astra redid an existing game's visuals</sub><br>
-<sub><a href="https://x.com/daradoescode">@daradoescode</a> · 40.9K views · 985 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/daradoescode">@daradoescode</a> · 43K views · 1K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/daradoescode/status/2131632836381962518">Post</a> · <a href="https://video.twimg.com/amplify_video/2131632034044928000/vid/avc1/2560x1440/6PT9gjcutUiWmjcE.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -265,14 +265,14 @@
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">A Forza Horizon-style racing game made overnight</a></b><br>
 <sub>A racing game the author says came from about 7 hours of Persistent Mode overnight, packed into one 6.1 MB offline HTML file with a self-made trailer.</sub><br>
 <sub><b>How it was made</b>: author says: Ran about 7 hours overnight in Persistent Mode; Packed into one 6.1 MB offline HTML file; Model scripted and filmed the trailer itself</sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 56.8K views · 907 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 59K views · 907 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131618042371354793">Post</a> · <a href="https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131738884547674588"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738854487216128/img/FpZ9W7-zupEN-KVQ.jpg" width="260" alt="A first-person war game concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131738884547674588">A first-person war game concept</a></b><br>
 <sub>A 15-second AI-generated gameplay concept for a realistic first-person war game.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 76K views · 768 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 83.5K views · 780 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131738884547674588">Post</a> · <a href="https://video.twimg.com/amplify_video/2131738854487216128/vid/avc1/854x480/7gFuMTONSol_92IJ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -281,7 +281,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A game the author says took 20 minutes, with the model making everything itself and no image API used. Demo linked.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 20 minutes; No image API used; Astra made everything</sub><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 50.9K views · 840 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 52.1K views · 846 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/looper_in_time/status/2131687745214914763">Post</a> · <a href="https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4">▶ Watch (MP4)</a> · <a href="https://sepehr071.github.io/sunflower-drive">Demo</a></sub>
 </td>
 </tr>
@@ -292,7 +292,7 @@
 <sub><code>📖 Recipe</code></sub><br>
 <sub>Sunwind is a 3D game world shown in a 51-second video; the author says it took 1 hour 11 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Took 1 hour 11 minutes</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.65M views · 9.7K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.87M views · 10.1K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-576035.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -300,14 +300,14 @@
 <b><a href="https://x.com/alin_zone/status/2131613273611247986">A game re-rendered to look like real footage</a></b><br>
 <sub>A 60-second game video re-rendered with a realism prompt from another creator that has subagents judge whether frames look real; iterates until they do.</sub><br>
 <sub><b>How it was made</b>: author says: Refined with a realism prompt shared by another creator</sub><br>
-<sub><a href="https://x.com/alin_zone">@alin_zone</a> · 52.2K views · 748 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/alin_zone">@alin_zone</a> · 53.4K views · 751 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/alin_zone/status/2131613273611247986">Post</a> · <a href="https://video.twimg.com/amplify_video/2131612695732572161/vid/avc1/3840x2160/12PTvxs89jjMt9Vf.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131875415970951168/img/JoqSZzqn47tUgq-O.jpg" width="260" alt="A game clip with no description"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">A game clip with no description</a></b><br>
 <sub>A 38-second game clip; the post is only an exclamation and doesn't say what the game is.</sub><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · 54.8K views · 726 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · 77.2K views · 860 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/KrisLachance/status/2131879754135408709">Post</a> · <a href="https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/3840x2160/e7k7f7-6BwuzIgdv.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -319,7 +319,7 @@
 <sub>A Three.js zombie game that runs in the browser with 80 models coded from scratch; the author says it took 50 minutes. Demo linked; shared by someone else.</sub><br>
 <sub><i>Shared by @ElsiomX; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Built in 50 minutes; 80 3D models coded from scratch; Built on Three.js, runs in browser</sub><br>
-<sub><a href="https://x.com/ElsiomX">@ElsiomX</a> · 80.7K views · 698 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ElsiomX">@ElsiomX</a> · 82.5K views · 703 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/ElsiomX/status/2131721918780957134">Post</a> · <a href="https://video.twimg.com/amplify_video/2131720364421988352/vid/avc1/1280x720/kdJDXHH-WileRcfE.mp4?tag=14">▶ Watch (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -328,7 +328,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A playable game about the 1956 Hungarian revolution that the author says came from one shot; demo linked.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one shot</sub><br>
-<sub><a href="https://x.com/bella_artur">@bella_artur</a> · 84.1K views · 501 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/bella_artur">@bella_artur</a> · 134K views · 552 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/bella_artur/status/2131719671632306414">Post</a> · <a href="https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4">▶ Watch (MP4)</a> · <a href="https://1956.litbase.hu">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -336,7 +336,7 @@
 <b><a href="https://x.com/jaredpalmer/status/2131972126441959773">A Diablo-like game prompted over an afternoon with Devin</a></b><br>
 <sub>A 3-minute look at a Diablo-like game, which the author says came from an afternoon of rapid prompting with Devin.</sub><br>
 <sub><b>How it was made</b>: Devin · author says: Made over one afternoon of prompting with Devin</sub><br>
-<sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · 55.2K views · 492 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · 231K views · 965 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jaredpalmer/status/2131972126441959773">Post</a> · <a href="https://video.twimg.com/amplify_video/2131971816109625344/vid/avc1/2452x1422/f9fZRUvmg03lwb7q.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -346,7 +346,7 @@
 <b><a href="https://x.com/creative_wotaku/status/2131582370704920803">A motorbike racing game made in 30 minutes</a></b><br>
 <sub>A 37-second motorbike racing game the author says came from a one-shot output in 30 minutes, with some flaws remaining.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 30 minutes; One-shot output</sub><br>
-<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 150K views · 258 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 150K views · 259 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/creative_wotaku/status/2131582370704920803">Post</a> · <a href="https://video.twimg.com/amplify_video/2131582132724371456/vid/avc1/1536x864/SS73x31K3QQJ-Wv0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -354,7 +354,7 @@
 <b><a href="https://x.com/Jakeronthia_/status/2131779788180242694">A full desert rally game in 25 minutes</a></b><br>
 <sub>A desert rally game with a truck model made in Tripo; the author says it took 25 minutes and cost $15.45.</sub><br>
 <sub><b>How it was made</b>: Tripo · author says: Made in 25 minutes; Truck model made in Tripo; Total cost $15.45</sub><br>
-<sub><a href="https://x.com/Jakeronthia_">@Jakeronthia_</a> · 28.5K views · 481 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Jakeronthia_">@Jakeronthia_</a> · 30.3K views · 484 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Jakeronthia_/status/2131779788180242694">Post</a> · <a href="https://video.twimg.com/amplify_video/2131343742745391104/vid/avc1/2560x1440/Yr_6awOwyWmZtiSB.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -363,7 +363,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A playable mech flying game; the author says it came from 6 hours in persistent mode. Demo linked.</sub><br>
 <sub><b>How it was made</b>: author says: Ran 6 hours in persistent mode</sub><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · 48.6K views · 435 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · 132K views · 992 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/op7418/status/2132077646934888751">Post</a> · <a href="https://video.twimg.com/amplify_video/2132077094800859136/vid/avc1/1920x1080/2UP3bStn7JCnBPPx.mp4">▶ Watch (MP4)</a> · <a href="https://changfeng-guizang.op7418.chatgpt.site">Demo</a></sub>
 </td>
 </tr>
@@ -373,7 +373,7 @@
 <b><a href="https://x.com/kodavid/status/2131500124484653397">A Mad Max-style desert convoy game, one shot</a></b><br>
 <sub>A 30-second look at Mad Max-style desert wasteland convoy gameplay, which the author says came from one shot.</sub><br>
 <sub><b>How it was made</b>: author says: One shot</sub><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · 147K views · 690 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · 152K views · 692 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/kodavid/status/2131500124484653397">Post</a> · <a href="https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/3840x2160/huOHZqyHZeCGb1Yy.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -381,7 +381,7 @@
 <b><a href="https://x.com/kouroid/status/2132031088507941244">A trial mini-game collection for Trickal</a></b><br>
 <sub>A 71-second look at a trial Trickal mini-game collection, some content and assets made with the model, all placeholder.</sub><br>
 <sub><b>How it was made</b>: author says: Some content and assets made with Astra; all placeholder</sub><br>
-<sub><a href="https://x.com/kouroid">@kouroid</a> · 11.2K views · 367 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/kouroid">@kouroid</a> · 16K views · 514 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/kouroid/status/2132031088507941244">Post</a> · <a href="https://video.twimg.com/amplify_video/2132027079017549824/vid/avc1/720x720/HGDRmzaxnKERTGWQ.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -389,7 +389,7 @@
 <b><a href="https://x.com/alexcooldev/status/2131840938893087001">A game built from scratch in Codex</a></b><br>
 <sub>A 4-minute game demo; the author says it was built from scratch in Codex using about 5% of the weekly limit.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Used about 5% of weekly Codex limit; Built from scratch</sub><br>
-<sub><a href="https://x.com/alexcooldev">@alexcooldev</a> · 30.4K views · 423 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/alexcooldev">@alexcooldev</a> · 37.2K views · 502 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/alexcooldev/status/2131840938893087001">Post</a> · <a href="https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/3840x1986/NzKjGqT3b1nPvwmF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -399,7 +399,7 @@
 <b><a href="https://x.com/abhagsain/status/2131659049246581024">An open-world racing game with OpenStreetMap and multiplayer</a></b><br>
 <sub>A TypeScript and Three.js racing game using OpenStreetMap data, multiplayer on Cloudflare Durable Objects and Blender assets; the author says 6 hours.</sub><br>
 <sub><b>How it was made</b>: TypeScript, Three.js, WebGL, OpenStreetMap, Blender, Cloudflare Durable Objects · author says: Built in 6 hours; Pulled map data from OpenStreetMap; Multiplayer on Cloudflare Durable Objects</sub><br>
-<sub><a href="https://x.com/abhagsain">@abhagsain</a> · 51.5K views · 337 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/abhagsain">@abhagsain</a> · 52.9K views · 343 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/abhagsain/status/2131659049246581024">Post</a> · <a href="https://video.twimg.com/amplify_video/2131656486694834176/vid/avc1/3340x2160/jpIZc3Z2Womeup_P.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -407,14 +407,14 @@
 <b><a href="https://x.com/bijanbowen/status/2131670723626152097">A GTA-style game in a single C++ file</a></b><br>
 <sub>A 27-second look at a GTA-style game in one C++ file that has grown past 25,000 lines of code.</sub><br>
 <sub><b>How it was made</b>: C++ · author says: Single C++ file, over 25k lines</sub><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 13.4K views · 435 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 14.3K views · 440 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/bijanbowen/status/2131670723626152097">Post</a> · <a href="https://video.twimg.com/amplify_video/2131670600678596608/vid/avc1/1920x960/3-KlUy6NYWbHICBY.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131495034520297508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131299618428260352/img/neqAxd6PoPovRNNR.jpg" width="260" alt="A 2D pixel art action RPG"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131495034520297508">A 2D pixel art action RPG</a></b><br>
 <sub>A 30-second look at a new action RPG in 2D pixel art, built with the model.</sub><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · 36.7K views · 646 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · 37.1K views · 649 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Dimillian/status/2131495034520297508">Post</a> · <a href="https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/2560x1440/0isWR1lTo8dOZEJB.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -423,7 +423,7 @@
 <a href="https://x.com/jl19831113/status/2132051285155496239"><img src="https://pbs.twimg.com/amplify_video_thumb/2132051251106091008/img/UU74NNrXJBb1p5av.jpg" width="260" alt="A football video game concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132051285155496239">A football video game concept</a></b><br>
 <sub>A 15-second AI-generated concept of a football video game, framed as what a British game developer might make.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 89.8K views · 302 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 378K views · 585 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132051285155496239">Post</a> · <a href="https://video.twimg.com/amplify_video/2132051251106091008/vid/avc1/854x480/cC_gTrFoU301ib38.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -431,7 +431,7 @@
 <b><a href="https://x.com/bijanbowen/status/2131933827689763219">A 3D FPS built in 26 minutes</a></b><br>
 <sub>A nearly 5-minute demo of a 3D first-person shooter; the author says the model built the whole game in 26 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Built in 26 minutes</sub><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 19.8K views · 374 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · 39.1K views · 441 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/bijanbowen/status/2131933827689763219">Post</a> · <a href="https://video.twimg.com/amplify_video/2131933346804416512/vid/avc1/1920x1080/jjMHLLNPEnEyo5Sj.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -439,7 +439,7 @@
 <b><a href="https://x.com/ViktorKav/status/2131534226776285560">A racing game in one 174 KB HTML file</a></b><br>
 <sub>A game in a single 174 KB HTML file with no engine, with engine sound and soundtrack generated in code, compared with Claude Fable 5.2 in a 60-second video.</sub><br>
 <sub><b>How it was made</b>: vs Claude Fable 5.2 · author says: Single HTML file, no game engine; Final file is 174 KB; Engine sound and soundtrack are generated in code</sub><br>
-<sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · 66.1K views · 1.4K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ViktorKav">@ViktorKav</a> · 66.7K views · 1.4K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ViktorKav/status/2131534226776285560">Post</a> · <a href="https://video.twimg.com/amplify_video/2131533778568810496/vid/avc1/1920x1080/bX1V3C7PYO2Y_ewA.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -448,7 +448,7 @@
 <a href="https://x.com/jl19831113/status/2131717198570016954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717158518611969/img/R6YEr5f3TQeJ8dnO.jpg" width="260" alt="A futuristic third-person shooter concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131717198570016954">A futuristic third-person shooter concept</a></b><br>
 <sub>A 15-second AI-generated gameplay concept for a futuristic third-person shooter.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 16.8K views · 282 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 17.6K views · 294 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131717198570016954">Post</a> · <a href="https://video.twimg.com/amplify_video/2131717158518611969/vid/avc1/854x480/rjLFVeucZCyAOs4P.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -456,7 +456,7 @@
 <b><a href="https://x.com/0xTanlang/status/2131690583085527332">A 604 KB game made in 18 minutes</a></b><br>
 <sub>A 32-second game clip; the author says it took 18 minutes and weighs only 604 KB, and the post doesn't say what kind of game it is.</sub><br>
 <sub><b>How it was made</b>: author says: Took 18 minutes; Only 604 KB in size</sub><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 35.7K views · 241 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 36.3K views · 244 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2131690583085527332">Post</a> · <a href="https://video.twimg.com/amplify_video/2131690210455154688/vid/avc1/1920x1080/qtM5rD2PXagm7b3K.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -465,7 +465,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A racing game that the author says came from one shot in 29 minutes. Demo linked.</sub><br>
 <sub><b>How it was made</b>: author says: One-shot in 29 minutes</sub><br>
-<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 38.8K views · 278 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 57.7K views · 299 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/PlayAstrocade/status/2131795096723206491">Post</a> · <a href="https://video.twimg.com/amplify_video/2131795041383510017/vid/avc1/1920x1080/OF6laPfRxIuuVtps.mp4">▶ Watch (MP4)</a> · <a href="https://www.astrocade.com/s/KcKHjOFiUR">Demo</a></sub>
 </td>
 </tr>
@@ -474,7 +474,7 @@
 <a href="https://x.com/jl19831113/status/2131708515974631521"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708474811936769/img/VOtpZA7ag7KC9IdI.jpg" width="260" alt="A Japanese-style RPG game concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131708515974631521">A Japanese-style RPG game concept</a></b><br>
 <sub>A 15-second AI-generated concept for a Japanese-style RPG.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 21.9K views · 293 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 22.5K views · 299 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131708515974631521">Post</a> · <a href="https://video.twimg.com/amplify_video/2131708474811936769/vid/avc1/854x480/g2hGBRDmvMO-cSK1.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -482,7 +482,7 @@
 <b><a href="https://x.com/emrekocbiyik/status/2132079057747550396">A game made in 31 seconds</a></b><br>
 <sub>A 11-second game clip; the author says it took 31 seconds to make, and the post doesn't say what kind of game it is.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 31 seconds</sub><br>
-<sub><a href="https://x.com/emrekocbiyik">@emrekocbiyik</a> · 32K views · 572 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/emrekocbiyik">@emrekocbiyik</a> · 334K views · 2.6K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/emrekocbiyik/status/2132079057747550396">Post</a> · <a href="https://video.twimg.com/amplify_video/2128164231719579649/vid/avc1/1080x1080/R5nbcapokrlXCsIV.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -491,7 +491,7 @@
 <sub><code>💬 Prompt</code></sub><br>
 <sub>A 16-second browser game made from a request for a game that would go viral; it turns countries into pool tables, and the author says it got Chile in one shot.</sub><br>
 <sub><b>How it was made</b>: prompt: <i>“make me a browser game i will go viral on X for”</i></sub><br>
-<sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · 19.9K views · 259 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · 20.7K views · 264 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/yorkeccak/status/2131731409853370508">Post</a> · <a href="https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -502,7 +502,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 45-second Blender game scene whose scene and characters the author says the model designed itself, first time using Blender with it. Demo linked.</sub><br>
 <sub><b>How it was made</b>: Blender · author says: Astra designed the scene and characters itself</sub><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · 15.6K views · 279 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · 16.7K views · 297 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/ann_nnng/status/2131697001763148184">Post</a> · <a href="https://video.twimg.com/amplify_video/2131696526909190145/vid/avc1/2734x1512/5sBJc_vBb_-0b68v.mp4">▶ Watch (MP4)</a> · <a href="https://www.bubbbly.com/games/konbini.html">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -510,7 +510,7 @@
 <b><a href="https://x.com/membergodflip/status/2131893401150763393">A game built in one night with frame generation</a></b><br>
 <sub>A 52-second game clip; the author says it was built in one night on an RTX 5070 and uses optical-flow frame generation.</sub><br>
 <sub><b>How it was made</b>: author says: Built in one night on an RTX 5070; Uses optical-flow frame generation</sub><br>
-<sub><a href="https://x.com/membergodflip">@membergodflip</a> · 39K views · 272 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/membergodflip">@membergodflip</a> · 67.7K views · 545 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/membergodflip/status/2131893401150763393">Post</a> · <a href="https://video.twimg.com/amplify_video/2131892955719856128/vid/avc1/1920x1080/WVuO8KZM1Ei0a8j-.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -518,7 +518,7 @@
 <b><a href="https://x.com/PlayAstrocade/status/2131949947163717930">A game from one prompt and seven hours</a></b><br>
 <sub>A 21-second game clip; the author says it came from one prompt and 7 hours, and the post doesn't say what the game is.</sub><br>
 <sub><b>How it was made</b>: author says: 7 hours, one prompt</sub><br>
-<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 27.4K views · 264 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/PlayAstrocade">@PlayAstrocade</a> · 47.5K views · 503 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/PlayAstrocade/status/2131949947163717930">Post</a> · <a href="https://video.twimg.com/amplify_video/2131948668605640704/vid/avc1/1920x1080/uYKb28pi8kTIisoW.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -528,7 +528,7 @@
 <b><a href="https://x.com/kimmonismus/status/2131531545668182490">A game from one prompt in Blender and Three.js</a></b><br>
 <sub>A 2-minute game built with Blender and Three.js; the author says one prompt and a first shot.</sub><br>
 <sub><b>How it was made</b>: Blender, Three.js · author says: Built in Blender and Three.js; One prompt, first shot</sub><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 29.9K views · 526 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · 30.3K views · 528 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/kimmonismus/status/2131531545668182490">Post</a> · <a href="https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -536,7 +536,7 @@
 <b><a href="https://x.com/intheworldofai/status/2131610999903920218">An Elden Ring-inspired game in one 13 MB HTML file</a></b><br>
 <sub>A nearly 4-minute demo of an Elden Ring-inspired game in one 13 MB HTML file; the author says the visuals were rebuilt after he said they looked cheap.</sub><br>
 <sub><b>How it was made</b>: author says: Runs in a single 13MB HTML file; Visuals rebuilt after author said they looked cheap</sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 14.1K views · 276 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 14.5K views · 279 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/intheworldofai/status/2131610999903920218">Post</a> · <a href="https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -544,7 +544,7 @@
 <b><a href="https://x.com/JamesMalsawm/status/2131864167623619006">A Three.js game built in 50 minutes</a></b><br>
 <sub>A Three.js game shown in a 55-second clip; the author says it took 50 minutes and about 5% of a $200 Pro plan's quota.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Built in 50 minutes; Used 5% of the $200 Pro plan quota</sub><br>
-<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 20.7K views · 224 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/JamesMalsawm">@JamesMalsawm</a> · 27.2K views · 314 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/JamesMalsawm/status/2131864167623619006">Post</a> · <a href="https://video.twimg.com/amplify_video/2131706539950133248/vid/avc1/1920x1080/-yGnMImlN-dSPR3h.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -553,7 +553,7 @@
 <a href="https://x.com/lorenics_ceo/status/2131632253126205671"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632099627286528/img/TXFTtnVcLcFjyIu8.jpg" width="260" alt="A skills-competition mechatronics simulator"></a><br>
 <b><a href="https://x.com/lorenics_ceo/status/2131632253126205671">A skills-competition mechatronics simulator</a></b><br>
 <sub>A simulator of the mechatronics event at Japan's national skills competition (Gino Gorin), made with GPT-6.3 Astra; the author invites people to try it.</sub><br>
-<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · 14.8K views · 249 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · 15.2K views · 256 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/lorenics_ceo/status/2131632253126205671">Post</a> · <a href="https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -561,7 +561,7 @@
 <b><a href="https://x.com/DistinctLee/status/2131724303699730654">A game built over 14 hours</a></b><br>
 <sub>A game shown in a 99-second video; the author says the first build came 9 minutes after the prompt and it took 14 hours to become playable.</sub><br>
 <sub><b>How it was made</b>: author says: 9 minutes from prompt to first build; 14 hours to a playable game</sub><br>
-<sub><a href="https://x.com/DistinctLee">@DistinctLee</a> · 12.2K views · 215 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DistinctLee">@DistinctLee</a> · 14.8K views · 221 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/DistinctLee/status/2131724303699730654">Post</a> · <a href="https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -569,7 +569,7 @@
 <b><a href="https://x.com/flavioAd/status/2131467180415881722">First impressions from early access</a></b><br>
 <sub>A 33-second video from the author's early access to GPT-6.3 Astra, now their default over Opus; the post is cut off before saying what it shows.</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
-<sub><a href="https://x.com/flavioAd">@flavioAd</a> · 23.7K views · 265 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/flavioAd">@flavioAd</a> · 23.9K views · 265 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/flavioAd/status/2131467180415881722">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131467057061404672/pu/vid/avc1/960x720/aQl2a8dEqoVFrNOH.mp4?tag=12">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -579,21 +579,21 @@
 <b><a href="https://x.com/ChrisGPT/status/2132012562812109037">THIN ICE, a game against up to 49 bots</a></b><br>
 <sub>THIN ICE, a game where you face up to 49 bots; the author says GPT 6.3 spent 7.5 hours building it in Codex and rendered a trailer in the same thread.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: 7.5 hours of building in Codex; Trailer rendered in the same thread</sub><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 11.8K views · 257 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · 16.7K views · 337 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/ChrisGPT/status/2132012562812109037">Post</a> · <a href="https://video.twimg.com/amplify_video/2132011484037177344/vid/avc1/1920x1080/5Xp3ivWHhYIQmpUq.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131740194055565487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740153932836864/img/-AZiNEo1-u8M60vg.jpg" width="260" alt="A modern warfare game"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131740194055565487">A modern warfare game</a></b><br>
 <sub>A 15-second look at a modern-warfare game designed with GPT-6.3 Astra; the author remarks on how far its graphics have come.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 17.3K views · 219 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 17.8K views · 221 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131740194055565487">Post</a> · <a href="https://video.twimg.com/amplify_video/2131740153932836864/vid/avc1/854x480/rm17gVYdva7TbU3l.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131737329802834275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737222303072256/img/HaoXQj8gMDEsjSNC.jpg" width="260" alt="An open-world game in the style of GTA"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131737329802834275">An open-world game in the style of GTA</a></b><br>
 <sub>A 15-second clip of an open-world game similar to Grand Theft Auto, which the author asked GPT-6.3 Astra to design.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 38.5K views · 175 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 84.3K views · 179 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131737329802834275">Post</a> · <a href="https://video.twimg.com/amplify_video/2131737222303072256/vid/avc1/854x480/1jhcHBfABjQ1TOCs.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -602,7 +602,7 @@
 <a href="https://x.com/alightinastorm/status/2131667152197583020"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665874260004864/img/nwrWBPPA7MbMoFKk.jpg" width="260" alt="WAKE UP, a game about creativity in 2027"></a><br>
 <b><a href="https://x.com/alightinastorm/status/2131667152197583020">WAKE UP, a game about creativity in 2027</a></b><br>
 <sub>The author asked what human creativity will look like in 2027 and got a game called WAKE UP, shown in a 3-minute video.</sub><br>
-<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · 19.4K views · 201 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · 20.9K views · 206 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/alightinastorm/status/2131667152197583020">Post</a> · <a href="https://video.twimg.com/amplify_video/2131665874260004864/vid/avc1/3024x1708/v24ZrEt66tAHVRIL.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -611,7 +611,7 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A first-person shooter set in Buenos Aires with a trailer and a demo link; the author says the game and trailer took 1 hour 12 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Took 1 hour 12 minutes for the game and the trailer</sub><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · 82.8K views · 663 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · 84.4K views · 670 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/maxifirtman/status/2131550554119655506">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4">▶ Watch (MP4)</a> · <a href="https://sudestada.firt.chatgpt.site/">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -620,7 +620,7 @@
 <sub>A 51-second look at a game that the sharer says was made in 1 hour 11 minutes and fits in one HTML file under 15 MB.</sub><br>
 <sub><i>Shared by @AImuhendisim; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in 1 hour 11 minutes; Single HTML file under 15 MB</sub><br>
-<sub><a href="https://x.com/AImuhendisim">@AImuhendisim</a> · 24.3K views · 197 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AImuhendisim">@AImuhendisim</a> · 24.9K views · 200 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/AImuhendisim/status/2131634837857677740">Post</a> · <a href="https://video.twimg.com/amplify_video/2131634500706738176/vid/avc1/2560x1440/ZZ3Q3OBO55FctC8m.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -630,7 +630,7 @@
 <b><a href="https://x.com/Kairovth/status/2131983737340449140">A Spider-Man game built in under 15 minutes</a></b><br>
 <sub>A 30-second clip of a Spider-Man style game that the author says GPT-6.3 Astra built entirely, in under 15 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Built in under 15 minutes</sub><br>
-<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 2.6K views · 141 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Kairovth">@Kairovth</a> · 3.3K views · 148 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Kairovth/status/2131983737340449140">Post</a> · <a href="https://video.twimg.com/amplify_video/2131869786107748352/vid/avc1/2560x1440/aMVfWcyEoHB5US4-.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -638,7 +638,7 @@
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">An Attack on Titan game for iPad</a></b><br>
 <sub>A 25-second clip of an Attack on Titan game the author asked for to play on an iPad Pro; the author says it took under an hour.</sub><br>
 <sub><b>How it was made</b>: author says: Took less than an hour</sub><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 42.8K views · 522 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 43.4K views · 528 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/hakmgpt/status/2131517044461838740">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516922114007040/vid/avc1/1782x1080/GKNKeVYe6mfLXAtH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -646,7 +646,7 @@
 <b><a href="https://x.com/dynamicwangs/status/2131907466749448477">A game built over six hours, trailer included</a></b><br>
 <sub>A game shown in a 60-second trailer; the author says it took 6 hours and 163 million tokens, and the model also edited the trailer.</sub><br>
 <sub><b>How it was made</b>: author says: 6 hours and 163 million tokens; Trailer was also edited by the model</sub><br>
-<sub><a href="https://x.com/dynamicwangs">@dynamicwangs</a> · 17.8K views · 186 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/dynamicwangs">@dynamicwangs</a> · 21.2K views · 237 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/dynamicwangs/status/2131907466749448477">Post</a> · <a href="https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/3840x2160/oM4tuPCWcYgLGAP4.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -656,7 +656,7 @@
 <b><a href="https://x.com/Yan_xbt/status/2131799822046843214">A game scene built with Hermes Agent</a></b><br>
 <sub>A 39-second game scene made with Hermes Agent, Three.js and others; the author says it came from one prompt, took a couple of hours to polish, and has ElevenLabs sound.</sub><br>
 <sub><b>How it was made</b>: Hermes Agent, Three.js, WebGL, GLSL, Python, Meshy, ElevenLabs · author says: Scene from a single prompt; A couple of hours to finish and polish; Sound added from ElevenLabs</sub><br>
-<sub><a href="https://x.com/Yan_xbt">@Yan_xbt</a> · 13.8K views · 187 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Yan_xbt">@Yan_xbt</a> · 15.6K views · 207 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Yan_xbt/status/2131799822046843214">Post</a> · <a href="https://video.twimg.com/amplify_video/2131796690533265408/vid/avc1/1920x1080/SFWzC_m99VHjzcfd.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -664,7 +664,7 @@
 <b><a href="https://x.com/RezAIT00/status/2132096974149104007">An open-world game set in the year 10,000</a></b><br>
 <sub>A 90-second open-world game; the author says 10 Astra agents run by one Opus 5.5 agent wrote 53,927 lines of Three.js in a 5.1 MB HTML file.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: 10 Astra agents managed by one Opus 5.5 agent; 53,927 lines of procedural Three.js, no downloaded assets; Runs in a single 5.1 MB HTML file</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 9.2K views · 208 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 16.6K views · 342 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2132096974149104007">Post</a> · <a href="https://video.twimg.com/amplify_video/2132096778669338624/vid/avc1/1920x1080/Ms9yBl2_wzUkO8xi.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -672,7 +672,7 @@
 <b><a href="https://x.com/xingbugengming/status/2131595275332690014">Total Codex, a medieval battle game in Unreal</a></b><br>
 <sub>Unreal Engine footage of the author's game Total Codex, which mixes Mount &amp; Blade and Total War play; the author, new to game dev, says Astra improved animation, maps, art and UI.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine, Codex · author says: Footage runs in Unreal; Improved an earlier build's animation, maps, art, UI</sub><br>
-<sub><a href="https://x.com/xingbugengming">@xingbugengming</a> · 15.9K views · 181 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/xingbugengming">@xingbugengming</a> · 16.1K views · 182 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/xingbugengming/status/2131595275332690014">Post</a> · <a href="https://video.twimg.com/amplify_video/2131593839916032000/vid/avc1/3840x2160/6WWks1QfUttoGcd0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -682,14 +682,14 @@
 <b><a href="https://x.com/FiniYang/status/2129611977307643910">A poke-able cartoon pufferfish toy</a></b><br>
 <sub>An interactive pufferfish in one 594 KB file with no external textures; it puffs into 191 jelly spikes when poked and smiles when fed a shell.</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 36.3K views · 132 likes · Dec 6</sub><br>
+<sub><a href="https://x.com/FiniYang">@FiniYang</a> · 36.5K views · 132 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129611977307643910">Post</a> · <a href="https://video.twimg.com/amplify_video/2129611279174082560/vid/avc1/1440x810/HpFo5DileIVwbGkr.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131878174145528269"><img src="https://pbs.twimg.com/amplify_video_thumb/2131876882043854848/img/135CU1lMgR_cAT8D.jpg" width="260" alt="A cute racing game where cars are RPG characters"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131878174145528269">A cute racing game where cars are RPG characters</a></b><br>
 <sub>A cute racing game in which the cars themselves are the RPG characters, shown in a 58-second clip.</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 12.6K views · 204 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 13.8K views · 219 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131878174145528269">Post</a> · <a href="https://video.twimg.com/amplify_video/2131876882043854848/vid/avc1/1920x1080/wiiMxjxWr-xueTBN.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -697,7 +697,7 @@
 <b><a href="https://x.com/Ithielix/status/2131737033643032673">A Japanese-style game in one shot</a></b><br>
 <sub>A 60-second clip of a Japanese-style game that the author says was made in one shot.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one shot</sub><br>
-<sub><a href="https://x.com/Ithielix">@Ithielix</a> · 2.6K views · 124 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Ithielix">@Ithielix</a> · 2.7K views · 124 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Ithielix/status/2131737033643032673">Post</a> · <a href="https://video.twimg.com/amplify_video/2131736947819237376/vid/avc1/1280x720/Yy5t0Te4ua4I8TfN.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -706,7 +706,7 @@
 <a href="https://x.com/DeryaTR_/status/2131483734633500790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482687487594496/img/FlERxvbpLC_drMkc.jpg" width="260" alt="A set of games made with Astra"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131483734633500790">A set of games made with Astra</a></b><br>
 <sub>A 2-minute video of several games the author made with GPT-6.3 Astra and finds addictive.</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 32.5K views · 250 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 32.8K views · 253 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131483734633500790">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482687487594496/vid/avc1/1920x1080/E-wHHFAnFkbTjRDH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -714,7 +714,7 @@
 <b><a href="https://x.com/wilhelmsenchris/status/2131694005788590394">A multiplayer downtown destruction game</a></b><br>
 <sub>A multiplayer game of wrecking a downtown, which the author says Astra one-shotted on RYFT.</sub><br>
 <sub><b>How it was made</b>: RYFT · author says: One-shotted with Astra on RYFT</sub><br>
-<sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · 10.1K views · 109 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · 11K views · 111 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/wilhelmsenchris/status/2131694005788590394">Post</a> · <a href="https://video.twimg.com/amplify_video/2131693598840356864/vid/avc1/1920x1080/EXl0q3bWdRbcVWGR.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -722,7 +722,7 @@
 <b><a href="https://x.com/frewis/status/2131866025616416987">An iPad game from one prompt</a></b><br>
 <sub>A 15-second clip of an iPad game that the author says was built from scratch from one prompt.</sub><br>
 <sub><b>How it was made</b>: Unity · author says: Built from scratch from one prompt; One-shotted the whole iPad game</sub><br>
-<sub><a href="https://x.com/frewis">@frewis</a> · 25.5K views · 133 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/frewis">@frewis</a> · 31.1K views · 155 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/frewis/status/2131866025616416987">Post</a> · <a href="https://video.twimg.com/amplify_video/2131865127389442048/vid/avc1/1920x1080/oGYZeDbMHAzPkNdc.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -733,14 +733,14 @@
 <sub>A 60-second game scene from an early tester, textured and lit with CC0 scans and panoramas.</sub><br>
 <sub><b>How it was made</b>: author says: CC0 scans and panoramas for textures and lighting</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/VraserX">@VraserX</a> · 15.8K views · 165 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/VraserX">@VraserX</a> · 16.3K views · 165 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/VraserX/status/2131466276329455851">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466002604933120/vid/avc1/2560x1440/yQka3iuXaqmVie4D.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515576346349568/img/IAKlEntWjU9iUWNp.jpg" width="260" alt="A platformer based on Ion Strider"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">A platformer based on Ion Strider</a></b><br>
 <sub>A 79-second platformer modelled on Ion Strider, a classic Amiga game the author played decades ago.</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 19.6K views · 337 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 20K views · 339 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131516075418567002">Post</a> · <a href="https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -748,7 +748,7 @@
 <b><a href="https://x.com/_kzr/status/2132026125111230725">The same prompt tested on Astra, with Unity assets</a></b><br>
 <sub>A 40-second Unity test using the same prompt as earlier model tests; assets come from Unity CLI Generator, and prompts are on GitHub.</sub><br>
 <sub><b>How it was made</b>: Unity · author says: Same prompt as earlier model tests; Assets generated by Unity CLI Generator; Prompts and materials posted on GitHub</sub><br>
-<sub><a href="https://x.com/_kzr">@_kzr</a> · 10.1K views · 146 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/_kzr">@_kzr</a> · 14.3K views · 201 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/_kzr/status/2132026125111230725">Post</a> · <a href="https://video.twimg.com/amplify_video/2132021863375392768/vid/avc1/1920x1080/lktaaxaAEgBWa5pn.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -758,7 +758,7 @@
 <b><a href="https://x.com/YFeng2022/status/2131673569138479267">A game made with no external resources</a></b><br>
 <sub>A 2-minute game that the author says took 2 hours 40 minutes and used no external resources.</sub><br>
 <sub><b>How it was made</b>: author says: Took 2 hours 40 minutes; No external resources used</sub><br>
-<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · 9.5K views · 129 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · 10K views · 132 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/YFeng2022/status/2131673569138479267">Post</a> · <a href="https://video.twimg.com/amplify_video/2131673251663228928/vid/avc1/2560x1440/rjCFBMQQPo2vpgWT.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -767,7 +767,7 @@
 <sub><code>💬 Prompt</code></sub><br>
 <sub>A 32-second Three.js game in one HTML file with no images or external models; the author says one shot, 24 minutes.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: One-shot, single HTML file; No images or external 3D models; 24 minutes to finish · prompt: <i>“Three.js로 네가 가장 자신 있는 게임 하나 제대로 만들어줘. 단일 html으로. 너의 모든 능력을 전부 사용해서.”</i></sub><br>
-<sub><a href="https://x.com/lucian__03">@lucian__03</a> · 9.3K views · 112 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · 10.4K views · 113 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/lucian__03/status/2131674140650426604">Post</a> · <a href="https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/3912x1918/CU7cQ-AGUEa_aZ5m.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -775,7 +775,7 @@
 <b><a href="https://x.com/DeryaTR_/status/2131476340490580220">A 3D aquarium simulation game</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 3D aquarium simulation game the author built with Astra, shown in a 90-second video, with a demo link.</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 11.6K views · 180 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 11.8K views · 180 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131476340490580220">Post</a> · <a href="https://video.twimg.com/amplify_video/2131475624170590208/vid/avc1/1920x1080/Itw-MKMo4OtzQryi.mp4">▶ Watch (MP4)</a> · <a href="https://stillwater-aquarium.vercel.app/">Demo</a></sub>
 </td>
 </tr>
@@ -785,7 +785,7 @@
 <b><a href="https://x.com/MMaxFan/status/2131656233010753642">Neon racing in pure code</a></b><br>
 <sub>A 30-second neon racing game that the author says came in one turn in pure code with negligible quota use.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one turn; Pure code; Quota use was negligible</sub><br>
-<sub><a href="https://x.com/MMaxFan">@MMaxFan</a> · 1.6K views · 68 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/MMaxFan">@MMaxFan</a> · 1.7K views · 68 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/MMaxFan/status/2131656233010753642">Post</a> · <a href="https://video.twimg.com/amplify_video/2131656126060285953/vid/avc1/2560x1088/pNZ9HLIMgaaCFpES.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -793,7 +793,7 @@
 <b><a href="https://x.com/shub0414/status/2131727201284571562">A GTA-style game in Three.js</a></b><br>
 <sub>A GTA-style game in Three.js from one prompt and one follow-up; the author says 35 models were made in Blender via Python.</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender, Python · author says: One prompt and one follow-up; 35 models made in Blender via Python</sub><br>
-<sub><a href="https://x.com/shub0414">@shub0414</a> · 3K views · 92 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shub0414">@shub0414</a> · 3.1K views · 92 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/shub0414/status/2131727201284571562">Post</a> · <a href="https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -801,7 +801,7 @@
 <b><a href="https://x.com/Rubzem/status/2131878649125343465">An open-world racing game in one day</a></b><br>
 <sub>A 115-second open-world racing game built with Tripo and Blender; the author says it took one day from scratch.</sub><br>
 <sub><b>How it was made</b>: Tripo, Blender · author says: Built from scratch in one day</sub><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · 32.2K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · 43.8K views · 80 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Rubzem/status/2131878649125343465">Post</a> · <a href="https://video.twimg.com/amplify_video/2131878468254400512/vid/avc1/1920x1080/rcnOqb8kypDlMeT4.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -811,7 +811,7 @@
 <b><a href="https://x.com/ryma_jp/status/2131788700996812953">A Three.js browser game nearing the imagined quality</a></b><br>
 <sub>A 39-second browser game in Three.js; the author says it gets near the quality in their head much faster than before.</sub><br>
 <sub><b>How it was made</b>: Three.js</sub><br>
-<sub><a href="https://x.com/ryma_jp">@ryma_jp</a> · 12.6K views · 113 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ryma_jp">@ryma_jp</a> · 13.9K views · 120 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/ryma_jp/status/2131788700996812953">Post</a> · <a href="https://video.twimg.com/amplify_video/2131786614091476992/vid/avc1/1920x1080/hSK8Qu__ejjPMwLs.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -819,7 +819,7 @@
 <b><a href="https://x.com/PrtkYdv/status/2131494080849072141">A real-terrain game with dancing buildings</a></b><br>
 <sub>A Codex and Mapbox game with real-world terrain, switchable vehicles, teleporting and buildings that dance to the music.</sub><br>
 <sub><b>How it was made</b>: Codex, Mapbox · author says: Made with Codex and Mapbox</sub><br>
-<sub><a href="https://x.com/PrtkYdv">@PrtkYdv</a> · 21.8K views · 146 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/PrtkYdv">@PrtkYdv</a> · 22.3K views · 146 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/PrtkYdv/status/2131494080849072141">Post</a> · <a href="https://video.twimg.com/amplify_video/2131491977116176384/vid/avc1/1920x1080/gbL0ZcUpisRvtlmj.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -828,7 +828,7 @@
 <sub>A browser 3D game packed into one HTML file of under 15 MB, with no outside assets; the sharer says a developer built it in about an hour.</sub><br>
 <sub><i>Shared by @heis_jamie; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Built in about 1 hour; Single HTML file under 15 MB, no external assets</sub><br>
-<sub><a href="https://x.com/heis_jamie">@heis_jamie</a> · 4.2K views · 90 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/heis_jamie">@heis_jamie</a> · 4.4K views · 92 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/heis_jamie/status/2131681691064533373">Post</a> · <a href="https://video.twimg.com/amplify_video/2131680391484350464/vid/avc1/2560x1440/3BVSm2BveRWALoqi.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -837,14 +837,14 @@
 <a href="https://x.com/AdamHoltererer/status/2131485494903021889"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485476045414400/img/BSgo-pDvqvB-oAub.jpg" width="260" alt="A game test"></a><br>
 <b><a href="https://x.com/AdamHoltererer/status/2131485494903021889">A game test</a></b><br>
 <sub>A 41-second clip of a game test with Astra; the post doesn't say what the game is.</sub><br>
-<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 6.1K views · 169 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 6.1K views · 170 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/AdamHoltererer/status/2131485494903021889">Post</a> · <a href="https://video.twimg.com/amplify_video/2131485476045414400/vid/avc1/1280x720/nYCiSVb1LRnEeiGg.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisHKAI/status/2131690528005619864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687430105542656/img/5ScNnMjO6mcDjXJC.jpg" width="260" alt="A 29-second game clip with better taste"></a><br>
 <b><a href="https://x.com/ChrisHKAI/status/2131690528005619864">A 29-second game clip with better taste</a></b><br>
 <sub>A 29-second game clip; the author says the visual taste has finally improved, and the post doesn't say more.</sub><br>
-<sub><a href="https://x.com/ChrisHKAI">@ChrisHKAI</a> · 16.2K views · 64 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ChrisHKAI">@ChrisHKAI</a> · 17.9K views · 64 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/ChrisHKAI/status/2131690528005619864">Post</a> · <a href="https://video.twimg.com/amplify_video/2131687430105542656/vid/avc1/1920x1080/ZfCmYg35ElS40VGz.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -853,7 +853,7 @@
 <sub>A winter rally game built with Astra on XHigh and Tripo; the author says it took 33 minutes and cost $18.86.</sub><br>
 <sub><b>How it was made</b>: Tripo · author says: XHigh, with Tripo, took 33 minutes, cost $18.86</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3.2K views · 81 likes · Dec 9</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 3.3K views · 81 likes · Dec 9</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2130774108917150079">Post</a> · <a href="https://video.twimg.com/amplify_video/2130773935562149888/vid/avc1/2560x1440/mfJjKGbE_T9yx4Cn.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -863,14 +863,14 @@
 <b><a href="https://x.com/masahirochaen/status/2132057335657042049">A 3D game in 30 minutes with Astra Ultra</a></b><br>
 <sub>A 3D game made in Codex with Astra Ultra in about 30 minutes; the author says it fits in one 1.3 MB HTML file.</sub><br>
 <sub><b>How it was made</b>: Codex, Blender · author says: Astra Ultra in Codex, about 30 minutes; Fits in one 1.3 MB HTML file; Barely dented Astra usage quota</sub><br>
-<sub><a href="https://x.com/masahirochaen">@masahirochaen</a> · 17.2K views · 91 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/masahirochaen">@masahirochaen</a> · 26.2K views · 152 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/masahirochaen/status/2132057335657042049">Post</a> · <a href="https://video.twimg.com/amplify_video/2132057271043784704/vid/avc1/1920x1080/zffLYOyeDJJw5p91.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Aiminithoughts/status/2131778489392972223"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777002143125504/img/jYZk0Kd460U923_5.jpg" width="260" alt="A GTA 6 style game clip"></a><br>
 <b><a href="https://x.com/Aiminithoughts/status/2131778489392972223">A GTA 6 style game clip</a></b><br>
 <sub>A 15-second clip of a game in the style of GTA 6 made with GPT-6.3 Astra.</sub><br>
-<sub><a href="https://x.com/Aiminithoughts">@Aiminithoughts</a> · 1.9K views · 72 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Aiminithoughts">@Aiminithoughts</a> · 2.2K views · 89 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Aiminithoughts/status/2131778489392972223">Post</a> · <a href="https://video.twimg.com/amplify_video/2131777002143125504/vid/avc1/672x1280/houxHXbqvVmmqWDw.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -879,7 +879,7 @@
 <sub>A 27-second game made in under 20 minutes; the sharer argues Three.js benefits most and Blender-like tools may be hit.</sub><br>
 <sub><i>Shared by @zuohai; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: Made in under 20 minutes</sub><br>
-<sub><a href="https://x.com/zuohai">@zuohai</a> · 6.7K views · 95 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/zuohai">@zuohai</a> · 6.8K views · 95 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/zuohai/status/2131635661471965632">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -889,7 +889,7 @@
 <b><a href="https://x.com/TokenGremlin/status/2131561586829476096">Three builds made with parallel subagents</a></b><br>
 <sub>A 48-second video of three builds; the author says it took about three hours and 8% of the Pro quota, with several subagents in parallel.</sub><br>
 <sub><b>How it was made</b>: author says: About three hours, 8% of the Pro plan quota; Ran multiple subagents in parallel</sub><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 32.7K views · 395 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 35.3K views · 412 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131561586829476096">Post</a> · <a href="https://video.twimg.com/amplify_video/2131560740100132864/vid/avc1/3840x2160/DJ0iajd82DnNlFbt.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -897,7 +897,7 @@
 <b><a href="https://x.com/tjaichamp/status/2131977241634771217">A game from one prompt, with its own gameplay video</a></b><br>
 <sub>A game from a single prompt in a 32-second clip; the author says Astra recorded its own gameplay.</sub><br>
 <sub><b>How it was made</b>: author says: Single prompt; Astra recorded its own gameplay</sub><br>
-<sub><a href="https://x.com/tjaichamp">@tjaichamp</a> · 6.5K views · 133 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/tjaichamp">@tjaichamp</a> · 8.3K views · 159 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/tjaichamp/status/2131977241634771217">Post</a> · <a href="https://video.twimg.com/amplify_video/2131977082360176640/vid/avc1/1920x1080/Cf3HENVpBzJqBcmD.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -905,7 +905,7 @@
 <b><a href="https://x.com/p_rabtsevich/status/2131502810151694730">A game prototype from a couple of prompts</a></b><br>
 <sub>A 10-second game prototype made in Codex with its built-in image generator; the author was an early tester who says they used 18 billion tokens in a week.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Made in Codex in a couple of prompts; Used the built-in image generator</sub><br>
-<sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 13.6K views · 162 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 13.7K views · 161 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/p_rabtsevich/status/2131502810151694730">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497112382603264/vid/avc1/1920x1080/3BlJnqDi0ic43ByV.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -915,7 +915,7 @@
 <b><a href="https://x.com/imjustnewatai/status/2131632384143737316">Replicating an hour of GTA 6 driving</a></b><br>
 <sub>A 20-second driving game made after the model watched an hour of GTA 6 driving footage and tried to replicate it.</sub><br>
 <sub><b>How it was made</b>: author says: Model watched 1 hour of GTA 6 driving footage</sub><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 8.5K views · 104 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 8.8K views · 104 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/imjustnewatai/status/2131632384143737316">Post</a> · <a href="https://video.twimg.com/amplify_video/2131632230468313088/vid/avc1/1920x1080/qHvoF1N6RL3wDbPb.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -932,7 +932,7 @@
 <b><a href="https://x.com/Mr_Salio/status/2131666174672814251">A Minecraft clone in one shot</a></b><br>
 <sub>A 31-second Minecraft-style game that the author says came in one shot, with the gameplay video also made by Astra.</sub><br>
 <sub><b>How it was made</b>: author says: One shot; Astra also made the gameplay video</sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4.3K views · 94 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 4.4K views · 94 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Mr_Salio/status/2131666174672814251">Post</a> · <a href="https://video.twimg.com/amplify_video/2131666052551430144/vid/avc1/1280x720/GVSEVKB4t9nOm3xb.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -942,7 +942,7 @@
 <b><a href="https://x.com/vib3coded/status/2132091411948261602">A cozy 3D Japanese village at sunset</a></b><br>
 <sub>A cozy 3D game set in a Japanese village at sunset with reflective water; the author says it took 18 minutes and $12.54.</sub><br>
 <sub><b>How it was made</b>: author says: 18 minutes and $12.54</sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2.2K views · 81 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 4.6K views · 142 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2132091411948261602">Post</a> · <a href="https://video.twimg.com/amplify_video/2132090638032101376/vid/avc1/2560x1440/PfgQwtRtsvS379mV.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -950,14 +950,14 @@
 <b><a href="https://x.com/fekdaoui/status/2131727164479361045">A racing game in a single HTML file</a></b><br>
 <sub>A browser racing game that the author says came out in one shot as one HTML file.</sub><br>
 <sub><b>How it was made</b>: author says: One-shot, in a single HTML file</sub><br>
-<sub><a href="https://x.com/fekdaoui">@fekdaoui</a> · 6K views · 83 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/fekdaoui">@fekdaoui</a> · 6.5K views · 84 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/fekdaoui/status/2131727164479361045">Post</a> · <a href="https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131489960997916872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489632105775104/img/IHtWB0U2GQJY9y2w.jpg" width="260" alt="A cyberpunk platformer with roguelike elements"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131489960997916872">A cyberpunk platformer with roguelike elements</a></b><br>
 <sub>A cyberpunk platformer with roguelike elements, shown in 76 seconds of play.</sub><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 12K views · 153 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 12.2K views · 153 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DeryaTR_/status/2131489960997916872">Post</a> · <a href="https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -967,14 +967,14 @@
 <b><a href="https://x.com/maymunakli/status/2131890146668691853">A GTA-style Istanbul game in about ten minutes</a></b><br>
 <sub>A 30-second clip of an open-world Istanbul game in the GTA mould; the author says it took about 10 minutes at High setting.</sub><br>
 <sub><b>How it was made</b>: Tripo · author says: High setting, about 10 minutes</sub><br>
-<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 12.1K views · 92 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 15.3K views · 122 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/maymunakli/status/2131890146668691853">Post</a> · <a href="https://video.twimg.com/amplify_video/2131889727544438785/vid/avc1/1920x1080/BekjGJDQVvCCSqrm.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132045662791639098"><img src="https://pbs.twimg.com/amplify_video_thumb/2132045624858247168/img/ad7FvC7z6onpYsXT.jpg" width="260" alt="An open-world racing game concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132045662791639098">An open-world racing game concept</a></b><br>
 <sub>A 15-second clip of an open-world racing game; the post frames it as what an Italian developer could make with the model.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 5.6K views · 105 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 9.9K views · 175 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132045662791639098">Post</a> · <a href="https://video.twimg.com/amplify_video/2132045624858247168/vid/avc1/854x480/vYN6aFhlYNolVaMb.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -982,7 +982,7 @@
 <b><a href="https://x.com/intheworldofai/status/2131619101118193714">Ocarina of Time rebuilt in the browser</a></b><br>
 <sub>The author says the model built The Legend of Zelda: Ocarina of Time from scratch; it runs in the browser on Three.js, shown in a 167-second video.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Runs in the browser using Three.js</sub><br>
-<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 4.8K views · 99 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · 5K views · 100 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/intheworldofai/status/2131619101118193714">Post</a> · <a href="https://video.twimg.com/amplify_video/2131618660464676864/vid/avc1/1920x1080/RrviEOM0UsS-JJqr.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
@@ -993,36 +993,28 @@
 <sub><code>💻 Code</code> <code>▶ Live demo</code></sub><br>
 <sub>The docking scene from Interstellar rebuilt as a 3D game, with no external APIs according to the author; code and a demo are linked.</sub><br>
 <sub><b>How it was made</b>: author says: No external APIs used</sub><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 5.9K views · 98 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 8.7K views · 138 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/looper_in_time/status/2132028190524621077">Post</a> · <a href="https://video.twimg.com/amplify_video/2132027709135966208/vid/avc1/1920x1080/iFeQz78MbRGXrM0s.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/sepehr071/interstellar-tars">Code</a> · <a href="https://sepehr071.github.io/interstellar-tars/">Demo</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/luccacerf/status/2131918502650921451"><img src="https://pbs.twimg.com/amplify_video_thumb/2131918379619434496/img/jybVf-zAznqx2wRE.jpg" width="260" alt="A game world assembled from several AI tools"></a><br>
-<b><a href="https://x.com/luccacerf/status/2131918502650921451">A game world assembled from several AI tools</a></b><br>
-<sub>A 60-second look at a game the author built with Tripo for 3D models, ElevenLabs for sound and narration, and fal with Nano Banana Pro for world art.</sub><br>
-<sub><b>How it was made</b>: Tripo, ElevenLabs, fal, Nano Banana Pro, MiniMax · author says: Tripo H 3.5 for 3D models; ElevenLabs for effects and narration; fal and Nano Banana Pro for world art</sub><br>
-<sub><a href="https://x.com/luccacerf">@luccacerf</a> · 6.3K views · 90 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/luccacerf/status/2131918502650921451">Post</a> · <a href="https://video.twimg.com/amplify_video/2131918379619434496/vid/avc1/1920x1080/D-EOZl2rTQp1FdnF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131833622932156424"><img src="https://pbs.twimg.com/amplify_video_thumb/2131833170471305216/img/KNtwjesyAMWcRVA7.jpg" width="260" alt="A Minecraft-style game on a CPU built in Turing Complete"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131833622932156424">A Minecraft-style game on a CPU built in Turing Complete</a></b><br>
 <sub>Inside the game Turing Complete the model built a custom 32-bit CPU with 726 components and 1,646 wires, and a Minecraft-style game that runs at 18 FPS, per the author.</sub><br>
 <sub><b>How it was made</b>: Turing Complete · author says: Built the computer it runs on from scratch; Custom 32-bit CPU</sub><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 2.7K views · 88 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · 2.9K views · 92 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Angaisb_/status/2131833622932156424">Post</a> · <a href="https://video.twimg.com/amplify_video/2131833170471305216/vid/avc1/1200x1200/07oFs_tVnKfHFPQv.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/looper_in_time/status/2132014225790750960"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013395599638528/img/Sbciscvl_3yY7uTN.jpg" width="260" alt="A sunflower-farm driving game, refined over many prompts"></a><br>
 <b><a href="https://x.com/looper_in_time/status/2132014225790750960">A sunflower-farm driving game, refined over many prompts</a></b><br>
 <sub><code>💬 Prompt</code></sub><br>
 <sub>A 3D Three.js game of driving a car through a sunflower farm, made with code only; the author says it was improved over many more prompts.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Normal effort, sometimes high; No third-party APIs, only code; Improved over many more prompts · prompt: <i>“create an satisfying game with 3d grapghic and three.js riding a car in a farm with lots of sundflower”</i></sub><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 3.5K views · 101 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · 4.9K views · 138 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/looper_in_time/status/2132014225790750960">Post</a> · <a href="https://video.twimg.com/amplify_video/2132013395599638528/vid/avc1/1920x1080/JaCd7oUyO86h2-n0.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/N1njaCodex/status/2130261947807588796"><img src="https://pbs.twimg.com/amplify_video_thumb/2130261287430995969/img/Mj6yHSbCNGy3TEQ3.jpg" width="260" alt="A gravel rally game with a Tripo car"></a><br>
 <b><a href="https://x.com/N1njaCodex/status/2130261947807588796">A gravel rally game with a Tripo car</a></b><br>
@@ -1030,7 +1022,7 @@
 <sub>A gravel rally game built with the model, with a 3D car from Tripo; the author says it took 32 minutes at XHigh and cost $17.45.</sub><br>
 <sub><b>How it was made</b>: Tripo · author says: Car from Tripo; XHigh, with Tripo, took 32 minutes, cost $17.45</sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 2.9K views · 57 likes · Dec 8</sub><br>
+<sub><a href="https://x.com/N1njaCodex">@N1njaCodex</a> · 3K views · 57 likes · Dec 8</sub><br>
 <sub><a href="https://x.com/N1njaCodex/status/2130261947807588796">Post</a> · <a href="https://video.twimg.com/amplify_video/2130261287430995969/vid/avc1/2560x1440/rej9wXqDy8UoMAfs.mp4">▶ Watch (MP4)</a> · <a href="https://studio.tripo3d.ai/?invite_code=ZROJ51&amp;utm_source=impact&amp;utm_medium=affiliate&amp;irpid=8399052&amp;im_ref=&amp;sharedid=&amp;irgwc=1&amp;afsrc=1">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1038,50 +1030,50 @@
 <b><a href="https://x.com/majidmanzarpour/status/2131769885617221781">A Three.js game demo that pulled in free assets</a></b><br>
 <sub>While the author pushed for more realism, the model pulled CC0 models, animations and Poly Haven scans into a Three.js game demo; the post warns game devs about it.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Astra pulled CC0 models, animations and scans</sub><br>
-<sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 4.3K views · 81 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 4.5K views · 83 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2131769885617221781">Post</a> · <a href="https://video.twimg.com/amplify_video/2131769838770982912/vid/avc1/1280x720/JirU67L_PvzjadhN.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakimieiqbal/status/2131722525256134906"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131722498580353024/pu/img/nFU_uknryLpKi5BW.jpg" width="260" alt="TreeGen Studio, a procedural tree tool"></a><br>
 <b><a href="https://x.com/hakimieiqbal/status/2131722525256134906">TreeGen Studio, a procedural tree tool</a></b><br>
 <sub>TreeGen Studio, a tool whose geometry and textures come from local procedural code, with no paid APIs or outside 3D assets; the first version took about 5.5 hours, per the author.</sub><br>
 <sub><i>Shared by @hakimieiqbal; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: First version took about 5.5 hours; Geometry and textures generated locally by procedural code; No paid APIs or external 3D assets</sub><br>
-<sub><a href="https://x.com/hakimieiqbal">@hakimieiqbal</a> · 9.8K views · 73 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/hakimieiqbal">@hakimieiqbal</a> · 11.6K views · 77 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/hakimieiqbal/status/2131722525256134906">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131722498580353024/pu/vid/avc1/1344x720/Y_jMRrk4Dq73XZyA.mp4?tag=12">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rpnickson/status/2131504090370970072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504006732328960/img/fujjdc2-jGhZdb86.jpg" width="260" alt="A game built in 15 minutes"></a><br>
 <b><a href="https://x.com/rpnickson/status/2131504090370970072">A game built in 15 minutes</a></b><br>
 <sub>A 39-second clip of a game the author says took 15 minutes; the post does not describe the game.</sub><br>
 <sub><b>How it was made</b>: author says: Took 15 minutes</sub><br>
-<sub><a href="https://x.com/rpnickson">@rpnickson</a> · 5.8K views · 87 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/rpnickson">@rpnickson</a> · 6K views · 87 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/rpnickson/status/2131504090370970072">Post</a> · <a href="https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/k2sbhai/status/2131781882895618251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131780608481472514/img/0gmNGMn6Lk59zPaH.jpg" width="260" alt="A funny game made with the model"></a><br>
 <b><a href="https://x.com/k2sbhai/status/2131781882895618251">A funny game made with the model</a></b><br>
 <sub>An 80-second clip of a game the author calls the funniest to try over a weekend; the post does not describe it further.</sub><br>
-<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 3.4K views · 74 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 4K views · 75 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/k2sbhai/status/2131781882895618251">Post</a> · <a href="https://video.twimg.com/amplify_video/2131780608481472514/vid/avc1/2940x1724/ONRFxcnEGsZKTSOn.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131672927460540677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672880555671552/img/k4SXDiISHgpplKo9.jpg" width="260" alt="A Chinese xianxia game"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131672927460540677">A Chinese xianxia game</a></b><br>
 <sub>A 15-second clip of a Chinese xianxia-style game the author says the model designed.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 8.5K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 8.7K views · 60 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131672927460540677">Post</a> · <a href="https://video.twimg.com/amplify_video/2131672880555671552/vid/avc1/854x480/TRf8CN95MnZDRxrY.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/BLCNYY/status/2131511491702518091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg" width="260" alt="An open-world cat simulator in about an hour"></a><br>
 <b><a href="https://x.com/BLCNYY/status/2131511491702518091">An open-world cat simulator in about an hour</a></b><br>
 <sub>A 25-second clip of an open-world cat simulator game that the author says was made in one shot in about an hour.</sub><br>
 <sub><b>How it was made</b>: author says: One shot, in about an hour</sub><br>
-<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · 15.3K views · 217 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · 16.2K views · 218 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/BLCNYY/status/2131511491702518091">Post</a> · <a href="https://video.twimg.com/amplify_video/2131510453503250432/vid/avc1/1920x1080/E09J0dgw-zAX1j9R.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1089,11 +1081,9 @@
 <b><a href="https://x.com/vib3coded/status/2131933685738016863">A racing game in 32 minutes</a></b><br>
 <sub>A 30-second clip of a racing game; the author says it took 32 minutes and cost $18.22.</sub><br>
 <sub><b>How it was made</b>: author says: 32 minutes and $18.22</sub><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2K views · 54 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · 2.4K views · 61 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2131933685738016863">Post</a> · <a href="https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/2560x1440/yTIJqjf4yaNQDDFQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mylifcc/status/2131477237505601930"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476893363040256/img/eqCELEHorzcj2Dlg.jpg" width="260" alt="A short 3D game from one sentence"></a><br>
 <b><a href="https://x.com/mylifcc/status/2131477237505601930">A short 3D game from one sentence</a></b><br>
@@ -1102,11 +1092,13 @@
 <sub><a href="https://x.com/mylifcc">@mylifcc</a> · 11.9K views · 93 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/mylifcc/status/2131477237505601930">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476893363040256/vid/avc1/3840x1668/Nwim1FhlwREnjTND.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131742684008108153"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742644917399552/img/Z9SnXwGsTr9QMdrW.jpg" width="260" alt="An open-world transforming mech game concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131742684008108153">An open-world transforming mech game concept</a></b><br>
 <sub>A 15-second AI-generated gameplay concept for an open-world game about a transforming mech.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 4.8K views · 67 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 5.1K views · 70 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131742684008108153">Post</a> · <a href="https://video.twimg.com/amplify_video/2131742644917399552/vid/avc1/854x480/Z_iLvlmJ3LcshVQQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1114,25 +1106,25 @@
 <b><a href="https://x.com/innopro_/status/2131613621465596310">A game in a single HTML file under 15 MB</a></b><br>
 <sub>A game that the author says took 1 hour 11 minutes, is a single HTML file under 15 MB, and uses no external assets.</sub><br>
 <sub><b>How it was made</b>: author says: Built in 1 hour 11 minutes; Single HTML file under 15 MB; No external assets</sub><br>
-<sub><a href="https://x.com/innopro_">@innopro_</a> · 6.2K views · 77 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/innopro_">@innopro_</a> · 6.3K views · 79 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/innopro_/status/2131613621465596310">Post</a> · <a href="https://video.twimg.com/amplify_video/2131613034124578817/vid/avc1/2560x1440/QfwX09c73swW7cbr.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kiyoshi_shin/status/2131826236519489812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825088458829824/img/BiIcHSFeTuw8-EaE.jpg" width="260" alt="Godot in-game visuals: Astra against Neon"></a><br>
 <b><a href="https://x.com/kiyoshi_shin/status/2131826236519489812">Godot in-game visuals: Astra against Neon</a></b><br>
 <sub>Real-time Godot footage from the author's game, the first half upgraded by Astra and the second by Gemini 4 Neon.</sub><br>
 <sub><b>How it was made</b>: Godot · vs Gemini 4 Neon · author says: Real-time in-game footage in Godot; First half Astra, second half Neon</sub><br>
-<sub><a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · 4.5K views · 60 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/kiyoshi_shin">@kiyoshi_shin</a> · 4.7K views · 61 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/kiyoshi_shin/status/2131826236519489812">Post</a> · <a href="https://video.twimg.com/amplify_video/2131825088458829824/vid/avc1/1920x1080/0HNJQuK7RDNoZhgS.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/orlandopedro/status/2131711068921643396"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708995039621120/img/QL8N8mUuHnipYNXe.jpg" width="260" alt="A ShadeWick feature inspired by other Astra builds"></a><br>
 <b><a href="https://x.com/orlandopedro/status/2131711068921643396">A ShadeWick feature inspired by other Astra builds</a></b><br>
 <sub>After seeing what others built, the author tried something similar for ShadeWick; they say it took 4 minutes and the clip is 64 seconds.</sub><br>
 <sub><b>How it was made</b>: author says: Took 4 minutes</sub><br>
-<sub><a href="https://x.com/orlandopedro">@orlandopedro</a> · 16.3K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/orlandopedro">@orlandopedro</a> · 18K views · 65 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/orlandopedro/status/2131711068921643396">Post</a> · <a href="https://video.twimg.com/amplify_video/2131708995039621120/vid/avc1/2068x1080/eteqaOvuXri1tpL5.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1140,49 +1132,49 @@
 <b><a href="https://x.com/0xnormal_/status/2131738267196493849">A game from one line and one rainy red-car image</a></b><br>
 <sub>A 26-second clip of a whole game the model built from a one-line prompt and one image of a red car in the rain.</sub><br>
 <sub><b>How it was made</b>: author says: One-line prompt plus one rainy red-car image</sub><br>
-<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1.4K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xnormal_">@0xnormal_</a> · 1.5K views · 59 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0xnormal_/status/2131738267196493849">Post</a> · <a href="https://video.twimg.com/amplify_video/2131738131875459072/vid/avc1/1600x900/tBEJCxQoc0y9c0fl.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Baraito_/status/2131711061539565859"><img src="https://pbs.twimg.com/amplify_video_thumb/2131208160291786752/img/p1CcsZY_hUvup3jC.jpg" width="260" alt="A game made after two hours of running Astra"></a><br>
 <b><a href="https://x.com/Baraito_/status/2131711061539565859">A game made after two hours of running Astra</a></b><br>
 <sub>A nearly 3-minute video of a game the author says came out of running the model for two hours; the author predicts game development will get easy.</sub><br>
 <sub><b>How it was made</b>: author says: Ran Astra for two hours</sub><br>
-<sub><a href="https://x.com/Baraito_">@Baraito_</a> · 8.9K views · 59 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Baraito_">@Baraito_</a> · 9K views · 60 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Baraito_/status/2131711061539565859">Post</a> · <a href="https://video.twimg.com/amplify_video/2131208160291786752/vid/avc1/1280x720/4NDp0J5mQ--T1QVb.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/magdiel_rb/status/2131778637204431280"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778276708274176/img/vpOJnRZWpvu5F5xJ.jpg" width="260" alt="Rio Theft Auto, a GTA-style game"></a><br>
 <b><a href="https://x.com/magdiel_rb/status/2131778637204431280">Rio Theft Auto, a GTA-style game</a></b><br>
 <sub>A 76-second look at a Rio de Janeiro open-world game with motorbike riding and puddles, built with Blender and Three.js; the author plans to improve the riding.</sub><br>
 <sub><b>How it was made</b>: Blender, Three.js · author says: Built with Blender and Three.js</sub><br>
-<sub><a href="https://x.com/magdiel_rb">@magdiel_rb</a> · 20K views · 41 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/magdiel_rb">@magdiel_rb</a> · 20.6K views · 41 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/magdiel_rb/status/2131778637204431280">Post</a> · <a href="https://video.twimg.com/amplify_video/2131778276708274176/vid/avc1/1856x948/oc3ys9CKskH2PApG.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/oguzsai/status/2131534827887477135"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="260" alt="A gameplay video made with the model"></a><br>
 <b><a href="https://x.com/oguzsai/status/2131534827887477135">A gameplay video made with the model</a></b><br>
 <sub>A 40-second gameplay video posted with hashtags; the post does not describe the game.</sub><br>
-<sub><a href="https://x.com/oguzsai">@oguzsai</a> · 35.2K views · 117 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/oguzsai">@oguzsai</a> · 35.8K views · 117 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/oguzsai/status/2131534827887477135">Post</a> · <a href="https://video.twimg.com/amplify_video/2131534279599415296/vid/avc1/1920x1080/Qxz5-BrO4li066bU.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Aurexlabss/status/2131633490567499865"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633475719700480/img/lZYSIEuR1M0o8pDS.jpg" width="260" alt="A game clip posted a day after release"></a><br>
 <b><a href="https://x.com/Aurexlabss/status/2131633490567499865">A game clip posted a day after release</a></b><br>
 <sub>A 38-second game clip posted about 24 hours after the model came out; the post does not describe the game.</sub><br>
-<sub><a href="https://x.com/Aurexlabss">@Aurexlabss</a> · 1.2K views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Aurexlabss">@Aurexlabss</a> · 1.3K views · 29 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Aurexlabss/status/2131633490567499865">Post</a> · <a href="https://video.twimg.com/amplify_video/2131633475719700480/vid/avc1/1280x720/O4Zuqi4BH9bf6BBc.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alwayspriyesh/status/2131764510654640587"><img src="https://pbs.twimg.com/amplify_video_thumb/2131748610706722816/img/e9rMo6o45gvVGhsH.jpg" width="260" alt="The Minecraft End Update as a playable 3D world"></a><br>
 <b><a href="https://x.com/alwayspriyesh/status/2131764510654640587">The Minecraft End Update as a playable 3D world</a></b><br>
 <sub>A playable 3D world with floating islands, 4 biomes, custom textures and an alien ecosystem; the author says they wrote no code and the model also recorded the trailer and deployed it.</sub><br>
 <sub><b>How it was made</b>: author says: He wrote no code; Astra recorded the trailer, made music, deployed; Used up his usage limit</sub><br>
-<sub><a href="https://x.com/alwayspriyesh">@alwayspriyesh</a> · 2.5K views · 60 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/alwayspriyesh">@alwayspriyesh</a> · 3.8K views · 66 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/alwayspriyesh/status/2131764510654640587">Post</a> · <a href="https://video.twimg.com/amplify_video/2131748610706722816/vid/avc1/1920x1080/gGecKBhpX3fY4M2a.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1191,25 +1183,25 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>Codex with the fal MCP and Blender modeled, rigged and animated a character for a game; a demo and a YouTube video are linked. Posted by fal, a tool vendor.</sub><br>
 <sub><b>How it was made</b>: Codex, fal, Blender · author says: Codex with the fal MCP; character modeled, rigged and animated in Blender</sub><br>
-<sub><a href="https://x.com/fal">@fal</a> · 23.1K views · 169 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/fal">@fal</a> · 24.7K views · 178 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/fal/status/2131547952401309803">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12">▶ Watch (MP4)</a> · <a href="https://astraboy-sky-circuit.vercel.app/">Demo</a> · <a href="https://www.youtube.com/watch?v=9Po8TjqUbg8">YouTube</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aiiii498/status/2131676905854353818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676278772363264/img/LfJbUv-I5Ds2rPgq.jpg" width="260" alt="A small game built in code from a 24-character prompt"></a><br>
 <b><a href="https://x.com/aiiii498/status/2131676905854353818">A small game built in code from a 24-character prompt</a></b><br>
 <sub>A small game made with pixelcore, entirely in code with no external image assets; the author says it used xhigh and a one-sentence prompt of just 24 characters.</sub><br>
 <sub><b>How it was made</b>: pixelcore · author says: xhigh setting, one-sentence prompt; Pure code, no external image assets; Prompt was only 24 characters</sub><br>
-<sub><a href="https://x.com/aiiii498">@aiiii498</a> · 4.3K views · 57 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/aiiii498">@aiiii498</a> · 4.5K views · 57 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/aiiii498/status/2131676905854353818">Post</a> · <a href="https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1962x1232/_ec3EezMWOzpbn5A.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ishansharma7390/status/2131762851522236578"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762403654397952/img/u_Arfowj3nzZjnjl.jpg" width="260" alt="A Mumbai-set GTA-style game in 20 minutes"></a><br>
 <b><a href="https://x.com/Ishansharma7390/status/2131762851522236578">A Mumbai-set GTA-style game in 20 minutes</a></b><br>
 <sub>A 58-second clip of a GTA-style game set in Mumbai that the author says was made in 20 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 20 minutes</sub><br>
-<sub><a href="https://x.com/Ishansharma7390">@Ishansharma7390</a> · 7.4K views · 57 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Ishansharma7390">@Ishansharma7390</a> · 8.3K views · 59 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Ishansharma7390/status/2131762851522236578">Post</a> · <a href="https://video.twimg.com/amplify_video/2131762403654397952/vid/avc1/1920x1080/91vQiw0IcUREDqOQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1218,24 +1210,24 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>The author gave Codex 81 card images and got a playable game; they say Astra at High took 20 minutes and 20% of a Plus account's quota. A demo is linked.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: 81 card images given to Codex; Astra High setting, took 20 minutes; Used 20% of a Plus account's quota</sub><br>
-<sub><a href="https://x.com/lengs4189">@lengs4189</a> · 7.8K views · 43 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/lengs4189">@lengs4189</a> · 8.1K views · 44 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/lengs4189/status/2131647663456358447">Post</a> · <a href="https://video.twimg.com/amplify_video/2131646703032016896/vid/avc1/1920x1080/-hdBs245E80Cdq0g.mp4">▶ Watch (MP4)</a> · <a href="https://card-fi.com/cardverse/">Demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131731543391437207"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716396354813952/img/CqmVtSsgTLKGOIIP.jpg" width="260" alt="A roguelike action web game in 30 minutes"></a><br>
 <b><a href="https://x.com/leo114119/status/2131731543391437207">A roguelike action web game in 30 minutes</a></b><br>
 <sub>A DNF-style roguelike web game with four weapons, combos, perfect dodges, a two-phase boss and a full-screen ultimate; the author says it came out in 30 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 30 minutes</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 8.3K views · 39 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 8.4K views · 39 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131731543391437207">Post</a> · <a href="https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2131779460785680877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778790607257600/img/Z3C19XlbBZtv2oFF.jpg" width="260" alt="A Chinese-style mecha game demo"></a><br>
 <b><a href="https://x.com/op7418/status/2131779460785680877">A Chinese-style mecha game demo</a></b><br>
 <sub>A 45-second demo of a mecha game with a Chinese visual style.</sub><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · 14.3K views · 37 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · 15.7K views · 38 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/op7418/status/2131779460785680877">Post</a> · <a href="https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1243,11 +1235,9 @@
 <b><a href="https://x.com/skinscom/status/2131905375519518906">A game built in ten minutes from one prompt</a></b><br>
 <sub>A 16-second clip of a game the author says was built in 10 minutes with a single prompt.</sub><br>
 <sub><b>How it was made</b>: author says: Built in 10 minutes with a single prompt</sub><br>
-<sub><a href="https://x.com/skinscom">@skinscom</a> · 5.6K views · 61 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/skinscom">@skinscom</a> · 7.5K views · 77 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/skinscom/status/2131905375519518906">Post</a> · <a href="https://video.twimg.com/amplify_video/2131905294766657536/vid/avc1/1920x1080/zK5iv6qlpP2Mnor1.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/orange_cat_299/status/2131636635809030249"><img src="https://pbs.twimg.com/amplify_video_thumb/2131634724682772480/img/sCzG96opG27IGByx.jpg" width="260" alt="A game made on a whim, built fast"></a><br>
 <b><a href="https://x.com/orange_cat_299/status/2131636635809030249">A game made on a whim, built fast</a></b><br>
@@ -1255,12 +1245,14 @@
 <sub><a href="https://x.com/orange_cat_299">@orange_cat_299</a> · 1.5K views · 69 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/orange_cat_299/status/2131636635809030249">Post</a> · <a href="https://video.twimg.com/amplify_video/2131634724682772480/vid/avc1/1280x720/g1bIcwuhrwF3AlXu.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SenNeko1320/status/2131650186040803617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650167405502464/img/QFGwCJlG2wcFt6Ug.jpg" width="260" alt="An animation made at extra-high effort for in-game use"></a><br>
 <b><a href="https://x.com/SenNeko1320/status/2131650186040803617">An animation made at extra-high effort for in-game use</a></b><br>
 <sub>A 17-second animation made at extra-high effort, which the author plans to run inside their game.</sub><br>
 <sub><b>How it was made</b>: author says: Made at extra-high effort</sub><br>
-<sub><a href="https://x.com/SenNeko1320">@SenNeko1320</a> · 1.4K views · 61 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SenNeko1320">@SenNeko1320</a> · 1.5K views · 63 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/SenNeko1320/status/2131650186040803617">Post</a> · <a href="https://video.twimg.com/amplify_video/2131650167405502464/vid/avc1/708x1210/bnw6Px025yi8OHRg.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1268,25 +1260,25 @@
 <b><a href="https://x.com/nicekate8888/status/2131585526897778900">Sixteen tasks run in one go, eleven shown</a></b><br>
 <sub>A video of about 27 minutes showing 11 of the 16 tasks the author ran at xhigh, including Three.js and Unity work.</sub><br>
 <sub><b>How it was made</b>: Three.js, Unity · author says: Ran 16 tasks, 11 shown in the video; Run on xhigh effort throughout</sub><br>
-<sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · 6.2K views · 48 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · 6.3K views · 48 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/nicekate8888/status/2131585526897778900">Post</a> · <a href="https://video.twimg.com/amplify_video/2131583991908306944/vid/avc1/1920x1080/aIxRBJ7X2bMFdxpe.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MacArray/status/2131737379740496167"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736921206571008/img/9rikHFORhxs1ZepX.jpg" width="260" alt="A 3D game about escaping an AI lab by bike"></a><br>
 <b><a href="https://x.com/MacArray/status/2131737379740496167">A 3D game about escaping an AI lab by bike</a></b><br>
 <sub>A 3D escape game in which you ride a bike out of an AI lab, shown in a one-minute clip.</sub><br>
-<sub><a href="https://x.com/MacArray">@MacArray</a> · 838 views · 35 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/MacArray">@MacArray</a> · 865 views · 36 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/MacArray/status/2131737379740496167">Post</a> · <a href="https://video.twimg.com/amplify_video/2131736921206571008/vid/avc1/1320x2368/kf3K8E7qt9wQtJgH.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/vadim_kesha1/status/2131821868264907163"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821420124483584/img/cKiFlx_Zr6R4kkUX.jpg" width="260" alt="A 3D zombie shooter built in 50 minutes for $4"></a><br>
 <b><a href="https://x.com/vadim_kesha1/status/2131821868264907163">A 3D zombie shooter built in 50 minutes for $4</a></b><br>
 <sub>A 3D zombie shooter that, per the post, someone built in 50 minutes for $4, with 80 models made from scratch and no external assets. Someone else made it.</sub><br>
 <sub><i>Shared by @vadim_kesha1; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Zombie shooter: 50 minutes, $4; 80 models from scratch, no external assets; Open 3D world in about an hour</sub><br>
-<sub><a href="https://x.com/vadim_kesha1">@vadim_kesha1</a> · 1.6K views · 60 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/vadim_kesha1">@vadim_kesha1</a> · 1.8K views · 61 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/vadim_kesha1/status/2131821868264907163">Post</a> · <a href="https://video.twimg.com/amplify_video/2131821420124483584/vid/avc1/3022x1586/WoTbxuVqIwOb1PZl.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1294,24 +1286,24 @@
 <b><a href="https://x.com/j4kcdq/status/2131729804835885274">A GTA-style game built from scratch in three hours</a></b><br>
 <sub>A 90-second look at a game the author says the model built in three hours with no prompt and almost no human intervention; the author may share a link later.</sub><br>
 <sub><b>How it was made</b>: author says: Built from scratch in three hours; No prompt given; Almost no human intervention</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3.6K views · 37 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 3.7K views · 37 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/j4kcdq/status/2131729804835885274">Post</a> · <a href="https://video.twimg.com/amplify_video/2131728715579346944/vid/avc1/1920x1080/NScpcDIuDR8cFei5.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Buildwahab/status/2131773833447375315"><img src="https://pbs.twimg.com/amplify_video_thumb/2131773780880130048/img/y3NgM0lVocR4e2ld.jpg" width="260" alt="A game clip posted as part of a wave of Astra games"></a><br>
 <b><a href="https://x.com/Buildwahab/status/2131773833447375315">A game clip posted as part of a wave of Astra games</a></b><br>
 <sub>An 85-second game clip; the post only says that many people are building games with the model.</sub><br>
-<sub><a href="https://x.com/Buildwahab">@Buildwahab</a> · 861 views · 39 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Buildwahab">@Buildwahab</a> · 998 views · 41 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Buildwahab/status/2131773833447375315">Post</a> · <a href="https://video.twimg.com/amplify_video/2131773780880130048/vid/avc1/1918x1078/dsZMpp2n90HlJTGz.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/k2sbhai/status/2131773419624796487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131773044159033344/img/utzn4oxsyI0EgACl.jpg" width="260" alt="Paper Snow, a game the author found underwhelming"></a><br>
 <b><a href="https://x.com/k2sbhai/status/2131773419624796487">Paper Snow, a game the author found underwhelming</a></b><br>
 <sub>A game built in one shot with no downloaded assets; the author says it took 1 hour 38 minutes and $25, and that the result fell short of expectations.</sub><br>
 <sub><b>How it was made</b>: author says: Built in one shot; Took 1 h 38 min and $25; No downloaded assets; all from code</sub><br>
-<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 2.2K views · 52 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · 2.4K views · 52 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/k2sbhai/status/2131773419624796487">Post</a> · <a href="https://video.twimg.com/amplify_video/2131773044159033344/vid/avc1/2940x1724/LWu24fNdYg7-r_xO.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1319,24 +1311,24 @@
 <b><a href="https://x.com/AshizawaKamome/status/2131911246832419215">An open-world game refined overnight</a></b><br>
 <sub>An open-world game that the author says the model refined overnight and that plays in the browser; the model also made the teaser video.</sub><br>
 <sub><b>How it was made</b>: author says: Astra refined the game overnight; Astra also made the teaser video; The game is playable in the browser</sub><br>
-<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 2.6K views · 46 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 2.8K views · 47 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/AshizawaKamome/status/2131911246832419215">Post</a> · <a href="https://video.twimg.com/amplify_video/2131909916202004480/vid/avc1/1280x720/rpW1jp9yDajAyR4R.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kikanbou_dob/status/2131962519086616699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962373061869568/img/HmZFvdlfgC87YVyE.jpg" width="260" alt="A short RPG Maker MZ game in one shot"></a><br>
 <b><a href="https://x.com/kikanbou_dob/status/2131962519086616699">A short RPG Maker MZ game in one shot</a></b><br>
 <sub>A short game for RPG Maker MZ made in one shot, with character portraits and sprites left to the model; the author finds the UI generic but is impressed.</sub><br>
 <sub><b>How it was made</b>: RPG Maker MZ · author says: Character portraits and sprites left to GPT; Made in one shot</sub><br>
-<sub><a href="https://x.com/kikanbou_dob">@kikanbou_dob</a> · 4.6K views · 51 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/kikanbou_dob">@kikanbou_dob</a> · 6K views · 69 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/kikanbou_dob/status/2131962519086616699">Post</a> · <a href="https://video.twimg.com/amplify_video/2131962373061869568/vid/avc1/1152x648/m4mLVj_n72uH0_Bt.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/swqtjn/status/2131669567072039314"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534279599415296/img/ut3gvv50lVzrXCBn.jpg" width="260" alt="A game clip, with a claim about gaming"></a><br>
 <b><a href="https://x.com/swqtjn/status/2131669567072039314">A game clip, with a claim about gaming</a></b><br>
 <sub>A 40-second game clip; the post only claims the model will change gaming and does not describe the game.</sub><br>
-<sub><a href="https://x.com/swqtjn">@swqtjn</a> · 5.9K views · 52 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/swqtjn">@swqtjn</a> · 6K views · 53 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/swqtjn/status/2131669567072039314">Post</a> · <a href="https://video.twimg.com/amplify_video/2131534279599415296/vid/avc1/1920x1080/Qxz5-BrO4li066bU.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1345,76 +1337,76 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>The author says the model turned OG Snipes into OG Warfare and OG Shotties overnight, adding 24 maps and 114 weapons on a kaigen3d base; a demo is linked.</sub><br>
 <sub><b>How it was made</b>: author says: Done overnight; Added 24 maps and 114 weapons; Built on kaigen3d</sub><br>
-<sub><a href="https://x.com/0xRishi">@0xRishi</a> · 2.7K views · 41 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xRishi">@0xRishi</a> · 2.9K views · 41 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0xRishi/status/2131805386512507293">Post</a> · <a href="https://video.twimg.com/amplify_video/2131803869256593408/vid/avc1/1920x1080/7qZ0gvHko9uMy3nA.mp4">▶ Watch (MP4)</a> · <a href="https://opengame.io/@fate/og-warfare">Demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jigyodebug/status/2131909098488975433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131909046802485248/img/6P0NYUesomiZi42C.jpg" width="260" alt="A game built in about an hour"></a><br>
 <b><a href="https://x.com/jigyodebug/status/2131909098488975433">A game built in about an hour</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A game the author made with the model; they say it took about an hour including tuning, and a playable demo is linked, but the post doesn't describe it.</sub><br>
 <sub><b>How it was made</b>: author says: About 1 hour including tuning</sub><br>
-<sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · 20.1K views · 25 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · 27.6K views · 38 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jigyodebug/status/2131909098488975433">Post</a> · <a href="https://video.twimg.com/amplify_video/2131909046802485248/vid/avc1/1080x2066/B-YQHRz3X0yoFErV.mp4">▶ Watch (MP4)</a> · <a href="https://heisei-game-castle.pages.dev">Demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Mr_Salio/status/2132091587068866987"><img src="https://pbs.twimg.com/media/HZa1_J4WQAAFThA.jpg" width="260" alt="A 3D driving game built in 30 minutes"></a><br>
 <b><a href="https://x.com/Mr_Salio/status/2132091587068866987">A 3D driving game built in 30 minutes</a></b><br>
 <sub>A 3D driving game made from nothing; the author says the model had only 30 minutes and no subagents, and wants to try a run of several hours next.</sub><br>
 <sub><b>How it was made</b>: author says: 30 minutes, no subagents</sub><br>
-<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 1.9K views · 49 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 2.6K views · 62 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Mr_Salio/status/2132091587068866987">Post</a> · <a href="https://video.twimg.com/amplify_video/2132091481158557696/vid/avc1/1280x720/6lGnYxmE4TOaEaaB.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132033559129096556"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033525725683712/img/rfY3Vy8DyPUT2WqD.jpg" width="260" alt="A photorealistic Vietnam War shooter clip"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132033559129096556">A photorealistic Vietnam War shooter clip</a></b><br>
 <sub>A 15-second clip of a photorealistic first-person shooter set in the Vietnam War; the post doesn't say how it was made.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 3.8K views · 53 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 7.7K views · 101 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132033559129096556">Post</a> · <a href="https://video.twimg.com/amplify_video/2132033525725683712/vid/avc1/854x480/jXQqGtHeussQn9WK.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JuanjoSC/status/2131678778355077358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677325741694976/img/b6uZMH-cOizs6oig.jpg" width="260" alt="A realistic FPS and its trailer from one prompt"></a><br>
 <b><a href="https://x.com/JuanjoSC/status/2131678778355077358">A realistic FPS and its trailer from one prompt</a></b><br>
 <sub><code>💬 Prompt</code></sub><br>
 <sub>One prompt asked for an ultra-realistic FPS plus a trailer; the author says Codex took 25 minutes, used 1% of a $200 plan and was started from a phone.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Took 25 minutes; Used 1% of a $200 Codex plan quota; Started from a phone · prompt: <i>“MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4”</i></sub><br>
-<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 9.2K views · 42 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/JuanjoSC">@JuanjoSC</a> · 11.9K views · 45 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/JuanjoSC/status/2131678778355077358">Post</a> · <a href="https://video.twimg.com/amplify_video/2131677325741694976/vid/avc1/1920x816/ECZX8GrXzUSoZbMR.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131519495709880637"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519199331680256/img/xnn_NGBAUfIEp-2W.jpg" width="260" alt="A game plus a one-minute video about it"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131519495709880637">A game plus a one-minute video about it</a></b><br>
 <sub>A game the model built, presented in a one-minute video the author also had the model make; the post doesn't describe the game.</sub><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 3K views · 84 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · 3.1K views · 84 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/hakmgpt/status/2131519495709880637">Post</a> · <a href="https://video.twimg.com/amplify_video/2131519199331680256/vid/avc1/3840x2160/ibkv-0M1kd0jf20E.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shiqway92/status/2131748273689895308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745012962533376/img/BxSOKX41S2ZGIDHq.jpg" width="260" alt="A Roblox horror game the model tries to escape"></a><br>
 <b><a href="https://x.com/shiqway92/status/2131748273689895308">A Roblox horror game the model tries to escape</a></b><br>
 <sub>An 18-second clip of a Roblox horror game the model built, framed as a test of whether it can escape its own game.</sub><br>
-<sub><a href="https://x.com/shiqway92">@shiqway92</a> · 1.9K views · 58 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/shiqway92">@shiqway92</a> · 2.3K views · 59 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/shiqway92/status/2131748273689895308">Post</a> · <a href="https://video.twimg.com/amplify_video/2131745012962533376/vid/avc1/1440x900/ANxDFAkhs-KVvt6e.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dom_scholz/status/2131521935389712756"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521505913720832/img/Qs84J9WxbwZJzd-7.jpg" width="260" alt="A Three.js browser game in 30 minutes"></a><br>
 <b><a href="https://x.com/dom_scholz/status/2131521935389712756">A Three.js browser game in 30 minutes</a></b><br>
 <sub>A Three.js game that runs in the browser; the author says it took 30 minutes and $8, and jokes it could get five more hours like the others for fairness.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Cost $8, took 30 minutes; Runs in the browser with Three.js</sub><br>
-<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 7.2K views · 66 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 7.3K views · 66 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/dom_scholz/status/2131521935389712756">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521505913720832/vid/avc1/1080x1080/5-Hguzdcv1__EPF2.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chongdashu/status/2131715650477584773"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715575797956609/img/88zBeSfwwY8rSOx7.jpg" width="260" alt="An existing game extended to six chapters"></a><br>
 <b><a href="https://x.com/chongdashu/status/2131715650477584773">An existing game extended to six chapters</a></b><br>
 <sub>Handed the author's existing game, the model added 18 missions across 6 chapters, plus new characters, settings, music and mechanics.</sub><br>
 <sub><b>How it was made</b>: author says: Given his existing game to extend</sub><br>
-<sub><a href="https://x.com/chongdashu">@chongdashu</a> · 3.6K views · 49 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/chongdashu">@chongdashu</a> · 3.7K views · 50 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/chongdashu/status/2131715650477584773">Post</a> · <a href="https://video.twimg.com/amplify_video/2131715575797956609/vid/avc1/1920x1080/1Dnr-m6OvgBmt4Z3.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1422,25 +1414,25 @@
 <b><a href="https://x.com/0xTanlang/status/2131767279511805982">Last Bus, a 3D zombie shooter remake</a></b><br>
 <sub>The author remade a 3D zombie shooting game called Last Bus with the model and Codex; they say the offline build is under 13 MB.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Offline build is under 13 MB</sub><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 5.5K views · 30 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 5.6K views · 30 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2131767279511805982">Post</a> · <a href="https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_nilni/status/2131881125442420767"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881076528443392/img/oPb_vDtssMDmV-lB.jpg" width="260" alt="A game where you drive Paris metro trains"></a><br>
 <b><a href="https://x.com/_nilni/status/2131881125442420767">A game where you drive Paris metro trains</a></b><br>
 <sub>A game in which you drive metros in Paris, shown in a 24-second clip.</sub><br>
-<sub><a href="https://x.com/_nilni">@_nilni</a> · 3.2K views · 55 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/_nilni">@_nilni</a> · 6.7K views · 79 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/_nilni/status/2131881125442420767">Post</a> · <a href="https://video.twimg.com/amplify_video/2131881076528443392/vid/avc1/1920x1080/G4clgLfsEKCbyLE0.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cfenghub/status/2131654082234659267"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587495804706816/img/g3b5ZpwfANYBLIso.jpg" width="260" alt="A 3D parkour mobile game with 15 levels"></a><br>
 <b><a href="https://x.com/cfenghub/status/2131654082234659267">A 3D parkour mobile game with 15 levels</a></b><br>
 <sub>A browser 3D parkour game built in pure code with fal, shown in 39 seconds; the author says the first version took 25 minutes and 125 in total.</sub><br>
 <sub><i>Shared by @cfenghub; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: fal · author says: First version in 25 minutes, 125 total; 15 levels built from scratch; Pure-code 3D in the browser</sub><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 3.7K views · 45 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 4K views · 45 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/cfenghub/status/2131654082234659267">Post</a> · <a href="https://video.twimg.com/amplify_video/2131587495804706816/vid/avc1/1920x1080/PWJ4TZPGCaGVagjo.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1449,24 +1441,24 @@
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 30-second test of a game foundation that the author says the model built in Blender while they slept; a demo link is included.</sub><br>
 <sub><b>How it was made</b>: Blender · author says: Built in Blender while the author slept</sub><br>
-<sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · 10.3K views · 38 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · 12.2K views · 38 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/midori_tatsuta/status/2131616322828288062">Post</a> · <a href="https://video.twimg.com/amplify_video/2131615030307397632/vid/avc1/1920x1080/Cr024N79FbQSytGP.mp4">▶ Watch (MP4)</a> · <a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">Demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Lummox_eth/status/2131767529282376074"><img src="https://pbs.twimg.com/amplify_video_thumb/2131767482532630528/img/km1Zxvqtjs2zj2s6.jpg" width="260" alt="A game demo with no description"></a><br>
 <b><a href="https://x.com/Lummox_eth/status/2131767529282376074">A game demo with no description</a></b><br>
 <sub>A 69-second clip tagged as game development; the post doesn't say what the game is or how it was made.</sub><br>
-<sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · 2K views · 46 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · 2K views · 47 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Lummox_eth/status/2131767529282376074">Post</a> · <a href="https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2131851593683468638"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849086185648128/img/RSnsYK2vpXkgvB2a.jpg" width="260" alt="A co-op survival game in Unreal Engine 5"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2131851593683468638">A co-op survival game in Unreal Engine 5</a></b><br>
 <sub>A playable co-op survival game shown in a 6-minute video; the author says it was made from a phone in 12 hours, with over 40,000 lines of code.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine 5 · author says: Made entirely from his phone; Built in 12 hours; Over 40,000 lines of code in Unreal Engine 5</sub><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2K views · 49 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2.3K views · 50 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131851593683468638">Post</a> · <a href="https://video.twimg.com/amplify_video/2131849086185648128/vid/avc1/2560x1440/HghKnZv6OyYtueN0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1475,11 +1467,9 @@
 <sub>An 84-second demo of a futuristic game, which the report says was built in 12 hours with Unreal Engine 5, Blender and Tripo characters in Persistent mode.</sub><br>
 <sub><i>Shared by @Digiato; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: Unreal Engine 5, Blender, Tripo · author says: Made in 12 hours; Characters from Tripo AI; city modeled in Blender; Used the new Persistent mode</sub><br>
-<sub><a href="https://x.com/Digiato">@Digiato</a> · 3K views · 56 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Digiato">@Digiato</a> · 4.8K views · 82 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Digiato/status/2132032210806939773">Post</a> · <a href="https://video.twimg.com/amplify_video/2132032014731620352/vid/avc1/1280x720/DDCHYv6B7Gi-bUiy.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Maxq5xs/status/2129594724462022978"><img src="https://pbs.twimg.com/amplify_video_thumb/2129594598171512832/img/CCB5GeIiavXJC_4C.jpg" width="260" alt="A small game called Out of Line"></a><br>
 <b><a href="https://x.com/Maxq5xs/status/2129594724462022978">A small game called Out of Line</a></b><br>
@@ -1488,12 +1478,14 @@
 <sub><a href="https://x.com/Maxq5xs">@Maxq5xs</a> · 2.5K views · 35 likes · Dec 6</sub><br>
 <sub><a href="https://x.com/Maxq5xs/status/2129594724462022978">Post</a> · <a href="https://video.twimg.com/amplify_video/2129594598171512832/vid/avc1/1920x948/80jTtu7ZAjmj4vSu.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/riyadinhoo_/status/2131825489463648747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825314565140480/img/3iP6pVJP2s7w04Fx.jpg" width="260" alt="A news flash about a game built in 12 hours"></a><br>
 <b><a href="https://x.com/riyadinhoo_/status/2131825489463648747">A news flash about a game built in 12 hours</a></b><br>
 <sub>A 78-second clip in a news-flash post saying someone built a GTA-like game in 12 hours; the sharer is not the maker.</sub><br>
 <sub><i>Shared by @riyadinhoo_; someone else made it.</i></sub><br>
-<sub><a href="https://x.com/riyadinhoo_">@riyadinhoo_</a> · 5.6K views · 47 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/riyadinhoo_">@riyadinhoo_</a> · 6.6K views · 54 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/riyadinhoo_/status/2131825489463648747">Post</a> · <a href="https://video.twimg.com/amplify_video/2131825314565140480/vid/avc1/1180x652/yvif9iaW5SbA2AoD.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1501,23 +1493,23 @@
 <b><a href="https://x.com/angelbrodin/status/2131849794754908369">Eternity Mart, an indie game with a trailer</a></b><br>
 <sub>A 60-second look at the indie game Eternity Mart; the author says it was one-shotted in persistent reasoning mode from a phone via ChatGPT, trailer included.</sub><br>
 <sub><b>How it was made</b>: ChatGPT · author says: Persistent reasoning mode, one-shotted; Done from a phone via Work Cloud in ChatGPT; Astra also made the trailer</sub><br>
-<sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · 1.9K views · 55 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · 2.2K views · 57 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/angelbrodin/status/2131849794754908369">Post</a> · <a href="https://video.twimg.com/amplify_video/2131849740958547968/vid/avc1/1280x720/vfnQ8YNmY9rkWb3U.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132043204392591658"><img src="https://pbs.twimg.com/amplify_video_thumb/2132043166119550976/img/kqJASeryiPNPfr3q.jpg" width="260" alt="A Vietnam War game imagined for a French studio"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132043204392591658">A Vietnam War game imagined for a French studio</a></b><br>
 <sub>A 15-second clip of a realistic-looking Vietnam War game; the post is a what-if and doesn't say how it was made.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 4.9K views · 54 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 11K views · 112 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132043204392591658">Post</a> · <a href="https://video.twimg.com/amplify_video/2132043166119550976/vid/avc1/854x480/tRp6cQbY8rllbBz8.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131521655793209366"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521498208980992/img/6znI-0ZBvsY-cEnk.jpg" width="260" alt="A first-person multiplayer shooter"></a><br>
 <b><a href="https://x.com/shenfanlaogou/status/2131521655793209366">A first-person multiplayer shooter</a></b><br>
 <sub>A 40-second clip of a first-person multiplayer shooter that the post says supports headshot lock-on and wallhack.</sub><br>
-<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 11.5K views · 55 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 11.6K views · 55 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/shenfanlaogou/status/2131521655793209366">Post</a> · <a href="https://video.twimg.com/amplify_video/2131521498208980992/vid/avc1/3840x1972/kzD_7imJE8Cm5fTQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1525,11 +1517,9 @@
 <b><a href="https://x.com/Jason23818126/status/2131924566218006818">A 3D island fishing game built in 2 hours</a></b><br>
 <sub>A 3D island fishing game; the author says it was built in 2 hours using Codex, Blender, Three.js, Playwright testing and free Cloudflare Pages hosting.</sub><br>
 <sub><b>How it was made</b>: Codex, Blender, Python, Three.js, Playwright, Cloudflare Pages · author says: Built from scratch in 2 hours; Playwright auto-played it to find bugs; Deployed free on Cloudflare Pages</sub><br>
-<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 4.7K views · 30 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Jason23818126">@Jason23818126</a> · 8.2K views · 32 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Jason23818126/status/2131924566218006818">Post</a> · <a href="https://video.twimg.com/amplify_video/2131863678379278336/vid/avc1/1920x1080/aYtxK_uDzHcWlkFH.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131710380787515518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710347329552384/img/xZWjuUzosEBdTsb1.jpg" width="260" alt="A futuristic open-world robot RPG concept"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131710380787515518">A futuristic open-world robot RPG concept</a></b><br>
@@ -1537,12 +1527,14 @@
 <sub><a href="https://x.com/jl19831113">@jl19831113</a> · 3.1K views · 38 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2131710380787515518">Post</a> · <a href="https://video.twimg.com/amplify_video/2131710347329552384/vid/avc1/854x480/0JF46_TQbP0xWFWx.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/FEIlXIE/status/2131691148250935336"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690421298581504/img/snVd-HeIPscA6YJ7.jpg" width="260" alt="A cultivation-style roguelike survivor demo"></a><br>
 <b><a href="https://x.com/FEIlXIE/status/2131691148250935336">A cultivation-style roguelike survivor demo</a></b><br>
 <sub>A 60-second demo of a xianxia-style roguelike survivor game; the author says one sentence and under 15 minutes made it, with simple but working monster animations.</sub><br>
 <sub><b>How it was made</b>: author says: One sentence, under 15 minutes; Used under 1% of tokens</sub><br>
-<sub><a href="https://x.com/FEIlXIE">@FEIlXIE</a> · 6.6K views · 26 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/FEIlXIE">@FEIlXIE</a> · 6.9K views · 26 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/FEIlXIE/status/2131691148250935336">Post</a> · <a href="https://video.twimg.com/amplify_video/2131690421298581504/vid/avc1/1920x1080/Jv1xldl2im2Blk7a.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1553,22 +1545,22 @@
 <sub><a href="https://x.com/nolarth">@nolarth</a> · 5.4K views · 39 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/nolarth/status/2131652314821722498">Post</a> · <a href="https://video.twimg.com/amplify_video/2131651062100639744/vid/avc1/1920x1080/bfpCQq38aXtgxOyK.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cutercircle1/status/2131731444339036499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131731183172247552/img/gtWGrs8zLnAb3DQ1.jpg" width="260" alt="New game voice lines made from a voice sample"></a><br>
 <b><a href="https://x.com/cutercircle1/status/2131731444339036499">New game voice lines made from a voice sample</a></b><br>
 <sub>A 37-second day-96 update on the author's game: the model makes new voice lines from just an original voice sample.</sub><br>
 <sub><b>How it was made</b>: author says: New lines made from an original voice sample</sub><br>
-<sub><a href="https://x.com/cutercircle1">@cutercircle1</a> · 1.1K views · 43 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cutercircle1">@cutercircle1</a> · 1.2K views · 46 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/cutercircle1/status/2131731444339036499">Post</a> · <a href="https://video.twimg.com/amplify_video/2131731183172247552/vid/avc1/1080x1350/wOIPM7KHATJrOF3Q.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OnwUh12/status/2131655096811622860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131655052985303040/img/y0Yx5pbfR2v9QhU4.jpg" width="260" alt="Neko Mori Ice, a cat ice-cream stacking game"></a><br>
 <b><a href="https://x.com/OnwUh12/status/2131655096811622860">Neko Mori Ice, a cat ice-cream stacking game</a></b><br>
 <sub>A phone tap game where you keep stacking a cat's ice cream; the author says it was made in one shot on the High setting.</sub><br>
 <sub><b>How it was made</b>: author says: High setting, made in one shot</sub><br>
-<sub><a href="https://x.com/OnwUh12">@OnwUh12</a> · 3.8K views · 35 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/OnwUh12">@OnwUh12</a> · 3.9K views · 35 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/OnwUh12/status/2131655096811622860">Post</a> · <a href="https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1576,26 +1568,26 @@
 <b><a href="https://x.com/Clad3815/status/2131467821117059308">A 3.5-minute game clip from early access</a></b><br>
 <sub>A 209-second clip shared by someone who says they got early access; the post doesn't say what the game is.</sub><br>
 <sub><b>How it was made</b>: SVG</sub><br>
-<sub><a href="https://x.com/Clad3815">@Clad3815</a> · 3.6K views · 84 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Clad3815">@Clad3815</a> · 3.6K views · 86 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Clad3815/status/2131467821117059308">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467715873275904/vid/avc1/1920x1080/QS_MTysUbEKBKZKx.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/krishhgg/status/2131897385949221055"><img src="https://pbs.twimg.com/amplify_video_thumb/2131882232801619969/img/_1M1-1u2xQR0CtQw.jpg" width="260" alt="A Spider-Man PS4 style game from one prompt"></a><br>
 <b><a href="https://x.com/krishhgg/status/2131897385949221055">A Spider-Man PS4 style game from one prompt</a></b><br>
 <sub>A 42-second clip of a clone of Insomniac's Spider-Man for PS4 that the author says came from one prompt and is addictive to play.</sub><br>
 <sub><b>How it was made</b>: author says: Built from one prompt</sub><br>
-<sub><a href="https://x.com/krishhgg">@krishhgg</a> · 3.3K views · 40 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/krishhgg">@krishhgg</a> · 6.3K views · 72 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/krishhgg/status/2131897385949221055">Post</a> · <a href="https://video.twimg.com/amplify_video/2131882232801619969/vid/avc1/1920x1080/Uc7ckWkjBEomXGt-.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/indigox/status/2131501771940069657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501313129164800/img/56yOSnR2qN10XiQQ.jpg" width="260" alt="Aftershock, a sandbox game where you destroy everything"></a><br>
 <b><a href="https://x.com/indigox/status/2131501771940069657">Aftershock, a sandbox game where you destroy everything</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A 107-second look at Aftershock, a sandbox game Matt Shumer posted on Spawn; the author says it was generated in one go and lets you destroy anything.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one go</sub><br>
-<sub><a href="https://x.com/indigox">@indigox</a> · 8.1K views · 65 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/indigox">@indigox</a> · 8.3K views · 65 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/indigox/status/2131501771940069657">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501313129164800/vid/avc1/1302x1730/8l1ixQL0i-PBNE_X.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1603,23 +1595,23 @@
 <b><a href="https://x.com/texhnogatsby/status/2131623957866348943">A Godot 4 game that burned half a weekly limit</a></b><br>
 <sub>A 55-second Godot 4 game; the author says it used 409 million tokens and 20 subagents, about half the weekly limit.</sub><br>
 <sub><b>How it was made</b>: Godot · author says: Built in Godot 4; 409 million tokens and 20 subagents; About half the weekly limit</sub><br>
-<sub><a href="https://x.com/texhnogatsby">@texhnogatsby</a> · 1.8K views · 34 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/texhnogatsby">@texhnogatsby</a> · 1.9K views · 34 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/texhnogatsby/status/2131623957866348943">Post</a> · <a href="https://video.twimg.com/amplify_video/2131622806152507392/vid/avc1/1920x1080/vrbm0urlUoeBNgdy.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WholeYe22302/status/2131785923985916139"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784688511713280/img/T3HHO0OvCwHaXULv.jpg" width="260" alt="A homemade Minecraft-style game"></a><br>
 <b><a href="https://x.com/WholeYe22302/status/2131785923985916139">A homemade Minecraft-style game</a></b><br>
 <sub>A 13-second clip of the author's own version of Minecraft.</sub><br>
-<sub><a href="https://x.com/WholeYe22302">@WholeYe22302</a> · 737 views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/WholeYe22302">@WholeYe22302</a> · 897 views · 29 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/WholeYe22302/status/2131785923985916139">Post</a> · <a href="https://video.twimg.com/amplify_video/2131784688511713280/vid/avc1/1920x1080/VNW7gqJWTVQHhbQf.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132040928324137192"><img src="https://pbs.twimg.com/amplify_video_thumb/2132040891313565696/img/Qd317a9B5izqq4wo.jpg" width="260" alt="A massive open-world JRPG imagined for a Japanese studio"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132040928324137192">A massive open-world JRPG imagined for a Japanese studio</a></b><br>
 <sub>A 15-second what-if clip of a large open-world JRPG; the post doesn't say how it was made.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 2.8K views · 46 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 4.4K views · 84 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132040928324137192">Post</a> · <a href="https://video.twimg.com/amplify_video/2132040891313565696/vid/avc1/854x480/IRu95OyHbPFFZ8QN.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1627,78 +1619,77 @@
 <b><a href="https://x.com/Ninjasurprise_/status/2131811193526358141">A dream Pokemon game made in under 10 hours</a></b><br>
 <sub>A 14-second clip of a Pokemon game; the author says they made their dream version in under 10 hours.</sub><br>
 <sub><b>How it was made</b>: author says: Made in under 10 hours</sub><br>
-<sub><a href="https://x.com/Ninjasurprise_">@Ninjasurprise_</a> · 4.8K views · 37 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Ninjasurprise_">@Ninjasurprise_</a> · 6K views · 41 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Ninjasurprise_/status/2131811193526358141">Post</a> · <a href="https://video.twimg.com/amplify_video/2131811146067800064/vid/avc1/2106x1206/MGr4xesWXIYvGT24.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TAbrodi/status/2131879741959315526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879260344172544/img/fC1MHRBrbnRYp6Qc.jpg" width="260" alt="A game recreated on Spawn in 15 minutes"></a><br>
 <b><a href="https://x.com/TAbrodi/status/2131879741959315526">A game recreated on Spawn in 15 minutes</a></b><br>
 <sub>A 31-second clip of a game the author tried to recreate; they say it took 15 minutes on Spawn and the model made the trailer too.</sub><br>
 <sub><b>How it was made</b>: Spawn · author says: Spent 15 minutes; Built on Spawn; Astra also made the trailer</sub><br>
-<sub><a href="https://x.com/TAbrodi">@TAbrodi</a> · 1.5K views · 36 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TAbrodi">@TAbrodi</a> · 1.5K views · 37 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TAbrodi/status/2131879741959315526">Post</a> · <a href="https://video.twimg.com/amplify_video/2131879260344172544/vid/avc1/1920x1080/7NzrsAV5PnlJUvOB.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AleiahLock/status/2131795942235947375"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795754435911680/img/MlymKLIRO2TvYR0f.jpg" width="260" alt="A browser game built in 50 minutes"></a><br>
 <b><a href="https://x.com/AleiahLock/status/2131795942235947375">A browser game built in 50 minutes</a></b><br>
 <sub>A 43-second game that the author says took 50 minutes and 2% of a $200 Pro plan, with 80 Blender-scripted meshes in a 9.86 MB browser build.</sub><br>
 <sub><b>How it was made</b>: Blender · author says: 50 minutes, 2% of the $200 Pro plan; 80 meshes generated in Blender by script; 9.86 MB, runs in a browser</sub><br>
-<sub><a href="https://x.com/AleiahLock">@AleiahLock</a> · 2.6K views · 35 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AleiahLock">@AleiahLock</a> · 2.7K views · 35 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/AleiahLock/status/2131795942235947375">Post</a> · <a href="https://video.twimg.com/amplify_video/2131795754435911680/vid/avc1/1280x720/hXIhkxTzyuLFj-as.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/CHAPTER0423/status/2131675129444958589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131675102056189952/img/PvuM2bfayZJgiiqG.jpg" width="260" alt="A game course made by 6.3 and lightly tweaked"></a><br>
 <b><a href="https://x.com/CHAPTER0423/status/2131675129444958589">A game course made by 6.3 and lightly tweaked</a></b><br>
-<sub><code>▶ Live demo</code></sub><br>
 <sub>A 55-second intermediate course the model made, adjusted slightly by the author to get closer to the original game's feel; a free old-version demo is linked.</sub><br>
 <sub><b>How it was made</b>: author says: Author lightly tweaked the 6.3-made course</sub><br>
 <sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 2.5K views · 37 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/CHAPTER0423/status/2131675129444958589">Post</a> · <a href="https://video.twimg.com/amplify_video/2131675102056189952/vid/avc1/1282x592/R2Kd8WsJ1OpWkkUb.mp4">▶ Watch (MP4)</a> · <a href="https://chapter01.itch.io/">Demo</a></sub>
+<sub><a href="https://x.com/CHAPTER0423/status/2131675129444958589">Post</a> · <a href="https://video.twimg.com/amplify_video/2131675102056189952/vid/avc1/1282x592/R2Kd8WsJ1OpWkkUb.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/PenguinWeb3/status/2131724115522531371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723996424986624/img/Oj_rcYxY1prAiGkw.jpg" width="260" alt="A game from a single prompt in 23 minutes"></a><br>
 <b><a href="https://x.com/PenguinWeb3/status/2131724115522531371">A game from a single prompt in 23 minutes</a></b><br>
 <sub>A 56-second game; the author says it came from a single prompt, took 23 minutes and used 4% of the usage limit.</sub><br>
 <sub><b>How it was made</b>: author says: Single prompt; 23 minutes of work; Used 4% of the usage limit</sub><br>
-<sub><a href="https://x.com/PenguinWeb3">@PenguinWeb3</a> · 1.3K views · 36 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/PenguinWeb3">@PenguinWeb3</a> · 1.4K views · 37 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/PenguinWeb3/status/2131724115522531371">Post</a> · <a href="https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/uru9un/status/2132034466457792893"><img src="https://pbs.twimg.com/amplify_video_thumb/2132034399613165568/img/Ug1YM7miCtlt3nEf.jpg" width="260" alt="A fortune-telling style game from one request"></a><br>
 <b><a href="https://x.com/uru9un/status/2132034466457792893">A fortune-telling style game from one request</a></b><br>
 <sub>A 57-second game; the author says they only asked for a fortune-telling style game.</sub><br>
 <sub><b>How it was made</b>: author says: Only asked for a fortune-telling style game</sub><br>
-<sub><a href="https://x.com/uru9un">@uru9un</a> · 1.2K views · 36 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/uru9un">@uru9un</a> · 1.5K views · 39 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/uru9un/status/2132034466457792893">Post</a> · <a href="https://video.twimg.com/amplify_video/2132034399613165568/vid/avc1/1280x720/ntkQhRpm7FaV5FBF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/kayshen_xu/status/2131942690866745535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131941941302718464/img/AvgRLwFv8AL6ECW0.jpg" width="260" alt="Monster Chorus, a music game for kids"></a><br>
 <b><a href="https://x.com/kayshen_xu/status/2131942690866745535">Monster Chorus, a music game for kids</a></b><br>
 <sub>A 34-second music game for children called Monster Chorus, where one monster drums and the others sing along.</sub><br>
-<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 619 views · 22 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 1.6K views · 24 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/kayshen_xu/status/2131942690866745535">Post</a> · <a href="https://video.twimg.com/amplify_video/2131941941302718464/vid/avc1/1920x1080/FOYuI9tjN2lBdsGM.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thebuggeddev/status/2131957808308650367"><img src="https://pbs.twimg.com/amplify_video_thumb/2131957399611408384/img/GunaiL-8najxIVG9.jpg" width="260" alt="A game the model designed and built on its own"></a><br>
 <b><a href="https://x.com/thebuggeddev/status/2131957808308650367">A game the model designed and built on its own</a></b><br>
 <sub>A 50-second game; the author says the model chose the game design itself and then developed it.</sub><br>
 <sub><b>How it was made</b>: author says: Astra picked the game design itself</sub><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 2.1K views · 41 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · 2.5K views · 49 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/thebuggeddev/status/2131957808308650367">Post</a> · <a href="https://video.twimg.com/amplify_video/2131957399611408384/vid/avc1/1920x1080/0RZXGM7h9_Pcr3nP.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Treki33/status/2131786748078543150"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786658764992512/img/VszYvpvzzMtNhMjZ.jpg" width="260" alt="A game built in 1 hour 11 minutes as one HTML file"></a><br>
 <b><a href="https://x.com/Treki33/status/2131786748078543150">A game built in 1 hour 11 minutes as one HTML file</a></b><br>
 <sub>A 51-second game shared by someone else, who says the maker built it in 1 hour 11 minutes as one HTML file under 15 MB.</sub><br>
 <sub><i>Shared by @Treki33; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Built in 1 hour 11 minutes; One HTML file under 15MB</sub><br>
-<sub><a href="https://x.com/Treki33">@Treki33</a> · 3.4K views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Treki33">@Treki33</a> · 3.6K views · 30 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Treki33/status/2131786748078543150">Post</a> · <a href="https://video.twimg.com/amplify_video/2131786658764992512/vid/avc1/1920x1080/F_2xFeyD7IOa2l6V.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1706,24 +1697,24 @@
 <b><a href="https://x.com/haribote0073/status/2131869094098186585">A game made on spare usage</a></b><br>
 <sub>A game the author asked for on a whim because their usage allowance was barely touched; the author says it used 1% of usage. The post doesn't say what game it is.</sub><br>
 <sub><b>How it was made</b>: author says: Used 1% of usage</sub><br>
-<sub><a href="https://x.com/haribote0073">@haribote0073</a> · 3.3K views · 34 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/haribote0073">@haribote0073</a> · 4.6K views · 42 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/haribote0073/status/2131869094098186585">Post</a> · <a href="https://video.twimg.com/amplify_video/2131867770623336448/vid/avc1/1280x720/VJPL5CHk2bKlnRhg.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SandbaseAI/status/2131743373237137661"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736180786159616/img/sik0wZU431d9yeDg.jpg" width="260" alt="A 3D pelican-on-a-bicycle game"></a><br>
 <b><a href="https://x.com/SandbaseAI/status/2131743373237137661">A 3D pelican-on-a-bicycle game</a></b><br>
 <sub>A 3D game starring a pelican on a bicycle, built in SandBase; the team says the model play-tested the game itself and also made the trailer.</sub><br>
 <sub><b>How it was made</b>: SandBase · author says: Astra tested its own game; Astra made the trailer too</sub><br>
-<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 2.5K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 2.7K views · 36 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/SandbaseAI/status/2131743373237137661">Post</a> · <a href="https://video.twimg.com/amplify_video/2131736180786159616/vid/avc1/1920x1080/yqIvfXbeizKjOWCr.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dom_scholz/status/2131536944001602043"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535898068070400/img/oLgX3ey9sZcZVb-M.jpg" width="260" alt="A game made while a benchmark ran"></a><br>
 <b><a href="https://x.com/dom_scholz/status/2131536944001602043">A game made while a benchmark ran</a></b><br>
 <sub>A game the author built with the model while a benchmark was running in the background; the post doesn't say what kind of game it is.</sub><br>
-<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 3.7K views · 57 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · 3.8K views · 57 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/dom_scholz/status/2131536944001602043">Post</a> · <a href="https://video.twimg.com/amplify_video/2131535898068070400/vid/avc1/2560x1312/yOVf0WCAdAe1UXI0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1731,25 +1722,25 @@
 <b><a href="https://x.com/tamami_smile_vt/status/2131813950488797337">MIDI transcription of a Suno song for a rhythm game</a></b><br>
 <sub>The author had the model listen to a Suno song used in their rhythm game and transcribe it to MIDI, with good accuracy, hoping to build better note charts from it.</sub><br>
 <sub><b>How it was made</b>: Suno · author says: Transcribed to MIDI from a Suno song</sub><br>
-<sub><a href="https://x.com/tamami_smile_vt">@tamami_smile_vt</a> · 3.9K views · 31 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/tamami_smile_vt">@tamami_smile_vt</a> · 5.2K views · 34 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/tamami_smile_vt/status/2131813950488797337">Post</a> · <a href="https://video.twimg.com/amplify_video/2131813020448026624/vid/avc1/1280x720/YmpPqBICav4PjanE.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mspd4100/status/2131721720856039714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131720243852800000/img/97-6M_00W6hTE_3u.jpg" width="260" alt="A code-only piece with synthesized music"></a><br>
 <b><a href="https://x.com/mspd4100/status/2131721720856039714">A code-only piece with synthesized music</a></b><br>
 <sub>A 60-second clip of a piece written purely in code that runs at 60 FPS, with music and sound effects synthesized in code; the post doesn't describe the content.</sub><br>
 <sub><b>How it was made</b>: author says: Pure handwritten code, 60 FPS; Music and sound effects synthesized in code</sub><br>
-<sub><a href="https://x.com/mspd4100">@mspd4100</a> · 842 views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/mspd4100">@mspd4100</a> · 851 views · 18 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/mspd4100/status/2131721720856039714">Post</a> · <a href="https://video.twimg.com/amplify_video/2131720243852800000/vid/avc1/1920x864/8xW-SzBuHSVRYIxV.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kayshen_xu/status/2131632030350008814"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630400091078656/img/xyPmj9BO-o93wOLK.jpg" width="260" alt="Little Detective Agency, a kids' puzzle game"></a><br>
 <b><a href="https://x.com/kayshen_xu/status/2131632030350008814">Little Detective Agency, a kids' puzzle game</a></b><br>
 <sub>A puzzle game for children in which players track down a bunny's missing birthday cake, made with GPT-6.3 and JianUI.</sub><br>
 <sub><b>How it was made</b>: JianUI · author says: Made with GPT-6.3 plus JianUI</sub><br>
-<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 2.8K views · 19 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/kayshen_xu">@kayshen_xu</a> · 3.1K views · 19 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/kayshen_xu/status/2131632030350008814">Post</a> · <a href="https://video.twimg.com/amplify_video/2131630400091078656/vid/avc1/1920x1080/l-y1GfR63U-KAFMg.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1757,24 +1748,24 @@
 <b><a href="https://x.com/PixelLabAI/status/2131493969943220256">A surprise game with PixelLab art and sound</a></b><br>
 <sub>PixelLab asked the model to surprise them with a game; it pulled sprites, environments, music and sound effects through PixelLab's MCP and API.</sub><br>
 <sub><b>How it was made</b>: PixelLab · author says: Asked to surprise them with a game; Sprites, environments, music and SFX came via PixelLab MCP + API</sub><br>
-<sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · 3.1K views · 46 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/PixelLabAI">@PixelLabAI</a> · 3.2K views · 46 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/PixelLabAI/status/2131493969943220256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493462335696896/vid/avc1/960x960/TM7vBhunP1eF4i1i.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MayorXdefi/status/2132070381255278857"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070316776071168/img/sopVT52_AMPlfCVh.jpg" width="260" alt="A game from a single prompt"></a><br>
 <b><a href="https://x.com/MayorXdefi/status/2132070381255278857">A game from a single prompt</a></b><br>
 <sub>A 15-second clip of a game the author says the model built from a single prompt; the post doesn't say what the game is.</sub><br>
-<sub><a href="https://x.com/MayorXdefi">@MayorXdefi</a> · 602 views · 22 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/MayorXdefi">@MayorXdefi</a> · 737 views · 26 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/MayorXdefi/status/2132070381255278857">Post</a> · <a href="https://video.twimg.com/amplify_video/2132070316776071168/vid/avc1/892x626/0O0rQeW-LykjvNyC.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maymunakli/status/2131884361758998887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883402844364800/img/WH4dxKEc2gq-tBKo.jpg" width="260" alt="A story game with underwater missions"></a><br>
 <b><a href="https://x.com/maymunakli/status/2131884361758998887">A story game with underwater missions</a></b><br>
 <sub>A story-driven game with missions under water; the author says it ran on xHigh effort for 44 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: xHigh effort, 44 minutes</sub><br>
-<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 3.3K views · 36 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/maymunakli">@maymunakli</a> · 5.7K views · 66 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/maymunakli/status/2131884361758998887">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883402844364800/vid/avc1/1920x1080/GMJgzKnSXeyHXiWA.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1786,8 +1777,6 @@
 <sub><a href="https://x.com/FiniYang">@FiniYang</a> · 5K views · 19 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129810570870165693">Post</a> · <a href="https://video.twimg.com/amplify_video/2129809814251331584/vid/avc1/1440x810/FWB8DoeeC1QpINv6.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131611251239538698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131571344890540032/img/wLk6xVZEV4wYsMDr.jpg" width="260" alt="A browser KartRider from one prompt"></a><br>
 <b><a href="https://x.com/leo114119/status/2131611251239538698">A browser KartRider from one prompt</a></b><br>
@@ -1796,12 +1785,14 @@
 <sub><a href="https://x.com/leo114119">@leo114119</a> · 3.2K views · 20 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131611251239538698">Post</a> · <a href="https://video.twimg.com/amplify_video/2131571344890540032/vid/avc1/1280x574/sncODM28VL7xIaYt.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131708437272871157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707872535052288/img/tJx1Xd9Z6tpaUZMs.jpg" width="260" alt="A 20 MB game built without Blender or a GPU"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131708437272871157">A 20 MB game built without Blender or a GPU</a></b><br>
 <sub>A game of about 20 MB that the author says the model built without Blender or a GPU; the post doesn't describe the gameplay.</sub><br>
 <sub><b>How it was made</b>: Blender · author says: Made without Blender or a GPU; Game is about 20 MB</sub><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1.2K views · 32 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 1.3K views · 32 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131708437272871157">Post</a> · <a href="https://video.twimg.com/amplify_video/2131707872535052288/vid/avc1/1918x1078/rx35dU-Dnj1p9pY-.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1809,50 +1800,50 @@
 <b><a href="https://x.com/sujaldkl/status/2131847681475834051">A 3D crew-and-enemies game from a single prompt</a></b><br>
 <sub>A game the author says GPT-6.3 Astra made from one prompt in 10 hours, with no external 3D assets; crew and enemies run on AI agents through ChatGPT sign-in.</sub><br>
 <sub><b>How it was made</b>: author says: 10 hours from a single prompt; No external 3D assets used; Crew and enemies run on AI agents via ChatGPT sign-in</sub><br>
-<sub><a href="https://x.com/sujaldkl">@sujaldkl</a> · 923 views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/sujaldkl">@sujaldkl</a> · 1.1K views · 25 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/sujaldkl/status/2131847681475834051">Post</a> · <a href="https://video.twimg.com/amplify_video/2131847253816197120/vid/avc1/1920x1080/uGhyd313dttMC224.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xiaozhang0218/status/2131946818543972478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744939684106240/img/vmKmUD5A62KVBrSQ.jpg" width="260" alt="Game of Thrones: Dragon, a game written in code"></a><br>
 <b><a href="https://x.com/xiaozhang0218/status/2131946818543972478">Game of Thrones: Dragon, a game written in code</a></b><br>
 <sub>A 60-second look at a Game of Thrones dragon game; the author says it was generated purely in code.</sub><br>
 <sub><b>How it was made</b>: author says: Generated purely in code</sub><br>
-<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 2.4K views · 20 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 3.1K views · 20 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/xiaozhang0218/status/2131946818543972478">Post</a> · <a href="https://video.twimg.com/amplify_video/2131744939684106240/vid/avc1/2430x1080/7-NXTrBase8BUFF0.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/tylerxdev/status/2131815632681550132"><img src="https://pbs.twimg.com/amplify_video_thumb/2131815409313853440/img/S0tCJtmmsGtqKoxO.jpg" width="260" alt="A game vibecoded by a friend"></a><br>
 <b><a href="https://x.com/tylerxdev/status/2131815632681550132">A game vibecoded by a friend</a></b><br>
 <sub>A 36-second clip of a game one of the sharer's friends made with GPT-6.3 Astra; the post doesn't describe the game.</sub><br>
 <sub><i>Shared by @tylerxdev; someone else made it.</i></sub><br>
-<sub><a href="https://x.com/tylerxdev">@tylerxdev</a> · 1.1K views · 31 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/tylerxdev">@tylerxdev</a> · 1.2K views · 31 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/tylerxdev/status/2131815632681550132">Post</a> · <a href="https://video.twimg.com/amplify_video/2131815409313853440/vid/avc1/1080x1920/cgy7OGFyyrMn2tQl.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131539780056084920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131519692066197504/img/nYPsc5K0UiMkAvQf.jpg" width="260" alt="A 3D pelican-on-a-bicycle game"></a><br>
 <b><a href="https://x.com/leo114119/status/2131539780056084920">A 3D pelican-on-a-bicycle game</a></b><br>
 <sub>A 54-second 3D game in which a pelican rides a bicycle; the author praises how it plays but gives no other detail.</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 6.1K views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 6.2K views · 25 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131539780056084920">Post</a> · <a href="https://video.twimg.com/amplify_video/2131519692066197504/vid/avc1/1854x840/-6pLRGHROFqPpmUi.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/adsonlee1/status/2131921143435264211"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920784755163136/img/WBxkMwvzmO7qq6Va.jpg" width="260" alt="A game demo and promo made from a few images"></a><br>
 <b><a href="https://x.com/adsonlee1/status/2131921143435264211">A game demo and promo made from a few images</a></b><br>
 <sub>A cat game demo that the author says came from a few images in 20 minutes, plus a 15-second promo video the model made too.</sub><br>
 <sub><b>How it was made</b>: author says: Started from a few images; Game demo in 20 minutes; Also made a 15s promo</sub><br>
-<sub><a href="https://x.com/adsonlee1">@adsonlee1</a> · 2.9K views · 26 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/adsonlee1">@adsonlee1</a> · 3.4K views · 31 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/adsonlee1/status/2131921143435264211">Post</a> · <a href="https://video.twimg.com/amplify_video/2131920784755163136/vid/avc1/1280x720/be3K-k-A6EtnviE4.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/andrewzakonov/status/2131844134017343867"><img src="https://pbs.twimg.com/amplify_video_thumb/2131843381194010624/img/iJUeLE_wizJR3MsR.jpg" width="260" alt="A game made in persistent mode with about 2 hours of direction"></a><br>
 <b><a href="https://x.com/andrewzakonov/status/2131844134017343867">A game made in persistent mode with about 2 hours of direction</a></b><br>
 <sub>A 48-second game clip. The author says it used persistent mode and about 2 hours of creative direction.</sub><br>
 <sub><b>How it was made</b>: author says: Used persistent mode; About 2 hours of creative direction</sub><br>
-<sub><a href="https://x.com/andrewzakonov">@andrewzakonov</a> · 7.3K views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/andrewzakonov">@andrewzakonov</a> · 7.3K views · 24 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/andrewzakonov/status/2131844134017343867">Post</a> · <a href="https://video.twimg.com/amplify_video/2131843381194010624/vid/avc1/1920x1080/ZSwkP0oHdIK4xRPi.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1861,20 +1852,20 @@
 <sub><code>▶ Live demo</code> <code>💬 Prompt</code></sub><br>
 <sub>A Warframe-style game with Unreal Engine, Blender and GPT images. The author says it took 4 h 46 min from one prompt and they had no design experience; demo attached.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine, Blender, GPT Image 2.6 · author says: 4 hours 46 minutes of work; One prompt with a 5-hour budget; Author had no game design experience · prompt: <i>“Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.”</i></sub><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · 1.3K views · 21 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · 3.1K views · 45 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Av1dlive/status/2132106300284878972">Post</a> · <a href="https://video.twimg.com/amplify_video/2132105984630005760/vid/avc1/1280x674/F4PJZBfywfNOeCxQ.mp4">▶ Watch (MP4)</a> · <a href="https://vesperborn.vercel.app/">Demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Shinde_Revati21/status/2131862154013982947"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726692612022273/img/oiBMoR2WZCZhJ7FH.jpg" width="260" alt="A nostalgic browser game built with Three.js"></a><br>
 <b><a href="https://x.com/Shinde_Revati21/status/2131862154013982947">A nostalgic browser game built with Three.js</a></b><br>
 <sub>A 24-second clip of a childhood-nostalgia game made with Three.js that runs directly in the browser; someone else made it.</sub><br>
 <sub><i>Shared by @Shinde_Revati21; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Runs directly in the browser</sub><br>
-<sub><a href="https://x.com/Shinde_Revati21">@Shinde_Revati21</a> · 737 views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Shinde_Revati21">@Shinde_Revati21</a> · 806 views · 25 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Shinde_Revati21/status/2131862154013982947">Post</a> · <a href="https://video.twimg.com/amplify_video/2131726692612022273/vid/avc1/1376x820/aG306lpzKu5zFvFx.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/remoteugur/status/2131724668268876085"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724418703327233/img/nK1qiy84aL5MtM4E.jpg" width="260" alt="A fighting game from one prompt"></a><br>
 <b><a href="https://x.com/remoteugur/status/2131724668268876085">A fighting game from one prompt</a></b><br>
@@ -1890,22 +1881,22 @@
 <sub><a href="https://x.com/alexmichael">@alexmichael</a> · 2.2K views · 34 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/alexmichael/status/2131478105273336165">Post</a> · <a href="https://video.twimg.com/amplify_video/2131478009999659009/vid/avc1/1280x720/gbR1vz5ORFT28u0t.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jessicanono1/status/2131755333089378737"><img src="https://pbs.twimg.com/amplify_video_thumb/2131755266026708992/img/gswmf7T2CU6JnBDk.jpg" width="260" alt="A game made from one prompt"></a><br>
 <b><a href="https://x.com/jessicanono1/status/2131755333089378737">A game made from one prompt</a></b><br>
 <sub>A 26-second clip of a game the author says was made from one prompt; the post doesn't describe the game.</sub><br>
 <sub><b>How it was made</b>: author says: Made with one prompt</sub><br>
-<sub><a href="https://x.com/jessicanono1">@jessicanono1</a> · 2K views · 20 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/jessicanono1">@jessicanono1</a> · 2.2K views · 20 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jessicanono1/status/2131755333089378737">Post</a> · <a href="https://video.twimg.com/amplify_video/2131755266026708992/vid/avc1/1008x2244/Z39xEZ3T80TBKT_e.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/NavidRad9/status/2132070686898409637"><img src="https://pbs.twimg.com/amplify_video_thumb/2132070645047709696/img/3qXZrvP4YSq1yRVX.jpg" width="260" alt="An open-world GTA-style game with a live city"></a><br>
 <b><a href="https://x.com/NavidRad9/status/2132070686898409637">An open-world GTA-style game with a live city</a></b><br>
 <sub>A 15-second clip of an open-world game in the style of GTA: a living city, luxury cars, police chases and destructible surroundings. Someone else made it.</sub><br>
 <sub><i>Shared by @NavidRad9; someone else made it.</i></sub><br>
-<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 4.2K views · 23 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/NavidRad9">@NavidRad9</a> · 9.4K views · 39 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/NavidRad9/status/2132070686898409637">Post</a> · <a href="https://video.twimg.com/amplify_video/2132070645047709696/vid/avc1/854x480/COJ0X2q8Aw_KAnGl.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1913,11 +1904,9 @@
 <b><a href="https://x.com/eIycamara/status/2131906565795954800">A browser piece set in Tokyo at 02:17, made in 12 hours</a></b><br>
 <sub>A 30-second browser piece about Tokyo at 02:17 when everyone has vanished, built with Nano Banana 3. The author says it took 12 hours.</sub><br>
 <sub><b>How it was made</b>: Nano Banana 3 · author says: Combined with Nano Banana 3; Made in 12 hours, runs in browser</sub><br>
-<sub><a href="https://x.com/eIycamara">@eIycamara</a> · 605 views · 20 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/eIycamara">@eIycamara</a> · 744 views · 23 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/eIycamara/status/2131906565795954800">Post</a> · <a href="https://video.twimg.com/amplify_video/2131905384944156673/vid/avc1/3840x2160/4orK9ia8j13g3879.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0xTanlang/status/2131751172973400122"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736362701508608/img/euw9LtNhrxZtw-9M.jpg" width="260" alt="A racing game with a car model redone in Blender"></a><br>
 <b><a href="https://x.com/0xTanlang/status/2131751172973400122">A racing game with a car model redone in Blender</a></b><br>
@@ -1927,12 +1916,14 @@
 <sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · 2K views · 21 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0xTanlang/status/2131751172973400122">Post</a> · <a href="https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4">▶ Watch (MP4)</a> · <a href="https://sunbreak-gt.vercel.app/">Demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DanPMorgan/status/2131817894698717379"><img src="https://pbs.twimg.com/amplify_video_thumb/2131817237417779200/img/MrWRcA65FPnEJiNe.jpg" width="260" alt="A Top Gun: Maverick opening, as a playable game"></a><br>
 <b><a href="https://x.com/DanPMorgan/status/2131817894698717379">A Top Gun: Maverick opening, as a playable game</a></b><br>
 <sub>A cinematic cut of a playable game recreating the Top Gun: Maverick opening sequence. The author says it took 3 hours.</sub><br>
 <sub><b>How it was made</b>: author says: Made in 3 hours; Cinematic cut of a playable game</sub><br>
-<sub><a href="https://x.com/DanPMorgan">@DanPMorgan</a> · 2.9K views · 26 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DanPMorgan">@DanPMorgan</a> · 3.3K views · 28 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/DanPMorgan/status/2131817894698717379">Post</a> · <a href="https://video.twimg.com/amplify_video/2131817237417779200/vid/avc1/2048x858/h4z3MB3uBiyyY7Xl.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1940,11 +1931,9 @@
 <b><a href="https://x.com/defimeron/status/2131770569913672047">A mini game from a simple request</a></b><br>
 <sub>A 38-second mini game the author says they got by simply asking for one, a day after GPT-6.3 Astra came out.</sub><br>
 <sub><b>How it was made</b>: author says: Asked simply for a mini game</sub><br>
-<sub><a href="https://x.com/defimeron">@defimeron</a> · 2.3K views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/defimeron">@defimeron</a> · 2.6K views · 15 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/defimeron/status/2131770569913672047">Post</a> · <a href="https://video.twimg.com/amplify_video/2131770514238541824/vid/avc1/1280x720/ga9szfdkRa6kdZK5.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/mylifcc/status/2131479165413245259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478485860560896/img/KkCsdqTPHae_UB3I.jpg" width="260" alt="A Chongqing-themed Rubik's cube with 27 blocks"></a><br>
 <b><a href="https://x.com/mylifcc/status/2131479165413245259">A Chongqing-themed Rubik's cube with 27 blocks</a></b><br>
@@ -1952,35 +1941,37 @@
 <sub><a href="https://x.com/mylifcc">@mylifcc</a> · 2.6K views · 31 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/mylifcc/status/2131479165413245259">Post</a> · <a href="https://video.twimg.com/amplify_video/2131478485860560896/vid/avc1/3840x1668/xdYot73HpE6TI9TF.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/amirhossein693/status/2132096841617412399"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092952201613312/img/tX-OJ39AJGOvsH86.jpg" width="260" alt="An interactive 3D Little Prince in Persian and English"></a><br>
 <b><a href="https://x.com/amirhossein693/status/2132096841617412399">An interactive 3D Little Prince in Persian and English</a></b><br>
 <sub>A 35-second interactive 3D telling of The Little Prince in Persian and English, where you can spin the planet and travel through the seasons.</sub><br>
-<sub><a href="https://x.com/amirhossein693">@amirhossein693</a> · 1.9K views · 30 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/amirhossein693">@amirhossein693</a> · 4.8K views · 82 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/amirhossein693/status/2132096841617412399">Post</a> · <a href="https://video.twimg.com/amplify_video/2132092952201613312/vid/avc1/1280x720/J25J0KKQMBhMztDk.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/HarshithLucky3/status/2131746469296398595"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746163120652288/img/Z6t4CLMnKg67WEiN.jpg" width="260" alt="A cyberpunk GTA-style demo"></a><br>
 <b><a href="https://x.com/HarshithLucky3/status/2131746469296398595">A cyberpunk GTA-style demo</a></b><br>
 <sub>A 2:12 cyberpunk game demo in the style of GTA; the poster adds that Gemini 4 Neon rated it 9/10.</sub><br>
-<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 1.1K views · 28 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 1.1K views · 29 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/HarshithLucky3/status/2131746469296398595">Post</a> · <a href="https://video.twimg.com/amplify_video/2131746163120652288/vid/avc1/1920x1080/F8F___da8Nr_oQ0H.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/GameFiLabs/status/2131565432868082055"><img src="https://pbs.twimg.com/amplify_video_thumb/2131565391856259072/img/T8ZBo7y2xRk0QB8o.jpg" width="260" alt="A game clip with a call to game makers"></a><br>
 <b><a href="https://x.com/GameFiLabs/status/2131565432868082055">A game clip with a call to game makers</a></b><br>
 <sub>A 9-second game clip made with GPT-6.3 Astra; the post urges game makers to try it and doesn't say more.</sub><br>
-<sub><a href="https://x.com/GameFiLabs">@GameFiLabs</a> · 7.8K views · 54 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/GameFiLabs">@GameFiLabs</a> · 13K views · 53 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/GameFiLabs/status/2131565432868082055">Post</a> · <a href="https://video.twimg.com/amplify_video/2131565391856259072/vid/avc1/960x540/GJwFDrLZDW-jEHeS.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Abdullah_Ops1/status/2131773338506907707"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771963664154624/img/Ulbkks7zRpzu-ewx.jpg" width="260" alt="MEHWAR: Draw to Play"></a><br>
 <b><a href="https://x.com/Abdullah_Ops1/status/2131773338506907707">MEHWAR: Draw to Play</a></b><br>
 <sub>An interactive experience called MEHWAR, Draw to Play, built by combining Astra with Nano Banana 3; the clip runs 45 seconds.</sub><br>
 <sub><b>How it was made</b>: Nano Banana 3, Codex · author says: Combined Astra with Nano Banana 3</sub><br>
-<sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · 1.5K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · 1.6K views · 23 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Abdullah_Ops1/status/2131773338506907707">Post</a> · <a href="https://video.twimg.com/amplify_video/2131771963664154624/vid/avc1/1920x1080/7-4LaSpDt4Kgq-u3.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -1988,26 +1979,26 @@
 <b><a href="https://x.com/takeborn299/status/2131591179812950154">A seaside town sandbox for snapshots and portraits</a></b><br>
 <sub>A rough start on a sandbox simulator where you explore an imaginary seaside town and take snapshots. The author says an 18-page design document was written and about 5% of a weekly Pro quota used.</sub><br>
 <sub><b>How it was made</b>: author says: Wrote an 18-page design document along the way; Used about 5% of a weekly Pro $100 quota; Rough version built on the author's local Mac</sub><br>
-<sub><a href="https://x.com/takeborn299">@takeborn299</a> · 904 views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/takeborn299">@takeborn299</a> · 936 views · 23 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/takeborn299/status/2131591179812950154">Post</a> · <a href="https://video.twimg.com/amplify_video/2131588765131132928/vid/avc1/1920x1080/-QxqjXa79rIAR_fd.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/agoeldi/status/2131809366533865654"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808002546008064/img/SNKUSzWpLizNNU0s.jpg" width="260" alt="A GTA-style game set in the author's hometown, with trailer"></a><br>
 <b><a href="https://x.com/agoeldi/status/2131809366533865654">A GTA-style game set in the author's hometown, with trailer</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A GTA-style game set in the author's hometown, with a 32-second trailer made from a one-sentence prompt; a demo link is attached.</sub><br>
 <sub><b>How it was made</b>: author says: Trailer made from a one-sentence prompt; Game itself made earlier the same day</sub><br>
-<sub><a href="https://x.com/agoeldi">@agoeldi</a> · 1.4K views · 19 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/agoeldi">@agoeldi</a> · 1.5K views · 20 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/agoeldi/status/2131809366533865654">Post</a> · <a href="https://video.twimg.com/amplify_video/2131808002546008064/vid/avc1/1080x1920/PazSjux9dhSP6R7N.mp4">▶ Watch (MP4)</a> · <a href="https://agoeldi.com/alpenrush">Demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yungcontent/status/2131826670474866872"><img src="https://pbs.twimg.com/amplify_video_thumb/2131825044242448385/img/VMbi94DQybgS7Val.jpg" width="260" alt="A game about a night out in Koreatown, in 10 vignettes"></a><br>
 <b><a href="https://x.com/yungcontent/status/2131826670474866872">A game about a night out in Koreatown, in 10 vignettes</a></b><br>
 <sub>A game in progress about a man on a bender who keeps seeing his family. It has 10 vignettes running in real time in the browser, built on Three.js.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: 10 vignettes, real time in the browser with Three.js</sub><br>
-<sub><a href="https://x.com/yungcontent">@yungcontent</a> · 855 views · 28 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/yungcontent">@yungcontent</a> · 1K views · 32 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/yungcontent/status/2131826670474866872">Post</a> · <a href="https://video.twimg.com/amplify_video/2131825044242448385/vid/avc1/1920x1080/RA7km2JQii0fDTkr.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2017,21 +2008,21 @@
 <sub><a href="https://x.com/Arina_tishina">@Arina_tishina</a> · 1.1K views · 28 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Arina_tishina/status/2131497304947634617">Post</a> · <a href="https://video.twimg.com/amplify_video/2131497209581748225/vid/avc1/960x720/P-vHvDCVOfnip7VO.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/imsanyi/status/2131812948712829337"><img src="https://pbs.twimg.com/amplify_video_thumb/2131810417827631104/img/bUfhSDKvemc-pAiN.jpg" width="260" alt="A racing game inspired by the movie Cars"></a><br>
 <b><a href="https://x.com/imsanyi/status/2131812948712829337">A racing game inspired by the movie Cars</a></b><br>
 <sub>A racing game inspired by the movie Cars, which the author says came out in one shot. The clip runs 68 seconds.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one shot</sub><br>
-<sub><a href="https://x.com/imsanyi">@imsanyi</a> · 968 views · 25 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/imsanyi">@imsanyi</a> · 1.1K views · 26 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/imsanyi/status/2131812948712829337">Post</a> · <a href="https://video.twimg.com/amplify_video/2131810417827631104/vid/avc1/3838x2158/FQxzaLpmnDIQxmYR.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TopviewAIhq/status/2132030009892364610"><img src="https://pbs.twimg.com/amplify_video_thumb/2131984797451063297/img/pg_JVymmFXR7lszM.jpg" width="260" alt="A boss fight with a sense of scale"></a><br>
 <b><a href="https://x.com/TopviewAIhq/status/2132030009892364610">A boss fight with a sense of scale</a></b><br>
 <sub>A nearly two-minute boss fight where the post praises the sense of scale; it doesn't give more detail on how it was made.</sub><br>
-<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 1.5K views · 23 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 2.1K views · 27 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/TopviewAIhq/status/2132030009892364610">Post</a> · <a href="https://video.twimg.com/amplify_video/2131984797451063297/vid/avc1/1920x1080/bnhHFBV6Rvcz2Mm9.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2039,24 +2030,24 @@
 <b><a href="https://x.com/CommunismHaruh1/status/2131740688136155509">A small game demo built with Codex</a></b><br>
 <sub>A nearly 3-minute game demo to show Astra with Codex on a complex creative task. The author says it was iterated with review, debugging and visual polish.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Iterated with review, debugging and visual polish</sub><br>
-<sub><a href="https://x.com/CommunismHaruh1">@CommunismHaruh1</a> · 793 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/CommunismHaruh1">@CommunismHaruh1</a> · 838 views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/CommunismHaruh1/status/2131740688136155509">Post</a> · <a href="https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/2558x1478/VMbAE57464OMpFUx.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131520819851592024"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516273293238272/img/QxU7DlNQpSQvpgXP.jpg" width="260" alt="A game made in 32 minutes from one sentence"></a><br>
 <b><a href="https://x.com/lanshu/status/2131520819851592024">A game made in 32 minutes from one sentence</a></b><br>
 <sub>A game the author says came from a one-sentence prompt in 32 minutes, with an online play link; they also say Codex feels smoother now.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: One-sentence prompt; game made in 32 minutes</sub><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · 7K views · 44 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · 7.1K views · 44 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/lanshu/status/2131520819851592024">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/apurishimono/status/2132045379659264412"><img src="https://pbs.twimg.com/amplify_video_thumb/2132044663926542336/img/PuGaf62YSe482hUD.jpg" width="260" alt="A childhood game idea made real"></a><br>
 <b><a href="https://x.com/apurishimono/status/2132045379659264412">A childhood game idea made real</a></b><br>
 <sub>A 22-second game clip; the author says a childhood idea came to life with GPT-6.3 Astra.</sub><br>
-<sub><a href="https://x.com/apurishimono">@apurishimono</a> · 611 views · 28 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/apurishimono">@apurishimono</a> · 655 views · 29 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/apurishimono/status/2132045379659264412">Post</a> · <a href="https://video.twimg.com/amplify_video/2132044663926542336/vid/avc1/1920x1080/WXscIq0Ct_fYSTMc.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2064,25 +2055,25 @@
 <b><a href="https://x.com/kunal_twts/status/2131582599814599029">Eighteen videos and games made on a flight</a></b><br>
 <sub>A 24-second sample of 18 videos and some games made with GPT-6.3 Astra on a Droid computer during a flight. The author says they are raw, with no revisions.</sub><br>
 <sub><b>How it was made</b>: author says: Made on a Droid computer during a flight; Raw, no revisions by the author</sub><br>
-<sub><a href="https://x.com/kunal_twts">@kunal_twts</a> · 1K views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/kunal_twts">@kunal_twts</a> · 1.1K views · 23 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/kunal_twts/status/2131582599814599029">Post</a> · <a href="https://video.twimg.com/amplify_video/2131581665327882240/vid/avc1/1920x816/ppw2uJRY7_yFyK25.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Letstalkparsiq/status/2131960331509633496"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959950121529344/img/8eVhVuxr6hZ4QGx3.jpg" width="260" alt="A game built with UE 5.9 and fal over eight hours"></a><br>
 <b><a href="https://x.com/Letstalkparsiq/status/2131960331509633496">A game built with UE 5.9 and fal over eight hours</a></b><br>
 <sub>A 97-second game demo. The author says it used Unreal Engine 5.9 and fal, reference photos from Nano Banana, Max reasoning and an 8-hour run.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine, fal, Nano Banana · author says: Used UE 5.9 and FAL; Max reasoning, reference photos from Nano Banana; 8-hour run</sub><br>
-<sub><a href="https://x.com/Letstalkparsiq">@Letstalkparsiq</a> · 2.2K views · 27 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Letstalkparsiq">@Letstalkparsiq</a> · 6.9K views · 72 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Letstalkparsiq/status/2131960331509633496">Post</a> · <a href="https://video.twimg.com/amplify_video/2131959950121529344/vid/avc1/3840x2160/XysFA_gD14pFwNsg.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Kasiwa_p/status/2131809732839325717"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809600370565120/img/u4uvQKb_O3sZK_cI.jpg" width="260" alt="A kart-style racing game trial from one prompt"></a><br>
 <b><a href="https://x.com/Kasiwa_p/status/2131809732839325717">A kart-style racing game trial from one prompt</a></b><br>
 <sub>A racing game demo in the spirit of kart racers, made in one shot. The author says it took 20 minutes. The clip runs 71 seconds.</sub><br>
 <sub><b>How it was made</b>: author says: One-shot in 20 minutes</sub><br>
-<sub><a href="https://x.com/Kasiwa_p">@Kasiwa_p</a> · 1.3K views · 21 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Kasiwa_p">@Kasiwa_p</a> · 1.5K views · 21 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Kasiwa_p/status/2131809732839325717">Post</a> · <a href="https://video.twimg.com/amplify_video/2131809600370565120/vid/avc1/886x1408/BBW5H7OjkUFXV2lb.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2090,25 +2081,25 @@
 <b><a href="https://x.com/HolyMolly_AI/status/2131813199985192998">A Three.js piece, two hours of work</a></b><br>
 <sub>A 30-second Three.js piece that the author says took 2 hours; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: 2 hours of work</sub><br>
-<sub><a href="https://x.com/HolyMolly_AI">@HolyMolly_AI</a> · 759 views · 21 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/HolyMolly_AI">@HolyMolly_AI</a> · 837 views · 24 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/HolyMolly_AI/status/2131813199985192998">Post</a> · <a href="https://video.twimg.com/amplify_video/2131809268928245760/vid/avc1/1920x1080/dvKyrHhy74HfqBop.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/usecrayon/status/2131821598143566268"><img src="https://pbs.twimg.com/amplify_video_thumb/2131821405448949760/img/qBFWVn6g1EHhc52t.jpg" width="260" alt="An island mail-delivery game with diving and orbit"></a><br>
 <b><a href="https://x.com/usecrayon/status/2131821598143566268">An island mail-delivery game with diving and orbit</a></b><br>
 <sub>A game of delivering mail among islands, diving for shipwreck secrets and flying into orbit, built with Astra and Crayon Pro; the clip runs 30 seconds.</sub><br>
 <sub><b>How it was made</b>: Crayon Pro</sub><br>
-<sub><a href="https://x.com/usecrayon">@usecrayon</a> · 1.2K views · 21 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/usecrayon">@usecrayon</a> · 1.3K views · 21 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/usecrayon/status/2131821598143566268">Post</a> · <a href="https://video.twimg.com/amplify_video/2131821405448949760/vid/avc1/3840x1632/7g7OPJ0kc_zRX54P.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/qingzhoucloud/status/2131947228595958181"><img src="https://pbs.twimg.com/amplify_video_thumb/2131940831800262656/img/n_37RcHocCb4Rgtg.jpg" width="260" alt="A first-person rooftop parkour scene you can play"></a><br>
 <b><a href="https://x.com/qingzhoucloud/status/2131947228595958181">A first-person rooftop parkour scene you can play</a></b><br>
 <sub>A playable first-person rooftop parkour 3D scene. The author says it ran on xhigh for 21 minutes and 28% of the Plus 5-hour quota.</sub><br>
 <sub><b>How it was made</b>: author says: xhigh reasoning; Took 21 minutes; Used 28% of Plus 5-hour quota</sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 992 views · 12 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 1.3K views · 15 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/qingzhoucloud/status/2131947228595958181">Post</a> · <a href="https://video.twimg.com/amplify_video/2131940831800262656/vid/avc1/1724x1296/5UWFwg9DQB3iTg_B.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2116,11 +2107,9 @@
 <b><a href="https://x.com/keitowebai/status/2131611101205024779">A MOBA built, played and commentated by Astra</a></b><br>
 <sub>A nearly two-minute video where the author says Astra built a MOBA, recorded and played it, and had commentary added afterwards.</sub><br>
 <sub><b>How it was made</b>: author says: Astra built a MOBA, recorded and played it, added commentary</sub><br>
-<sub><a href="https://x.com/keitowebai">@keitowebai</a> · 3.9K views · 19 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/keitowebai">@keitowebai</a> · 4K views · 20 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/keitowebai/status/2131611101205024779">Post</a> · <a href="https://video.twimg.com/amplify_video/2131610365444399104/vid/avc1/1920x1080/vHpMkgLB8YG7n3KC.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rcyxie11/status/2132092122237108227"><img src="https://pbs.twimg.com/amplify_video_thumb/2132092013164314624/img/aSXFywwfUehRW2zN.jpg" width="260" alt="A browser submarine game with orcas and sharks"></a><br>
 <b><a href="https://x.com/rcyxie11/status/2132092122237108227">A browser submarine game with orcas and sharks</a></b><br>
@@ -2128,14 +2117,16 @@
 <sub>A submarine game running in the browser that gained orcas, great white sharks and a pilot cockpit after its maker asked for more sea life.</sub><br>
 <sub><i>Shared by @rcyxie11; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Built entirely in the browser · prompt: <i>“Can you add more marine life? I want to see some orcas and some great white sharks.”</i></sub><br>
-<sub><a href="https://x.com/rcyxie11">@rcyxie11</a> · 469 views · 19 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/rcyxie11">@rcyxie11</a> · 544 views · 21 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/rcyxie11/status/2132092122237108227">Post</a> · <a href="https://video.twimg.com/amplify_video/2132092013164314624/vid/avc1/1280x720/FioMHty-PPdj5X3w.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/NFT_Chen/status/2131507446346907884"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476299008917504/img/ZID5nz93ZxEU2w9w.jpg" width="260" alt="A game demo with no description"></a><br>
 <b><a href="https://x.com/NFT_Chen/status/2131507446346907884">A game demo with no description</a></b><br>
 <sub>An 89-second video pitched at game fans; the post doesn't say what game was made or how.</sub><br>
-<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 8.6K views · 25 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/NFT_Chen">@NFT_Chen</a> · 8.8K views · 25 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/NFT_Chen/status/2131507446346907884">Post</a> · <a href="https://video.twimg.com/amplify_video/2131476299008917504/vid/avc1/3840x2160/LpeiRkoONa7Y3p7D.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2143,43 +2134,43 @@
 <b><a href="https://x.com/anstapnever/status/2132123402274238706">An Unreal Engine game built overnight</a></b><br>
 <sub>A gameplay demo of a game the author says was built overnight from one prompt, using Unreal Engine, Codex and Blender.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine, Codex, Blender · author says: Built overnight from one prompt; Used Unreal, Codex and Blender</sub><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 924 views · 30 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · 26K views · 210 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2132123402274238706">Post</a> · <a href="https://video.twimg.com/amplify_video/2132122641402155008/vid/avc1/1920x1080/XWzjT4IKz4_iADhc.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/prasad_pilla/status/2131765295484424657"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765123585114112/img/LCJwqsh7aW6NmfWL.jpg" width="260" alt="A racing game the model deployed to Vercel"></a><br>
 <b><a href="https://x.com/prasad_pilla/status/2131765295484424657">A racing game the model deployed to Vercel</a></b><br>
 <sub>A racing game shaped through a series of change requests; the author says the model also pushed it to GitHub and deployed it on Vercel.</sub><br>
 <sub><b>How it was made</b>: author says: Built through repeated change requests; Model pushed it to GitHub and deployed on Vercel</sub><br>
-<sub><a href="https://x.com/prasad_pilla">@prasad_pilla</a> · 682 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/prasad_pilla">@prasad_pilla</a> · 741 views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/prasad_pilla/status/2131765295484424657">Post</a> · <a href="https://video.twimg.com/amplify_video/2131765123585114112/vid/avc1/2908x1738/LAgfSQcAO-MvBML9.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CHAPTER0423/status/2132106346938188280"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106232756596737/img/g8AmdVq2dcLRd8f8.jpg" width="260" alt="Recreating the advanced course of Daytona USA"></a><br>
 <b><a href="https://x.com/CHAPTER0423/status/2132106346938188280">Recreating the advanced course of Daytona USA</a></b><br>
 <sub>A work-in-progress remake of Daytona USA's advanced course; the author says overpasses and spots under the elevated track are hard, so they'll focus on easier parts.</sub><br>
-<sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 1.3K views · 25 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/CHAPTER0423">@CHAPTER0423</a> · 3.7K views · 65 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/CHAPTER0423/status/2132106346938188280">Post</a> · <a href="https://video.twimg.com/amplify_video/2132106232756596737/vid/avc1/800x480/573qwn0W67LnBnys.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Word_Legends_/status/2132100530235376053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099116301987840/img/_vGRDcQFtfiIxUpw.jpg" width="260" alt="A fantasy-world English vocabulary quiz"></a><br>
 <b><a href="https://x.com/Word_Legends_/status/2132100530235376053">A fantasy-world English vocabulary quiz</a></b><br>
 <sub>A quiz game for Eiken Pre-1 level English vocabulary, dressed up in a fantasy-world style.</sub><br>
-<sub><a href="https://x.com/Word_Legends_">@Word_Legends_</a> · 534 views · 21 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Word_Legends_">@Word_Legends_</a> · 678 views · 24 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Word_Legends_/status/2132100530235376053">Post</a> · <a href="https://video.twimg.com/amplify_video/2132099116301987840/vid/avc1/1080x1920/9JhcdTpDyY661Oxr.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/beingsalluu/status/2131766191593287892"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763176253587457/img/S9T1Y5YUyadeBW7g.jpg" width="260" alt="Gummy bears you can stretch, squash and throw"></a><br>
 <b><a href="https://x.com/beingsalluu/status/2131766191593287892">Gummy bears you can stretch, squash and throw</a></b><br>
 <sub>Gummy bears that can be pulled, squashed and tossed around; the author says Astra at the Max setting built it in one shot in 1h12m for $17 in total.</sub><br>
 <sub><b>How it was made</b>: author says: Max setting, one shot; Took 1h 12m; Cost $17 in total</sub><br>
-<sub><a href="https://x.com/beingsalluu">@beingsalluu</a> · 499 views · 23 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/beingsalluu">@beingsalluu</a> · 549 views · 24 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/beingsalluu/status/2131766191593287892">Post</a> · <a href="https://video.twimg.com/amplify_video/2131763176253587457/vid/avc1/1386x838/hFZEGBmASbLgFV-5.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Densitylucky/status/2131480808267653599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480433632415745/img/1a_ebEkwx71brM7Y.jpg" width="260" alt="A Journey-style desert gliding game"></a><br>
 <b><a href="https://x.com/Densitylucky/status/2131480808267653599">A Journey-style desert gliding game</a></b><br>
@@ -2197,22 +2188,22 @@
 <sub><a href="https://x.com/FiniYang">@FiniYang</a> · 3.3K views · 10 likes · Dec 7</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2129925618439458935">Post</a> · <a href="https://video.twimg.com/amplify_video/2129925315489157120/vid/avc1/1440x810/kZKzp1Wo75Ex4hCz.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/R_alilili/status/2131698906891526265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698370523881473/img/bnRrEOYttweyIi_v.jpg" width="260" alt="A small game with a trailer the model cut itself"></a><br>
 <b><a href="https://x.com/R_alilili/status/2131698906891526265">A small game with a trailer the model cut itself</a></b><br>
 <sub>A small game shown in a video the model cut from real gameplay; apart from some reused text, the author says Astra did everything, using about 355M tokens.</sub><br>
 <sub><b>How it was made</b>: author says: Astra edited the video from gameplay footage; No outside resources used; About 355M tokens in total</sub><br>
-<sub><a href="https://x.com/R_alilili">@R_alilili</a> · 1.7K views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/R_alilili">@R_alilili</a> · 1.8K views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/R_alilili/status/2131698906891526265">Post</a> · <a href="https://video.twimg.com/amplify_video/2131698370523881473/vid/avc1/1920x1080/s2hc7QR45eycJmy9.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/julianwhatif/status/2131749934319739329"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749853323460608/img/a1WS5SvltJJq4uGj.jpg" width="260" alt="A Bruegel painting turned into a playable 3D game"></a><br>
 <b><a href="https://x.com/julianwhatif/status/2131749934319739329">A Bruegel painting turned into a playable 3D game</a></b><br>
 <sub>A playable 3D game made from a 1562 painting by Bruegel that the author gave the model as its source.</sub><br>
 <sub><b>How it was made</b>: author says: Given Bruegel's 1562 painting as the source</sub><br>
-<sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · 639 views · 20 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/julianwhatif">@julianwhatif</a> · 669 views · 20 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/julianwhatif/status/2131749934319739329">Post</a> · <a href="https://video.twimg.com/amplify_video/2131749853323460608/vid/avc1/1080x1350/Ihd8FzdV8EKQbcwz.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2223,33 +2214,31 @@
 <sub><a href="https://x.com/FiniYang">@FiniYang</a> · 1.2K views · 17 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/FiniYang/status/2131626907305431518">Post</a> · <a href="https://video.twimg.com/amplify_video/2131626117010456576/vid/avc1/1440x810/xHzwx3wesJleSzuv.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/joyce24beats/status/2132019358495076491"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018722718285824/img/z0vZpO5WmnX_l6Gi.jpg" width="260" alt="A mock tweet-scrolling game with a receipt-printing cat"></a><br>
 <b><a href="https://x.com/joyce24beats/status/2132019358495076491">A mock tweet-scrolling game with a receipt-printing cat</a></b><br>
 <sub>A just-for-fun game that simulates scrolling tweets, built from the author's bookmarks and likes sorted by Grok; at the end a cat prints you a receipt.</sub><br>
 <sub><b>How it was made</b>: author says: Grok first sorted the author's bookmarks and likes</sub><br>
-<sub><a href="https://x.com/joyce24beats">@joyce24beats</a> · 1.2K views · 14 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/joyce24beats">@joyce24beats</a> · 1.5K views · 15 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/joyce24beats/status/2132019358495076491">Post</a> · <a href="https://video.twimg.com/amplify_video/2132018722718285824/vid/avc1/720x1280/VxtfylrzNSZbfu4N.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SandbaseAI/status/2131917519015559446"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787929383301120/img/5RISHW35mJrPKFt6.jpg" width="260" alt="A game built in code, announcing SandBase support"></a><br>
 <b><a href="https://x.com/SandbaseAI/status/2131917519015559446">A game built in code, announcing SandBase support</a></b><br>
 <sub>A 25-second game clip; the author says it was built entirely in code and that GPT-6.3 Astra is now live on SandBase.</sub><br>
 <sub><b>How it was made</b>: author says: Built entirely in code</sub><br>
-<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 570 views · 16 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/SandbaseAI">@SandbaseAI</a> · 11.1K views · 23 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/SandbaseAI/status/2131917519015559446">Post</a> · <a href="https://video.twimg.com/amplify_video/2131787929383301120/vid/avc1/1920x1080/c42XfrQJOzZPjqjX.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2132031257794273681"><img src="https://pbs.twimg.com/amplify_video_thumb/2132031215809273856/img/KJEJEiyY9xmObm99.jpg" width="260" alt="A military FPS concept clip"></a><br>
 <b><a href="https://x.com/jl19831113/status/2132031257794273681">A military FPS concept clip</a></b><br>
 <sub>A 15-second clip imagined as a next-generation military FPS from an American indie studio, made with GPT-6.3 Astra.</sub><br>
-<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 1.5K views · 15 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jl19831113">@jl19831113</a> · 2.8K views · 27 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jl19831113/status/2132031257794273681">Post</a> · <a href="https://video.twimg.com/amplify_video/2132031215809273856/vid/avc1/854x480/8K-AV8S9_T07GXZN.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nerfpajke/status/2131524096257085853"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523928140976130/img/8k0mTI6mbO9jHDxP.jpg" width="260" alt="A boss made for a browser PvP MMORPG"></a><br>
 <b><a href="https://x.com/nerfpajke/status/2131524096257085853">A boss made for a browser PvP MMORPG</a></b><br>
@@ -2258,37 +2247,39 @@
 <sub><a href="https://x.com/nerfpajke">@nerfpajke</a> · 1.8K views · 36 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/nerfpajke/status/2131524096257085853">Post</a> · <a href="https://video.twimg.com/amplify_video/2131523928140976130/vid/avc1/1920x1080/F3KhpOP6YzJxrnvC.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CaNaAI_999/status/2131701511034179674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691980359151616/img/mWigJ1g4Ys8D3xRG.jpg" width="260" alt="A rhythm game built on the author's own music video"></a><br>
 <b><a href="https://x.com/CaNaAI_999/status/2131701511034179674">A rhythm game built on the author's own music video</a></b><br>
 <sub>A rhythm game built on the author's own music video; the author says this is version 1, still in testing.</sub><br>
 <sub><b>How it was made</b>: author says: Built on the author's own MV; Version 1, still in testing</sub><br>
-<sub><a href="https://x.com/CaNaAI_999">@CaNaAI_999</a> · 497 views · 22 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/CaNaAI_999">@CaNaAI_999</a> · 519 views · 22 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/CaNaAI_999/status/2131701511034179674">Post</a> · <a href="https://video.twimg.com/amplify_video/2131691980359151616/vid/avc1/1446x1086/VJLS5WWxO_C-4424.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chrisjdimarco/status/2131885375790760227"><img src="https://pbs.twimg.com/amplify_video_thumb/2131885180142997504/img/5ukDiPpLE-h_ciFz.jpg" width="260" alt="A clip from the game Highrise Dynasty"></a><br>
 <b><a href="https://x.com/chrisjdimarco/status/2131885375790760227">A clip from the game Highrise Dynasty</a></b><br>
 <sub>A 17-second clip from Highrise Dynasty, a game the author says Astra is helping push further.</sub><br>
-<sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · 668 views · 21 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/chrisjdimarco">@chrisjdimarco</a> · 714 views · 22 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/chrisjdimarco/status/2131885375790760227">Post</a> · <a href="https://video.twimg.com/amplify_video/2131885180142997504/vid/avc1/3004x1966/xasxWbKykTuFKi3u.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131861129982869504/img/cfAMKURh2xmfan6o.jpg" width="260" alt="A Spyro-inspired dragon game for kids"></a><br>
 <b><a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700">A Spyro-inspired dragon game for kids</a></b><br>
 <sub>A 34-second clip of a Spyro-inspired dragon game that Astra made on Spawn, which the author builds so their kids have games without ads or in-app purchases.</sub><br>
 <sub><b>How it was made</b>: Spawn</sub><br>
-<sub><a href="https://x.com/AlphaWolfPRMR">@AlphaWolfPRMR</a> · 530 views · 21 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AlphaWolfPRMR">@AlphaWolfPRMR</a> · 582 views · 22 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/AlphaWolfPRMR/status/2131861175629422700">Post</a> · <a href="https://video.twimg.com/amplify_video/2131861129982869504/vid/avc1/1600x900/myEUNckxXyJZ9W6a.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/VibeCreAI/status/2131875000630051148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131874833046663168/img/kYuonmMgXzhm5_7q.jpg" width="260" alt="A 3D game built over 18 hours"></a><br>
 <b><a href="https://x.com/VibeCreAI/status/2131875000630051148">A 3D game built over 18 hours</a></b><br>
 <sub>A 44-second look at a game; the author says it took 18 hours and more than one prompt, with Astrocade MCP, Meshy, Blender and Mixamo available.</sub><br>
 <sub><b>How it was made</b>: Three.js, Astrocade MCP, Meshy, Blender, Mixamo · author says: Built in 18 hours; Took more than one prompt; Given Astrocade MCP, Meshy, Blender and Mixamo</sub><br>
-<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 905 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/VibeCreAI">@VibeCreAI</a> · 1.6K views · 23 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/VibeCreAI/status/2131875000630051148">Post</a> · <a href="https://video.twimg.com/amplify_video/2131874833046663168/vid/avc1/1920x1080/IMGLnd5WNf8jvfEo.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2296,24 +2287,24 @@
 <b><a href="https://x.com/leo114119/status/2131633900615250043">A browser 3D space exploration game, Far Star Voyage</a></b><br>
 <sub>A 3D space exploration game called Far Star Voyage that runs purely in the browser; the demo is 72 seconds.</sub><br>
 <sub><b>How it was made</b>: author says: Runs purely in the browser</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.3K views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1.4K views · 13 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131633900615250043">Post</a> · <a href="https://video.twimg.com/amplify_video/2131576905694679040/vid/avc1/1884x838/u_obqMeGHgFRh0oJ.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0x0SojalSec/status/2131861747451752713"><img src="https://pbs.twimg.com/amplify_video_thumb/2131858398266433536/img/69QHg3_x9_7V87na.jpg" width="260" alt="A 3D bicycle game under 15 MB"></a><br>
 <b><a href="https://x.com/0x0SojalSec/status/2131861747451752713">A 3D bicycle game under 15 MB</a></b><br>
 <sub>A 3D bicycle game generated in the browser, which the author says is under 15 MB.</sub><br>
-<sub><a href="https://x.com/0x0SojalSec">@0x0SojalSec</a> · 1.9K views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0x0SojalSec">@0x0SojalSec</a> · 2K views · 18 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0x0SojalSec/status/2131861747451752713">Post</a> · <a href="https://video.twimg.com/amplify_video/2131858398266433536/vid/avc1/2834x1466/FuCB8G-C1ittaNW2.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CaveProjektGrow/status/2131789734192066664"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789644635217920/img/tPdiwQELSfI41gV8.jpg" width="260" alt="A game built with Unreal, Blender and Codex"></a><br>
 <b><a href="https://x.com/CaveProjektGrow/status/2131789734192066664">A game built with Unreal, Blender and Codex</a></b><br>
 <sub>A 76-second look at a game the author tried after seeing others do so; they say it worked after a few hours before hitting the usage limit.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine, Blender, Codex · author says: Working game after a few hours; Hit his usage limit</sub><br>
-<sub><a href="https://x.com/CaveProjektGrow">@CaveProjektGrow</a> · 769 views · 17 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/CaveProjektGrow">@CaveProjektGrow</a> · 1.2K views · 18 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/CaveProjektGrow/status/2131789734192066664">Post</a> · <a href="https://video.twimg.com/amplify_video/2131789644635217920/vid/avc1/1920x1080/t2PiL0f2A6qg6YjH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2321,25 +2312,25 @@
 <b><a href="https://x.com/xiaozhang0218/status/2131790122949689660">A history of pelican game graphics, from 16 blocks to ray tracing</a></b><br>
 <sub>A 20-second pure-code piece showing pelican game visuals evolving from 16 blocks to ray tracing, ending when the graphics card gives out.</sub><br>
 <sub><b>How it was made</b>: author says: Made in pure code</sub><br>
-<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 558 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/xiaozhang0218">@xiaozhang0218</a> · 563 views · 11 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/xiaozhang0218/status/2131790122949689660">Post</a> · <a href="https://video.twimg.com/amplify_video/2131788008592732160/vid/avc1/1920x1080/Cqq4ct0CUzxLHqZn.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EvoLinkAi/status/2131749176673206679"><img src="https://pbs.twimg.com/amplify_video_thumb/2131748389314347008/img/AUgE2CrUO_DaSzaK.jpg" width="260" alt="GTA-style open-world driving in the browser"></a><br>
 <b><a href="https://x.com/EvoLinkAi/status/2131749176673206679">GTA-style open-world driving in the browser</a></b><br>
 <sub>A GTA-style open-world driving game built with Three.js that runs in the browser; the demo is 30 seconds.</sub><br>
 <sub><b>How it was made</b>: Three.js</sub><br>
-<sub><a href="https://x.com/EvoLinkAi">@EvoLinkAi</a> · 483 views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/EvoLinkAi">@EvoLinkAi</a> · 534 views · 13 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/EvoLinkAi/status/2131749176673206679">Post</a> · <a href="https://video.twimg.com/amplify_video/2131748389314347008/vid/avc1/1280x720/qeDovQoFnX07x--9.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/blackgirlbytes/status/2131533677779918988"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533274698690560/img/5nWEqc38GsXcM_91.jpg" width="260" alt="A voice-powered Diner Dash built live"></a><br>
 <b><a href="https://x.com/blackgirlbytes/status/2131533677779918988">A voice-powered Diner Dash built live</a></b><br>
 <sub>The start of a voice-controlled Diner Dash game built live on stream with Pipecat, Astra and Deepgram.</sub><br>
 <sub><b>How it was made</b>: Pipecat, Deepgram · author says: Built live on stream</sub><br>
-<sub><a href="https://x.com/blackgirlbytes">@blackgirlbytes</a> · 1.5K views · 54 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/blackgirlbytes">@blackgirlbytes</a> · 1.6K views · 56 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/blackgirlbytes/status/2131533677779918988">Post</a> · <a href="https://video.twimg.com/amplify_video/2131533274698690560/vid/avc1/3442x2160/ZaL0eV-B-3mp_iOH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2347,26 +2338,26 @@
 <b><a href="https://x.com/_FORAB/status/2131572464107106414">A game with destructible scenes and flooding</a></b><br>
 <sub>A game where breaking a dam floods the map, and the player interacts with the water; made by someone else with Astra and shared here.</sub><br>
 <sub><i>Shared by @_FORAB; someone else made it.</i></sub><br>
-<sub><a href="https://x.com/_FORAB">@_FORAB</a> · 36.6K views · 105 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/_FORAB">@_FORAB</a> · 37.6K views · 109 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/_FORAB/status/2131572464107106414">Post</a> · <a href="https://video.twimg.com/amplify_video/2131571782893379584/vid/avc1/2220x1080/RSGc1uirncA3FfxI.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Densitylucky/status/2131584830324236379"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545065629896704/img/zE2-VgNsKJyFa9rs.jpg" width="260" alt="Dragon Breath and the Holy Sword, a 95 KB WebGPU world"></a><br>
 <b><a href="https://x.com/Densitylucky/status/2131584830324236379">Dragon Breath and the Holy Sword, a 95 KB WebGPU world</a></b><br>
 <sub>A fantasy world you can fly through; the author says one shot produced a 95 KB single HTML file with three WebGPU pipelines, 80,000 particles and stereo sound.</sub><br>
 <sub><b>How it was made</b>: WebGPU · author says: One-shot output; Single 95 KB HTML file, no external dependencies; Three WebGPU pipelines and 80,000 particles</sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 945 views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 953 views · 11 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131584830324236379">Post</a> · <a href="https://video.twimg.com/amplify_video/2131545065629896704/vid/avc1/480x270/W0oVurSd4OlusP-W.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2131909211382763812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131908233799573504/img/vJJGJ_1OEG-M5Rrb.jpg" width="260" alt="A walk through a rainy cyberpunk city in native C++"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2131909211382763812">A walk through a rainy cyberpunk city in native C++</a></b><br>
 <sub><code>💬 Prompt</code></sub><br>
 <sub>A native C++ app, not HTML, for walking through a rainy cyberpunk city; the author says Codex Cloud with Astra Max made it with no game engine or external 3D assets.</sub><br>
 <sub><b>How it was made</b>: Codex, C++ · author says: Codex Cloud with Astra Max; No game engine or external 3D assets; Native C++ app, not HTML · prompt: <i>“C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！”</i></sub><br>
-<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 2.7K views · 16 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · 5.3K views · 20 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/hajimetwi3/status/2131909211382763812">Post</a> · <a href="https://video.twimg.com/amplify_video/2131908233799573504/vid/avc1/1572x874/idtkVxwQ03uCE3sr.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2374,11 +2365,9 @@
 <b><a href="https://x.com/PixVerse/status/2132113591256105061">A cozy game where kittens stretch like mochi</a></b><br>
 <sub>A 10-second cozy game where you pick up a kitten and it stretches like mochi; the author says it uses Three.js and kitten assets designed in PixVerse.</sub><br>
 <sub><b>How it was made</b>: Three.js, PixVerse · author says: Built with Three.js and PixVerse; Kitten assets designed in PixVerse</sub><br>
-<sub><a href="https://x.com/PixVerse">@PixVerse</a> · 898 views · 18 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/PixVerse">@PixVerse</a> · 1.4K views · 29 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/PixVerse/status/2132113591256105061">Post</a> · <a href="https://video.twimg.com/amplify_video/2132113570146205696/vid/avc1/1920x1080/8pxTWRdw7pcHd-BD.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/leo114119/status/2131637676595884119"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597845627301888/img/wgGeZpIokIDhZrfy.jpg" width="260" alt="A racing game from one prompt"></a><br>
 <b><a href="https://x.com/leo114119/status/2131637676595884119">A racing game from one prompt</a></b><br>
@@ -2387,13 +2376,15 @@
 <sub><a href="https://x.com/leo114119">@leo114119</a> · 1.3K views · 12 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131637676595884119">Post</a> · <a href="https://video.twimg.com/amplify_video/2131597845627301888/vid/avc1/1866x846/BrQcdjh5LTmGnZq8.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0XCyborgX0/status/2131765366934114499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765235581169664/img/Sz7captzv_OO7wDz.jpg" width="260" alt="A 3D zombie game with 80 coded models"></a><br>
 <b><a href="https://x.com/0XCyborgX0/status/2131765366934114499">A 3D zombie game with 80 coded models</a></b><br>
 <sub>A browser 3D zombie game on Three.js, shared by someone else; the author says it took 50 minutes with 80 models coded from scratch and real-time audio.</sub><br>
 <sub><i>Shared by @0XCyborgX0; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Built in 50 minutes; 80 3D models coded from scratch; Built on Three.js, runs in browser</sub><br>
-<sub><a href="https://x.com/0XCyborgX0">@0XCyborgX0</a> · 251 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/0XCyborgX0">@0XCyborgX0</a> · 276 views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0XCyborgX0/status/2131765366934114499">Post</a> · <a href="https://video.twimg.com/amplify_video/2131765235581169664/vid/avc1/1280x720/a-6_PWTT5frfScfw.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2405,15 +2396,15 @@
 <sub><a href="https://x.com/aGim_asf">@aGim_asf</a> · 1.2K views · 16 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/aGim_asf/status/2131704449731018900">Post</a> · <a href="https://video.twimg.com/amplify_video/2131704417938190336/vid/avc1/1206x660/ao_FwBeXk5SfQnrm.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/morganlinton/status/2131883193251078330"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883005899845632/img/NlIJOMpZIz4LAO8C.jpg" width="260" alt="A gameplay trailer for Battlestone"></a><br>
 <b><a href="https://x.com/morganlinton/status/2131883193251078330">A gameplay trailer for Battlestone</a></b><br>
 <sub>A 28-second gameplay trailer for a game called Battlestone that the author asked Astra to put together.</sub><br>
-<sub><a href="https://x.com/morganlinton">@morganlinton</a> · 1.5K views · 11 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/morganlinton">@morganlinton</a> · 1.6K views · 11 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/morganlinton/status/2131883193251078330">Post</a> · <a href="https://video.twimg.com/amplify_video/2131883005899845632/vid/avc1/1920x1080/shjxlmXeCKQKj3MQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jl19831113/status/2131670810956042733"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670758766321664/img/NajaNCSudQ7fqDp8.jpg" width="260" alt="A game generated by Astra"></a><br>
 <b><a href="https://x.com/jl19831113/status/2131670810956042733">A game generated by Astra</a></b><br>
@@ -2430,8 +2421,6 @@
 <sub><a href="https://x.com/themianoo">@themianoo</a> · 1.3K views · 5 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/themianoo/status/2131631886506041562">Post</a> · <a href="https://video.twimg.com/amplify_video/2131617072518250496/vid/avc1/1280x720/2qbaBUN6PkSnPaSM.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AshizawaKamome/status/2131720512078516315"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719032646823936/img/-E3-VPYpSJaMnn1F.jpg" width="260" alt="A seamless open field that became auto-generated"></a><br>
 <b><a href="https://x.com/AshizawaKamome/status/2131720512078516315">A seamless open field that became auto-generated</a></b><br>
@@ -2440,12 +2429,14 @@
 <sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 1.2K views · 15 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/AshizawaKamome/status/2131720512078516315">Post</a> · <a href="https://video.twimg.com/amplify_video/2131719032646823936/vid/avc1/1280x720/Fq6fjUXo7DN7EwlN.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/haiz_ai/status/2132124044703273370"><img src="https://pbs.twimg.com/amplify_video_thumb/2132121647658545152/img/uOiDe3Nflv7aNsKc.jpg" width="260" alt="A game demo about vacuuming up Akihabara"></a><br>
 <b><a href="https://x.com/haiz_ai/status/2132124044703273370">A game demo about vacuuming up Akihabara</a></b><br>
 <sub>A browser game demo, built with Three.js and WebGL, in which you vacuum up the streets of Akihabara.</sub><br>
 <sub><b>How it was made</b>: Three.js, WebGL · author says: Three.js/WebGL build that runs in the browser</sub><br>
-<sub><a href="https://x.com/haiz_ai">@haiz_ai</a> · 620 views · 21 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/haiz_ai">@haiz_ai</a> · 1.8K views · 56 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/haiz_ai/status/2132124044703273370">Post</a> · <a href="https://video.twimg.com/amplify_video/2132121647658545152/vid/avc1/1280x720/44Uvtd2JiqzAUW9p.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2453,49 +2444,49 @@
 <b><a href="https://x.com/nehulbuilds/status/2132010912743845956">A fantasy combat game in one HTML file</a></b><br>
 <sub>A Three.js fantasy combat game with three enemies, different attack patterns, live water shaders and custom sound, packed into one HTML file.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: All in a single HTML file</sub><br>
-<sub><a href="https://x.com/nehulbuilds">@nehulbuilds</a> · 446 views · 13 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/nehulbuilds">@nehulbuilds</a> · 519 views · 14 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/nehulbuilds/status/2132010912743845956">Post</a> · <a href="https://video.twimg.com/amplify_video/2132010858457059328/vid/avc1/1280x720/lwsV-dqBXPBuG0Uu.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ainthropos/status/2131726505063444778"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726189895024640/img/CY8S_sKD8EdmDbkB.jpg" width="260" alt="An existing game overhauled by Astra"></a><br>
 <b><a href="https://x.com/Ainthropos/status/2131726505063444778">An existing game overhauled by Astra</a></b><br>
 <sub>An 80-second look at the author's own game after they asked Astra to overhaul it.</sub><br>
 <sub><b>How it was made</b>: author says: Model overhauled the author's existing game</sub><br>
-<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 1.3K views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Ainthropos">@Ainthropos</a> · 1.4K views · 15 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Ainthropos/status/2131726505063444778">Post</a> · <a href="https://video.twimg.com/amplify_video/2131726189895024640/vid/avc1/2560x1072/dljuopkcZk6CMDU-.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/marimoja29/status/2131764978650919133"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763776525594624/img/p-g_C4vjTDUU-mhv.jpg" width="260" alt="A game about delivering soba on a modified scooter"></a><br>
 <b><a href="https://x.com/marimoja29/status/2131764978650919133">A game about delivering soba on a modified scooter</a></b><br>
 <sub>A 35-second game in which you deliver soba noodles on a modified scooter, built with Astra right after release.</sub><br>
-<sub><a href="https://x.com/marimoja29">@marimoja29</a> · 265 views · 14 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/marimoja29">@marimoja29</a> · 284 views · 15 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/marimoja29/status/2131764978650919133">Post</a> · <a href="https://video.twimg.com/amplify_video/2131763776525594624/vid/avc1/1450x720/XbYI0RoXLPVjf1hD.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Pumpnasterr/status/2131818094087508012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131817215246655490/img/ZkOHBBp1ljasywyd.jpg" width="260" alt="A wizard with a gambling problem as a combat system"></a><br>
 <b><a href="https://x.com/Pumpnasterr/status/2131818094087508012">A wizard with a gambling problem as a combat system</a></b><br>
 <sub>A 45-second game clip in which a wizard's combat system is built around gambling.</sub><br>
-<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 704 views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · 725 views · 17 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Pumpnasterr/status/2131818094087508012">Post</a> · <a href="https://video.twimg.com/amplify_video/2131817215246655490/vid/avc1/1920x1080/6vpkNTFO9z9uz5Ge.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KevinBlumson/status/2131786354765750420"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786278223917056/img/OQJWon71lQzvEBay.jpg" width="260" alt="A game made on Spawn with basic prompting"></a><br>
 <b><a href="https://x.com/KevinBlumson/status/2131786354765750420">A game made on Spawn with basic prompting</a></b><br>
 <sub>A 33-second game clip made on Spawn with Astra; the author says only basic prompting was used.</sub><br>
 <sub><b>How it was made</b>: Spawn · author says: Just basic prompting</sub><br>
-<sub><a href="https://x.com/KevinBlumson">@KevinBlumson</a> · 656 views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/KevinBlumson">@KevinBlumson</a> · 676 views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/KevinBlumson/status/2131786354765750420">Post</a> · <a href="https://video.twimg.com/amplify_video/2131786278223917056/vid/avc1/2340x1080/-yYM3fyczDvJeAIU.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ahmedfahim21_/status/2131739596396400821"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712215229300736/img/k0udKoLcbCgle7do.jpg" width="260" alt="A browser game for the opengameio jam"></a><br>
 <b><a href="https://x.com/ahmedfahim21_/status/2131739596396400821">A browser game for the opengameio jam</a></b><br>
 <sub>A 40-second browser game the author built for the opengameio game jam with Astra.</sub><br>
 <sub><b>How it was made</b>: author says: Built for the opengameio game jam</sub><br>
-<sub><a href="https://x.com/ahmedfahim21_">@ahmedfahim21_</a> · 619 views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/ahmedfahim21_">@ahmedfahim21_</a> · 661 views · 13 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/ahmedfahim21_/status/2131739596396400821">Post</a> · <a href="https://video.twimg.com/amplify_video/2131712215229300736/vid/avc1/1920x1080/-BzNxzTlNI_XI6UI.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2503,25 +2494,25 @@
 <b><a href="https://x.com/flxrnc/status/2132108823578231186">A game the author made from one prompt</a></b><br>
 <sub>A 60-second clip of a game the author says came from a single prompt; the post doesn't describe the gameplay.</sub><br>
 <sub><b>How it was made</b>: author says: Made from one prompt</sub><br>
-<sub><a href="https://x.com/flxrnc">@flxrnc</a> · 531 views · 20 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/flxrnc">@flxrnc</a> · 737 views · 20 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/flxrnc/status/2132108823578231186">Post</a> · <a href="https://video.twimg.com/amplify_video/2132107310717599744/vid/avc1/1920x1080/SReK0Oq1rEVgNi5w.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cagkankantarci/status/2131737344625549677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737219215810560/img/3kYYv2-GuYEFWW5U.jpg" width="260" alt="An Istanbul dolmuş driver game from one sentence"></a><br>
 <b><a href="https://x.com/cagkankantarci/status/2131737344625549677">An Istanbul dolmuş driver game from one sentence</a></b><br>
 <sub><code>💬 Prompt</code></sub><br>
 <sub>You drive an Istanbul dolmuş, drop off riders and give change; the author says one sentence made it playable in 16 minutes, bridge and ferry added unasked.</sub><br>
 <sub><b>How it was made</b>: author says: One-sentence prompt; Playable 16 minutes later; Bridge, ferry and simit cart added unasked · prompt: <i>“Dolmuş şoförüyüm, 'müsait bir yerde' diyen yolcuyu indiriyorum, para üstü veriyorum.”</i></sub><br>
-<sub><a href="https://x.com/cagkankantarci">@cagkankantarci</a> · 2.5K views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cagkankantarci">@cagkankantarci</a> · 2.5K views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/cagkankantarci/status/2131737344625549677">Post</a> · <a href="https://video.twimg.com/amplify_video/2131737219215810560/vid/avc1/1280x720/SPtoPpIui4_PPJlu.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lastergd2/status/2132075846064066672"><img src="https://pbs.twimg.com/amplify_video_thumb/2132075794906468352/img/A8-TCj3KyejrUaXE.jpg" width="260" alt="A Geometry Dash level generated by the model"></a><br>
 <b><a href="https://x.com/lastergd2/status/2132075846064066672">A Geometry Dash level generated by the model</a></b><br>
 <sub>An 80-second video of a Geometry Dash level that GPT-6.3 Astra generated at the author's request.</sub><br>
-<sub><a href="https://x.com/lastergd2">@lastergd2</a> · 369 views · 12 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/lastergd2">@lastergd2</a> · 479 views · 16 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/lastergd2/status/2132075846064066672">Post</a> · <a href="https://video.twimg.com/amplify_video/2132075794906468352/vid/avc1/1280x720/73FAIihBf1BkxYeF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2529,25 +2520,25 @@
 <b><a href="https://x.com/TawohAwa/status/2131726071565365317">A browser game made in Codex</a></b><br>
 <sub>A game the author built in Codex with GPT-6.3 Astra and shared a link to play; the post doesn't describe the gameplay.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Made natively in Codex</sub><br>
-<sub><a href="https://x.com/TawohAwa">@TawohAwa</a> · 4.4K views · 8 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/TawohAwa">@TawohAwa</a> · 5K views · 9 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TawohAwa/status/2131726071565365317">Post</a> · <a href="https://video.twimg.com/amplify_video/2131725718903980032/vid/avc1/1920x1080/vLz5FE3lhNBo6oF1.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/primenic_eth/status/2131792558191755478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131792511836270592/img/rfnAU8rTFCjMWDMs.jpg" width="260" alt="A hackathon game the model talked the author into"></a><br>
 <b><a href="https://x.com/primenic_eth/status/2131792558191755478">A hackathon game the model talked the author into</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A game whose concept GPT-6.3 suggested after the author planned a crypto game; the author says it was rebuilt three days before a hackathon deadline. A demo link is included.</sub><br>
 <sub><b>How it was made</b>: author says: Game concept suggested by GPT-6.3; Rebuilt three days before a hackathon deadline</sub><br>
-<sub><a href="https://x.com/primenic_eth">@primenic_eth</a> · 1.2K views · 13 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/primenic_eth">@primenic_eth</a> · 1.3K views · 13 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/primenic_eth/status/2131792558191755478">Post</a> · <a href="https://video.twimg.com/amplify_video/2131792511836270592/vid/avc1/1920x1080/4iG8en6wHf5auNx_.mp4">▶ Watch (MP4)</a> · <a href="https://superteam.fun/earn/hackathon/long-tail">Demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/old_pgmrs_will/status/2131797790263320692"><img src="https://pbs.twimg.com/amplify_video_thumb/2131794133551616000/img/XwHyT2SgotD_hrqf.jpg" width="260" alt="A 3D shooting game"></a><br>
 <b><a href="https://x.com/old_pgmrs_will/status/2131797790263320692">A 3D shooting game</a></b><br>
 <sub>A 3D shooter that the author had GPT-6.3 Astra build and found surprisingly full-featured; the clip runs about two and a half minutes.</sub><br>
-<sub><a href="https://x.com/old_pgmrs_will">@old_pgmrs_will</a> · 715 views · 16 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/old_pgmrs_will">@old_pgmrs_will</a> · 749 views · 16 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/old_pgmrs_will/status/2131797790263320692">Post</a> · <a href="https://video.twimg.com/amplify_video/2131794133551616000/vid/avc1/1280x756/MTsy8kqrDYshBCfA.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2555,25 +2546,25 @@
 <b><a href="https://x.com/mattfogel/status/2131881013378994466">A running game made from a Strava screenshot</a></b><br>
 <sub>An interactive 3D running game built from a screenshot of a Brooklyn Bridge Park run in Strava, made with Astra's persistent mode, according to the author.</sub><br>
 <sub><b>How it was made</b>: author says: Used Astra persistent mode; Started from a Strava run screenshot</sub><br>
-<sub><a href="https://x.com/mattfogel">@mattfogel</a> · 696 views · 15 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/mattfogel">@mattfogel</a> · 797 views · 15 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/mattfogel/status/2131881013378994466">Post</a> · <a href="https://video.twimg.com/amplify_video/2131880701553209344/vid/avc1/1920x1080/Qu8qv-I_mody7uQ7.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/qwjcool/status/2132064470042058997"><img src="https://pbs.twimg.com/amplify_video_thumb/2132062757264539648/img/ztzUQnh8L7SEYnQu.jpg" width="260" alt="Token Skate gets a desert track"></a><br>
 <b><a href="https://x.com/qwjcool/status/2132064470042058997">Token Skate gets a desert track</a></b><br>
 <sub>A new desert track for the skate game Token Skate, with track design and modelling by the model, Silk Road-flavored music and a new stamina system for push-boost moves.</sub><br>
 <sub><b>How it was made</b>: author says: Track design and modeling both by the model</sub><br>
-<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 428 views · 10 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 496 views · 11 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/qwjcool/status/2132064470042058997">Post</a> · <a href="https://video.twimg.com/amplify_video/2132062757264539648/vid/avc1/1600x900/0G48tjilhzlw23gd.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/creative_wotaku/status/2131620677014913392"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620262571556864/img/p2oZGkV3P3T1G1bC.jpg" width="260" alt="A card game where your card is the next bounty"></a><br>
 <b><a href="https://x.com/creative_wotaku/status/2131620677014913392">A card game where your card is the next bounty</a></b><br>
 <sub><code>▶ Live demo</code></sub><br>
 <sub>A simple card game in which the card you play becomes the next bounty target, with a music video the author also had Astra make. A demo link is included.</sub><br>
-<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 355 views · 12 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/creative_wotaku">@creative_wotaku</a> · 359 views · 12 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/creative_wotaku/status/2131620677014913392">Post</a> · <a href="https://video.twimg.com/amplify_video/2131620262571556864/vid/avc1/1920x1080/v1XcwD_U88nk8AYu.mp4">▶ Watch (MP4)</a> · <a href="https://next-bounty.crewota.com/">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2582,25 +2573,25 @@
 <sub>A game built in three versions, Three.js, Unity and Unreal Engine, shown in an 80-second clip; someone else made it and the sharer recommends it.</sub><br>
 <sub><i>Shared by @jev_chat; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: Three.js, Unity, Unreal Engine · author says: Three versions: Three.js, Unity, Unreal</sub><br>
-<sub><a href="https://x.com/jev_chat">@jev_chat</a> · 2.6K views · 7 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jev_chat">@jev_chat</a> · 6.9K views · 21 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jev_chat/status/2132075446833713487">Post</a> · <a href="https://video.twimg.com/amplify_video/2132074915088179200/vid/avc1/1914x908/7_ETGPlIX3Byu3w7.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610159562833920/img/jmq-WehceGHhm2k4.jpg" width="260" alt="A destruction game in one shot"></a><br>
 <b><a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570">A destruction game in one shot</a></b><br>
 <sub>A destruction game that the author says Astra made in one shot; the clip runs about 54 seconds.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one shot</sub><br>
-<sub><a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a> · 2.8K views · 8 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Vaibhav_Gareja">@Vaibhav_Gareja</a> · 3K views · 8 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570">Post</a> · <a href="https://video.twimg.com/amplify_video/2131610159562833920/vid/avc1/3022x1586/czPMxkYJBADJv-AR.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Cralliy/status/2132053766144737550"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053676592177152/img/4hNQE0RseRtGv6m_.jpg" width="260" alt="A game in one HTML file, no external assets"></a><br>
 <b><a href="https://x.com/Cralliy/status/2132053766144737550">A game in one HTML file, no external assets</a></b><br>
 <sub>A game the author says was built in 1 hour 11 minutes as a single HTML file under 15 MB with no external assets.</sub><br>
 <sub><b>How it was made</b>: author says: Built in 1 hour 11 minutes; Single HTML file under 15 MB; No external assets</sub><br>
-<sub><a href="https://x.com/Cralliy">@Cralliy</a> · 269 views · 10 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Cralliy">@Cralliy</a> · 373 views · 11 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Cralliy/status/2132053766144737550">Post</a> · <a href="https://video.twimg.com/amplify_video/2132053676592177152/vid/avc1/2560x1440/3ycC_XI4TUPmJt-f.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
@@ -2608,8 +2599,18 @@
 <b><a href="https://x.com/leo114119/status/2131720734309277794">Ink Realm Racer, a 2D/3D switching racing game</a></b><br>
 <sub>A racing game, Ink Realm Racer, that switches live between 2D and 3D; the author says Astra made it in one shot and praises its taste in color.</sub><br>
 <sub><b>How it was made</b>: author says: Made in one shot</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 998 views · 9 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/leo114119">@leo114119</a> · 1K views · 9 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131720734309277794">Post</a> · <a href="https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562435266150400/img/r_NWh0X0g5lL17nb.jpg" width="260" alt="Iron Harbor City, a city-smashing game"></a><br>
+<b><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">Iron Harbor City, a city-smashing game</a></b><br>
+<sub><code>▶ Live demo</code></sub><br>
+<sub>A game where a green giant cracks roads, throws taxis and collapses buildings; the author says the destruction physics were written in pure Rust, with no engine or PhysX. Someone else made it.</sub><br>
+<sub><i>Shared by @BeyondTheBoxCN; someone else made it.</i></sub><br>
+<sub><b>How it was made</b>: Rust · author says: AI wrote the destruction physics in pure Rust; No game engine or PhysX library used</sub><br>
+<sub><a href="https://x.com/BeyondTheBoxCN">@BeyondTheBoxCN</a> · 1.1K views · 10 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">Post</a> · <a href="https://video.twimg.com/amplify_video/2131562435266150400/vid/avc1/1280x720/YV9W7KdTvROuFK34.mp4">▶ Watch (MP4)</a> · <a href="https://iron-harbor-city.notf0208.chatgpt.site/">Demo</a></sub>
 </td>
 </tr>
 </table>
