@@ -16,6 +16,17 @@ const TOP = 60;
 // A project flagged needs-review (for example, the video may show another model's work) stays in the data
 // until someone decides, but is not shown.
 const shown = data.projects.filter((p) => !(p.flags || []).includes('needs-review'));
+// Recipes: a hand-checked "how it was made, and how to make one like it on Flowith" for the hot cases (the works that
+// have been on Flowith's Trending on X board), written from the author's own post. They live inside the skill, so an
+// agent that has the skill (in Codex, Claude Code, or a Flowith Skills library) has them too. INDEX.md is generated.
+const RECIPE_DIR = 'skills/gpt-6-3-astra-cases/recipes';
+const recipes = new Map();
+if (fs.existsSync(path.join(ROOT, RECIPE_DIR))) for (const file of fs.readdirSync(path.join(ROOT, RECIPE_DIR)).sort()) {
+  if (!file.endsWith('.md') || file === 'INDEX.md') continue;
+  const text = fs.readFileSync(path.join(ROOT, RECIPE_DIR, file), 'utf8');
+  recipes.set(file.slice(0, -3), { file: `${RECIPE_DIR}/${file}`, title: (text.match(/^# (.+?)(?: — how it was made)?$/m) || [])[1] || file });
+}
+const recipeUrl = (id) => `https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/${recipes.get(id).file}`;
 const byRank = [...shown].sort((a, b) => a.rank - b.rank);
 const resources = data.resources || [];
 
@@ -74,6 +85,8 @@ const L = {
       `- **Install the skill:** \`npx skills add ${repo}\`. Then ask, for example: “Find GPT‑6.3 Astra games built with Three.js, and how they were made.”`,
       '- **Or point it at the data:** [`data/cases.jsonl`](data/cases.jsonl) has one work per line, most viewed first: author, original post, numbers, links, and how it was made when the author said. Resources are in [`data/resources.jsonl`](data/resources.jsonl), and [`llms.txt`](llms.txt) indexes everything.',
       '- **Then make it, with Flowith for everything but the code.** Paste this into Codex or Claude Code:\n\n  ```text\n  Install Flowith in this agent by following https://flowith.io/agent, and install the skill ' + repo + '. Then find a GPT‑6.3 Astra case like "an open-world racing game" and make one like it, with Flowith for the pictures, clips and sound.\n  ```\n\n  Your agent writes the code; Flowith makes the pictures, clips, voice and music, and every result lands on your Flowith canvas ([how it works](https://github.com/flowith-ai/canvas-cowork)).',
+      '- **On Flowith:** add the skill to your [Skills](' + 'SKILLS_URL' + ') from its GitHub link, `https://github.com/' + repo + '/tree/main/skills/gpt-6-3-astra-cases`. Every Codex or Claude Code run on Flowith then knows these cases.',
+      '- **Recipes for the hot cases:** the works that have been on Flowith\'s Trending on X board have a 📖 Recipe: how the author made it, from their own post, and how to make one like it on Flowith. They come with the skill ([index](skills/gpt-6-3-astra-cases/recipes/INDEX.md)).',
       '- Every line names the author and links the original post; covers and videos stay on X.',
     ].join('\n'),
     stamp: (n, asOf) => `${n} projects · sorted by engagement · numbers read from X ${asOf}`,
@@ -81,7 +94,7 @@ const L = {
     model: (r, f, tx) => `> **About the model.** OpenAI released GPT‑6.3 Astra on ${L.en.time(r.at)} ([announcement](${r.url})); its API name is \`${r.api}\`. Posts from the testing days before that are marked “Early access”. ${tx?.has63 ? `On Flowith it is a text model since ${L.en.time(tx.since)}. ` : ''}${f.has63 ? `Flowith's Codex runs it too (checked ${L.en.time(f.checkedAt)}).` : `Flowith's Codex runs ${f.latest} for now (checked ${L.en.time(f.checkedAt)}).`}`,
     categories: 'Browse by category', top: (n) => `The ${n} hottest`, topMore: 'Every project, sorted the same way, is on its category page below.',
     catCols: ['Category', 'Projects'], remakes: 'Our remakes', rules: 'How a project gets in', contribute: 'Add one, or ask us to take one down',
-    views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', make: { board: 'Make one like it on Flowith' },
+    views: 'views', likes: 'likes', post: 'Post', watch: '▶ Watch (MP4)', recipe: '📖 Recipe', make: { board: 'Make one like it on Flowith' },
     readAt: (asOf) => `Numbers read from X ${asOf}`, pages: 'Pages', back: '← All categories', catIntro: (n) => `**${n} projects**, sorted by engagement.`,
     tools: (l) => l.join(', '), vs: (l) => `vs ${l.join(', ')}`, says: (l) => `author says: ${l.join('; ')}`, how: 'How it was made', prompt: 'prompt',
     week: 'This week', changelog: 'Changelog', startHere: 'Resources: start here', allResources: (n) => `All ${n} resources`,
@@ -133,6 +146,8 @@ const L = {
       `- **装 skill：** \`npx skills add ${repo}\`。然后直接问，比如：“找几个用 Three.js 做的 GPT‑6.3 Astra 游戏，说说作者是怎么做的。”`,
       '- **或者直接给它数据：** [`data/cases.jsonl`](data/cases.jsonl) 每行一个作品，按热度排：作者、原帖、数据、链接，作者说过的话还有怎么做的。资源在 [`data/resources.jsonl`](data/resources.jsonl)，[`llms.txt`](llms.txt) 是总索引。',
       '- **接着就做，代码以外的交给 Flowith。** 把这段贴进 Codex 或 Claude Code：\n\n  ```text\n  Install Flowith in this agent by following https://flowith.io/agent, and install the skill ' + repo + '. Then find a GPT‑6.3 Astra case like "an open-world racing game" and make one like it, with Flowith for the pictures, clips and sound.\n  ```\n\n  代码由你的 Agent 写；画面、视频、配音和音乐由 Flowith 做，每个结果都落在你的 Flowith 画布上（[原理](https://github.com/flowith-ai/canvas-cowork)）。',
+      '- **在 Flowith 上用：** 在你的 [Skills](' + 'SKILLS_URL' + ') 里用 GitHub 链接添加这个 skill：`https://github.com/' + repo + '/tree/main/skills/gpt-6-3-astra-cases`。之后你在 Flowith 上每次跑 Codex 或 Claude Code，它都认得这些案例。',
+      '- **爆款的做法卡：** 上过 Flowith「X 上正火」的作品都有一份 📖 做法：作者自己怎么说的、怎么做的，以及在 Flowith 上怎么做一个类似的。做法卡随 skill 一起（[目录](skills/gpt-6-3-astra-cases/recipes/INDEX.md)）。',
       '- 每一行都写明作者、附原帖链接；封面和视频留在 X 上。',
     ].join('\n'),
     stamp: (n, asOf) => `共 ${n} 条 · 按互动热度排序 · X 数据${asOf}`,
@@ -140,7 +155,7 @@ const L = {
     model: (r, f, tx) => `> **关于模型：** OpenAI 在${L.zh.time(r.at)} 发布了 GPT‑6.3 Astra（[官方帖](${r.url})），API 名是 \`${r.api}\`。发布前测试期间发的帖子标了「发布前的测试帖」。${tx?.has63 ? `Flowith 从${L.zh.time(tx.since)} 起可以在文字卡里用它。` : ''}${f.has63 ? `Flowith 的 Codex 也能用（${L.zh.time(f.checkedAt)} 查）。` : `Flowith 的 Codex 目前还是 ${f.latest}（${L.zh.time(f.checkedAt)} 查）。`}`,
     categories: '按分类看', top: (n) => `最热的 ${n} 条`, topMore: '全部作品按同样的顺序放在下面各分类页里。',
     catCols: ['分类', '条数'], remakes: '我们的复刻', rules: '收录标准', contribute: '投稿和撤下',
-    views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', make: { board: '在 Flowith 做个类似的' },
+    views: '播放', likes: '赞', post: '原帖', watch: '▶ 看视频 (MP4)', recipe: '📖 做法', make: { board: '在 Flowith 做个类似的' },
     readAt: (asOf) => `X 数据${asOf}`, pages: '分页', back: '← 全部分类', catIntro: (n) => `**共 ${n} 条**，按互动热度排序。`,
     tools: (l) => `用 ${l.join('、')}`, vs: (l) => `对比 ${l.join('、')}`, says: (l) => `作者自述：${l.join('；')}`, how: '怎么做的', prompt: '提示词',
     week: '本周新增', changelog: '更新日志', startHere: '资源：从这里开始', allResources: (n) => `全部 ${n} 份资源`,
@@ -200,6 +215,7 @@ function card(p, lang, { full }) {
   const dead = (u) => (p.flagNotes || []).some((n) => n.startsWith(`${u} (`));
   for (const l of p.links) if (!dead(l.url)) links.push(`<a href="${esc(l.url)}">${esc(pick(l.label, lang))}</a>`);
   // Only when Flowith has a matching work (flowithLinks); a card without one has no Flowith link.
+  if (recipes.has(p.id)) links.push(`<a href="${esc(recipeUrl(p.id))}">${t.recipe}</a>`);
   if (f.best) links.push(`<a href="${esc(f.best.url)}"><b>${t.make[f.best.kind]}</b></a>`);
   out.push(`<sub>${links.join(' · ')}</sub>`);
   return `<td width="33%" valign="top">\n${out.join('\n')}\n</td>`;
@@ -289,7 +305,7 @@ function readme(lang) {
   out.push('');
   out.push(t.model(data.release, data.flowithCodex, data.flowithText) + '\n');
   out.push(`<a id="agents"></a>\n## 🤖 ${t.agentsTitle}\n`);
-  out.push(t.agentsText(REPO) + '\n');
+  out.push(t.agentsText(REPO).replaceAll('SKILLS_URL', flowithUrl('/skills', 'agents-skills')) + '\n');
 
   out.push(`<a id="remakes"></a>\n## 🛠 ${t.remakes}\n`);
   out.push(t.remakesText + '\n');
@@ -425,6 +441,7 @@ function agentCase(p, i) {
     tools: p.tools || [], vs: p.vs || [],
     authorSays: (p.authorSays || []).map((c) => ({ en: c.en, zh: c.zh, evidence: c.evidence ?? null })),
     prompt: p.prompt ?? null,
+    recipe: recipes.has(p.id) ? `${RAW}/${recipes.get(p.id).file}` : null,
     note: p.note ? both2(p.note) : null,
     makeOnFlowith: f ? f.url : null,
     page: `${BLOB}/${pageOf(p)}`,
@@ -448,6 +465,7 @@ function llmsTxt() {
     `- [data/cases.jsonl](${RAW}/data/cases.jsonl): one work per line, most viewed and liked first. Fields: id, rank, category, title, what, author, post, posted, earlyAccess, views, likes, statsAt, cover, mp4, links, tools, vs, authorSays, prompt, makeOnFlowith, page`,
     `- [data/resources.jsonl](${RAW}/data/resources.jsonl): one resource per line: OpenAI's docs, style and prompt libraries, code, tools, guides, benchmarks and reading`,
     `- [Agent skill](${RAW}/skills/gpt-6-3-astra-cases/SKILL.md): how to search the cases and present them; install with \`npx skills add ${REPO}\`\n`,
+    ...(recipes.size ? [`- [Recipes](${RAW}/skills/gpt-6-3-astra-cases/recipes/INDEX.md): how ${recipes.size} hot cases were made and how to make one like each on Flowith, one file per case\n`] : []),
     '## Categories\n',
     ...usedCats().map((c) => `- [${c.en}](${RAW}/cases/${c.id}.md): ${catList(c).length} work${catList(c).length === 1 ? '' : 's'}, category id \`${c.id}\``),
     '', '## Optional\n',
@@ -463,6 +481,15 @@ for (const c of usedCats()) for (const lang of ['en', 'zh']) for (let i = 1; i <
 outputs['data/cases.jsonl'] = jsonl(byRank.map(agentCase));
 outputs['data/resources.jsonl'] = jsonl(resources.map(agentResource));
 outputs['llms.txt'] = llmsTxt();
+if (recipes.size) outputs[`${RECIPE_DIR}/INDEX.md`] = [
+  '<!-- Generated by scripts/build.mjs from the recipe files next to it. Do not edit by hand. -->',
+  '# Recipes\n',
+  `How ${recipes.size} hot cases were made, from the author's own post, and how to make one like each on Flowith. One file per case, named by its \`id\` in \`data/cases.jsonl\`.\n`,
+  'Most viewed and liked first.\n',
+  '| Case | Category | By |\n|---|---|---|',
+  ...[...recipes].sort(([a], [b]) => (data.projects.find((x) => x.id === a)?.rank ?? 1e9) - (data.projects.find((x) => x.id === b)?.rank ?? 1e9)).map(([id, r]) => { const p = data.projects.find((x) => x.id === id); return `| [${r.title.replace(/\|/g, '\\|')}](${id}.md) | ${p?.category ?? ''} | ${p?.x.handle ?? ''} |`; }),
+  '',
+].join('\n');
 
 let stale = 0;
 const CHECK = args.includes('--check');

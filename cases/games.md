@@ -18,7 +18,7 @@
 <sub><i>The author's X bio lists an investment in Spawn, where the game is hosted.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in one go (“one-shotted”); Tested the model for a week before release</sub><br>
 <sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 6.07M views · 16.6K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a></sub>
+<sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/aftershock-destruction-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="260" alt="A racing game from one prompt, built over 24 hours"></a><br>
@@ -27,7 +27,7 @@
 <sub><i>Posted five minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: One prompt, 24 hours of work in “persistence mode”; 8 cars, 8 circuits, 32 career events, licence tests, endurance races with tyre wear and pit stops, and split-screen multiplayer</sub><br>
 <sub><a href="https://x.com/skirano">@skirano</a> · 660K views · 6.6K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/skirano/status/2131468244158726622">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ Watch (MP4)</a></sub>
+<sub><a href="https://x.com/skirano/status/2131468244158726622">Post</a> · <a href="https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/linea-gt-racing-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="260" alt="I'm speechless."></a><br>
@@ -53,7 +53,7 @@
 <sub><i>Posted 24 minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: “A genuinely good game I have spent hours playing”</sub><br>
 <sub><a href="https://x.com/theo">@theo</a> · 798K views · 9.1K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a></sub>
+<sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/slopwater-underwater-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Grrted/status/2131796912684855561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796835220033536/img/IIVBT1t1j71ffS3L.jpg" width="260" alt="Game devs are completely cooked!!"></a><br>
@@ -68,14 +68,14 @@
 <sub>“GPT 6.3 Astra これはあかんやろ。。。 海賊船で大砲で撃ち合うゲーム作ってって伝えたら20分で作ってきよった😅 Blender等は使わずThree.jsのコードのみです。 ここから遊べます⬇️⬇️”</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Built in 20 minutes; Three.js code only, no Blender · prompt: <i>“海賊船で大砲で撃ち合うゲーム作って”</i></sub><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 927K views · 3.1K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a></sub>
+<sub><a href="https://x.com/akakuma0219/status/2131561938668945746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/akakuma0219-945746.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TokenGremlin/status/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="260" alt="I gave GPT-6.3 Astra two prompts."></a><br>
 <sub>“I gave GPT-6.3 Astra two prompts. The entire project took just 1 hour and 2 minutes, and I used only 3.6% of my $200 Pro plan quota. First, I asked it to…”</sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js, WebGPU · author says: Two prompts, 1 hour 2 minutes; 3.6% of $200 Pro plan quota; Python scripts generated 10 Blender projects</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 197K views · 2.8K likes · Dec 13</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">Post</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ Watch (MP4)</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>Make one like it on Flowith</b></a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">Post</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-112460.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/mindblown_ai/status/2131832153688113499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg" width="260" alt="GPT 6.3 Astra x threejs one-shotted this mindblowing formula game."></a><br>
@@ -152,7 +152,7 @@
 <sub>“I asked GPT-6.3 Astra to build a dark fantasy RPG in Three.js, with a monumental gothic cathedral, flooded courtyards, colossal statues, and a knight with…”</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: Built in Three.js; Under an hour, using 2% of the Pro plan quota; Some assets were built in Blender</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 612K views · 5.6K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131539183445446770">Post</a> · <a href="https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-446770.md">📖 Recipe</a></sub>
 </td>
 </tr>
 <tr>
@@ -259,7 +259,7 @@
 <sub>“GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML…”</sub><br>
 <sub><b>How it was made</b>: author says: Took 1 hour 11 minutes</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.65M views · 9.7K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a></sub>
+<sub><a href="https://x.com/TokenGremlin/status/2131553197080576035">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-576035.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alin_zone/status/2131613273611247986"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612695732572161/img/lTIIihDhev0zFl7Y.jpg" width="260" alt="卡兹克大佬的这个提示词牛逼啊,可以让 GPT-6.3 Astra 做出来的内容更加真实 我直接用这个提示词优化了一个版本,大家可以看下是否变得真实了 提示词…"></a><br>

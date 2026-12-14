@@ -15,7 +15,7 @@
 <a href="https://x.com/Elizaveta_ai/status/2131841074440118479"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg" width="260" alt="This is wild."></a><br>
 <sub>「This is wild. GPT-6.3 Astra shotted this viral optical illusion. Pause the video. The dog disappears」</sub><br>
 <sub><a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a> · 657 万播放 · 3.7 万赞 · 12-13</sub><br>
-<sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/elizaveta-ai-118479?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/elizaveta-ai-118479.md">📖 做法</a> · <a href="https://flowith.io/community/x/elizaveta-ai-118479?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg" width="260" alt="一个进球，拆成带箭头和配音的解说片"></a><br>
@@ -31,7 +31,7 @@
 <sub>「GPT-6.3 Astra (max) が40分弱で出してきたもの・・・さっき夕飯を食べる前に初手の指示を出しておいて、食べ終わって確認してみたら、一発でこれ。ご丁寧に動画まで用意してくれてた。凄すぎて恐怖を感じる。」</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：max 档，不到 40 分钟；第一条指令一次出结果</sub><br>
 <sub><a href="https://x.com/norio">@norio</a> · 131 万播放 · 9,356 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/norio/status/2131707015533871262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ 看视频 (MP4)</a> · <a href="https://flowith.io/community/x/norio-871262?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=norio-871262"><b>在 Flowith 做个类似的</b></a></sub>
+<sub><a href="https://x.com/norio/status/2131707015533871262">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/norio-871262.md">📖 做法</a> · <a href="https://flowith.io/community/x/norio-871262?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=norio-871262"><b>在 Flowith 做个类似的</b></a></sub>
 </td>
 </tr>
 <tr>
@@ -41,7 +41,7 @@
 <sub>一句提示词做出的 60 秒竖屏视频，作者说没有改动。用什么渲染的，作者没说。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：提示词：「Make the most AI-slop video you possibly can」，作者说没有改（No notes） · 提示词: <i>「Make the most AI-slop video you possibly can」</i></sub><br>
 <sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · 82.5 万播放 · 9,263 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/MatthewBerman/status/2131483662709592168">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/MatthewBerman/status/2131483662709592168">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/most-ai-slop-video-6-3.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131468152685121921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg" width="260" alt="6.3 Astra 在 Blender 里复原水晶宫"></a><br>
@@ -50,7 +50,7 @@
 <sub><i>作者的 X 简介写着在 OpenAI 做 Codex 开发者体验。</i></sub><br>
 <sub><b>怎么做的</b>: 用 Blender · 作者自述：「我见过模型搭出来的最厉害的 Blender 场景之一」，也展示了模型看懂视频和音频、用来做动画的能力</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 84.7 万播放 · 6,992 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Dimillian/status/2131468152685121921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/Dimillian/status/2131468152685121921">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/crystal-palace-blender-6-3.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795437103329280/img/j7m4qmHWrIfvTtQB.jpg" width="260" alt="This is unbelievable."></a><br>
@@ -311,7 +311,7 @@
 <sub>一段 26 秒的动画：猫把一杯水推下桌子。作者拿它当「骑自行车的鹈鹕」测试的新版本。</sub><br>
 <sub><i>作者的 X 简介写着在 OpenAI 做开发者体验工程师。</i></sub><br>
 <sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · 12.5 万播放 · 1,438 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/gabrielchua/status/2131479019971555620">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/gabrielchua/status/2131479019971555620">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/cat-glass-test-6-3.md">📖 做法</a></sub>
 </td>
 </tr>
 <tr>
@@ -1351,7 +1351,7 @@
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542619528556545/img/f26ZYLPuQabJVfuz.jpg" width="260" alt="asked 6.3 Astra to generate a video recreating &quot;one more time&quot; by daft punk…"></a><br>
 <sub>「asked 6.3 Astra to generate a video recreating &quot;one more time&quot; by daft punk from samples it could find online: seems to be an incredible model for visual +…」</sub><br>
 <sub><a href="https://x.com/_mnat_">@_mnat_</a> · 109 万播放 · 7,801 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/_mnat_/status/2131543256177750305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131542619528556545/vid/avc1/1080x1350/_7QlKpADzP-n_f1e.mp4">▶ 看视频 (MP4)</a></sub>
+<sub><a href="https://x.com/_mnat_/status/2131543256177750305">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131542619528556545/vid/avc1/1080x1350/_7QlKpADzP-n_f1e.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/mnat-750305.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lloydcreates/status/2131606584513933579"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606553748762624/img/Vf97CEvOuXx4lyI2.jpg" width="260" alt="GPT 6.3 Astra, WOAH!"></a><br>

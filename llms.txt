@@ -10,6 +10,8 @@ Use it to find ideas and reference cases. Name the author and link the original 
 - [data/resources.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/resources.jsonl): one resource per line: OpenAI's docs, style and prompt libraries, code, tools, guides, benchmarks and reading
 - [Agent skill](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/SKILL.md): how to search the cases and present them; install with `npx skills add flowith-ai/awesome-gpt-6.3-astra`
 
+- [Recipes](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/recipes/INDEX.md): how 25 hot cases were made and how to make one like each on Flowith, one file per case
+
 ## Categories
 
 - [Audio, video & multimodal](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/av.md): 813 works, category id `av`

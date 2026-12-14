@@ -104,6 +104,12 @@ Links go only to pages the Flowith app has (`check-links.mjs` keeps a list): it 
 
 Every flowith.io link carries `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra` and `utm_content=<id>` (or `studio-*`, `footer-*`, `category-<id>`, `resources-<category>`, `header`), so we can tell which part brought whom. `check-links.mjs` fails on any flowith.io link without them.
 
+## Recipes
+
+The works that have been on Flowith's Trending on X board get a recipe: `skills/gpt-6-3-astra-cases/recipes/<id>.md`, inside the skill, so an agent that has the skill has the recipes too. The card links it (📖 Recipe), `data/cases.jsonl` gives its address in `recipe`, and `recipes/INDEX.md` is generated.
+
+A recipe has four parts, in order: **The idea**, **What it's built with**, **How the author made it**, **Make one like it on Flowith** (with a starter prompt). It is written from the author's own post (and the code they linked): every quote is the author's exact words, at most 25 words, and nothing is added that the post doesn't support. It credits the author, links the post, and says it is a reference, not the author's tutorial. The Flowith part names only what Flowith has. `lint.mjs` checks the parts, the credit and the length; quotes are checked against the post when the recipe is written. When an author asks us to take their work down, its recipe goes with it.
+
 ## For agents
 
 `node scripts/build.mjs` also writes `data/cases.jsonl` (one shown work per line, in page order, with only what the pages show), `data/resources.jsonl` and `llms.txt`. The skill in [`skills/gpt-6-3-astra-cases/`](skills/gpt-6-3-astra-cases/SKILL.md) reads `data/cases.jsonl` from GitHub (`npx skills add flowith-ai/awesome-gpt-6.3-astra`); when you change `agentCase` in `scripts/build.mjs`, change the field table in the skill too. [`AGENTS.md`](AGENTS.md) tells coding agents how to change the list.
@@ -177,6 +183,10 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 ### 怎么带回 Flowith
 
 清单只在三个地方链到 Flowith：① README 开头和末尾，讲清楚 Flowith 能给这类作品补上什么（Codex 或 Claude Code 写代码、云端 Mac 上的 Blender、图片视频配音音乐的主流模型，全在一张画布上），给三个入口：在 Flowith 开始做、Flowith 上的 Codex 和 Claude Code、把 Flowith 装进你在用的 Agent；「另开 AI 工具做素材」的比例按 `tools` 现算。② 卡片只在作品正在 Flowith「X 上正火」板块上时才链，写「在 Flowith 做个类似的」，指向这件作品在板块上自己的页面（`flowith.io/community/x/<id>`）；`refresh.mjs` 读板块，下榜了 `check-links.mjs` 会报错。不链别的作品，不按分类兜底。③ 每个分类页有一句在 Flowith 开始做的入口。链接只指向 Flowith 真有的页面（Flowith 会把 `/models` 这类不存在的地址送回首页），都写明是 Flowith，不弹窗、不加追踪像素。所有 flowith.io 链接都带 `utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra`，外加 `utm_content`（`<id>`、`studio-*`、`footer-*`、`category-<分类>`、`resources-<分类>` 或 `header`）。
+
+### 做法卡
+
+上过 Flowith「X 上正火」的作品有一份做法卡：`skills/gpt-6-3-astra-cases/recipes/<id>.md`，放在 skill 里，装了 skill 的 Agent 也就有了做法卡。卡片上链接它（📖 做法），`data/cases.jsonl` 的 `recipe` 字段给出地址，`recipes/INDEX.md` 自动生成。做法卡分四段，顺序固定：这是什么、用什么做的、作者怎么做的、在 Flowith 上做一个类似的（附起手提示词）。只依据作者自己的帖子（和他附的代码）：引用都是作者原话、不超过 25 个词，帖子里没有的不写。写明作者、附原帖，并说明这是参考、不是作者的官方教程。Flowith 那一段只写 Flowith 真有的东西。`lint.mjs` 检查四段、署名和长度；引用在写做法卡时对照原帖检查。作者要求撤下作品时，做法卡一起撤。
 
 ### 给 Agent 用
 

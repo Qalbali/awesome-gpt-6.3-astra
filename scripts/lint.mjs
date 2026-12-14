@@ -204,8 +204,30 @@ if (process.argv.includes('--selftest')) {
   process.exit(problems ? 1 : 0);
 }
 
+// Recipes (skills/gpt-6-3-astra-cases/recipes/<id>.md): one per shown work, credit and post first, the four parts in
+// order, short. Quotes are checked against the post when a recipe is written (it needs the post's text).
+function lintRecipes(data) {
+  const dir = path.join(ROOT, 'skills/gpt-6-3-astra-cases/recipes'), out = [];
+  if (!fs.existsSync(dir)) return out;
+  const PARTS = ['## The idea', "## What it's built with", '## How the author made it', '## Make one like it on Flowith'];
+  for (const file of fs.readdirSync(dir).filter((n) => n.endsWith('.md') && n !== 'INDEX.md')) {
+    const id = file.slice(0, -3), p = data.projects.find((x) => x.id === id), text = fs.readFileSync(path.join(dir, file), 'utf8');
+    const err = (msg) => out.push({ rule: 'recipe', msg: `recipes/${file}: ${msg}` });
+    if (!p) { err('no project with this id'); continue; }
+    if ((p.flags || []).includes('needs-review')) err('its work is held back for review');
+    if (!text.startsWith('# ')) err('must start with "# <title>"');
+    if (!text.includes(p.x.url) || !text.toLowerCase().includes(`x.com/${p.x.handle.slice(1).toLowerCase()}`)) err('must link the original post and the author on X');
+    if (!/not the author's tutorial/.test(text)) err('must say it is a reference, not the author\'s tutorial');
+    let at = -1;
+    for (const h of PARTS) { const i = text.indexOf(h); if (i <= at) { err(`parts missing or out of order (${h})`); break; } at = i; }
+    if (text.length > 3000) err(`too long (${text.length} characters; keep it under 3,000)`);
+    if (!text.isWellFormed()) err('has a broken character');
+  }
+  return out;
+}
+
 const data = loadData();
-const errs = [...lintData(data), ...lintAssets(data)];
+const errs = [...lintData(data), ...lintAssets(data), ...lintRecipes(data)];
 if (errs.length) console.error(errs.slice(0, 60).map((e) => `✗ [${e.rule}] ${e.msg}`).join('\n') + (errs.length > 60 ? `\n… and ${errs.length - 60} more` : ''));
 const flagged = {};
 for (const p of data.projects) for (const f of p.flags || []) flagged[f] = (flagged[f] || 0) + 1;

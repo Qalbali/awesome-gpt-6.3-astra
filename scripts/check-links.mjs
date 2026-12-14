@@ -20,7 +20,8 @@ const xSample = args.includes('--x') ? Number(args[args.indexOf('--x') + 1]) : I
 const EDGE = process.env.FLOWITH_EDGE || 'https://edge.flowith.io';
 const FILES = ['README.md', 'README.zh-CN.md', 'RESOURCES.md', 'RESOURCES.zh-CN.md', 'CHANGELOG.md', 'CONTRIBUTING.md',
   'AGENTS.md', 'llms.txt', 'skills/gpt-6-3-astra-cases/SKILL.md',
-  ...fs.readdirSync(path.join(ROOT, 'cases')).filter((f) => f.endsWith('.md')).sort().map((f) => `cases/${f}`)];
+  ...fs.readdirSync(path.join(ROOT, 'cases')).filter((f) => f.endsWith('.md')).sort().map((f) => `cases/${f}`),
+  ...(fs.existsSync(path.join(ROOT, 'skills/gpt-6-3-astra-cases/recipes')) ? fs.readdirSync(path.join(ROOT, 'skills/gpt-6-3-astra-cases/recipes')).filter((f) => f.endsWith('.md')).sort().map((f) => `skills/gpt-6-3-astra-cases/recipes/${f}`) : [])];
 
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const texts = Object.fromEntries(FILES.map((f) => [f, fs.readFileSync(path.join(ROOT, f), 'utf8')]));
@@ -73,7 +74,7 @@ for (const u of groups.local || []) {
 }
 
 // flowith.io
-const FLOWITH_PAGES = [/^\/$/, /^\/blank$/, /^\/community$/, /^\/community\/[a-z0-9-]+$/, /^\/community\/x\/[a-z0-9-]+$/, /^\/canvas\/claude-code\/?$/, /^\/agent$/];
+const FLOWITH_PAGES = [/^\/$/, /^\/blank$/, /^\/community$/, /^\/community\/[a-z0-9-]+$/, /^\/community\/x\/[a-z0-9-]+$/, /^\/canvas\/claude-code\/?$/, /^\/agent$/, /^\/skills$/];
 let board;
 const slugs = new Map();
 await pool(groups.flowith || [], 4, 0, async (url) => {
