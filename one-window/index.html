@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f5">
+    <meta
+      name="description"
+      content="One Window Solution brings business supplies, grocery, facility maintenance and procurement requests together for Karachi businesses."
+    >
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="One Window Solution — Business, made easier">
+    <meta
+      property="og:description"
+      content="One place for office supplies, grocery, facility services and business procurement in Karachi."
+    >
+    <title>One Window Solution | Business, made easier</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "One Window Solution",
+        "description": "Business procurement, supplies and facility services, with an initial market focus on Karachi, Pakistan.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Karachi"
+        },
+        "knowsAbout": [
+          "Corporate procurement",
+          "Office supplies",
+          "Grocery and ration packs",
+          "Facility management",
+          "Business maintenance services"
+        ]
+      }
+    </script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="announcement">
+      <span class="announcement-dot" aria-hidden="true"></span>
+      Your business essentials, all in one place
+      <span class="announcement-location">Karachi, Pakistan <span aria-hidden="true">↗</span></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="One Window Solution home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M7 8.5h22v19H7z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M12 14h12M12 19h8M12 24h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24.5 22.5 29 27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">one window<span>solution</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#shop">Shop supplies</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#suppliers">For suppliers</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button-quiet" type="button" data-open-request="quote">Talk to procurement <span aria-hidden="true">↗</span></button>
+        <button class="cart-button" type="button" data-open-cart aria-label="Open request basket">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 9H6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1" fill="currentColor"/><circle cx="18" cy="20" r="1" fill="currentColor"/></svg>
+          <span>Basket</span><span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Procurement that keeps business moving</p>
+          <h1>One less thing<br>to <span>manage.</span></h1>
+          <p class="hero-description">From the pantry to preventive maintenance, bring the everyday needs of your business together with one coordinated team.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#shop">Explore business essentials <span aria-hidden="true">↗</span></a>
+            <button class="button button-outline" type="button" data-open-request="quote"><span class="play-icon" aria-hidden="true">↗</span> Request a quote</button>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-avatars" aria-hidden="true"><span>O</span><span>F</span><span>+</span></div>
+            <p><strong>One partner for your operations</strong><br><span>Products, services and sourcing</span></p>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Illustration of coordinated business procurement">
+          <div class="visual-shape shape-back"></div>
+          <div class="visual-shape shape-front"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="visual-spark spark-one">✳</div>
+          <div class="visual-spark spark-two">✳</div>
+          <div class="hero-card order-card">
+            <div class="card-topline"><span>YOUR WORKPLACE, SORTED</span><span class="card-menu">•••</span></div>
+            <div class="order-heading"><span class="order-icon">✳</span><div><strong>Monthly essentials</strong><small>One simple request</small></div></div>
+            <div class="order-list">
+              <div><span class="list-icon pantry">▦</span><span>Pantry & grocery</span><i></i></div>
+              <div><span class="list-icon office">▤</span><span>Office supplies</span><i></i></div>
+              <div><span class="list-icon care">✳</span><span>Facility care</span><i></i></div>
+            </div>
+            <div class="order-footer"><span class="status-pip"></span><span>Coordinated by One Window</span><span class="arrow-mini">↗</span></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✓</span><span><strong>One request</strong><small>Less back and forth</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-icon note-lime">↗</span><span><strong>Built around you</strong><small>Business-first support</small></span></div>
+          <span class="visual-caption">YOUR BUSINESS, IN GOOD HANDS</span>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="What we bring together">
+        <div class="section-wrap trust-inner">
+          <span>GOOD BUSINESS RUNS ON</span>
+          <div><span class="trust-mark">✳</span> Reliable supply</div>
+          <div><span class="trust-mark trust-mark-lime">↗</span> Clear communication</div>
+          <div><span class="trust-mark trust-mark-orange">◌</span> One coordinated team</div>
+        </div>
+      </section>
+
+      <section class="section-wrap section-block" id="services">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> A better way to get things done</p><h2>All the moving parts.<br><span>One partner.</span></h2></div>
+          <p class="section-lead">A practical mix of products, procurement and on-site services for the work that keeps your business going.</p>
+        </div>
+        <div class="service-grid">
+          <a class="service-card service-office" href="#shop" data-category-link="Office">
+            <span class="service-number">01 / SUPPLY</span><span class="service-art art-office" aria-hidden="true"><span>▤</span><span>✳</span><span>▥</span></span>
+            <h3>Office & pantry</h3><p>Everyday supplies, stationery and workplace essentials.</p><span class="service-link">Explore supplies <b>↗</b></span>
+          </a>
+          <a class="service-card service-grocery" href="#shop" data-category-link="Grocery">
+            <span class="service-number">02 / GROCERY</span><span class="service-art art-grocery" aria-hidden="true"><span>◒</span><span>◉</span><span>◌</span></span>
+            <h3>Grocery & ration</h3><p>Pantry provisions and customizable staff ration packs.</p><span class="service-link">Explore grocery <b>↗</b></span>
+          </a>
+          <button class="service-card service-facility" type="button" data-open-request="service">
+            <span class="service-number">03 / FACILITY</span><span class="service-art art-facility" aria-hidden="true"><span>⌂</span><span>↗</span><span>✳</span></span>
+            <h3>Facility & maintenance</h3><p>Request help for HVAC, electrical, plumbing and more.</p><span class="service-link">Request a service <b>↗</b></span>
+          </button>
+          <button class="service-card service-tech" type="button" data-open-request="quote">
+            <span class="service-number">04 / TECHNOLOGY</span><span class="service-art art-tech" aria-hidden="true"><span>⌘</span><span>▣</span><span>↗</span></span>
+            <h3>IT & electronics</h3><p>Equipment, networking and business technology sourcing.</p><span class="service-link">Source technology <b>↗</b></span>
+          </button>
+          <button class="service-card service-projects" type="button" data-open-request="service">
+            <span class="service-number">05 / PROJECTS</span><span class="service-art art-projects" aria-hidden="true"><span>⌂</span><span>╱</span><span>◫</span></span>
+            <h3>Projects & fit-outs</h3><p>Plan workplace improvements with a single point of contact.</p><span class="service-link">Discuss a project <b>↗</b></span>
+          </button>
+          <button class="service-card service-events" type="button" data-open-request="quote">
+            <span class="service-number">06 / EVENTS</span><span class="service-art art-events" aria-hidden="true"><span>✳</span><span>◌</span><span>✦</span></span>
+            <h3>Events & gifting</h3><p>Gatherings, bakery, sweets and thoughtful business gifts.</p><span class="service-link">Plan an event <b>↗</b></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-wrap section-block">
+          <div class="section-heading shop-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> Find what your team needs</p><h2>Everyday essentials.<br><span>Made easy.</span></h2></div>
+            <p class="section-lead">Browse example listings or tell us what you need. We’ll confirm the right supplier, availability and terms with you.</p>
+          </div>
+          <div class="shop-toolbar">
+            <div class="filter-tabs" role="group" aria-label="Filter products by category">
+              <button class="filter-tab active" type="button" data-filter="All" aria-pressed="true">All essentials</button>
+              <button class="filter-tab" type="button" data-filter="Office" aria-pressed="false">Office</button>
+              <button class="filter-tab" type="button" data-filter="Grocery" aria-pressed="false">Grocery</button>
+              <button class="filter-tab" type="button" data-filter="Hygiene" aria-pressed="false">Hygiene</button>
+            </div>
+            <label class="search-box"><span class="sr-only">Search example listings</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input type="search" id="product-search" placeholder="Search essentials..." autocomplete="off"></label>
+          </div>
+          <p class="demo-notice"><span aria-hidden="true">ⓘ</span> Example catalogue for preview only. Products, prices and availability are not live offers.</p>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <div class="catalogue-footer"><span>Need something specific? We can source beyond this sample catalogue.</span><button class="text-link" type="button" data-open-request="quote">Send a sourcing request <span aria-hidden="true">↗</span></button></div>
+        </div>
+      </section>
+
+      <section class="section-wrap process-section section-block" id="how-it-works">
+        <div class="process-intro"><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Simple by design</p><h2>From need<br>to <span>sorted.</span></h2><p>Less time coordinating vendors. More time focused on your business.</p><button class="button button-lime" type="button" data-open-request="quote">Tell us what you need <span aria-hidden="true">↗</span></button></div>
+        <div class="process-steps">
+          <article class="process-step"><span class="step-index">01</span><span class="step-icon">↗</span><div><h3>Tell us what you need</h3><p>Send a product list, service brief or recurring requirement.</p></div></article>
+          <article class="process-step"><span class="step-index">02</span><span class="step-icon">⌕</span><div><h3>We coordinate the details</h3><p>We’ll follow up to confirm specifications, availability and a suitable quote.</p></div></article>
+          <article class="process-step"><span class="step-index">03</span><span class="step-icon">✓</span><div><h3>Move forward with clarity</h3><p>Review the confirmed terms and next steps before anything is placed.</p></div></article>
+        </div>
+        <div class="process-stamp" aria-hidden="true">ONE TEAM<br>ONE WINDOW<br><span>✳</span></div>
+      </section>
+
+      <section class="section-wrap supplier-section section-block" id="suppliers">
+        <div class="supplier-graphic" aria-hidden="true"><div class="supplier-ring ring-a"></div><div class="supplier-ring ring-b"></div><span class="supplier-spark">✳</span><div class="supplier-tile tile-a">LOCAL<br>EXPERTISE</div><div class="supplier-tile tile-b">BETTER<br>TOGETHER</div><span class="supplier-graphic-label">KARACHI <b>•</b> PARTNERS</span></div>
+        <div class="supplier-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Grow with One Window</p><h2>Good suppliers<br>make <span>good business.</span></h2><p>Are you a manufacturer, distributor, retailer or service provider? We’re building a dependable network for business customers in Karachi.</p><ul><li><span>✓</span> Share your products or service capabilities</li><li><span>✓</span> Connect with business procurement needs</li><li><span>✓</span> Start with a human-led verification process</li></ul><button class="button button-primary" type="button" data-open-request="supplier">Explore supplier onboarding <span aria-hidden="true">↗</span></button><small>Submitting an enquiry does not activate a supplier account. Verification and approval are required.</small></div>
+      </section>
+
+      <section class="closing-cta">
+        <div class="section-wrap cta-inner"><div><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Your next step starts here</p><h2>Let’s make work<br><span>work better.</span></h2></div><div class="cta-action"><p>Share what your team needs. We’ll help you find the right next step.</p><button class="button button-lime" type="button" data-open-request="quote">Start a conversation <span aria-hidden="true">↗</span></button><span class="cta-location">Karachi-first. Business-focused.</span></div><span class="cta-shape" aria-hidden="true">✳</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-main">
+        <div class="footer-brand"><a class="brand brand-footer" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M7 8.5h22v19H7z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 14h12M12 19h8M12 24h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M24.5 22.5 29 27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><span class="brand-name">one window<span>solution</span></span></a><p>Business procurement, supplies and facility services — brought together.</p></div>
+        <div class="footer-links"><div><strong>Explore</strong><a href="#shop">Business essentials</a><a href="#services">Our services</a><a href="#how-it-works">How it works</a></div><div><strong>Work with us</strong><a href="#suppliers">Become a supplier</a><button type="button" data-open-request="service">Request a service</button><button type="button" data-open-request="quote">Get in touch</button></div><div class="footer-note"><strong>Built around business.</strong><p>Initial market focus<br>Karachi, Pakistan</p></div></div>
+      </div>
+      <div class="section-wrap footer-bottom"><span>© <span id="current-year"></span> One Window Solution</span><span>Product and supplier availability is confirmed at quotation.</span><a href="#home">Back to top ↑</a></div>
+    </footer>
+
+    <dialog class="modal request-modal" id="request-modal" aria-labelledby="request-title">
+      <div class="modal-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> One Window Solution</p><h2 id="request-title">Let’s get started.</h2><p class="modal-intro" id="request-intro">Tell us a little about your business and what you need.</p></div><button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button></div>
+      <form id="request-form">
+        <input type="hidden" name="requestType" id="request-type" value="quote">
+        <div class="form-grid">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="e.g. Ayesha Khan"></label>
+          <label>Business name<input name="business" autocomplete="organization" required maxlength="120" placeholder="Your company"></label>
+          <label>Work email<input type="email" name="email" autocomplete="email" required maxlength="160" placeholder="you@company.com"></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required maxlength="40" placeholder="+92"></label>
+          <label class="form-full">What can we help with?<select name="interest" id="request-interest"><option value="">Choose a category</option><option>Office supplies</option><option>Grocery & ration packs</option><option>Facility maintenance</option><option>IT & electronics</option><option>Projects & fit-outs</option><option>Events, bakery & gifts</option><option>Supplier partnership</option><option>Other requirement</option></select></label>
+          <label class="form-full">A few details<textarea name="details" id="request-details" rows="3" maxlength="1200" placeholder="Share quantities, timing or anything else we should know."></textarea></label>
+        </div>
+        <p class="privacy-note">This preview does not send or save your information. Connect an approved backend before collecting real enquiries.</p>
+        <button class="button button-primary form-submit" type="submit">Preview enquiry <span aria-hidden="true">↗</span></button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <dialog class="modal cart-modal" id="cart-modal" aria-labelledby="cart-title">
+      <div class="modal-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Example catalogue</p><h2 id="cart-title">Your request basket</h2><p class="modal-intro">Add the items you’re interested in and send them as a sourcing enquiry.</p></div><button class="icon-button" type="button" data-close-dialog aria-label="Close dialog">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><span>＋</span><strong>Your basket is ready to fill.</strong><p>Add example items from the catalogue, or tell us what you need.</p><button class="text-link" type="button" data-close-and-shop>Browse essentials ↗</button></div>
+      <div class="cart-footer"><p>Prices and availability will be confirmed in a real quotation.</p><button class="button button-primary" type="button" data-cart-request>Request a quote <span aria-hidden="true">↗</span></button></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
